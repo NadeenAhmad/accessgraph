@@ -1,0 +1,4 @@
+course_portal pytest: ['74 failed, 79 passed in 868.38s (0:14:28)'] 869 s
+finance_portal pytest: ['60 failed, 70 passed in 417.04s (0:06:57)'] 418 s
+task_manager pytest: ['14 failed, 59 passed in 140.84s (0:02:20)'] 142 s
+extension: collected 292 captures

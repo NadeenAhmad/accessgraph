@@ -10,6 +10,7 @@ DEFAULT_REGISTRY_PATH = Path("benchmarks/registry/benchmark-case-registry.json")
 FAMILY_FILES_KEY = "family_files"
 SEEDED_CONFIGURATIONS_KEY = "seeded_configurations"
 EXPLICIT_SEEDED_CONFIGURATIONS_KEY = "explicit_seeded_configurations"
+BENCHMARK_STATE_IDS_BY_ROUTE_KEY = "benchmark_state_ids_by_route"
 CASE_ID_PATTERN = re.compile(r"^(?P<prefix>[a-z]+-[a-z]+)-(?P<number>\d+)$")
 
 
@@ -18,8 +19,10 @@ def load_benchmark_registry(path: Path | str = DEFAULT_REGISTRY_PATH) -> dict[st
   registry_path = Path(path)
   payload = _read_json_object(registry_path)
   family_files = payload.get(FAMILY_FILES_KEY)
+  state_ids_by_route = _validate_benchmark_state_ids_by_route(payload, registry_path)
   if family_files is None:
     variant_ids = _validate_variants_if_present(payload, registry_path)
+    _validate_variant_state_routes(payload.get("variants"), state_ids_by_route, registry_path)
     _validate_seeded_configurations(payload, registry_path, variant_ids=variant_ids)
     return payload
 
@@ -27,6 +30,7 @@ def load_benchmark_registry(path: Path | str = DEFAULT_REGISTRY_PATH) -> dict[st
     registry_path=registry_path,
     family_files=_validate_family_files(family_files, registry_path),
   )
+  _validate_variant_state_routes(variants, state_ids_by_route, registry_path)
   variant_ids = {str(variant["variant_id"]) for variant in variants}
   if EXPLICIT_SEEDED_CONFIGURATIONS_KEY not in payload:
     _validate_seeded_configurations(payload, registry_path, variant_ids=variant_ids)
@@ -67,6 +71,63 @@ def _validate_family_files(value: object, registry_path: Path) -> tuple[str, ...
   if not family_files:
     raise ValueError(f"Registry family_files must not be empty: {registry_path}")
   return tuple(family_files)
+
+
+def _validate_benchmark_state_ids_by_route(
+  payload: dict[str, Any],
+  registry_path: Path,
+) -> dict[str, str]:
+  raw_mapping = payload.get(BENCHMARK_STATE_IDS_BY_ROUTE_KEY)
+  if raw_mapping is None:
+    return {}
+  if not isinstance(raw_mapping, dict) or not raw_mapping:
+    raise ValueError(
+      f"Registry {BENCHMARK_STATE_IDS_BY_ROUTE_KEY} must be a non-empty object: {registry_path}"
+    )
+  mapping: dict[str, str] = {}
+  seen_state_ids: set[str] = set()
+  for route, state_id in raw_mapping.items():
+    if not isinstance(route, str) or not route.startswith("/"):
+      raise ValueError(f"Registry canonical state route must start with '/': {registry_path}")
+    if not isinstance(state_id, str) or not state_id.strip():
+      raise ValueError(f"Registry canonical state id must be a non-empty string: {registry_path}")
+    if state_id in seen_state_ids:
+      raise ValueError(f"Registry canonical state id {state_id!r} is assigned more than once: {registry_path}")
+    mapping[route] = state_id
+    seen_state_ids.add(state_id)
+  return mapping
+
+
+def _validate_variant_state_routes(
+  raw_variants: object,
+  state_ids_by_route: dict[str, str],
+  registry_path: Path,
+) -> None:
+  if not state_ids_by_route or raw_variants is None:
+    return
+  if not isinstance(raw_variants, list):
+    raise ValueError(f"Registry variants must be a list: {registry_path}")
+  for index, variant in enumerate(raw_variants):
+    if not isinstance(variant, dict):
+      continue
+    expected_state = variant.get("expected_state")
+    routes = expected_state.get("routes") if isinstance(expected_state, dict) else None
+    if not isinstance(routes, list) or not routes:
+      raise ValueError(
+        f"Registry variant has no routes for canonical state resolution: {registry_path}:{index}"
+      )
+    missing = [route for route in routes if not isinstance(route, str) or route not in state_ids_by_route]
+    if missing:
+      raise ValueError(
+        f"Registry variant references routes without canonical state ids: {', '.join(map(str, missing))}"
+      )
+    existing_ids = expected_state.get("benchmark_state_ids")
+    if existing_ids is not None:
+      mapped_ids = {state_ids_by_route[route] for route in routes}
+      if not isinstance(existing_ids, list) or set(existing_ids) != mapped_ids:
+        raise ValueError(
+          f"Registry variant canonical state ids contradict its routes: {registry_path}:{index}"
+        )
 
 
 def _load_family_variants(*, registry_path: Path, family_files: tuple[str, ...]) -> list[dict[str, Any]]:
@@ -263,6 +324,8 @@ def _compatibility_registry(
   for key in ("description", "schema_version", "benchmark_generation"):
     if key in manifest:
       registry[key] = manifest[key]
+  if BENCHMARK_STATE_IDS_BY_ROUTE_KEY in manifest:
+    registry[BENCHMARK_STATE_IDS_BY_ROUTE_KEY] = manifest[BENCHMARK_STATE_IDS_BY_ROUTE_KEY]
   if seeded_configurations is not None:
     registry[SEEDED_CONFIGURATIONS_KEY] = seeded_configurations
   if "notes" in manifest:

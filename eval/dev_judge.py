@@ -38,7 +38,8 @@ CHARS_PER_TOKEN = 3.6
 IMAGE_TOKENS = 1_600
 OUTPUT_TOKENS = 300
 ESCALATION_MARGIN = 1.25
-FOLLOW_UP = True  # W4A phase 2
+FOLLOW_UP = True
+REPEAT_PARAMS: dict = {}  # D1 repeat runs (eval/d1.py --repeat N): a separate cache entry per run, so a repeat is a fresh call  # W4A phase 2
 
 SYSTEMS = {
   # name: (prompt family, context mode)
@@ -118,7 +119,7 @@ def judge(config, system: str, stage: str, run_id: str) -> tuple[float, int]:
 
   ledger = CostLedger(RESULTS / "cost_ledger.json")
   budgeted = BudgetedClient(build_confirmation_client(config), ledger, stage, run_id=run_id)
-  client = CachingConfirmationClient(budgeted, CACHE, parameters={"effort": config.effort})
+  client = CachingConfirmationClient(budgeted, CACHE, parameters={"effort": config.effort, **REPEAT_PARAMS})
   confirmation_run_id = _confirmation_run_id(config, system)
   try:
     for run_dir, links in sorted(_links().items()):
@@ -133,7 +134,7 @@ def judge(config, system: str, stage: str, run_id: str) -> tuple[float, int]:
 
         def rejudge(run_id, sample_ids, sample, _dir=ROOT / run_dir):
           sample_client = CachingConfirmationClient(budgeted, CACHE, parameters={"effort": config.effort,
-                                                                                 "followup_sample": sample})
+                                                                                 "followup_sample": sample, **REPEAT_PARAMS})
           run_confirmation(config=config, client=sample_client, options=ConfirmationRunOptions(
             run_dir=_dir, confirmation_run_id=run_id, candidate_ids=sample_ids, overwrite=True,
             save_prompts=True, save_raw_responses=True, fail_fast=False))

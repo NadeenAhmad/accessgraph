@@ -12,7 +12,10 @@ from typing import Any
 from urllib.parse import urlparse
 
 from src.analysis.candidates.run_reader import load_run_artifacts
-from src.analysis.evaluation.benchmark_registry import load_benchmark_registry
+from src.analysis.evaluation.benchmark_registry import (
+  BENCHMARK_STATE_IDS_BY_ROUTE_KEY,
+  load_benchmark_registry,
+)
 from src.analysis.evaluation.reader import load_confirmation_runs
 
 SCHEMA_VERSION = "1"
@@ -24,6 +27,7 @@ DEFAULT_REGISTRY_PATH = Path("benchmarks/registry/benchmark-case-registry.json")
 ALLOWED_PRIMARY_EVIDENCE_KEYS = {
   "button",
   "form_control",
+  "form_group",
   "heading",
   "image",
   "landmark",
@@ -49,6 +53,8 @@ ARIA_STATE_ATTRIBUTE_FIELDS = {
   "aria_pressed",
   "aria_selected",
 }
+
+_MISSING_CANDIDATE_FIELD = object()
 
 
 @dataclass(frozen=True)
@@ -325,7 +331,7 @@ def _score_seed(
             matched_evidence_state_ids=matched_evidence_state_ids,
           )
         )
-    matched_candidates = _dedupe_match_records(
+    matched_candidates = _dedupe_candidate_matches(
       item
       for group in matched_candidate_groups
       for item in group
@@ -689,13 +695,14 @@ def _candidate_matches_expected_evidence(
   record: dict[str, Any],
   expected_evidence: dict[str, Any],
 ) -> bool:
-  if "candidate_evidence" not in expected_evidence:
-    return True
-  required = expected_evidence.get("candidate_evidence")
-  actual = record.get("evidence")
-  if not isinstance(required, dict) or not isinstance(actual, dict):
-    return False
-  return _structured_value_contains(actual, required)
+  if "candidate_evidence" in expected_evidence:
+    required = expected_evidence.get("candidate_evidence")
+    actual = record.get("evidence")
+    if not isinstance(required, dict) or not isinstance(actual, dict):
+      return False
+    if not _structured_value_contains(actual, required):
+      return False
+  return _candidate_field_equalities_match(record, expected_evidence)
 
 
 def _structured_value_contains(actual: object, expected: object) -> bool:
@@ -718,6 +725,51 @@ def _structured_value_contains(actual: object, expected: object) -> bool:
   if isinstance(actual, (dict, list)):
     return False
   return actual == expected
+
+
+def _candidate_field_equalities_match(
+  record: dict[str, Any],
+  expected_evidence: dict[str, Any],
+) -> bool:
+  """Evaluate optional exact scalar equalities within one candidate record."""
+  if "candidate_field_equalities" not in expected_evidence:
+    return True
+  equalities = expected_evidence.get("candidate_field_equalities")
+  if not isinstance(equalities, list) or not equalities:
+    return False
+
+  for equality in equalities:
+    if not isinstance(equality, dict) or set(equality) != {"left_path", "right_path"}:
+      return False
+    left = _candidate_field_value(record, equality.get("left_path"))
+    right = _candidate_field_value(record, equality.get("right_path"))
+    if (
+      left is _MISSING_CANDIDATE_FIELD
+      or right is _MISSING_CANDIDATE_FIELD
+      or left is None
+      or right is None
+      or isinstance(left, (dict, list))
+      or isinstance(right, (dict, list))
+      or type(left) is not type(right)
+      or left != right
+    ):
+      return False
+  return True
+
+
+def _candidate_field_value(record: dict[str, Any], path: object) -> object:
+  if (
+    not isinstance(path, list)
+    or not path
+    or any(not isinstance(segment, str) or not segment for segment in path)
+  ):
+    return _MISSING_CANDIDATE_FIELD
+  value: object = record
+  for segment in path:
+    if not isinstance(value, dict) or segment not in value:
+      return _MISSING_CANDIDATE_FIELD
+    value = value[segment]
+  return value
 
 
 def _candidate_matches_expected_destination(
@@ -1180,6 +1232,7 @@ def _candidate_primary_key(expected_evidence: dict[str, Any]) -> str:
   bucket = str(expected_evidence.get("bucket") or "form_controls")
   return {
     "form_controls": "form_control",
+    "form_groups": "form_group",
     "buttons": "button",
     "page": "page",
     "links": "link",
@@ -1276,6 +1329,29 @@ def _dedupe_match_records(records: Any) -> list[dict[str, object]]:
     if not isinstance(record, dict):
       continue
     key = json.dumps(record, sort_keys=True, default=str)
+    if key in seen:
+      continue
+    seen.add(key)
+    deduped.append(record)
+  return deduped
+
+
+def _dedupe_candidate_matches(records: Any) -> list[dict[str, object]]:
+  deduped: list[dict[str, object]] = []
+  seen: set[tuple[str, str, str] | tuple[str, str]] = set()
+  for record in records:
+    if not isinstance(record, dict):
+      continue
+    identity = (
+      str(record.get("candidate_id") or ""),
+      str(record.get("candidate_type") or ""),
+      str(record.get("state_id") or ""),
+    )
+    key: tuple[str, str, str] | tuple[str, str]
+    if all(identity):
+      key = identity
+    else:
+      key = ("record", json.dumps(record, sort_keys=True, default=str))
     if key in seen:
       continue
     seen.add(key)
@@ -1916,7 +1992,32 @@ def _resolve_config(registry: dict[str, Any], config_id: str) -> tuple[dict[str,
   missing = [seed_id for seed_id in seed_ids if seed_id not in variants_by_id]
   if missing:
     raise ValueError(f"Seeded configuration references unknown seed ids: {', '.join(missing)}")
-  return config, tuple(variants_by_id[seed_id] for seed_id in seed_ids)
+  state_ids_by_route = registry.get(BENCHMARK_STATE_IDS_BY_ROUTE_KEY)
+  return config, tuple(
+    _seed_with_registry_state_identity(variants_by_id[seed_id], state_ids_by_route)
+    for seed_id in seed_ids
+  )
+
+
+def _seed_with_registry_state_identity(
+  seed: dict[str, Any],
+  raw_state_ids_by_route: object,
+) -> dict[str, Any]:
+  if not isinstance(raw_state_ids_by_route, dict) or not raw_state_ids_by_route:
+    return seed
+  expected_state = seed.get("expected_state")
+  if not isinstance(expected_state, dict):
+    return seed
+  routes = _string_list(expected_state.get("routes"))
+  if not routes or _string_list(expected_state.get("benchmark_state_ids")):
+    return seed
+  benchmark_state_ids = list(dict.fromkeys(str(raw_state_ids_by_route[route]) for route in routes))
+  resolved_seed = dict(seed)
+  resolved_seed["expected_state"] = {
+    **expected_state,
+    "benchmark_state_ids": benchmark_state_ids,
+  }
+  return resolved_seed
 
 
 def _load_candidates(path: Path) -> tuple[CandidateRecord, ...]:

@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/Users/nadeen/.pyenv/versions/3.10.16/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/Users/nadeen/.pyenv/versions/3.10.16/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/Users/nadeen/accessgraph-w4a-eval/eval/d1.py", line 425, in <module>
+    raise SystemExit(main())
+  File "/Users/nadeen/accessgraph-w4a-eval/eval/d1.py", line 324, in main
+    adapter = importlib.import_module(f"eval.adapters.{rest[0]}")
+  File "/Users/nadeen/.pyenv/versions/3.10.16/lib/python3.10/importlib/__init__.py", line 126, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "<frozen importlib._bootstrap>", line 1050, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1027, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1004, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'eval.adapters.--stage'

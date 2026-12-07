@@ -14,7 +14,7 @@ from pathlib import Path
 from typing import Any
 
 TOTAL_BUDGET_USD = 20.0
-HARD_STOP_USD = 22.0  # PI 2026-11-19 ~16:35: raised from $18 to $22 (round 5 final runs)
+HARD_STOP_USD = 23.48  # total LLM spend of all experiments; D1 had $4.50 on top of the $18.98 spent before it
 STAGE_CAPS_USD: dict[str, float] = {
   "dev": 1.5,                  # Step 3: dev check and one round of fixes
   "dev_intera11y": 1.5,        # PI-approved 2026-11-13: early InterA11y comparison on dev, from the reserve

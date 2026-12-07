@@ -1,0 +1,142 @@
+co-sem-093 violation state $0.0009 
+co-sem-094~clean no_violation state $0.0009 
+co-sem-097 violation state $0.0008 
+co-sem-100~clean no_violation state $0.0016 
+co-sem-102 no_violation state $0.0013 
+co-sem-107 no_violation state $0.0012 
+co-sem-108~clean no_violation state $0.0011 
+co-sem-110 no_violation state $0.0006 
+co-sem-111~clean no_violation state $0.0007 
+co-sem-113 no_violation state $0.0016 
+co-sem-114~clean error state $0.0000 TimeoutException: Message: timeout: Timed out receiving message from renderer: 10.000
+  (Session info: chrome=158.0.8127.108)
+Stacktrace:
+0   chromedriver                        0x000000010f11156a chromedriver + 3556714
+1   chromedriver                        0x000000010f4d49d5 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 167029
+2   chromedriver                        0x000000010f4c83bc __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 116316
+3   chromedriver                        0x000000010f4c8172 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 115730
+4   chromedriver                        0x000000010f4c6776 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 109078
+5   chromedriver                        0x000000010f4c6d0f __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 110511
+6   chromedriver                        0x000000010f4dffd3 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 213619
+7   chromedriver                        0x000000010f557ab2 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 703826
+8   chromedriver                        0x000000010f50a84d __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 387821
+9   chromedriver                        0x000000010f54cb2f __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 658895
+10  chromedriver                        0x000000010f4b62e0 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 42368
+11  chromedriver                        0x000000010f5092db __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 382331
+12  chromedriver                        0x000000010f509d41 __crubit_thunk_78baa7245bd2714c__uRNvNtCsamDzngsToYq_u16web_upackage_urust6parser23parse_umagic_uand_uversion + 384993
+13  chromedriver                        0x000000010f0d9d4b chromedriver + 3329355
+14  chromedriver                        0x000000010f0ddcd6 chromedriver + 3345622
+15  chromedriver                        0x000000010f0bf51e chromedriver + 3220766
+16  chromedriver                        0x000000010f0de7a2 chromedriver + 3348386
+17  chromedriver                        0x000000010f0b23ea chromedriver + 3167210
+18  chromedriver                        0x000000010f0fcf68 chromedriver + 3473256
+19  chromedriver                        0x000000010f0fd0fc chromedriver + 3473660
+20  chromedriver                        0x000000010f111216 chromedriver + 3555862
+21  libsystem_pthread.dylib             0x00007ff804b09df1 _pthread_start + 99
+22  libsystem_pthread.dylib             0x00007ff804b05857 thread_start + 15
+
+co-sem-117 violation state $0.0008 
+co-sem-118~clean no_violation state $0.0011 
+co-sem-120 violation state $0.0013 
+co-sem-121~clean no_violation state $0.0007 
+co-sem-123 no_violation state $0.0014 
+co-sem-124~clean no_violation state $0.0011 
+co-sem-126 no_violation state $0.0011 
+co-sem-127~clean no_violation state $0.0006 
+co-sem-129 no_violation state $0.0013 
+co-sem-131 violation state $0.0015 
+co-sem-132~clean no_violation state $0.0010 
+co-sem-136 no_violation state $0.0009 
+co-sem-139 no_violation state $0.0015 
+cp-sem-001~clean no_violation state $0.0016 
+cp-sem-003 no_violation state $0.0016 
+cp-sem-004~clean no_violation state $0.0019 
+cp-sem-006 no_violation state $0.0016 
+cp-sem-007~clean no_violation state $0.0016 
+cp-sem-010 no_violation state $0.0016 
+cp-sem-011~clean no_violation state $0.0008 
+cp-sem-013 violation state $0.0019 
+cp-sem-014~clean no_violation state $0.0022 
+cp-sem-016 no_violation state $0.0019 
+cp-sem-017~clean no_violation state $0.0013 
+cp-sem-019 violation state $0.0010 
+cp-sem-020~clean no_violation state $0.0008 
+cp-sem-022 violation state $0.0005 
+cp-sem-023~clean no_violation state $0.0008 
+cp-sem-025 violation state $0.0012 
+cp-sem-026~clean no_violation state $0.0007 
+cp-sem-028 no_violation state $0.0007 
+cp-sem-029~clean no_violation state $0.0013 
+cp-sem-032 no_violation state $0.0006 
+cp-sem-033~clean no_violation state $0.0021 
+cp-sem-035 violation state $0.0008 
+cp-sem-036~clean no_violation state $0.0012 
+cp-sem-038 no_violation state $0.0011 
+cp-sem-039~clean no_violation state $0.0017 
+cp-sem-041 violation state $0.0015 
+cp-sem-042~clean no_violation state $0.0019 
+cp-sem-044 no_violation state $0.0010 
+cp-sem-045~clean no_violation state $0.0005 
+cp-sem-047 no_violation state $0.0006 
+cp-sem-048~clean no_violation state $0.0020 
+cp-sem-050 no_violation state $0.0009 
+cp-sem-051~clean no_violation state $0.0006 
+cp-sem-054 no_violation state $0.0012 
+cp-sem-055~clean no_violation state $0.0013 
+cp-sem-057 no_violation state $0.0013 
+cp-sem-058~clean no_violation state $0.0008 
+cp-sem-060 no_violation state $0.0006 
+cp-sem-061~clean no_violation state $0.0016 
+cp-sem-063 no_violation state $0.0015 
+cp-sem-064~clean no_violation state $0.0012 
+cp-sem-066 no_violation state $0.0007 
+cp-sem-067~clean no_violation state $0.0023 
+cp-sem-069 no_violation state $0.0011 
+cp-sem-070~clean no_violation state $0.0022 
+cp-sem-072 no_violation state $0.0014 
+cp-sem-077~clean no_violation state $0.0007 
+fp-sem-002 no_violation state $0.0008 
+fp-sem-003~clean no_violation state $0.0009 
+fp-sem-005 violation state $0.0013 
+fp-sem-007~clean no_violation state $0.0014 
+fp-sem-010 violation state $0.0015 
+fp-sem-011~clean no_violation state $0.0012 
+fp-sem-013 violation state $0.0010 
+fp-sem-014~clean no_violation state $0.0008 
+fp-sem-016 violation state $0.0004 
+fp-sem-017~clean no_violation state $0.0011 
+fp-sem-019 violation state $0.0007 
+fp-sem-020~clean no_violation state $0.0012 
+fp-sem-022 violation state $0.0017 
+fp-sem-023~clean no_violation state $0.0008 
+fp-sem-025 no_violation state $0.0008 
+fp-sem-026~clean no_violation state $0.0010 
+fp-sem-028 no_violation state $0.0012 
+fp-sem-029~clean no_violation state $0.0017 
+fp-sem-031 no_violation state $0.0005 
+fp-sem-032~clean no_violation state $0.0015 
+fp-sem-034 violation state $0.0014 
+fp-sem-035~clean no_violation state $0.0008 
+fp-sem-037 no_violation state $0.0008 
+fp-sem-038~clean no_violation state $0.0006 
+fp-sem-044 no_violation state $0.0010 
+fp-sem-045~clean no_violation state $0.0008 
+fp-sem-047 no_violation state $0.0016 
+fp-sem-048~clean no_violation state $0.0013 
+fp-sem-050 violation state $0.0013 
+fp-sem-051~clean no_violation state $0.0014 
+fp-sem-053 no_violation state $0.0015 
+fp-sem-054~clean violation state $0.0017 
+fp-sem-056 no_violation state $0.0013 
+fp-sem-057~clean no_violation state $0.0009 
+fp-sem-059 no_violation state $0.0012 
+fp-sem-060~clean no_violation state $0.0012 
+fp-sem-062 no_violation state $0.0018 
+fp-sem-063~clean no_violation state $0.0009 
+tm-sem-004~clean no_violation state $0.0007 
+tm-sem-006 violation state $0.0007 
+tm-sem-015 no_violation state $0.0006 
+tm-sem-101~clean no_violation state $0.0010 
+tm-sem-104~clean no_violation state $0.0010 
+tm-sem-109 violation state $0.0005 
+tm-sem-112 no_violation state $0.0010 
