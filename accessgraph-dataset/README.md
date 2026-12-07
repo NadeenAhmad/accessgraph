@@ -1,9 +1,12 @@
 # AccessGraph controlled SPA benchmark, release 1.0.0
 
-This package contains the exact 300 researcher-accepted cases. It is
-prepared for authorized local research. External redistribution permission
-remains pending, including the Checkout walkthrough, its captions and
-narration, and associated captures. Do not upload or redistribute this package.
+This package contains the exact 300 researcher-accepted cases. The
+AccessGraph maintainer has confirmed permission to publish this finalized
+dataset, including its media-dependent evidence, on the public
+`NadeenAhmad/accessgraph` GitHub repository. This covers the original
+screenshots, captions, narration, and associated semantic-context evidence.
+It does not grant a general redistribution license. The manifest's
+`redistribution_permission` field records the status at export.
 
 ## Reading the data
 
