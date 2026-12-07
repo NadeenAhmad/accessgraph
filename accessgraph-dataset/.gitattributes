@@ -1,0 +1,10 @@
+# Dataset checksums bind the exact captured bytes, including line endings.
+* -text
+# Captured CRLF and DOM formatting are evidence, not authored whitespace.
+evidence/**/*.json whitespace=cr-at-eol
+evidence/**/*.vtt whitespace=cr-at-eol
+evidence/**/*.html whitespace=cr-at-eol,-blank-at-eol
+references/**/*.json whitespace=cr-at-eol
+references/**/*.html whitespace=cr-at-eol,-blank-at-eol
+# The imported taxonomy snapshot is also pinned byte for byte.
+taxonomy.json whitespace=cr-at-eol

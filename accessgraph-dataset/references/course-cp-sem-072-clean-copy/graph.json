@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:59947/course/data-analysis",
+      "route": "/course/data-analysis",
+      "title": "Data Analysis Basics | Halden Academy",
+      "html_hash": "c0388801f9e6271bfd6706c194eef215d220e2d851173e39c62a7db087ea8194",
+      "dom_identity_hash": "6f7fe866cf33a3278220de9b87b5cdf1b7d42010262281c188a11d59c5be1a16",
+      "stable_state_key": "2b5d4bdbf42f58e856b031c681eba2c9da9ef5a010c6e5e7065c7753104be18e",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S003",
+      "focused_state_name": "course-share-copy-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:59947/course/data-analysis",
+      "route": "/course/data-analysis",
+      "title": "Data Analysis Basics | Halden Academy",
+      "html_hash": "e2dea381824290847233852098c1aedacd27b773370dd6b7836fe71dd1618e3d",
+      "dom_identity_hash": "436b2f4618cc5952d428ebc067d9eb4ee81af8edd39c9cd0c57076b610f9484a",
+      "stable_state_key": "d218e898dd99589b527319f9641464e68d8d8831147c5652b2719b9cf8ddc3bf",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Copy link",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"share-copy-link\"]",
+          "data_testid": "share-copy-link",
+          "dom_path": "ul#share-menu>li:nth-of-type(1)",
+          "text": "Copy link",
+          "accessible_name": "Copy link",
+          "role": "menuitem",
+          "tag_name": "li"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S003",
+      "focused_state_name": "result"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Copy link",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"share-copy-link\"]",
+          "data_testid": "share-copy-link",
+          "dom_path": "ul#share-menu>li:nth-of-type(1)",
+          "text": "Copy link",
+          "accessible_name": "Copy link",
+          "role": "menuitem",
+          "tag_name": "li"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "clean-reference-course-cp-sem-072-clean-copy",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

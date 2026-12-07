@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:61311/profile",
+      "route": "/profile",
+      "title": "Profile and settings | Fennick Bank",
+      "html_hash": "587e6857ca899033e905d5b77684e2eaf1590fa4eed5d05ccfe192e2d34a8351",
+      "dom_identity_hash": "4f23ab2ed45db7344fed73c6cf7b428453783ac63842f012129ad9851e921a26",
+      "stable_state_key": "d0efa37bff77d28f4bd21ce685e5aec955e1e4ef3af380bb30b3f85a0732681a",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S007",
+      "focused_state_name": "profile-sms-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:61311/profile",
+      "route": "/profile",
+      "title": "Profile and settings | Fennick Bank",
+      "html_hash": "735e00f00fd67b752e22df3813d7b50bd2805c0c32dfc47af716dd342130935b",
+      "dom_identity_hash": "7aa2bf0d1c4bf2cea55c73769a9a2e9246bcd3d51fe91fdba692288bf7a12110",
+      "stable_state_key": "5002866403a036b343c6a4322037c4e509abfa08f898b861769ca23a02ba38ea",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Send code by SMS",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"send-code-sms\"]",
+          "data_testid": "send-code-sms",
+          "dom_path": "main#main-content>div>div>section:nth-of-type(4)>button",
+          "text": "Send code by SMS",
+          "accessible_name": "Send code by SMS",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S007",
+      "focused_state_name": "profile-sms-confirmation"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Send code by SMS",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"send-code-sms\"]",
+          "data_testid": "send-code-sms",
+          "dom_path": "main#main-content>div>div>section:nth-of-type(4)>button",
+          "text": "Send code by SMS",
+          "accessible_name": "Send code by SMS",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "finance-portal",
+    "benchmark_name": "clean-reference-proposal-fp-sem-058-sms-confirmation",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

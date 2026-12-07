@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:64254/course/data-analysis/lesson-1",
+      "route": "/course/data-analysis/lesson-1",
+      "title": "Lesson 1: Reading bar charts | Halden Academy",
+      "html_hash": "ec4bae61cf583b8fe8a39b74d105dab206b33956b8a69af17a09a4a731c228b7",
+      "dom_identity_hash": "beba2d271f253f66c979f83ad28955c8f804397d4c7caf6b37d05115c4427e0c",
+      "stable_state_key": "a480a731db92e333fa930f7ac9fef02ec4b85be39e2a0849da949760c74f4408",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S004",
+      "focused_state_name": "course-cp-sem-070-clean-lesson-4-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:64254/course/data-analysis/lesson-4",
+      "route": "/course/data-analysis/lesson-4",
+      "title": "Lesson 4: Correlation | Halden Academy",
+      "html_hash": "588bebd5c428f5af81af49ddd941ebc8bdac5c1bb460de923ec182275b30ba91",
+      "dom_identity_hash": "2737b3a6ef76336a8d5ca979700b0f486473ead3a87d926c14ab30c2ac363958",
+      "stable_state_key": "3d0686b5866b4ee31a9d1ed19c0f818bd726a5403439e3c7602683568742d644",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Lesson 4: Correlation",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"outline-item-4\"]",
+          "data_testid": "outline-item-4",
+          "dom_path": "main#main-content>div>section:nth-of-type(4)>ul>li:nth-of-type(4)",
+          "text": "Lesson 4: Correlation",
+          "accessible_name": "Lesson 4: Correlation",
+          "role": "treeitem",
+          "tag_name": "li"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "",
+      "focused_state_name": "course-cp-sem-070-clean-lesson-4-destination"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Lesson 4: Correlation",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"outline-item-4\"]",
+          "data_testid": "outline-item-4",
+          "dom_path": "main#main-content>div>section:nth-of-type(4)>ul>li:nth-of-type(4)",
+          "text": "Lesson 4: Correlation",
+          "accessible_name": "Lesson 4: Correlation",
+          "role": "treeitem",
+          "tag_name": "li"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "clean-reference-course-cp-sem-070-clean-lesson-4",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate View details for Coffee Corner",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"details-p02\"]",
+        "data_testid": "details-p02",
+        "dom_path": "main#main-content>div>div>section:nth-of-type(1)>ul>li:nth-of-type(1)>a",
+        "href": "/transaction-details?id=p02",
+        "text": "View details",
+        "accessible_name": "View details",
+        "tag_name": "a"
+      }
+    }
+  }
+]

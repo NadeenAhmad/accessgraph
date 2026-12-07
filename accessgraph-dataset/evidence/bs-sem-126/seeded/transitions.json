@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate Continue to details",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"continue-to-schedule\"]",
+        "data_testid": "continue-to-schedule",
+        "dom_path": "div#root>div>main>div:nth-of-type(2)>section>button",
+        "text": "Continue to details",
+        "accessible_name": "Continue to details",
+        "button_type": "button",
+        "tag_name": "button"
+      }
+    }
+  }
+]

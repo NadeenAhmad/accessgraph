@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:59947/enroll",
+      "route": "/enroll",
+      "title": "Enroll | Halden Academy",
+      "html_hash": "45d5e11e8393c8bc89011598040ed2a05e2d9edf720d794962eb75b99d1e8b75",
+      "dom_identity_hash": "e2433adb94d4c36ac2c0bafd89c6930ba25bb41ee79b2cafe61eb8567e914249",
+      "stable_state_key": "95308398c2d3670b50f6e4c70f339dc43972a4bd6dc298087c12974c8b8aafcc",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S010",
+      "focused_state_name": "enroll-language-spanish-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:59947/enroll",
+      "route": "/enroll",
+      "title": "Enroll | Halden Academy",
+      "html_hash": "1763542c6fbe881ea0c2feaa21e63fb4ff962e5b0932319875340df49cff5da4",
+      "dom_identity_hash": "77302dd0c97dd63391c1927b2c2437784bab0659cc01888126e2aa1126f7c03b",
+      "stable_state_key": "afcfc4696904791aa2b7afa55019d556db5f4b510b6399ed156e2dc8e367a9b9",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "choose Spanish",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"language-option-es\"]",
+          "data_testid": "language-option-es",
+          "dom_path": "li#course-language-es",
+          "text": "Spanish",
+          "accessible_name": "Spanish",
+          "role": "option",
+          "tag_name": "li"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S010",
+      "focused_state_name": "result"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "choose Spanish",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"language-option-es\"]",
+          "data_testid": "language-option-es",
+          "dom_path": "li#course-language-es",
+          "text": "Spanish",
+          "accessible_name": "Spanish",
+          "role": "option",
+          "tag_name": "li"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "clean-reference-course-cp-sem-071-seeded-spanish",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

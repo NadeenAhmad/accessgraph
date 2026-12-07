@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:63650/review",
+      "route": "/review",
+      "title": "Review appointment | Booking Scheduler Benchmark",
+      "html_hash": "db3a9d31d00e28ded246bbcd5e4c28f13e100e37e66107281b8fc010ea4c83da",
+      "dom_identity_hash": "3e1714e5d76ee14ac1caee158dac94df1ed0b2b479dabee873336ba96559970c",
+      "stable_state_key": "945a0b6954fcb199c2edff80a7fe1da7d4678e8425cc047977b056343ec7da90",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "BS-S004",
+      "focused_state_name": "review-confirm"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:63650/confirmation",
+      "route": "/confirmation",
+      "title": "Booking confirmed | Booking Scheduler Benchmark",
+      "html_hash": "9aff413c3b7b133c0b2ec3c4c2d4c583a331b4ceebd88973f51ac068f9014a69",
+      "dom_identity_hash": "d3dde8c09f6940e00dc3d301504fc134256a3cce22f26a9b5bd4d3711982ec1e",
+      "stable_state_key": "4756039d2dc98fb952adb81efca58589be5097cb92df8657e3009e8cb98eb3e8",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Confirm booking",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"confirm-booking\"]",
+          "data_testid": "confirm-booking",
+          "dom_path": "div#root>div>main>div:nth-of-type(2)>section>button",
+          "text": "Confirm booking",
+          "accessible_name": "Confirm booking",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "",
+      "focused_state_name": "destination-clean"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Confirm booking",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"confirm-booking\"]",
+          "data_testid": "confirm-booking",
+          "dom_path": "div#root>div>main>div:nth-of-type(2)>section>button",
+          "text": "Confirm booking",
+          "accessible_name": "Confirm booking",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "booking-scheduler",
+    "benchmark_name": "booking-bs-sem-124-clean",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:63430/course/data-analysis",
+      "route": "/course/data-analysis",
+      "title": "Data Analysis Basics | Halden Academy",
+      "html_hash": "3b669a851cc786817a9b6d742122142bfe73c3b29882b3232aa354b792a89350",
+      "dom_identity_hash": "7a3f0960403557c69109f67323ec96e89bd70fd8f2794f76d9d32453f9495003",
+      "stable_state_key": "60635ac497c94bc2333a49bf53b33da8167f4260b63305e996e862b2fa1f5105",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S003",
+      "focused_state_name": "leave-confirm-reference-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:63430/my-courses",
+      "route": "/my-courses",
+      "title": "My courses | Halden Academy",
+      "html_hash": "0a81798c2f676de5214172c3db8dcc7ed6c9521537ab217f61ef846a2deaf7be",
+      "dom_identity_hash": "0c778ee2db7165ddfe6aae1432a5a558a26246982409a0d4beff6201fa404748",
+      "stable_state_key": "54266af2db1a7b4a1839c275bb5a0f8d5ee71b0894dc3b8b8f433be0219ae4e0",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Leave",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"leave-dialog-confirm\"]",
+          "data_testid": "leave-dialog-confirm",
+          "dom_path": "main#main-content>div>div:nth-of-type(2)>div>div>button:nth-of-type(1)",
+          "text": "Leave",
+          "accessible_name": "Leave",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S002",
+      "focused_state_name": "leave-confirm-reference-destination"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Leave",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"leave-dialog-confirm\"]",
+          "data_testid": "leave-dialog-confirm",
+          "dom_path": "main#main-content>div>div:nth-of-type(2)>div>div>button:nth-of-type(1)",
+          "text": "Leave",
+          "accessible_name": "Leave",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "clean-reference-course-leave-confirmed",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

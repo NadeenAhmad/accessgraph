@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:61644/transactions?account=everyday",
+      "route": "/transactions",
+      "title": "Everyday account transactions | Fennick Bank",
+      "html_hash": "3a78af3417aa53afee4224ee34161e5c3fa30905e41e3337af02c4a38f53dc27",
+      "dom_identity_hash": "405a64b6a7f7b28db257435f4bf6fd3315090124086e1154a399fb945830ba84",
+      "stable_state_key": "e00326735606168fa906babd1121873bf6f5618c1b95df195158bc7ad4e23604",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S002",
+      "focused_state_name": "transactions-search-coffee"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "finance-portal",
+    "benchmark_name": "finance-portal-transactions-search-coffee-finance-portal-clean",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:55145/transfer",
+      "route": "/transfer",
+      "title": "Send a transfer | Fennick Bank",
+      "html_hash": "e3e3a7f175c6f3bf05c1a80c2147899c8cd4ae523fcf95aa96d885fbd3a7fad9",
+      "dom_identity_hash": "3389b1d4404ee47e401f79f48b74f08a108db64d94018114581698ad06432bf6",
+      "stable_state_key": "1312494e502c0c82fe74778118750b3561a1091ee5fec0de7b155d2277cadb78",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S003",
+      "focused_state_name": "transfer-amount-50-reference-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:55145/transfer",
+      "route": "/transfer",
+      "title": "Send a transfer | Fennick Bank",
+      "html_hash": "9204f6fcd4b09e0909cb04c3764b827cfba8845815566971d9bf6d3c8e1a19f4",
+      "dom_identity_hash": "0ad9d93957ef460c0a3d8239ed25cfd439913aa6649fce7b1a27937b4042c542",
+      "stable_state_key": "cb5edbb3b145df8009b0a6facec696a723d3cd9cf28ec93992b5a56927f90617",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Decrease amount by 10 euros",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"decrease-amount\"]",
+          "data_testid": "decrease-amount",
+          "dom_path": "main#main-content>div>div>form>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+          "text": "Decrease amount by 10 euros",
+          "accessible_name": "Decrease amount by 10 euros",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S003",
+      "focused_state_name": "transfer-amount-40-reference"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Decrease amount by 10 euros",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"decrease-amount\"]",
+          "data_testid": "decrease-amount",
+          "dom_path": "main#main-content>div>div>form>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+          "text": "Decrease amount by 10 euros",
+          "accessible_name": "Decrease amount by 10 euros",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "finance-portal",
+    "benchmark_name": "clean-reference-finance-amount-40",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

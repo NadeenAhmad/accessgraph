@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate Reset filters",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"reset-filters\"]",
+        "data_testid": "reset-filters",
+        "dom_path": "div#filters-panel>button:nth-of-type(2)",
+        "text": "Reset filters",
+        "accessible_name": "Reset filters",
+        "button_type": "button",
+        "tag_name": "button"
+      }
+    }
+  }
+]

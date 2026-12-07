@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate Design courses",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"category-link-design\"]",
+        "data_testid": "category-link-design",
+        "dom_path": "main#main-content>div>section:nth-of-type(2)>nav>ul>li:nth-of-type(3)>a",
+        "href": "/catalog?category=design",
+        "text": "Design courses",
+        "accessible_name": "Design courses",
+        "tag_name": "a"
+      }
+    }
+  }
+]

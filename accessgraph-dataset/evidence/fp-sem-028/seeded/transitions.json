@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate Page 3",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"pagination-page-3\"]",
+        "data_testid": "pagination-page-3",
+        "dom_path": "main#main-content>div>div>section:nth-of-type(4)>nav>ul>li:nth-of-type(3)>a",
+        "href": "/transactions?account=everyday&page=3",
+        "text": "Page 3",
+        "accessible_name": "Page 3",
+        "tag_name": "a"
+      }
+    }
+  }
+]

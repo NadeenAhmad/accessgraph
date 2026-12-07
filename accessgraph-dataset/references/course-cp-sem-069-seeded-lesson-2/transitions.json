@@ -1,0 +1,19 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate Lesson 2: Mean and median",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "main a[href=\"/course/data-analysis/lesson-2\"]",
+        "dom_path": "main#main-content>div>section:nth-of-type(4)>ol>li:nth-of-type(2)>a",
+        "href": "/course/data-analysis/lesson-2",
+        "text": "Lesson 2: Mean and median",
+        "accessible_name": "Lesson 2: Mean and median",
+        "tag_name": "a"
+      }
+    }
+  }
+]

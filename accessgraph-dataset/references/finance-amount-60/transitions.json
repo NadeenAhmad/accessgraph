@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "increase amount",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"increase-amount\"]",
+        "data_testid": "increase-amount",
+        "dom_path": "main#main-content>div>div>form>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(2)",
+        "text": "Increase amount by 10 euros",
+        "accessible_name": "Increase amount by 10 euros",
+        "button_type": "button",
+        "tag_name": "button"
+      }
+    }
+  }
+]

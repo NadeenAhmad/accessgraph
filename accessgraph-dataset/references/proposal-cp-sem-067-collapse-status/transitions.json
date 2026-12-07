@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "collapse Module 3",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"syllabus-header-3\"]",
+        "data_testid": "syllabus-header-3",
+        "dom_path": "button#syllabus-header-3",
+        "text": "Module 3: Building charts",
+        "accessible_name": "Module 3: Building charts",
+        "button_type": "button",
+        "tag_name": "button"
+      }
+    }
+  }
+]

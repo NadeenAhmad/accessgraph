@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate Jump to fees",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"jump-to-fees\"]",
+        "data_testid": "jump-to-fees",
+        "dom_path": "main#main-content>div>p:nth-of-type(2)>a",
+        "href": "#fees",
+        "text": "Jump to fees",
+        "accessible_name": "Jump to fees",
+        "tag_name": "a"
+      }
+    }
+  }
+]

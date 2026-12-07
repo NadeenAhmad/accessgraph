@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "Open Shipping information dialog",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"shipping-information-trigger\"]",
+        "data_testid": "shipping-information-trigger",
+        "dom_path": "div#root>div>main>div:nth-of-type(2)>div>aside>button:nth-of-type(2)",
+        "text": "Shipping information",
+        "accessible_name": "Shipping information",
+        "button_type": "button",
+        "tag_name": "button"
+      }
+    }
+  }
+]

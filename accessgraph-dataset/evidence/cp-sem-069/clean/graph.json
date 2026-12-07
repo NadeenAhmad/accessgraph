@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:51793/course/data-analysis",
+      "route": "/course/data-analysis",
+      "title": "Data Analysis Basics | Halden Academy",
+      "html_hash": "eab852ae7c7dd03b8f93e2349bfd258c85e557f34bc0dbc8b70b6f9fd64063ac",
+      "dom_identity_hash": "b5d0eb658fed20e5e2ec0b255fdf5b6ac867b998a21a0edbb13da9cedc2848b7",
+      "stable_state_key": "dc802dbe69eabdce12ff83337385386f5c072f1ea0343e9c534ea413c039d5a6",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S003",
+      "focused_state_name": "source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:51793/course/data-analysis/quiz-1",
+      "route": "/course/data-analysis/quiz-1",
+      "title": "Module 1 quiz | Halden Academy",
+      "html_hash": "3949265828155dd0fef73e557b44bc5cdd6dbb5b5d171cf367b19d5abb4de6ad",
+      "dom_identity_hash": "33d97cc29b059000db4fb3cb86bfc3f181ba7f9ade7bd33d3556dcf49f8ab3c8",
+      "stable_state_key": "e75d6851c417a9e770a09ce049eaaa9270113fbbd8ba15020e737eff76d2ae35",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Start quiz",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"start-quiz\"]",
+          "data_testid": "start-quiz",
+          "dom_path": "main#main-content>div>section:nth-of-type(4)>p>button",
+          "text": "Start quiz",
+          "accessible_name": "Start quiz",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "",
+      "focused_state_name": "result"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Start quiz",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"start-quiz\"]",
+          "data_testid": "start-quiz",
+          "dom_path": "main#main-content>div>section:nth-of-type(4)>p>button",
+          "text": "Start quiz",
+          "accessible_name": "Start quiz",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "course-portal-clean",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

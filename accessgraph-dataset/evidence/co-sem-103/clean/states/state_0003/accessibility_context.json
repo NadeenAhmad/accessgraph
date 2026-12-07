@@ -1,0 +1,5347 @@
+{
+  "schema_version": "1",
+  "state_id": "state_0003",
+  "state_context": {
+    "depth": 3,
+    "parent_state": "state_0002",
+    "action_from_parent": {
+      "type": "focused_script_step",
+      "text": "Submit shipping address"
+    }
+  },
+  "page": {
+    "url": "http://127.0.0.1:51492/checkout/payment",
+    "title": "Payment | Brightlane Checkout",
+    "document_lang": "en",
+    "html_lang": "en",
+    "body_lang": null,
+    "page_lang": "en",
+    "body_text_sample": "Brightlane Shop Checkout Flow Products Cart Payment Enter card details for the current checkout. Checkout progress Cart Previous step Shipping address Previous step Payment Current step Review Not started Payment method Add card details before reviewing the order. Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review Cart summary Items 1 item Subtotal $32.00 Shipping $5.00 Order total $37.00 AccessGraph Shop Demo checkout experience ",
+    "body_text_length": 523
+  },
+  "referenced_elements": [
+    {
+      "element_id": "e_d7d3abce",
+      "kind": "referenced",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[1]/label[1]",
+      "text": "Cardholder name REQUIRED",
+      "accessible_name": "Cardholder nameRequired",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 247.63,
+        "width": 395,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Cardholder nameRequired",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<label for=\"payment-cardholder\"><span>Cardholder name</span><span class=\"required-marker\">Required</span></label>",
+      "reference_type": "label-wrapper",
+      "text_segments": [
+        "Cardholder name",
+        "Required"
+      ]
+    },
+    {
+      "element_id": "e_536f80cd",
+      "kind": "referenced",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[2]/label[1]",
+      "text": "Card number REQUIRED",
+      "accessible_name": "Card numberRequired",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 478,
+        "y": 247.63,
+        "width": 395,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Card numberRequired",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<label for=\"payment-cardNumber\"><span>Card number</span><span class=\"required-marker\">Required</span></label>",
+      "reference_type": "label-wrapper",
+      "text_segments": [
+        "Card number",
+        "Required"
+      ]
+    },
+    {
+      "element_id": "e_d31af764",
+      "kind": "referenced",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[3]/label[1]",
+      "text": "Expiry REQUIRED",
+      "accessible_name": "ExpiryRequired",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 330.63,
+        "width": 395,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "ExpiryRequired",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<label for=\"payment-expiry\"><span>Expiry</span><span class=\"required-marker\">Required</span></label>",
+      "reference_type": "label-wrapper",
+      "text_segments": [
+        "Expiry",
+        "Required"
+      ]
+    },
+    {
+      "element_id": "e_c92d4d4b",
+      "kind": "referenced",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[4]/label[1]",
+      "text": "Security code REQUIRED",
+      "accessible_name": "Security codeRequired",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 478,
+        "y": 330.63,
+        "width": 395,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Security codeRequired",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<label for=\"payment-securityCode\"><span>Security code</span><span class=\"required-marker\">Required</span></label>",
+      "reference_type": "label-wrapper",
+      "text_segments": [
+        "Security code",
+        "Required"
+      ]
+    },
+    {
+      "element_id": "e_c8bdc5b4",
+      "kind": "referenced",
+      "tag": "legend",
+      "role": null,
+      "selector": "legend:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/legend[1]",
+      "text": "Card details",
+      "accessible_name": "Card details",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 214.63,
+        "width": 97.22,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "fieldset",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "Cardholder nameRequiredCard numberRequiredExpiryRequiredSecurity codeRequired",
+        "parent_text": "Card detailsCardholder nameRequiredCard numberRequiredExpiryRequiredSecurity codeRequired",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<legend>Card details</legend>",
+      "reference_type": "legend"
+    },
+    {
+      "element_id": "e_e39b59d8",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#checkout-progress-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/h2[1]",
+      "text": "Checkout progress",
+      "accessible_name": "Checkout progress",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 67,
+        "y": -1.38,
+        "width": 1146,
+        "height": 23
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "17.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_1af34e27",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Checkout progress",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_201cf119",
+          "tag": "h1",
+          "text": "Payment",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CartPrevious stepShipping addressPrevious stepPaymentCurrent stepReviewNot started",
+        "parent_text": "Checkout progressCartPrevious stepShipping addressPrevious stepPaymentCurrent stepReviewNot started",
+        "section_heading": "Checkout progress"
+      },
+      "raw_html": "<h2 id=\"checkout-progress-heading\">Checkout progress</h2>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_c2893d04",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#payment-form-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/h2[1]",
+      "text": "Payment method",
+      "accessible_name": "Payment method",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 128.63,
+        "width": 842,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_58ae2e12",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Payment method",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_e39b59d8",
+          "tag": "h2",
+          "text": "Checkout progress",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Add card details before reviewing the order.",
+        "parent_text": "Payment methodAdd card details before reviewing the order.",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<h2 id=\"payment-form-heading\">Payment method</h2>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_05a15374",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#cart-summary-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/section[1]/h2[1]",
+      "text": "Cart summary",
+      "accessible_name": "Cart summary",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 929,
+        "y": 147.63,
+        "width": 282,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_11fe6173",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Cart summary",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Items1 itemSubtotal$32.00Shipping$5.00Order total$37.00",
+        "parent_text": "Cart summaryItems1 itemSubtotal$32.00Shipping$5.00Order total$37.00",
+        "section_heading": "Cart summary"
+      },
+      "raw_html": "<h2 id=\"cart-summary-heading\">Cart summary</h2>",
+      "reference_type": "aria-labelledby"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "links": [
+    {
+      "element_id": "e_d2d8f811",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "text": "Products",
+      "accessible_name": "Products",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1062.98,
+        "y": -161,
+        "width": 95.98,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8ff1e0f6",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Checkout routes",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Products",
+        "section_heading": ""
+      },
+      "raw_html": "<a class=\"nav-link\" href=\"/products\" data-testid=\"nav-products\">Products</a>",
+      "href": "/products",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/products",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    },
+    {
+      "element_id": "e_d3ce505e",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "text": "Cart",
+      "accessible_name": "Cart",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1166.97,
+        "y": -161,
+        "width": 63.03,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8ff1e0f6",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Checkout routes",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Cart",
+        "section_heading": ""
+      },
+      "raw_html": "<a class=\"nav-link\" href=\"/cart\" data-testid=\"nav-cart\">Cart</a>",
+      "href": "/cart",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/cart",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    }
+  ],
+  "buttons": [
+    {
+      "element_id": "e_5592359e",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/button[1]",
+      "text": "Continue to review",
+      "accessible_name": "Continue to review",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 415.63,
+        "width": 163.08,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(21, 94, 84)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "form",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "Card detailsCardholder nameRequiredCard numberRequiredExpiryRequiredSecurity codeRequired",
+        "parent_text": "Card detailsCardholder nameRequiredCard numberRequiredExpiryRequiredSecurity codeRequiredContinue to review",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<button type=\"submit\" class=\"primary-action form-submit\" data-testid=\"continue-to-review\">Continue to review</button>",
+      "type": "submit",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "forms": [
+    {
+      "element_id": "e_162bd498",
+      "kind": "form",
+      "tag": "form",
+      "role": null,
+      "selector": "form:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]",
+      "text": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+      "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 195.63,
+        "width": 842,
+        "height": 279
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Payment methodAdd card details before reviewing the order.",
+        "parent_text": "Payment methodAdd card details before reviewing the order.Card detailsCardholder nameRequiredCard numberRequiredExpiryRequiredSecurity codeRequiredContinue to review",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<form class=\"stacked-form\" novalidate=\"\" data-testid=\"payment-form\"><fieldset class=\"payment-fieldset\"><legend>Card details</legend><div class=\"field-grid\"><div class=\"form-field\"><label for=\"payment-cardholder\"><span>Cardholder name</span><span class=\"required-marker\">Required</span></label><input id=\"payment-cardholder\" autocomplete=\"cc-name\" required=\"\" data-testid=\"payment-cardholder\" type=\"text\" name=\"cardholder\"></div><div class=\"form-field\"><label for=\"payment-cardNumber\"><span>Card numbe",
+      "method": null,
+      "action": "",
+      "name": null
+    }
+  ],
+  "form_groups": [
+    {
+      "element_id": "e_4d843fd4",
+      "kind": "form_group",
+      "tag": "fieldset",
+      "role": "group",
+      "selector": "fieldset:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]",
+      "text": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED",
+      "accessible_name": "Card details",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 214.63,
+        "width": 804,
+        "height": 185
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "form",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "Continue to review",
+        "parent_text": "Card detailsCardholder nameRequiredCard numberRequiredExpiryRequiredSecurity codeRequiredContinue to review",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<fieldset class=\"payment-fieldset\"><legend>Card details</legend><div class=\"field-grid\"><div class=\"form-field\"><label for=\"payment-cardholder\"><span>Cardholder name</span><span class=\"required-marker\">Required</span></label><input id=\"payment-cardholder\" autocomplete=\"cc-name\" required=\"\" data-testid=\"payment-cardholder\" type=\"text\" name=\"cardholder\"></div><div class=\"form-field\"><label for=\"payment-cardNumber\"><span>Card number</span><span class=\"required-marker\">Required</span></label><input ",
+      "data_testid": null,
+      "description": null,
+      "naming_source": {
+        "type": "legend",
+        "element_id": "e_c8bdc5b4",
+        "selector": "legend:nth-of-type(1)",
+        "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/legend[1]",
+        "tag": "legend",
+        "role": null,
+        "text": "Card details",
+        "data_testid": null
+      },
+      "legend": {
+        "element_id": "e_c8bdc5b4",
+        "selector": "legend:nth-of-type(1)",
+        "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/legend[1]",
+        "tag": "legend",
+        "role": null,
+        "text": "Card details",
+        "data_testid": null
+      },
+      "parent_form": {
+        "element_id": "e_162bd498",
+        "selector": "form:nth-of-type(1)",
+        "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+        "data_testid": "payment-form"
+      },
+      "members": [
+        {
+          "element_id": "e_4a881a6e",
+          "selector": "input#payment-cardholder",
+          "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[1]/input[1]",
+          "tag": "input",
+          "role": "textbox",
+          "type": "text",
+          "name": "cardholder",
+          "id": "payment-cardholder",
+          "data_testid": "payment-cardholder",
+          "accessible_name": "Cardholder nameRequired",
+          "label": "Cardholder nameRequired",
+          "disabled": false,
+          "checked": false
+        },
+        {
+          "element_id": "e_d985089d",
+          "selector": "input#payment-cardNumber",
+          "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[2]/input[1]",
+          "tag": "input",
+          "role": "textbox",
+          "type": "text",
+          "name": "cardNumber",
+          "id": "payment-cardNumber",
+          "data_testid": "payment-card-number",
+          "accessible_name": "Card numberRequired",
+          "label": "Card numberRequired",
+          "disabled": false,
+          "checked": false
+        },
+        {
+          "element_id": "e_3d3560bc",
+          "selector": "input#payment-expiry",
+          "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[3]/input[1]",
+          "tag": "input",
+          "role": "textbox",
+          "type": "text",
+          "name": "expiry",
+          "id": "payment-expiry",
+          "data_testid": "payment-expiry",
+          "accessible_name": "ExpiryRequired",
+          "label": "ExpiryRequired",
+          "disabled": false,
+          "checked": false
+        },
+        {
+          "element_id": "e_c1e53963",
+          "selector": "input#payment-securityCode",
+          "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[4]/input[1]",
+          "tag": "input",
+          "role": "textbox",
+          "type": "text",
+          "name": "securityCode",
+          "id": "payment-securityCode",
+          "data_testid": "payment-security-code",
+          "accessible_name": "Security codeRequired",
+          "label": "Security codeRequired",
+          "disabled": false,
+          "checked": false
+        }
+      ],
+      "member_coverage": {
+        "total_count": 4,
+        "included_count": 4,
+        "truncated": false,
+        "limit": 50
+      }
+    }
+  ],
+  "form_controls": [
+    {
+      "element_id": "e_4a881a6e",
+      "kind": "form_control",
+      "tag": "input",
+      "role": null,
+      "selector": "input#payment-cardholder",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[1]/input[1]",
+      "text": "",
+      "accessible_name": "Cardholder nameRequired",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 274.63,
+        "width": 395,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "Cardholder nameRequired",
+        "parent_text": "Cardholder nameRequired",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<input id=\"payment-cardholder\" autocomplete=\"cc-name\" required=\"\" data-testid=\"payment-cardholder\" type=\"text\" name=\"cardholder\">",
+      "type": "text",
+      "name": "cardholder",
+      "id": "payment-cardholder",
+      "label": "Cardholder nameRequired",
+      "wrapping_label": null,
+      "placeholder": null,
+      "autocomplete": "cc-name",
+      "required": true,
+      "disabled": false,
+      "readonly": false,
+      "aria_invalid": null,
+      "invalid": true,
+      "native_validity": {
+        "valid": false,
+        "value_missing": true,
+        "type_mismatch": false,
+        "pattern_mismatch": false,
+        "too_long": false,
+        "too_short": false,
+        "range_underflow": false,
+        "range_overflow": false,
+        "step_mismatch": false,
+        "bad_input": false,
+        "custom_error": false
+      },
+      "parent_form": {
+        "element_id": "e_162bd498",
+        "selector": "form:nth-of-type(1)",
+        "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+      },
+      "has_value": false,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_d985089d",
+      "kind": "form_control",
+      "tag": "input",
+      "role": null,
+      "selector": "input#payment-cardNumber",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[2]/input[1]",
+      "text": "",
+      "accessible_name": "Card numberRequired",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 478,
+        "y": 274.63,
+        "width": 395,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "Card numberRequired",
+        "parent_text": "Card numberRequired",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<input id=\"payment-cardNumber\" inputmode=\"numeric\" autocomplete=\"cc-number\" required=\"\" data-testid=\"payment-card-number\" type=\"text\" name=\"cardNumber\">",
+      "type": "text",
+      "name": "cardNumber",
+      "id": "payment-cardNumber",
+      "label": "Card numberRequired",
+      "wrapping_label": null,
+      "placeholder": null,
+      "autocomplete": "cc-number",
+      "required": true,
+      "disabled": false,
+      "readonly": false,
+      "aria_invalid": null,
+      "invalid": true,
+      "native_validity": {
+        "valid": false,
+        "value_missing": true,
+        "type_mismatch": false,
+        "pattern_mismatch": false,
+        "too_long": false,
+        "too_short": false,
+        "range_underflow": false,
+        "range_overflow": false,
+        "step_mismatch": false,
+        "bad_input": false,
+        "custom_error": false
+      },
+      "parent_form": {
+        "element_id": "e_162bd498",
+        "selector": "form:nth-of-type(1)",
+        "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+      },
+      "has_value": false,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_3d3560bc",
+      "kind": "form_control",
+      "tag": "input",
+      "role": null,
+      "selector": "input#payment-expiry",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[3]/input[1]",
+      "text": "",
+      "accessible_name": "ExpiryRequired",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 357.63,
+        "width": 395,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "ExpiryRequired",
+        "parent_text": "ExpiryRequired",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<input id=\"payment-expiry\" inputmode=\"numeric\" autocomplete=\"cc-exp\" required=\"\" data-testid=\"payment-expiry\" type=\"text\" name=\"expiry\">",
+      "type": "text",
+      "name": "expiry",
+      "id": "payment-expiry",
+      "label": "ExpiryRequired",
+      "wrapping_label": null,
+      "placeholder": null,
+      "autocomplete": "cc-exp",
+      "required": true,
+      "disabled": false,
+      "readonly": false,
+      "aria_invalid": null,
+      "invalid": true,
+      "native_validity": {
+        "valid": false,
+        "value_missing": true,
+        "type_mismatch": false,
+        "pattern_mismatch": false,
+        "too_long": false,
+        "too_short": false,
+        "range_underflow": false,
+        "range_overflow": false,
+        "step_mismatch": false,
+        "bad_input": false,
+        "custom_error": false
+      },
+      "parent_form": {
+        "element_id": "e_162bd498",
+        "selector": "form:nth-of-type(1)",
+        "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+      },
+      "has_value": false,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_c1e53963",
+      "kind": "form_control",
+      "tag": "input",
+      "role": null,
+      "selector": "input#payment-securityCode",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[4]/input[1]",
+      "text": "",
+      "accessible_name": "Security codeRequired",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 478,
+        "y": 357.63,
+        "width": 395,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "Security codeRequired",
+        "parent_text": "Security codeRequired",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<input id=\"payment-securityCode\" pattern=\"\\d{3,4}\" inputmode=\"numeric\" autocomplete=\"cc-csc\" required=\"\" data-testid=\"payment-security-code\" type=\"text\" name=\"securityCode\">",
+      "type": "text",
+      "name": "securityCode",
+      "id": "payment-securityCode",
+      "label": "Security codeRequired",
+      "wrapping_label": null,
+      "placeholder": null,
+      "autocomplete": "cc-csc",
+      "required": true,
+      "disabled": false,
+      "readonly": false,
+      "aria_invalid": null,
+      "invalid": true,
+      "native_validity": {
+        "valid": false,
+        "value_missing": true,
+        "type_mismatch": false,
+        "pattern_mismatch": false,
+        "too_long": false,
+        "too_short": false,
+        "range_underflow": false,
+        "range_overflow": false,
+        "step_mismatch": false,
+        "bad_input": false,
+        "custom_error": false
+      },
+      "parent_form": {
+        "element_id": "e_162bd498",
+        "selector": "form:nth-of-type(1)",
+        "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+      },
+      "has_value": false,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "headings": [
+    {
+      "element_id": "e_201cf119",
+      "kind": "heading",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/h1[1]",
+      "text": "Payment",
+      "accessible_name": "Payment",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -99,
+        "width": 1180,
+        "height": 37.63
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "33.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_6a2354aa",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Payment Enter card details for the current checkout. Checkout progress Cart Previous step Shipping address Previous step Payment Current step Review Not started Payment method Add card details before reviewing the order. Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review Cart summary Items 1 item Subtotal $32.00 Shipping $5.00 Order total $37.00",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Enter card details for the current checkout.",
+        "parent_text": "PaymentEnter card details for the current checkout.",
+        "section_heading": "Payment"
+      },
+      "raw_html": "<h1 tabindex=\"-1\">Payment</h1>",
+      "level": 1,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Enter card details for the current checkout. Cart Previous step Shipping address Previous step Payment Current step Review Not started Add card details before reviewing the order. Card details Cardholder nameRequired",
+        "truncated": true,
+        "content_counts": {
+          "paragraphs": 2,
+          "list_items": 4,
+          "buttons": 1,
+          "links": 0,
+          "form_controls": 4,
+          "labels": 4,
+          "legends": 1,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 8,
+          "omitted_items": 8
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_1ede802e",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Enter card details for the current checkout."
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_3506c3dd",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Cart Previous step"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_91118a10",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "Shipping address Previous step"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_911c9dbb",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(3)",
+            "text": "Payment Current step"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_d7efa909",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(4)",
+            "text": "Review Not started"
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_6bdcdb32",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Add card details before reviewing the order."
+          },
+          {
+            "kind": "legend",
+            "element_id": "e_c8bdc5b4",
+            "tag": "legend",
+            "role": null,
+            "selector": "legend:nth-of-type(1)",
+            "text": "Card details"
+          },
+          {
+            "kind": "label",
+            "element_id": "e_d7d3abce",
+            "tag": "label",
+            "role": null,
+            "selector": "label:nth-of-type(1)",
+            "text": "Cardholder nameRequired"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_e39b59d8",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#checkout-progress-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/h2[1]",
+      "text": "Checkout progress",
+      "accessible_name": "Checkout progress",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 67,
+        "y": -1.38,
+        "width": 1146,
+        "height": 23
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "17.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_1af34e27",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Checkout progress",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_201cf119",
+          "tag": "h1",
+          "text": "Payment",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CartPrevious stepShipping addressPrevious stepPaymentCurrent stepReviewNot started",
+        "parent_text": "Checkout progressCartPrevious stepShipping addressPrevious stepPaymentCurrent stepReviewNot started",
+        "section_heading": "Checkout progress"
+      },
+      "raw_html": "<h2 id=\"checkout-progress-heading\">Checkout progress</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Cart Previous step Shipping address Previous step Payment Current step Review Not started",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 4,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 4,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "list_item",
+            "element_id": "e_3506c3dd",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Cart Previous step"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_91118a10",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "Shipping address Previous step"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_911c9dbb",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(3)",
+            "text": "Payment Current step"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_d7efa909",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(4)",
+            "text": "Review Not started"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_c2893d04",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#payment-form-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/h2[1]",
+      "text": "Payment method",
+      "accessible_name": "Payment method",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 128.63,
+        "width": 842,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_58ae2e12",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Payment method",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_e39b59d8",
+          "tag": "h2",
+          "text": "Checkout progress",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Add card details before reviewing the order.",
+        "parent_text": "Payment methodAdd card details before reviewing the order.",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<h2 id=\"payment-form-heading\">Payment method</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Add card details before reviewing the order. Card details Cardholder nameRequired Cardholder nameRequired text cc-name Card numberRequired Card numberRequired text cc-number ExpiryRequired ExpiryRequired text cc-exp",
+        "truncated": true,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 0,
+          "buttons": 1,
+          "links": 0,
+          "form_controls": 4,
+          "labels": 4,
+          "legends": 1,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 8,
+          "omitted_items": 3
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_6bdcdb32",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Add card details before reviewing the order."
+          },
+          {
+            "kind": "legend",
+            "element_id": "e_c8bdc5b4",
+            "tag": "legend",
+            "role": null,
+            "selector": "legend:nth-of-type(1)",
+            "text": "Card details"
+          },
+          {
+            "kind": "label",
+            "element_id": "e_d7d3abce",
+            "tag": "label",
+            "role": null,
+            "selector": "label:nth-of-type(1)",
+            "text": "Cardholder nameRequired"
+          },
+          {
+            "kind": "form_control",
+            "element_id": "e_4a881a6e",
+            "tag": "input",
+            "role": null,
+            "selector": "input#payment-cardholder",
+            "text": "Cardholder nameRequired text cc-name"
+          },
+          {
+            "kind": "label",
+            "element_id": "e_536f80cd",
+            "tag": "label",
+            "role": null,
+            "selector": "label:nth-of-type(1)",
+            "text": "Card numberRequired"
+          },
+          {
+            "kind": "form_control",
+            "element_id": "e_d985089d",
+            "tag": "input",
+            "role": null,
+            "selector": "input#payment-cardNumber",
+            "text": "Card numberRequired text cc-number"
+          },
+          {
+            "kind": "label",
+            "element_id": "e_d31af764",
+            "tag": "label",
+            "role": null,
+            "selector": "label:nth-of-type(1)",
+            "text": "ExpiryRequired"
+          },
+          {
+            "kind": "form_control",
+            "element_id": "e_3d3560bc",
+            "tag": "input",
+            "role": null,
+            "selector": "input#payment-expiry",
+            "text": "ExpiryRequired text cc-exp"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_05a15374",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#cart-summary-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/section[1]/h2[1]",
+      "text": "Cart summary",
+      "accessible_name": "Cart summary",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 929,
+        "y": 147.63,
+        "width": 282,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_11fe6173",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Cart summary",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Items1 itemSubtotal$32.00Shipping$5.00Order total$37.00",
+        "parent_text": "Cart summaryItems1 itemSubtotal$32.00Shipping$5.00Order total$37.00",
+        "section_heading": "Cart summary"
+      },
+      "raw_html": "<h2 id=\"cart-summary-heading\">Cart summary</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 0,
+          "omitted_items": 0
+        },
+        "sampled_items": []
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "element_id": "e_184b3cbb",
+      "kind": "landmark",
+      "tag": "header",
+      "role": null,
+      "selector": "header:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]",
+      "text": "Brightlane Shop Checkout Flow Products Cart",
+      "accessible_name": "Brightlane Shop Checkout Flow Products Cart",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -170,
+        "width": 1180,
+        "height": 51
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "PaymentEnter card details for the current checkout.Checkout progressCartPrevious stepShipping addressPrevious stepPaymentCurrent stepReviewNot startedPayment methodAdd card details before reviewing the order.Card detailsCardholder nameRequiredCard nu",
+        "parent_text": "Brightlane ShopCheckout FlowProductsCartPaymentEnter card details for the current checkout.Checkout progressCartPrevious stepShipping addressPrevious stepPaymentCurrent stepReviewNot startedPayment methodAdd card details before reviewing the order.Card detailsCardholder nameRequiredCard numberRequiredExpiryRequiredSecurity codeRequiredContinue to reviewCart summaryItems1 itemSubtotal$32.00Shipping$5.00Order total$37.00AccessGraph ShopDemo checkout experience© 2026 AccessGraph Shop",
+        "section_heading": ""
+      },
+      "raw_html": "<header class=\"app-header\"><div><p class=\"eyebrow\">Brightlane Shop</p><p class=\"app-name\">Checkout Flow</p></div><nav class=\"app-nav\" aria-label=\"Checkout routes\"><ul><li><a class=\"nav-link\" href=\"/products\" data-testid=\"nav-products\">Products</a></li><li><a class=\"nav-link\" href=\"/cart\" data-testid=\"nav-cart\">Cart</a></li></ul></nav></header>",
+      "text_sample": "Brightlane Shop Checkout Flow Products Cart"
+    },
+    {
+      "element_id": "e_8ff1e0f6",
+      "kind": "landmark",
+      "tag": "nav",
+      "role": null,
+      "selector": "nav:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]",
+      "text": "Products Cart",
+      "accessible_name": "Checkout routes",
+      "aria_label": "Checkout routes",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1062.98,
+        "y": -161,
+        "width": 167.02,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "header",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Brightlane ShopCheckout Flow",
+        "parent_text": "Brightlane ShopCheckout FlowProductsCart",
+        "section_heading": ""
+      },
+      "raw_html": "<nav class=\"app-nav\" aria-label=\"Checkout routes\"><ul><li><a class=\"nav-link\" href=\"/products\" data-testid=\"nav-products\">Products</a></li><li><a class=\"nav-link\" href=\"/cart\" data-testid=\"nav-cart\">Cart</a></li></ul></nav>",
+      "text_sample": "Products Cart"
+    },
+    {
+      "element_id": "e_6a2354aa",
+      "kind": "landmark",
+      "tag": "main",
+      "role": null,
+      "selector": "main:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]",
+      "text": "Payment Enter card details for the current checkout. Checkout progress Cart Previous step Shipping address Previous step Payment Current step Review Not started Payment method Add card details before reviewing the order. Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review Cart summary Items 1 item Subtotal $32.00 Shipping $5.00 Order total $37.00",
+      "accessible_name": "Payment Enter card details for the current checkout. Checkout progress Cart Previous step Shipping address Previous step Payment Current step Review Not started Payment method Add card details before reviewing the order. Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review Cart summary Items 1 item Subtotal $32.00 Shipping $5.00 Order total $37.00",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -99,
+        "width": 1180,
+        "height": 697.63
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Brightlane ShopCheckout FlowProductsCart",
+        "parent_text": "Brightlane ShopCheckout FlowProductsCartPaymentEnter card details for the current checkout.Checkout progressCartPrevious stepShipping addressPrevious stepPaymentCurrent stepReviewNot startedPayment methodAdd card details before reviewing the order.Card detailsCardholder nameRequiredCard numberRequiredExpiryRequiredSecurity codeRequiredContinue to reviewCart summaryItems1 itemSubtotal$32.00Shipping$5.00Order total$37.00AccessGraph ShopDemo checkout experience© 2026 AccessGraph Shop",
+        "section_heading": "Payment"
+      },
+      "raw_html": "<main class=\"main-content\" data-testid=\"route-payment\"><div class=\"route-heading\"><h1 tabindex=\"-1\">Payment</h1><p>Enter card details for the current checkout.</p></div><div class=\"checkout-step-route\"><section class=\"checkout-progress\" aria-labelledby=\"checkout-progress-heading\" data-testid=\"checkout-progress\"><h2 id=\"checkout-progress-heading\">Checkout progress</h2><ol><li class=\"progress-step\" data-testid=\"checkout-progress-cart\"><span class=\"progress-label\">Cart</span><span class=\"progress-s",
+      "text_sample": "Payment Enter card details for the current checkout. Checkout progress Cart Previous step Shipping address Previous step Payment Current step Review Not started Payment method Add card details before reviewing the order. Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review Cart summary Items 1 item Subtotal $32.00 Shipping $5.00 Order total $37.00"
+    },
+    {
+      "element_id": "e_1af34e27",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]",
+      "text": "Checkout progress Cart Previous step Shipping address Previous step Payment Current step Review Not started",
+      "accessible_name": "Checkout progress",
+      "aria_label": null,
+      "aria_labelledby": "checkout-progress-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -16.38,
+        "width": 1180,
+        "height": 129
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_201cf119",
+          "tag": "h1",
+          "text": "Payment",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Payment methodAdd card details before reviewing the order.Card detailsCardholder nameRequiredCard numberRequiredExpiryRequiredSecurity codeRequiredContinue to reviewCart summaryItems1 itemSubtotal$32.00Shipping$5.00Order total$37.00",
+        "parent_text": "Checkout progressCartPrevious stepShipping addressPrevious stepPaymentCurrent stepReviewNot startedPayment methodAdd card details before reviewing the order.Card detailsCardholder nameRequiredCard numberRequiredExpiryRequiredSecurity codeRequiredContinue to reviewCart summaryItems1 itemSubtotal$32.00Shipping$5.00Order total$37.00",
+        "section_heading": "Checkout progress"
+      },
+      "raw_html": "<section class=\"checkout-progress\" aria-labelledby=\"checkout-progress-heading\" data-testid=\"checkout-progress\"><h2 id=\"checkout-progress-heading\">Checkout progress</h2><ol><li class=\"progress-step\" data-testid=\"checkout-progress-cart\"><span class=\"progress-label\">Cart</span><span class=\"progress-state\">Previous step</span></li><li class=\"progress-step\" data-testid=\"checkout-progress-address\"><span class=\"progress-label\">Shipping address</span><span class=\"progress-state\">Previous step</span></li",
+      "text_sample": "Checkout progress Cart Previous step Shipping address Previous step Payment Current step Review Not started"
+    },
+    {
+      "element_id": "e_58ae2e12",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]",
+      "text": "Payment method Add card details before reviewing the order. Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+      "accessible_name": "Payment method",
+      "aria_label": null,
+      "aria_labelledby": "payment-form-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 128.63,
+        "width": 842,
+        "height": 346
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_e39b59d8",
+          "tag": "h2",
+          "text": "Checkout progress",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Cart summaryItems1 itemSubtotal$32.00Shipping$5.00Order total$37.00",
+        "parent_text": "Payment methodAdd card details before reviewing the order.Card detailsCardholder nameRequiredCard numberRequiredExpiryRequiredSecurity codeRequiredContinue to reviewCart summaryItems1 itemSubtotal$32.00Shipping$5.00Order total$37.00",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<section class=\"form-section\" aria-labelledby=\"payment-form-heading\"><div class=\"section-heading\"><h2 id=\"payment-form-heading\">Payment method</h2><p>Add card details before reviewing the order.</p></div><form class=\"stacked-form\" novalidate=\"\" data-testid=\"payment-form\"><fieldset class=\"payment-fieldset\"><legend>Card details</legend><div class=\"field-grid\"><div class=\"form-field\"><label for=\"payment-cardholder\"><span>Cardholder name</span><span class=\"required-marker\">Required</span></label><in",
+      "text_sample": "Payment method Add card details before reviewing the order. Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+    },
+    {
+      "element_id": "e_162bd498",
+      "kind": "landmark",
+      "tag": "form",
+      "role": null,
+      "selector": "form:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]",
+      "text": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+      "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 195.63,
+        "width": 842,
+        "height": 279
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Payment methodAdd card details before reviewing the order.",
+        "parent_text": "Payment methodAdd card details before reviewing the order.Card detailsCardholder nameRequiredCard numberRequiredExpiryRequiredSecurity codeRequiredContinue to review",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<form class=\"stacked-form\" novalidate=\"\" data-testid=\"payment-form\"><fieldset class=\"payment-fieldset\"><legend>Card details</legend><div class=\"field-grid\"><div class=\"form-field\"><label for=\"payment-cardholder\"><span>Cardholder name</span><span class=\"required-marker\">Required</span></label><input id=\"payment-cardholder\" autocomplete=\"cc-name\" required=\"\" data-testid=\"payment-cardholder\" type=\"text\" name=\"cardholder\"></div><div class=\"form-field\"><label for=\"payment-cardNumber\"><span>Card numbe",
+      "text_sample": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+    },
+    {
+      "element_id": "e_a908f558",
+      "kind": "landmark",
+      "tag": "aside",
+      "role": null,
+      "selector": "aside:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]",
+      "text": "Cart summary Items 1 item Subtotal $32.00 Shipping $5.00 Order total $37.00",
+      "accessible_name": "Order totals",
+      "aria_label": "Order totals",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 128.63,
+        "width": 320,
+        "height": 190
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Payment methodAdd card details before reviewing the order.Card detailsCardholder nameRequiredCard numberRequiredExpiryRequiredSecurity codeRequiredContinue to review",
+        "parent_text": "Payment methodAdd card details before reviewing the order.Card detailsCardholder nameRequiredCard numberRequiredExpiryRequiredSecurity codeRequiredContinue to reviewCart summaryItems1 itemSubtotal$32.00Shipping$5.00Order total$37.00",
+        "section_heading": "Cart summary"
+      },
+      "raw_html": "<aside class=\"route-aside\" aria-label=\"Order totals\"><section class=\"cart-summary cart-summary-full\" aria-labelledby=\"cart-summary-heading\" data-testid=\"cart-summary\"><h2 id=\"cart-summary-heading\">Cart summary</h2><dl><div><dt>Items</dt><dd data-testid=\"cart-summary-count\">1 item</dd></div><div><dt>Subtotal</dt><dd data-testid=\"cart-summary-subtotal\">$32.00</dd></div><div><dt>Shipping</dt><dd data-testid=\"cart-summary-shipping\">$5.00</dd></div><div><dt>Order total</dt><dd data-testid=\"cart-summa",
+      "text_sample": "Cart summary Items 1 item Subtotal $32.00 Shipping $5.00 Order total $37.00"
+    },
+    {
+      "element_id": "e_11fe6173",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/section[1]",
+      "text": "Cart summary Items 1 item Subtotal $32.00 Shipping $5.00 Order total $37.00",
+      "accessible_name": "Cart summary",
+      "aria_label": null,
+      "aria_labelledby": "cart-summary-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 128.63,
+        "width": 320,
+        "height": 190
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "aside",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Cart summaryItems1 itemSubtotal$32.00Shipping$5.00Order total$37.00",
+        "section_heading": "Cart summary"
+      },
+      "raw_html": "<section class=\"cart-summary cart-summary-full\" aria-labelledby=\"cart-summary-heading\" data-testid=\"cart-summary\"><h2 id=\"cart-summary-heading\">Cart summary</h2><dl><div><dt>Items</dt><dd data-testid=\"cart-summary-count\">1 item</dd></div><div><dt>Subtotal</dt><dd data-testid=\"cart-summary-subtotal\">$32.00</dd></div><div><dt>Shipping</dt><dd data-testid=\"cart-summary-shipping\">$5.00</dd></div><div><dt>Order total</dt><dd data-testid=\"cart-summary-total\">$37.00</dd></div></dl></section>",
+      "text_sample": "Cart summary Items 1 item Subtotal $32.00 Shipping $5.00 Order total $37.00"
+    },
+    {
+      "element_id": "e_8ae78289",
+      "kind": "landmark",
+      "tag": "footer",
+      "role": null,
+      "selector": "footer:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/footer[1]",
+      "text": "AccessGraph Shop Demo checkout experience © 2026 AccessGraph Shop",
+      "accessible_name": "AccessGraph Shop Demo checkout experience © 2026 AccessGraph Shop",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 626.63,
+        "width": 1180,
+        "height": 59
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "14.72px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_05a15374",
+          "tag": "h2",
+          "text": "Cart summary",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Brightlane ShopCheckout FlowProductsCartPaymentEnter card details for the current checkout.Checkout progressCartPrevious stepShipping addressPrevious stepPaymentCurrent stepReviewNot startedPayment methodAdd card details before reviewing the order.Card detailsCardholder nameRequiredCard numberRequiredExpiryRequiredSecurity codeRequiredContinue to reviewCart summaryItems1 itemSubtotal$32.00Shipping$5.00Order total$37.00AccessGraph ShopDemo checkout experience© 2026 AccessGraph Shop",
+        "section_heading": "Cart summary"
+      },
+      "raw_html": "<footer class=\"app-footer\" data-testid=\"app-footer\"><div><p class=\"footer-brand\">AccessGraph Shop</p><p>Demo checkout experience</p></div><p>© 2026 AccessGraph Shop</p></footer>",
+      "text_sample": "AccessGraph Shop Demo checkout experience © 2026 AccessGraph Shop"
+    }
+  ],
+  "tables": [],
+  "language_samples": [
+    {
+      "element_id": "e_cc342eeb",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/p[1]",
+      "text": "Brightlane Shop",
+      "accessible_name": "Brightlane Shop",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -170,
+        "width": 155.05,
+        "height": 18
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "13.6px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_184b3cbb",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "Brightlane Shop Checkout Flow Products Cart",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Checkout Flow",
+        "parent_text": "Brightlane ShopCheckout Flow",
+        "section_heading": ""
+      },
+      "raw_html": "<p class=\"eyebrow\">Brightlane Shop</p>",
+      "language_text": "Brightlane Shop",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_07225e74",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/p[2]",
+      "text": "Checkout Flow",
+      "accessible_name": "Checkout Flow",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -147,
+        "width": 155.05,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_184b3cbb",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "Brightlane Shop Checkout Flow Products Cart",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Brightlane Shop",
+        "parent_text": "Brightlane ShopCheckout Flow",
+        "section_heading": ""
+      },
+      "raw_html": "<p class=\"app-name\">Checkout Flow</p>",
+      "language_text": "Checkout Flow",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_1ede802e",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/p[1]",
+      "text": "Enter card details for the current checkout.",
+      "accessible_name": "Enter card details for the current checkout.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -55.38,
+        "width": 1180,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_6a2354aa",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Payment Enter card details for the current checkout. Checkout progress Cart Previous step Shipping address Previous step Payment Current step Review Not started Payment method Add card details before reviewing the order. Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review Cart summary Items 1 item Subtotal $32.00 Shipping $5.00 Order total $37.00",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_201cf119",
+          "tag": "h1",
+          "text": "Payment",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Payment",
+        "parent_text": "PaymentEnter card details for the current checkout.",
+        "section_heading": "Payment"
+      },
+      "raw_html": "<p>Enter card details for the current checkout.</p>",
+      "language_text": "Enter card details for the current checkout.",
+      "word_count": 7,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_e39b59d8",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#checkout-progress-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/h2[1]",
+      "text": "Checkout progress",
+      "accessible_name": "Checkout progress",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 67,
+        "y": -1.38,
+        "width": 1146,
+        "height": 23
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "17.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_1af34e27",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Checkout progress",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_201cf119",
+          "tag": "h1",
+          "text": "Payment",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CartPrevious stepShipping addressPrevious stepPaymentCurrent stepReviewNot started",
+        "parent_text": "Checkout progressCartPrevious stepShipping addressPrevious stepPaymentCurrent stepReviewNot started",
+        "section_heading": "Checkout progress"
+      },
+      "raw_html": "<h2 id=\"checkout-progress-heading\">Checkout progress</h2>",
+      "language_text": "Checkout progress",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_3506c3dd",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/ol[1]/li[1]",
+      "text": "Cart Previous step",
+      "accessible_name": "Cart Previous step",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 67,
+        "y": 31.63,
+        "width": 279,
+        "height": 66
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(248, 250, 249)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_1af34e27",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Checkout progress",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_e39b59d8",
+          "tag": "h2",
+          "text": "Checkout progress",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Shipping addressPrevious step",
+        "parent_text": "CartPrevious stepShipping addressPrevious stepPaymentCurrent stepReviewNot started",
+        "section_heading": "Checkout progress"
+      },
+      "raw_html": "<li class=\"progress-step\" data-testid=\"checkout-progress-cart\"><span class=\"progress-label\">Cart</span><span class=\"progress-state\">Previous step</span></li>",
+      "language_text": "Cart Previous step",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_91118a10",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/ol[1]/li[2]",
+      "text": "Shipping address Previous step",
+      "accessible_name": "Shipping address Previous step",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 356,
+        "y": 31.63,
+        "width": 279,
+        "height": 66
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(248, 250, 249)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_1af34e27",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Checkout progress",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_e39b59d8",
+          "tag": "h2",
+          "text": "Checkout progress",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CartPrevious step PaymentCurrent step",
+        "parent_text": "CartPrevious stepShipping addressPrevious stepPaymentCurrent stepReviewNot started",
+        "section_heading": "Checkout progress"
+      },
+      "raw_html": "<li class=\"progress-step\" data-testid=\"checkout-progress-address\"><span class=\"progress-label\">Shipping address</span><span class=\"progress-state\">Previous step</span></li>",
+      "language_text": "Shipping address Previous step",
+      "word_count": 4,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_911c9dbb",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(3)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/ol[1]/li[3]",
+      "text": "Payment Current step",
+      "accessible_name": "Payment Current step",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 645,
+        "y": 31.63,
+        "width": 279,
+        "height": 66
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(227, 241, 237)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_1af34e27",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Checkout progress",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_e39b59d8",
+          "tag": "h2",
+          "text": "Checkout progress",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Shipping addressPrevious step ReviewNot started",
+        "parent_text": "CartPrevious stepShipping addressPrevious stepPaymentCurrent stepReviewNot started",
+        "section_heading": "Checkout progress"
+      },
+      "raw_html": "<li class=\"progress-step is-current\" aria-current=\"step\" data-testid=\"checkout-progress-payment\"><span class=\"progress-label\">Payment</span><span class=\"progress-state\">Current step</span></li>",
+      "language_text": "Payment Current step",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_d7efa909",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(4)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/ol[1]/li[4]",
+      "text": "Review Not started",
+      "accessible_name": "Review Not started",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 934,
+        "y": 31.63,
+        "width": 279,
+        "height": 66
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(248, 250, 249)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_1af34e27",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Checkout progress",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_e39b59d8",
+          "tag": "h2",
+          "text": "Checkout progress",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "PaymentCurrent step",
+        "parent_text": "CartPrevious stepShipping addressPrevious stepPaymentCurrent stepReviewNot started",
+        "section_heading": "Checkout progress"
+      },
+      "raw_html": "<li class=\"progress-step\" data-testid=\"checkout-progress-review\"><span class=\"progress-label\">Review</span><span class=\"progress-state\">Not started</span></li>",
+      "language_text": "Review Not started",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_c2893d04",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#payment-form-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/h2[1]",
+      "text": "Payment method",
+      "accessible_name": "Payment method",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 128.63,
+        "width": 842,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_58ae2e12",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Payment method",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_e39b59d8",
+          "tag": "h2",
+          "text": "Checkout progress",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Add card details before reviewing the order.",
+        "parent_text": "Payment methodAdd card details before reviewing the order.",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<h2 id=\"payment-form-heading\">Payment method</h2>",
+      "language_text": "Payment method",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_6bdcdb32",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/p[1]",
+      "text": "Add card details before reviewing the order.",
+      "accessible_name": "Add card details before reviewing the order.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 160.63,
+        "width": 842,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_58ae2e12",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Payment method",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Payment method",
+        "parent_text": "Payment methodAdd card details before reviewing the order.",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<p>Add card details before reviewing the order.</p>",
+      "language_text": "Add card details before reviewing the order.",
+      "word_count": 7,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_c8bdc5b4",
+      "kind": "language_sample",
+      "tag": "legend",
+      "role": null,
+      "selector": "legend:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/legend[1]",
+      "text": "Card details",
+      "accessible_name": "Card details",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 214.63,
+        "width": 97.22,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "fieldset",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "Cardholder nameRequiredCard numberRequiredExpiryRequiredSecurity codeRequired",
+        "parent_text": "Card detailsCardholder nameRequiredCard numberRequiredExpiryRequiredSecurity codeRequired",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<legend>Card details</legend>",
+      "language_text": "Card details",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_d7d3abce",
+      "kind": "language_sample",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[1]/label[1]",
+      "text": "Cardholder name REQUIRED",
+      "accessible_name": "Cardholder nameRequired",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 247.63,
+        "width": 395,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Cardholder nameRequired",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<label for=\"payment-cardholder\"><span>Cardholder name</span><span class=\"required-marker\">Required</span></label>",
+      "language_text": "Cardholder name REQUIRED",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_536f80cd",
+      "kind": "language_sample",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[2]/label[1]",
+      "text": "Card number REQUIRED",
+      "accessible_name": "Card numberRequired",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 478,
+        "y": 247.63,
+        "width": 395,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Card numberRequired",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<label for=\"payment-cardNumber\"><span>Card number</span><span class=\"required-marker\">Required</span></label>",
+      "language_text": "Card number REQUIRED",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_d31af764",
+      "kind": "language_sample",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[3]/label[1]",
+      "text": "Expiry REQUIRED",
+      "accessible_name": "ExpiryRequired",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 330.63,
+        "width": 395,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "ExpiryRequired",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<label for=\"payment-expiry\"><span>Expiry</span><span class=\"required-marker\">Required</span></label>",
+      "language_text": "Expiry REQUIRED",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_c92d4d4b",
+      "kind": "language_sample",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[4]/label[1]",
+      "text": "Security code REQUIRED",
+      "accessible_name": "Security codeRequired",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 478,
+        "y": 330.63,
+        "width": 395,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Security codeRequired",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<label for=\"payment-securityCode\"><span>Security code</span><span class=\"required-marker\">Required</span></label>",
+      "language_text": "Security code REQUIRED",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_05a15374",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#cart-summary-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/section[1]/h2[1]",
+      "text": "Cart summary",
+      "accessible_name": "Cart summary",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 929,
+        "y": 147.63,
+        "width": 282,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_11fe6173",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Cart summary",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Items1 itemSubtotal$32.00Shipping$5.00Order total$37.00",
+        "parent_text": "Cart summaryItems1 itemSubtotal$32.00Shipping$5.00Order total$37.00",
+        "section_heading": "Cart summary"
+      },
+      "raw_html": "<h2 id=\"cart-summary-heading\">Cart summary</h2>",
+      "language_text": "Cart summary",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_6e360537",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/p[1]",
+      "text": "AccessGraph Shop",
+      "accessible_name": "AccessGraph Shop",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 645.63,
+        "width": 176.3,
+        "height": 20
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "14.72px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8ae78289",
+          "tag": "footer",
+          "role": "",
+          "accessible_name": "AccessGraph Shop Demo checkout experience © 2026 AccessGraph Shop",
+          "selector": "footer:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_05a15374",
+          "tag": "h2",
+          "text": "Cart summary",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Demo checkout experience",
+        "parent_text": "AccessGraph ShopDemo checkout experience",
+        "section_heading": "Cart summary"
+      },
+      "raw_html": "<p class=\"footer-brand\">AccessGraph Shop</p>",
+      "language_text": "AccessGraph Shop",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_1f156fb9",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/p[2]",
+      "text": "Demo checkout experience",
+      "accessible_name": "Demo checkout experience",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 665.63,
+        "width": 176.3,
+        "height": 20
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "14.72px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8ae78289",
+          "tag": "footer",
+          "role": "",
+          "accessible_name": "AccessGraph Shop Demo checkout experience © 2026 AccessGraph Shop",
+          "selector": "footer:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_05a15374",
+          "tag": "h2",
+          "text": "Cart summary",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph Shop",
+        "parent_text": "AccessGraph ShopDemo checkout experience",
+        "section_heading": "Cart summary"
+      },
+      "raw_html": "<p>Demo checkout experience</p>",
+      "language_text": "Demo checkout experience",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_98df41f3",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/footer[1]/p[1]",
+      "text": "© 2026 AccessGraph Shop",
+      "accessible_name": "© 2026 AccessGraph Shop",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1056.66,
+        "y": 665.63,
+        "width": 173.34,
+        "height": 20
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "14.72px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "footer",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8ae78289",
+          "tag": "footer",
+          "role": "",
+          "accessible_name": "AccessGraph Shop Demo checkout experience © 2026 AccessGraph Shop",
+          "selector": "footer:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_05a15374",
+          "tag": "h2",
+          "text": "Cart summary",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph ShopDemo checkout experience",
+        "parent_text": "AccessGraph ShopDemo checkout experience© 2026 AccessGraph Shop",
+        "section_heading": "Cart summary"
+      },
+      "raw_html": "<p>© 2026 AccessGraph Shop</p>",
+      "language_text": "© 2026 AccessGraph Shop",
+      "word_count": 4,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    }
+  ],
+  "visual_cues": [
+    {
+      "element_id": "e_911c9dbb",
+      "kind": "visual_cue",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(3)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/ol[1]/li[3]",
+      "text": "Payment Current step",
+      "accessible_name": "Payment Current step",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 645,
+        "y": 31.63,
+        "width": 279,
+        "height": 66
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(227, 241, 237)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_1af34e27",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Checkout progress",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_e39b59d8",
+          "tag": "h2",
+          "text": "Checkout progress",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Shipping addressPrevious step ReviewNot started",
+        "parent_text": "CartPrevious stepShipping addressPrevious stepPaymentCurrent stepReviewNot started",
+        "section_heading": "Checkout progress"
+      },
+      "raw_html": "<li class=\"progress-step is-current\" aria-current=\"step\" data-testid=\"checkout-progress-payment\"><span class=\"progress-label\">Payment</span><span class=\"progress-state\">Current step</span></li>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "step",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_ee2ce8e3",
+      "kind": "visual_cue",
+      "tag": "span",
+      "role": null,
+      "selector": "span:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[1]/label[1]/span[2]",
+      "text": "REQUIRED",
+      "accessible_name": "Cardholder nameRequired",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 400.59,
+        "y": 251.63,
+        "width": 63.41,
+        "height": 16
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(124, 81, 28)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "12.48px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "label",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "Cardholder name",
+        "parent_text": "Cardholder nameRequired",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<span class=\"required-marker\">Required</span>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_8934595a",
+      "kind": "visual_cue",
+      "tag": "span",
+      "role": null,
+      "selector": "span:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[2]/label[1]/span[2]",
+      "text": "REQUIRED",
+      "accessible_name": "Card numberRequired",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 809.59,
+        "y": 251.63,
+        "width": 63.41,
+        "height": 16
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(124, 81, 28)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "12.48px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "label",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "Card number",
+        "parent_text": "Card numberRequired",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<span class=\"required-marker\">Required</span>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_a9529c3b",
+      "kind": "visual_cue",
+      "tag": "span",
+      "role": null,
+      "selector": "span:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[3]/label[1]/span[2]",
+      "text": "REQUIRED",
+      "accessible_name": "ExpiryRequired",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 400.59,
+        "y": 334.63,
+        "width": 63.41,
+        "height": 16
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(124, 81, 28)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "12.48px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "label",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "Expiry",
+        "parent_text": "ExpiryRequired",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<span class=\"required-marker\">Required</span>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_a97648bc",
+      "kind": "visual_cue",
+      "tag": "span",
+      "role": null,
+      "selector": "span:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[4]/label[1]/span[2]",
+      "text": "REQUIRED",
+      "accessible_name": "Security codeRequired",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 809.59,
+        "y": 334.63,
+        "width": 63.41,
+        "height": 16
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(124, 81, 28)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "12.48px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "label",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "Security code",
+        "parent_text": "Security codeRequired",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<span class=\"required-marker\">Required</span>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    }
+  ],
+  "focusables": [
+    {
+      "element_id": "e_d2d8f811",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "text": "Products",
+      "accessible_name": "Products",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1062.98,
+        "y": -161,
+        "width": 95.98,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8ff1e0f6",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Checkout routes",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Products",
+        "section_heading": ""
+      },
+      "raw_html": "<a class=\"nav-link\" href=\"/products\" data-testid=\"nav-products\">Products</a>",
+      "href": "/products",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 0,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_d3ce505e",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "text": "Cart",
+      "accessible_name": "Cart",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1166.97,
+        "y": -161,
+        "width": 63.03,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8ff1e0f6",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Checkout routes",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Cart",
+        "section_heading": ""
+      },
+      "raw_html": "<a class=\"nav-link\" href=\"/cart\" data-testid=\"nav-cart\">Cart</a>",
+      "href": "/cart",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 1,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_4a881a6e",
+      "kind": "focusable",
+      "tag": "input",
+      "role": null,
+      "selector": "input#payment-cardholder",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[1]/input[1]",
+      "text": "",
+      "accessible_name": "Cardholder nameRequired",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 274.63,
+        "width": 395,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "Cardholder nameRequired",
+        "parent_text": "Cardholder nameRequired",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<input id=\"payment-cardholder\" autocomplete=\"cc-name\" required=\"\" data-testid=\"payment-cardholder\" type=\"text\" name=\"cardholder\">",
+      "href": "",
+      "type": "text",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 2,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_d985089d",
+      "kind": "focusable",
+      "tag": "input",
+      "role": null,
+      "selector": "input#payment-cardNumber",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[2]/input[1]",
+      "text": "",
+      "accessible_name": "Card numberRequired",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 478,
+        "y": 274.63,
+        "width": 395,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "Card numberRequired",
+        "parent_text": "Card numberRequired",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<input id=\"payment-cardNumber\" inputmode=\"numeric\" autocomplete=\"cc-number\" required=\"\" data-testid=\"payment-card-number\" type=\"text\" name=\"cardNumber\">",
+      "href": "",
+      "type": "text",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 3,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_3d3560bc",
+      "kind": "focusable",
+      "tag": "input",
+      "role": null,
+      "selector": "input#payment-expiry",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[3]/input[1]",
+      "text": "",
+      "accessible_name": "ExpiryRequired",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 357.63,
+        "width": 395,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "ExpiryRequired",
+        "parent_text": "ExpiryRequired",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<input id=\"payment-expiry\" inputmode=\"numeric\" autocomplete=\"cc-exp\" required=\"\" data-testid=\"payment-expiry\" type=\"text\" name=\"expiry\">",
+      "href": "",
+      "type": "text",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 4,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_c1e53963",
+      "kind": "focusable",
+      "tag": "input",
+      "role": null,
+      "selector": "input#payment-securityCode",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[4]/input[1]",
+      "text": "",
+      "accessible_name": "Security codeRequired",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 478,
+        "y": 357.63,
+        "width": 395,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "Security codeRequired",
+        "parent_text": "Security codeRequired",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<input id=\"payment-securityCode\" pattern=\"\\d{3,4}\" inputmode=\"numeric\" autocomplete=\"cc-csc\" required=\"\" data-testid=\"payment-security-code\" type=\"text\" name=\"securityCode\">",
+      "href": "",
+      "type": "text",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 5,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_5592359e",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/button[1]",
+      "text": "Continue to review",
+      "accessible_name": "Continue to review",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 415.63,
+        "width": 163.08,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(21, 94, 84)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "form",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_162bd498",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c2893d04",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#payment-form-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_162bd498",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Card details Cardholder name REQUIRED Card number REQUIRED Expiry REQUIRED Security code REQUIRED Continue to review"
+        }
+      },
+      "context": {
+        "nearby_text": "Card detailsCardholder nameRequiredCard numberRequiredExpiryRequiredSecurity codeRequired",
+        "parent_text": "Card detailsCardholder nameRequiredCard numberRequiredExpiryRequiredSecurity codeRequiredContinue to review",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<button type=\"submit\" class=\"primary-action form-submit\" data-testid=\"continue-to-review\">Continue to review</button>",
+      "href": "",
+      "type": "submit",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 6,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "focus_order": [
+    {
+      "order": 1,
+      "element_id": "e_d2d8f811"
+    },
+    {
+      "order": 2,
+      "element_id": "e_d3ce505e"
+    },
+    {
+      "order": 3,
+      "element_id": "e_4a881a6e"
+    },
+    {
+      "order": 4,
+      "element_id": "e_d985089d"
+    },
+    {
+      "order": 5,
+      "element_id": "e_3d3560bc"
+    },
+    {
+      "order": 6,
+      "element_id": "e_c1e53963"
+    },
+    {
+      "order": 7,
+      "element_id": "e_5592359e"
+    }
+  ],
+  "focus_traversal": [
+    {
+      "selector": "a.nav-link",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Products",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 0,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1062.98,
+        "y": 37,
+        "width": 95.98,
+        "height": 42
+      },
+      "order": 1
+    },
+    {
+      "selector": "a.nav-link",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Cart",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 1,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1166.97,
+        "y": 37,
+        "width": 63.03,
+        "height": 42
+      },
+      "order": 2
+    },
+    {
+      "selector": "input#payment-cardholder",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[1]/input[1]",
+      "tag": "input",
+      "role": null,
+      "type": "text",
+      "text": "",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 2,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 69,
+        "y": 472.63,
+        "width": 395,
+        "height": 42
+      },
+      "order": 3
+    },
+    {
+      "selector": "input#payment-cardNumber",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[2]/input[1]",
+      "tag": "input",
+      "role": null,
+      "type": "text",
+      "text": "",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 3,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 478,
+        "y": 472.63,
+        "width": 395,
+        "height": 42
+      },
+      "order": 4
+    },
+    {
+      "selector": "input#payment-expiry",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[3]/input[1]",
+      "tag": "input",
+      "role": null,
+      "type": "text",
+      "text": "",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 4,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 69,
+        "y": 555.63,
+        "width": 395,
+        "height": 42
+      },
+      "order": 5
+    },
+    {
+      "selector": "input#payment-securityCode",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/fieldset[1]/div[1]/div[4]/input[1]",
+      "tag": "input",
+      "role": null,
+      "type": "text",
+      "text": "",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 5,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 478,
+        "y": 555.63,
+        "width": 395,
+        "height": 42
+      },
+      "order": 6
+    },
+    {
+      "selector": "button.primary-action.form-submit",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/form[1]/button[1]",
+      "tag": "button",
+      "role": null,
+      "type": "submit",
+      "text": "Continue to review",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 6,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 69,
+        "y": 613.63,
+        "width": 163.08,
+        "height": 40
+      },
+      "order": 7
+    }
+  ],
+  "relationships": [
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8ff1e0f6",
+      "to_element_id": "e_d2d8f811",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8ff1e0f6",
+      "to_element_id": "e_d3ce505e",
+      "method": "nearest"
+    },
+    {
+      "type": "form_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_5592359e",
+      "method": "descendant"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_5592359e",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_5592359e",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_162bd498",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_d7d3abce",
+      "to_element_id": "e_4a881a6e",
+      "method": "for"
+    },
+    {
+      "type": "form_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_4a881a6e",
+      "method": "descendant"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_4a881a6e",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_4a881a6e",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_536f80cd",
+      "to_element_id": "e_d985089d",
+      "method": "for"
+    },
+    {
+      "type": "form_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_d985089d",
+      "method": "descendant"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_d985089d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_d985089d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_d31af764",
+      "to_element_id": "e_3d3560bc",
+      "method": "for"
+    },
+    {
+      "type": "form_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_3d3560bc",
+      "method": "descendant"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_3d3560bc",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_3d3560bc",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_c92d4d4b",
+      "to_element_id": "e_c1e53963",
+      "method": "for"
+    },
+    {
+      "type": "form_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_c1e53963",
+      "method": "descendant"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_c1e53963",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_c1e53963",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "form_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_4d843fd4",
+      "method": "descendant"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_4d843fd4",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_4d843fd4",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_c8bdc5b4",
+      "to_element_id": "e_4d843fd4",
+      "method": "legend"
+    },
+    {
+      "type": "form_group_contains",
+      "from_element_id": "e_4d843fd4",
+      "to_element_id": "e_4a881a6e",
+      "method": "descendant"
+    },
+    {
+      "type": "form_group_contains",
+      "from_element_id": "e_4d843fd4",
+      "to_element_id": "e_d985089d",
+      "method": "descendant"
+    },
+    {
+      "type": "form_group_contains",
+      "from_element_id": "e_4d843fd4",
+      "to_element_id": "e_3d3560bc",
+      "method": "descendant"
+    },
+    {
+      "type": "form_group_contains",
+      "from_element_id": "e_4d843fd4",
+      "to_element_id": "e_c1e53963",
+      "method": "descendant"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_e39b59d8",
+      "to_element_id": "e_1af34e27",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_58ae2e12",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_05a15374",
+      "to_element_id": "e_11fe6173",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_184b3cbb",
+      "to_element_id": "e_40d7fbaa",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_184b3cbb",
+      "to_element_id": "e_cc342eeb",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_184b3cbb",
+      "to_element_id": "e_07225e74",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8ff1e0f6",
+      "to_element_id": "e_15384dee",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8ff1e0f6",
+      "to_element_id": "e_6efc1471",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_6a2354aa",
+      "to_element_id": "e_3209df43",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_6a2354aa",
+      "to_element_id": "e_201cf119",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_6a2354aa",
+      "to_element_id": "e_1ede802e",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_201cf119",
+      "to_element_id": "e_1ede802e",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_6a2354aa",
+      "to_element_id": "e_17dbf757",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_201cf119",
+      "to_element_id": "e_17dbf757",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_1af34e27",
+      "to_element_id": "e_e39b59d8",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_201cf119",
+      "to_element_id": "e_e39b59d8",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_1af34e27",
+      "to_element_id": "e_3506c3dd",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_e39b59d8",
+      "to_element_id": "e_3506c3dd",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_1af34e27",
+      "to_element_id": "e_eb41f547",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_e39b59d8",
+      "to_element_id": "e_eb41f547",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_1af34e27",
+      "to_element_id": "e_d2bff9ad",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_e39b59d8",
+      "to_element_id": "e_d2bff9ad",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_1af34e27",
+      "to_element_id": "e_91118a10",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_e39b59d8",
+      "to_element_id": "e_91118a10",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_1af34e27",
+      "to_element_id": "e_972d9a76",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_e39b59d8",
+      "to_element_id": "e_972d9a76",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_1af34e27",
+      "to_element_id": "e_1b33c48a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_e39b59d8",
+      "to_element_id": "e_1b33c48a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_1af34e27",
+      "to_element_id": "e_911c9dbb",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_e39b59d8",
+      "to_element_id": "e_911c9dbb",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_1af34e27",
+      "to_element_id": "e_54191117",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_e39b59d8",
+      "to_element_id": "e_54191117",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_1af34e27",
+      "to_element_id": "e_993baf53",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_e39b59d8",
+      "to_element_id": "e_993baf53",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_1af34e27",
+      "to_element_id": "e_d7efa909",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_e39b59d8",
+      "to_element_id": "e_d7efa909",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_1af34e27",
+      "to_element_id": "e_68c36ff6",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_e39b59d8",
+      "to_element_id": "e_68c36ff6",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_1af34e27",
+      "to_element_id": "e_95547c4d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_e39b59d8",
+      "to_element_id": "e_95547c4d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_6a2354aa",
+      "to_element_id": "e_e11f6c3c",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_e39b59d8",
+      "to_element_id": "e_e11f6c3c",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_58ae2e12",
+      "to_element_id": "e_c1bf700c",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_e39b59d8",
+      "to_element_id": "e_c1bf700c",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_58ae2e12",
+      "to_element_id": "e_c2893d04",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_e39b59d8",
+      "to_element_id": "e_c2893d04",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_58ae2e12",
+      "to_element_id": "e_6bdcdb32",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_6bdcdb32",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_c8bdc5b4",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_c8bdc5b4",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_5d03c100",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_5d03c100",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_fabeddc9",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_fabeddc9",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_d7d3abce",
+      "to_element_id": "e_d7d3abce",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_d7d3abce",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_d7d3abce",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_d7d3abce",
+      "to_element_id": "e_c9959370",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_c9959370",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_c9959370",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_d7d3abce",
+      "to_element_id": "e_ee2ce8e3",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_ee2ce8e3",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_ee2ce8e3",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_d1cab41e",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_d1cab41e",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_536f80cd",
+      "to_element_id": "e_536f80cd",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_536f80cd",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_536f80cd",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_536f80cd",
+      "to_element_id": "e_086f5471",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_086f5471",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_086f5471",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_536f80cd",
+      "to_element_id": "e_8934595a",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_8934595a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_8934595a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_645f5581",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_645f5581",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_d31af764",
+      "to_element_id": "e_d31af764",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_d31af764",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_d31af764",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_d31af764",
+      "to_element_id": "e_0317b722",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_0317b722",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_0317b722",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_d31af764",
+      "to_element_id": "e_a9529c3b",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_a9529c3b",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_a9529c3b",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_ea89c178",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_ea89c178",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_c92d4d4b",
+      "to_element_id": "e_c92d4d4b",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_c92d4d4b",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_c92d4d4b",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_c92d4d4b",
+      "to_element_id": "e_435ce327",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_435ce327",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_435ce327",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_c92d4d4b",
+      "to_element_id": "e_a97648bc",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_162bd498",
+      "to_element_id": "e_a97648bc",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_a97648bc",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_11fe6173",
+      "to_element_id": "e_05a15374",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c2893d04",
+      "to_element_id": "e_05a15374",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_11fe6173",
+      "to_element_id": "e_3664ef40",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_05a15374",
+      "to_element_id": "e_3664ef40",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_11fe6173",
+      "to_element_id": "e_753bd96a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_05a15374",
+      "to_element_id": "e_753bd96a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_11fe6173",
+      "to_element_id": "e_690862ed",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_05a15374",
+      "to_element_id": "e_690862ed",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_11fe6173",
+      "to_element_id": "e_59040429",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_05a15374",
+      "to_element_id": "e_59040429",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8ae78289",
+      "to_element_id": "e_5c623be3",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_05a15374",
+      "to_element_id": "e_5c623be3",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8ae78289",
+      "to_element_id": "e_6e360537",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_05a15374",
+      "to_element_id": "e_6e360537",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8ae78289",
+      "to_element_id": "e_1f156fb9",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_05a15374",
+      "to_element_id": "e_1f156fb9",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8ae78289",
+      "to_element_id": "e_98df41f3",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_05a15374",
+      "to_element_id": "e_98df41f3",
+      "method": "nearest_preceding"
+    }
+  ],
+  "extraction_metadata": {
+    "status": "success",
+    "screenshot_path": "screenshot.png",
+    "truncated": false,
+    "truncation": {},
+    "limits": {
+      "max_text_length": 500,
+      "max_referenced_elements_per_state": 200,
+      "max_images_per_state": 100,
+      "max_videos_per_state": 50,
+      "max_media_cues_per_track": 500,
+      "max_media_track_wait_ms": 1500,
+      "max_links_per_state": 150,
+      "max_buttons_per_state": 100,
+      "max_forms_per_state": 50,
+      "max_form_groups_per_state": 50,
+      "max_form_group_members_per_group": 50,
+      "max_form_controls_per_state": 200,
+      "max_headings_per_state": 100,
+      "max_landmarks_per_state": 50,
+      "max_tables_per_state": 50,
+      "max_language_samples_per_state": 120,
+      "max_visual_cues_per_state": 120,
+      "max_focusables_per_state": 250,
+      "max_focus_traversal_steps": 40,
+      "max_relationships_per_state": 500
+    }
+  },
+  "focus_traversal_metadata": {
+    "start_strategy": "focus_body_scroll_to_top_then_tab",
+    "max_steps": 40,
+    "captured_steps": 7,
+    "traversal_complete": true,
+    "partial": false,
+    "cycle_detected": false,
+    "stop_reason": "no_focusable_element",
+    "initial_focus_selector": "h1:nth-of-type(1)",
+    "focus_reset_target": "document.body"
+  }
+}

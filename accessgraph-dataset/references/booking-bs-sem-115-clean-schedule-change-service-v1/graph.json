@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:61926/review",
+      "route": "/review",
+      "title": "Review appointment | Booking Scheduler Benchmark",
+      "html_hash": "702df2fd57d2d97959a19a3637dd567d9949578d5c1a5ecb4574fa8ff96a879e",
+      "dom_identity_hash": "44797c08a85344c47adce466484845c4001c2666f89130d43dd0bdbd561df691",
+      "stable_state_key": "81c18425324241195265c0e635c7594843bbe6b387bfc62266cb28613f64fb55",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "BS-S004",
+      "focused_state_name": "review-matching-context-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:61926/schedule",
+      "route": "/schedule",
+      "title": "Schedule appointment | Booking Scheduler Benchmark",
+      "html_hash": "9cd49a5f33e25dcd9b7779ad9722d9eb40e6697547c3bba7940a81d2a29e3f4f",
+      "dom_identity_hash": "744f69fb9566e61a4b22a1e00e52004ab4794d9dbc12c27b7cba6f5c6b1f8b8f",
+      "stable_state_key": "4291ed0936a209f8a5b102d921255ab04e9c16f55617b1996f46d8748b8cae49",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "Change appointment",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"change-appointment\"]",
+          "data_testid": "change-appointment",
+          "dom_path": "div#root>div>main>div:nth-of-type(2)>section>div:nth-of-type(2)>section:nth-of-type(2)>a",
+          "href": "/schedule",
+          "text": "Change appointment",
+          "accessible_name": "Change appointment",
+          "tag_name": "a"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "BS-S002",
+      "focused_state_name": "schedule-matching-context-destination"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "Change appointment",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"change-appointment\"]",
+          "data_testid": "change-appointment",
+          "dom_path": "div#root>div>main>div:nth-of-type(2)>section>div:nth-of-type(2)>section:nth-of-type(2)>a",
+          "href": "/schedule",
+          "text": "Change appointment",
+          "accessible_name": "Change appointment",
+          "tag_name": "a"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "booking-scheduler",
+    "benchmark_name": "clean-reference-booking-bs-sem-115-clean-schedule-change-service-v1",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

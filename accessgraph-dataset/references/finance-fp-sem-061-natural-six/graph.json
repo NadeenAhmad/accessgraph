@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:51547/statements",
+      "route": "/statements",
+      "title": "Statements | Fennick Bank",
+      "html_hash": "c477f5ee3767252ac5f8f1253cfe25bbb26e089c95b445519004b37cf602e984",
+      "dom_identity_hash": "8ac36ec427fe5a91a4c93d12b9707df3397822cf4d21c51571dd4b34b597a623",
+      "stable_state_key": "e136b53734ab5443b05a2abcaea2560940e1f89a36d73e15730b38f165e9b4e4",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S006",
+      "focused_state_name": "statements"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:51547/statements",
+      "route": "/statements",
+      "title": "Statements | Fennick Bank",
+      "html_hash": "70c1fe09d9b4ca3c0fb6e24ba45742ba784d67c200c29c649ac3728e940a7eeb",
+      "dom_identity_hash": "d68f62d55f62e0873b08e0f461fca0c1032a8e23a294bf3c05f3e6cf3c44f94b",
+      "stable_state_key": "b6dc176946d9c29e26d2e4a373a4310a8eda5929a573ae07ca1db93ea51cd986",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Show more statements",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"show-more-statements\"]",
+          "data_testid": "show-more-statements",
+          "dom_path": "main#main-content>div>div>section:nth-of-type(3)>button",
+          "text": "Show more statements",
+          "accessible_name": "Show more statements",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S006",
+      "focused_state_name": "statements-destination"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Show more statements",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"show-more-statements\"]",
+          "data_testid": "show-more-statements",
+          "dom_path": "main#main-content>div>div>section:nth-of-type(3)>button",
+          "text": "Show more statements",
+          "accessible_name": "Show more statements",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "finance-portal",
+    "benchmark_name": "clean-reference-finance-fp-sem-061-natural-six",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

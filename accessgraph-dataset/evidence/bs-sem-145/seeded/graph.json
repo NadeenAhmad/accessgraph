@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:63528/confirmation",
+      "route": "/confirmation",
+      "title": "Booking confirmed | Booking Scheduler Benchmark",
+      "html_hash": "3f45792127622de1b75029c417d22f5457ecc7442be54ff4acac72bb06a754e8",
+      "dom_identity_hash": "1458509e2810ebb06b3a8b8f432caec4966bea8406aec7740c2c45ccec55ef91",
+      "stable_state_key": "5797e3389609414c531ca5fef07d50e763c03b935b20058bee91395abb640af2",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "",
+      "focused_state_name": "confirmation-provider-summary"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "booking-scheduler",
+    "benchmark_name": "booking-bs-sem-145-seeded",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}

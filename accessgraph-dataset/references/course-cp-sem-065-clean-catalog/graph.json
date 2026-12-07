@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:62161/course/data-analysis",
+      "route": "/course/data-analysis",
+      "title": "Data Analysis Basics | Halden Academy",
+      "html_hash": "eab852ae7c7dd03b8f93e2349bfd258c85e557f34bc0dbc8b70b6f9fd64063ac",
+      "dom_identity_hash": "148eb75e4349fcd230a0ea67ccc3f1993f260db5e8a72f6e4ebe5bf8889c800a",
+      "stable_state_key": "5b3a179a7f21933a0e962cb9a315473cdad98ad7dbeaeddb7e68bf6039cf92c1",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S003",
+      "focused_state_name": "course-reference-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:62161/catalog",
+      "route": "/catalog",
+      "title": "Course catalogue | Halden Academy",
+      "html_hash": "5c40a13367dee91bea87ce5018dbee1dc04c9e3300e6c472af0839c039898359",
+      "dom_identity_hash": "d09a49129e42216fe60ba2655b6b436eb80075a591c830aadfb6a5f932481833",
+      "stable_state_key": "2ccba8eab44ce1273e044b3949a69de29f341f63c64ff1f071ee120e126e12bb",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "open catalogue home",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"home-link\"]",
+          "data_testid": "home-link",
+          "dom_path": "div#root>div>header>p>a",
+          "href": "/catalog",
+          "text": "Halden Academy",
+          "accessible_name": "Halden Academy home",
+          "tag_name": "a"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S001",
+      "focused_state_name": "catalog-home-reference"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "open catalogue home",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"home-link\"]",
+          "data_testid": "home-link",
+          "dom_path": "div#root>div>header>p>a",
+          "href": "/catalog",
+          "text": "Halden Academy",
+          "accessible_name": "Halden Academy home",
+          "tag_name": "a"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "clean-reference-course-cp-sem-065-clean-catalog",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

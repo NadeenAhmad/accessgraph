@@ -1,0 +1,5739 @@
+{
+  "schema_version": "1",
+  "state_id": "state_0003",
+  "state_context": {
+    "depth": 3,
+    "parent_state": "state_0002",
+    "action_from_parent": {
+      "type": "focused_script_step",
+      "text": "Open Shipping information"
+    }
+  },
+  "page": {
+    "url": "http://127.0.0.1:50147/cart",
+    "title": "Carrito | Brightlane Checkout",
+    "document_lang": "es",
+    "html_lang": "es",
+    "body_lang": null,
+    "page_lang": "es",
+    "body_text_sample": "Brightlane Shop Flujo de compra Productos Carrito Carrito Revisa los artículos del carrito y los controles de cantidad. Progreso de compra Carrito Paso actual Dirección de envío No iniciado Pago No iniciado Revisión No iniciado Artículos del carrito Revisa los productos seleccionados antes de ingresar los detalles de compra. OFICINA EN CASA Lámpara de escritorio Precio unitario: $32.00 Máximo 3 por artículo. - 1 + Total de línea $32.00 Resumen del carrito Artículos 1 artículo Subtotal $32.00 Env",
+    "body_text_length": 865
+  },
+  "referenced_elements": [
+    {
+      "element_id": "e_177be5d6",
+      "kind": "referenced",
+      "tag": "div",
+      "role": null,
+      "selector": "div#delivery-estimate-panel",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/div[2]",
+      "text": "La entrega estándar suele llegar en 3-5 días hábiles después del envío.",
+      "accessible_name": "La entrega estándar suele llegar en 3-5 días hábiles después del envío.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": false,
+      "bounding_box": {
+        "x": 0,
+        "y": 0,
+        "width": 0,
+        "height": 0
+      },
+      "computed_style": {
+        "display": "none",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgb(248, 250, 249)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "aside",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_3154462b",
+          "tag": "aside",
+          "role": "",
+          "accessible_name": "Totales del pedido",
+          "selector": "aside:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_270cee8a",
+          "tag": "h2",
+          "text": "Resumen del carrito",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Estimación de entrega Información de envío",
+        "parent_text": "Resumen del carritoArtículos1 artículoSubtotal$32.00Envío$5.00Total del pedido$37.00Recibo de regaloGuardar carritoEstimación de entregaInformación de envíoContinuar a dirección",
+        "section_heading": "Resumen del carrito"
+      },
+      "raw_html": "<div class=\"delivery-estimate-panel\" id=\"delivery-estimate-panel\" data-testid=\"delivery-estimate-panel\" hidden=\"\"><p>La entrega estándar suele llegar en 3-5 días hábiles después del envío.</p></div>",
+      "reference_type": "aria-controls"
+    },
+    {
+      "element_id": "e_1d7eb999",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#checkout-progress-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/h2[1]",
+      "text": "Progreso de compra",
+      "accessible_name": "Progreso de compra",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 67,
+        "y": -70.38,
+        "width": 1146,
+        "height": 23
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "17.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0b11cf54",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Progreso de compra",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_e95ccb61",
+          "tag": "h1",
+          "text": "Carrito",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CarritoPaso actualDirección de envíoNo iniciadoPagoNo iniciadoRevisiónNo iniciado",
+        "parent_text": "Progreso de compraCarritoPaso actualDirección de envíoNo iniciadoPagoNo iniciadoRevisiónNo iniciado",
+        "section_heading": "Progreso de compra"
+      },
+      "raw_html": "<h2 id=\"checkout-progress-heading\">Progreso de compra</h2>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_071e2ea8",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#cart-items-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/h2[1]",
+      "text": "Artículos del carrito",
+      "accessible_name": "Artículos del carrito",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 59.63,
+        "width": 842,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f956e90a",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Artículos del carrito",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1d7eb999",
+          "tag": "h2",
+          "text": "Progreso de compra",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Revisa los productos seleccionados antes de ingresar los detalles de compra.",
+        "parent_text": "Artículos del carritoRevisa los productos seleccionados antes de ingresar los detalles de compra.",
+        "section_heading": "Artículos del carrito"
+      },
+      "raw_html": "<h2 id=\"cart-items-heading\">Artículos del carrito</h2>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_270cee8a",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#cart-summary-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/section[1]/h2[1]",
+      "text": "Resumen del carrito",
+      "accessible_name": "Resumen del carrito",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 929,
+        "y": 78.63,
+        "width": 282,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_02530f23",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Resumen del carrito",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b0f77077",
+          "tag": "h2",
+          "text": "Lámpara de escritorio",
+          "selector": "h2#cart-item-title-prod-desk-lamp"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Artículos1 artículoSubtotal$32.00Envío$5.00Total del pedido$37.00",
+        "parent_text": "Resumen del carritoArtículos1 artículoSubtotal$32.00Envío$5.00Total del pedido$37.00",
+        "section_heading": "Resumen del carrito"
+      },
+      "raw_html": "<h2 id=\"cart-summary-heading\">Resumen del carrito</h2>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_b0f77077",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#cart-item-title-prod-desk-lamp",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/ul[1]/li[1]/div[1]/h2[1]",
+      "text": "Lámpara de escritorio",
+      "accessible_name": "Lámpara de escritorio",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 164.13,
+        "width": 490,
+        "height": 25
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "18.56px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f956e90a",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Artículos del carrito",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_071e2ea8",
+          "tag": "h2",
+          "text": "Artículos del carrito",
+          "selector": "h2#cart-items-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Oficina en casa Precio unitario: $32.00",
+        "parent_text": "Oficina en casaLámpara de escritorioPrecio unitario: $32.00Máximo 3 por artículo.",
+        "section_heading": "Artículos del carrito"
+      },
+      "raw_html": "<h2 id=\"cart-item-title-prod-desk-lamp\">Lámpara de escritorio</h2>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_20c622c6",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#shipping-information-title",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[2]/div[1]/h2[1]",
+      "text": "Información de envío",
+      "accessible_name": "Información de envío",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 443,
+        "y": 277.22,
+        "width": 394,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": "dialog",
+        "nearest_landmark": {
+          "element_id": "e_d17a38f1",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Carrito Revisa los artículos del carrito y los controles de cantidad. Progreso de compra Carrito Paso actual Dirección de envío No iniciado Pago No iniciado Revisión No iniciado Artículos del carrito Revisa los productos seleccionados antes de ingresar los detalles de compra. OFICINA EN CASA Lámpara de escritorio Precio unitario: $32.00 Máximo 3 por artículo. - 1 + Total de línea $32.00 Resumen del carrito Artículos 1 artículo Subtotal $32.00 Envío $5.00 Total del pedido $37.00 Recibo de regalo",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_270cee8a",
+          "tag": "h2",
+          "text": "Resumen del carrito",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [
+          "dialog"
+        ],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "El envío estándar se calcula durante la compra. Los detalles de entrega se confirman después de ingresar la dirección de envío.",
+        "parent_text": "Información de envíoEl envío estándar se calcula durante la compra. Los detalles de entrega se confirman después de ingresar la dirección de envío.Cerrar",
+        "section_heading": "Carrito"
+      },
+      "raw_html": "<h2 id=\"shipping-information-title\">Información de envío</h2>",
+      "reference_type": "aria-labelledby"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "links": [
+    {
+      "element_id": "e_55ab90f2",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "text": "Productos",
+      "accessible_name": "Productos",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1034.8,
+        "y": -230,
+        "width": 105.36,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2b46ed30",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Rutas de compra",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Productos",
+        "section_heading": ""
+      },
+      "raw_html": "<a class=\"nav-link\" href=\"/products\" data-testid=\"nav-products\">Productos</a>",
+      "href": "/products",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/products",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    },
+    {
+      "element_id": "e_dacb6d82",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "text": "Carrito",
+      "accessible_name": "Carrito",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1148.16,
+        "y": -230,
+        "width": 81.84,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(21, 94, 84)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2b46ed30",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Rutas de compra",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Carrito",
+        "section_heading": ""
+      },
+      "raw_html": "<a class=\"nav-link active\" href=\"/cart\" data-testid=\"nav-cart\" aria-current=\"page\">Carrito</a>",
+      "href": "/cart",
+      "target": null,
+      "aria_current": "page",
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/cart",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    }
+  ],
+  "buttons": [
+    {
+      "element_id": "e_1390f4c5",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/ul[1]/li[1]/div[2]/button[1]",
+      "text": "-",
+      "accessible_name": "Disminuir cantidad de Lámpara de escritorio",
+      "aria_label": "Disminuir cantidad de Lámpara de escritorio",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 577,
+        "y": 172.63,
+        "width": 44,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "19.2px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": "group",
+        "nearest_landmark": {
+          "element_id": "e_f956e90a",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Artículos del carrito",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b0f77077",
+          "tag": "h2",
+          "text": "Lámpara de escritorio",
+          "selector": "h2#cart-item-title-prod-desk-lamp"
+        },
+        "ancestor_roles": [
+          "group"
+        ],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "1",
+        "parent_text": "-1+",
+        "section_heading": "Artículos del carrito"
+      },
+      "raw_html": "<button type=\"button\" class=\"quantity-button\" aria-label=\"Disminuir cantidad de Lámpara de escritorio\" data-testid=\"cart-decrement-prod-desk-lamp\">-</button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_e482e8b1",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/ul[1]/li[1]/div[2]/button[2]",
+      "text": "+",
+      "accessible_name": "Aumentar cantidad de Lámpara de escritorio",
+      "aria_label": "Aumentar cantidad de Lámpara de escritorio",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 681,
+        "y": 172.63,
+        "width": 44,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "19.2px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": "group",
+        "nearest_landmark": {
+          "element_id": "e_f956e90a",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Artículos del carrito",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b0f77077",
+          "tag": "h2",
+          "text": "Lámpara de escritorio",
+          "selector": "h2#cart-item-title-prod-desk-lamp"
+        },
+        "ancestor_roles": [
+          "group"
+        ],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "1",
+        "parent_text": "-1+",
+        "section_heading": "Artículos del carrito"
+      },
+      "raw_html": "<button type=\"button\" class=\"quantity-button\" aria-label=\"Aumentar cantidad de Lámpara de escritorio\" data-testid=\"cart-increment-prod-desk-lamp\">+</button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_5eba4e4c",
+      "kind": "button",
+      "tag": "button",
+      "role": "switch",
+      "selector": "button[role=\"switch\"]",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/div[1]/div[1]/button[1]",
+      "text": "Recibo de regalo",
+      "accessible_name": "Recibo de regalo",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 290.63,
+        "width": 320,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_3154462b",
+          "tag": "aside",
+          "role": "",
+          "accessible_name": "Totales del pedido",
+          "selector": "aside:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_270cee8a",
+          "tag": "h2",
+          "text": "Resumen del carrito",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Recibo de regalo",
+        "section_heading": "Resumen del carrito"
+      },
+      "raw_html": "<button type=\"button\" class=\"cart-switch\" role=\"switch\" aria-checked=\"false\" data-testid=\"gift-receipt-switch\"><span class=\"cart-switch-track\" aria-hidden=\"true\"><span class=\"cart-switch-thumb\"></span></span><span>Recibo de regalo</span></button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": "false",
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_d5b5ddd6",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/div[1]/div[2]/button[1]",
+      "text": "Guardar carrito",
+      "accessible_name": "Guardar carrito",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 354.63,
+        "width": 320,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_3154462b",
+          "tag": "aside",
+          "role": "",
+          "accessible_name": "Totales del pedido",
+          "selector": "aside:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_270cee8a",
+          "tag": "h2",
+          "text": "Resumen del carrito",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Guardar carrito",
+        "section_heading": "Resumen del carrito"
+      },
+      "raw_html": "<button type=\"button\" class=\"secondary-action checkout-action cart-save-toggle\" aria-pressed=\"false\" data-testid=\"save-cart-toggle\">Guardar carrito</button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": "false"
+    },
+    {
+      "element_id": "e_a231475c",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/button[1]",
+      "text": "Estimación de entrega",
+      "accessible_name": "Estimación de entrega",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 422.63,
+        "width": 320,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "aside",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_3154462b",
+          "tag": "aside",
+          "role": "",
+          "accessible_name": "Totales del pedido",
+          "selector": "aside:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_270cee8a",
+          "tag": "h2",
+          "text": "Resumen del carrito",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Recibo de regaloGuardar carrito",
+        "parent_text": "Resumen del carritoArtículos1 artículoSubtotal$32.00Envío$5.00Total del pedido$37.00Recibo de regaloGuardar carritoEstimación de entregaInformación de envíoContinuar a dirección",
+        "section_heading": "Resumen del carrito"
+      },
+      "raw_html": "<button type=\"button\" class=\"secondary-action checkout-action\" aria-controls=\"delivery-estimate-panel\" data-testid=\"delivery-estimate-trigger\" aria-expanded=\"false\">Estimación de entrega</button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": "delivery-estimate-panel",
+      "aria_expanded": "false",
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_bf25f327",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/button[2]",
+      "text": "Información de envío",
+      "accessible_name": "Información de envío",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 490.63,
+        "width": 320,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "aside",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_3154462b",
+          "tag": "aside",
+          "role": "",
+          "accessible_name": "Totales del pedido",
+          "selector": "aside:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_270cee8a",
+          "tag": "h2",
+          "text": "Resumen del carrito",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Continuar a dirección",
+        "parent_text": "Resumen del carritoArtículos1 artículoSubtotal$32.00Envío$5.00Total del pedido$37.00Recibo de regaloGuardar carritoEstimación de entregaInformación de envíoContinuar a dirección",
+        "section_heading": "Resumen del carrito"
+      },
+      "raw_html": "<button type=\"button\" class=\"secondary-action checkout-action\" data-testid=\"shipping-information-trigger\">Información de envío</button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_d51a6199",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(3)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/button[3]",
+      "text": "Continuar a dirección",
+      "accessible_name": "Continuar a dirección",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 558.63,
+        "width": 320,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(21, 94, 84)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "aside",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_3154462b",
+          "tag": "aside",
+          "role": "",
+          "accessible_name": "Totales del pedido",
+          "selector": "aside:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_270cee8a",
+          "tag": "h2",
+          "text": "Resumen del carrito",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Información de envío",
+        "parent_text": "Resumen del carritoArtículos1 artículoSubtotal$32.00Envío$5.00Total del pedido$37.00Recibo de regaloGuardar carritoEstimación de entregaInformación de envíoContinuar a dirección",
+        "section_heading": "Resumen del carrito"
+      },
+      "raw_html": "<button type=\"button\" class=\"primary-action checkout-action\" data-testid=\"continue-to-address\">Continuar a dirección</button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_6df40e11",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[2]/div[1]/div[1]/button[1]",
+      "text": "Cerrar",
+      "accessible_name": "Cerrar",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 763.89,
+        "y": 402.78,
+        "width": 73.11,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(21, 94, 84)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d17a38f1",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Carrito Revisa los artículos del carrito y los controles de cantidad. Progreso de compra Carrito Paso actual Dirección de envío No iniciado Pago No iniciado Revisión No iniciado Artículos del carrito Revisa los productos seleccionados antes de ingresar los detalles de compra. OFICINA EN CASA Lámpara de escritorio Precio unitario: $32.00 Máximo 3 por artículo. - 1 + Total de línea $32.00 Resumen del carrito Artículos 1 artículo Subtotal $32.00 Envío $5.00 Total del pedido $37.00 Recibo de regalo",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_20c622c6",
+          "tag": "h2",
+          "text": "Información de envío",
+          "selector": "h2#shipping-information-title"
+        },
+        "ancestor_roles": [
+          "dialog"
+        ],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Cerrar",
+        "section_heading": "Carrito"
+      },
+      "raw_html": "<button type=\"button\" class=\"primary-action\" data-testid=\"shipping-information-close\">Cerrar</button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "forms": [],
+  "form_groups": [],
+  "form_controls": [
+    {
+      "element_id": "e_5eba4e4c",
+      "kind": "form_control",
+      "tag": "button",
+      "role": "switch",
+      "selector": "button[role=\"switch\"]",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/div[1]/div[1]/button[1]",
+      "text": "Recibo de regalo",
+      "accessible_name": "Recibo de regalo",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 290.63,
+        "width": 320,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_3154462b",
+          "tag": "aside",
+          "role": "",
+          "accessible_name": "Totales del pedido",
+          "selector": "aside:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_270cee8a",
+          "tag": "h2",
+          "text": "Resumen del carrito",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Recibo de regalo",
+        "section_heading": "Resumen del carrito"
+      },
+      "raw_html": "<button type=\"button\" class=\"cart-switch\" role=\"switch\" aria-checked=\"false\" data-testid=\"gift-receipt-switch\"><span class=\"cart-switch-track\" aria-hidden=\"true\"><span class=\"cart-switch-thumb\"></span></span><span>Recibo de regalo</span></button>",
+      "type": "button",
+      "name": null,
+      "id": null,
+      "label": null,
+      "wrapping_label": null,
+      "placeholder": null,
+      "autocomplete": null,
+      "required": false,
+      "disabled": false,
+      "readonly": false,
+      "aria_invalid": null,
+      "invalid": false,
+      "native_validity": {
+        "valid": true,
+        "value_missing": false,
+        "type_mismatch": false,
+        "pattern_mismatch": false,
+        "too_long": false,
+        "too_short": false,
+        "range_underflow": false,
+        "range_overflow": false,
+        "step_mismatch": false,
+        "bad_input": false,
+        "custom_error": false
+      },
+      "parent_form": null,
+      "has_value": false,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": "false",
+      "aria_pressed": null
+    }
+  ],
+  "headings": [
+    {
+      "element_id": "e_e95ccb61",
+      "kind": "heading",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/h1[1]",
+      "text": "Carrito",
+      "accessible_name": "Carrito",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -168,
+        "width": 1180,
+        "height": 37.63
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "33.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d17a38f1",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Carrito Revisa los artículos del carrito y los controles de cantidad. Progreso de compra Carrito Paso actual Dirección de envío No iniciado Pago No iniciado Revisión No iniciado Artículos del carrito Revisa los productos seleccionados antes de ingresar los detalles de compra. OFICINA EN CASA Lámpara de escritorio Precio unitario: $32.00 Máximo 3 por artículo. - 1 + Total de línea $32.00 Resumen del carrito Artículos 1 artículo Subtotal $32.00 Envío $5.00 Total del pedido $37.00 Recibo de regalo",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Revisa los artículos del carrito y los controles de cantidad.",
+        "parent_text": "CarritoRevisa los artículos del carrito y los controles de cantidad.",
+        "section_heading": "Carrito"
+      },
+      "raw_html": "<h1 tabindex=\"-1\">Carrito</h1>",
+      "level": 1,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Revisa los artículos del carrito y los controles de cantidad. Carrito Paso actual Dirección de envío No iniciado Pago No iniciado Revisión No iniciado Revisa los productos seleccionados antes de ingresar los detalles de compra. Lámpara de escritorio OFICINA EN CASA",
+        "truncated": true,
+        "content_counts": {
+          "paragraphs": 7,
+          "list_items": 5,
+          "buttons": 8,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 8,
+          "omitted_items": 12
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_77c8d683",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Revisa los artículos del carrito y los controles de cantidad."
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_00fdfe2d",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Carrito Paso actual"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_39f07274",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "Dirección de envío No iniciado"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_372f78dc",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(3)",
+            "text": "Pago No iniciado"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_6fcf090d",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(4)",
+            "text": "Revisión No iniciado"
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_820e4ffc",
+            "tag": "p",
+            "role": null,
+            "selector": "p#cart-description",
+            "text": "Revisa los productos seleccionados antes de ingresar los detalles de compra."
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_6a26b559",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Lámpara de escritorio"
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_88d2a679",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "OFICINA EN CASA"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_1d7eb999",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#checkout-progress-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/h2[1]",
+      "text": "Progreso de compra",
+      "accessible_name": "Progreso de compra",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 67,
+        "y": -70.38,
+        "width": 1146,
+        "height": 23
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "17.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0b11cf54",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Progreso de compra",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_e95ccb61",
+          "tag": "h1",
+          "text": "Carrito",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CarritoPaso actualDirección de envíoNo iniciadoPagoNo iniciadoRevisiónNo iniciado",
+        "parent_text": "Progreso de compraCarritoPaso actualDirección de envíoNo iniciadoPagoNo iniciadoRevisiónNo iniciado",
+        "section_heading": "Progreso de compra"
+      },
+      "raw_html": "<h2 id=\"checkout-progress-heading\">Progreso de compra</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Carrito Paso actual Dirección de envío No iniciado Pago No iniciado Revisión No iniciado",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 4,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 4,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "list_item",
+            "element_id": "e_00fdfe2d",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Carrito Paso actual"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_39f07274",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "Dirección de envío No iniciado"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_372f78dc",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(3)",
+            "text": "Pago No iniciado"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_6fcf090d",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(4)",
+            "text": "Revisión No iniciado"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_071e2ea8",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#cart-items-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/h2[1]",
+      "text": "Artículos del carrito",
+      "accessible_name": "Artículos del carrito",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 59.63,
+        "width": 842,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f956e90a",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Artículos del carrito",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1d7eb999",
+          "tag": "h2",
+          "text": "Progreso de compra",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Revisa los productos seleccionados antes de ingresar los detalles de compra.",
+        "parent_text": "Artículos del carritoRevisa los productos seleccionados antes de ingresar los detalles de compra.",
+        "section_heading": "Artículos del carrito"
+      },
+      "raw_html": "<h2 id=\"cart-items-heading\">Artículos del carrito</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Revisa los productos seleccionados antes de ingresar los detalles de compra. Lámpara de escritorio OFICINA EN CASA",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 2,
+          "list_items": 1,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 3,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_820e4ffc",
+            "tag": "p",
+            "role": null,
+            "selector": "p#cart-description",
+            "text": "Revisa los productos seleccionados antes de ingresar los detalles de compra."
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_6a26b559",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Lámpara de escritorio"
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_88d2a679",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "OFICINA EN CASA"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_b0f77077",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#cart-item-title-prod-desk-lamp",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/ul[1]/li[1]/div[1]/h2[1]",
+      "text": "Lámpara de escritorio",
+      "accessible_name": "Lámpara de escritorio",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 164.13,
+        "width": 490,
+        "height": 25
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "18.56px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f956e90a",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Artículos del carrito",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_071e2ea8",
+          "tag": "h2",
+          "text": "Artículos del carrito",
+          "selector": "h2#cart-items-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Oficina en casa Precio unitario: $32.00",
+        "parent_text": "Oficina en casaLámpara de escritorioPrecio unitario: $32.00Máximo 3 por artículo.",
+        "section_heading": "Artículos del carrito"
+      },
+      "raw_html": "<h2 id=\"cart-item-title-prod-desk-lamp\">Lámpara de escritorio</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Precio unitario: $32.00 Máximo 3 por artículo. Disminuir cantidad de Lámpara de escritorio Aumentar cantidad de Lámpara de escritorio Total de línea $32.00",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 3,
+          "list_items": 0,
+          "buttons": 2,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 5,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_89c4a6b4",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(2)",
+            "text": "Precio unitario: $32.00"
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_67dffc65",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(3)",
+            "text": "Máximo 3 por artículo."
+          },
+          {
+            "kind": "button",
+            "element_id": "e_1390f4c5",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(1)",
+            "text": "Disminuir cantidad de Lámpara de escritorio"
+          },
+          {
+            "kind": "button",
+            "element_id": "e_e482e8b1",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(2)",
+            "text": "Aumentar cantidad de Lámpara de escritorio"
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_97616203",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Total de línea $32.00"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_270cee8a",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#cart-summary-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/section[1]/h2[1]",
+      "text": "Resumen del carrito",
+      "accessible_name": "Resumen del carrito",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 929,
+        "y": 78.63,
+        "width": 282,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_02530f23",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Resumen del carrito",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b0f77077",
+          "tag": "h2",
+          "text": "Lámpara de escritorio",
+          "selector": "h2#cart-item-title-prod-desk-lamp"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Artículos1 artículoSubtotal$32.00Envío$5.00Total del pedido$37.00",
+        "parent_text": "Resumen del carritoArtículos1 artículoSubtotal$32.00Envío$5.00Total del pedido$37.00",
+        "section_heading": "Resumen del carrito"
+      },
+      "raw_html": "<h2 id=\"cart-summary-heading\">Resumen del carrito</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 0,
+          "omitted_items": 0
+        },
+        "sampled_items": []
+      }
+    },
+    {
+      "element_id": "e_20c622c6",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#shipping-information-title",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[2]/div[1]/h2[1]",
+      "text": "Información de envío",
+      "accessible_name": "Información de envío",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 443,
+        "y": 277.22,
+        "width": 394,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": "dialog",
+        "nearest_landmark": {
+          "element_id": "e_d17a38f1",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Carrito Revisa los artículos del carrito y los controles de cantidad. Progreso de compra Carrito Paso actual Dirección de envío No iniciado Pago No iniciado Revisión No iniciado Artículos del carrito Revisa los productos seleccionados antes de ingresar los detalles de compra. OFICINA EN CASA Lámpara de escritorio Precio unitario: $32.00 Máximo 3 por artículo. - 1 + Total de línea $32.00 Resumen del carrito Artículos 1 artículo Subtotal $32.00 Envío $5.00 Total del pedido $37.00 Recibo de regalo",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_270cee8a",
+          "tag": "h2",
+          "text": "Resumen del carrito",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [
+          "dialog"
+        ],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "El envío estándar se calcula durante la compra. Los detalles de entrega se confirman después de ingresar la dirección de envío.",
+        "parent_text": "Información de envíoEl envío estándar se calcula durante la compra. Los detalles de entrega se confirman después de ingresar la dirección de envío.Cerrar",
+        "section_heading": "Carrito"
+      },
+      "raw_html": "<h2 id=\"shipping-information-title\">Información de envío</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "El envío estándar se calcula durante la compra. Los detalles de entrega se confirman después de ingresar la dirección de envío. Cerrar",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 0,
+          "buttons": 1,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 2,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_8c387320",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "El envío estándar se calcula durante la compra. Los detalles de entrega se confirman después de ingresar la dirección de envío."
+          },
+          {
+            "kind": "button",
+            "element_id": "e_6df40e11",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(1)",
+            "text": "Cerrar"
+          }
+        ]
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "element_id": "e_c3709bcb",
+      "kind": "landmark",
+      "tag": "header",
+      "role": null,
+      "selector": "header:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]",
+      "text": "Brightlane Shop Flujo de compra Productos Carrito",
+      "accessible_name": "Brightlane Shop Flujo de compra Productos Carrito",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -239,
+        "width": 1180,
+        "height": 51
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CarritoRevisa los artículos del carrito y los controles de cantidad.Progreso de compraCarritoPaso actualDirección de envíoNo iniciadoPagoNo iniciadoRevisiónNo iniciadoArtículos del carritoRevisa los productos seleccionados antes de ingresar los detal",
+        "parent_text": "Brightlane ShopFlujo de compraProductosCarritoCarritoRevisa los artículos del carrito y los controles de cantidad.Progreso de compraCarritoPaso actualDirección de envíoNo iniciadoPagoNo iniciadoRevisiónNo iniciadoArtículos del carritoRevisa los productos seleccionados antes de ingresar los detalles de compra.Oficina en casaLámpara de escritorioPrecio unitario: $32.00Máximo 3 por artículo.-1+Total de línea $32.00Resumen del carritoArtículos1 artículoSubtotal$32.00Envío$5.00Total del pedido$37.00R",
+        "section_heading": ""
+      },
+      "raw_html": "<header class=\"app-header\"><div><p class=\"eyebrow\">Brightlane Shop</p><p class=\"app-name\">Flujo de compra</p></div><nav class=\"app-nav\" aria-label=\"Rutas de compra\"><ul><li><a class=\"nav-link\" href=\"/products\" data-testid=\"nav-products\">Productos</a></li><li><a class=\"nav-link active\" href=\"/cart\" data-testid=\"nav-cart\" aria-current=\"page\">Carrito</a></li></ul></nav></header>",
+      "text_sample": "Brightlane Shop Flujo de compra Productos Carrito"
+    },
+    {
+      "element_id": "e_2b46ed30",
+      "kind": "landmark",
+      "tag": "nav",
+      "role": null,
+      "selector": "nav:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]",
+      "text": "Productos Carrito",
+      "accessible_name": "Rutas de compra",
+      "aria_label": "Rutas de compra",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1034.8,
+        "y": -230,
+        "width": 195.2,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "header",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Brightlane ShopFlujo de compra",
+        "parent_text": "Brightlane ShopFlujo de compraProductosCarrito",
+        "section_heading": ""
+      },
+      "raw_html": "<nav class=\"app-nav\" aria-label=\"Rutas de compra\"><ul><li><a class=\"nav-link\" href=\"/products\" data-testid=\"nav-products\">Productos</a></li><li><a class=\"nav-link active\" href=\"/cart\" data-testid=\"nav-cart\" aria-current=\"page\">Carrito</a></li></ul></nav>",
+      "text_sample": "Productos Carrito"
+    },
+    {
+      "element_id": "e_d17a38f1",
+      "kind": "landmark",
+      "tag": "main",
+      "role": null,
+      "selector": "main:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]",
+      "text": "Carrito Revisa los artículos del carrito y los controles de cantidad. Progreso de compra Carrito Paso actual Dirección de envío No iniciado Pago No iniciado Revisión No iniciado Artículos del carrito Revisa los productos seleccionados antes de ingresar los detalles de compra. OFICINA EN CASA Lámpara de escritorio Precio unitario: $32.00 Máximo 3 por artículo. - 1 + Total de línea $32.00 Resumen del carrito Artículos 1 artículo Subtotal $32.00 Envío $5.00 Total del pedido $37.00 Recibo de regalo ",
+      "accessible_name": "Carrito Revisa los artículos del carrito y los controles de cantidad. Progreso de compra Carrito Paso actual Dirección de envío No iniciado Pago No iniciado Revisión No iniciado Artículos del carrito Revisa los productos seleccionados antes de ingresar los detalles de compra. OFICINA EN CASA Lámpara de escritorio Precio unitario: $32.00 Máximo 3 por artículo. - 1 + Total de línea $32.00 Resumen del carrito Artículos 1 artículo Subtotal $32.00 Envío $5.00 Total del pedido $37.00 Recibo de regalo",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -168,
+        "width": 1180,
+        "height": 766.63
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Brightlane ShopFlujo de compraProductosCarrito",
+        "parent_text": "Brightlane ShopFlujo de compraProductosCarritoCarritoRevisa los artículos del carrito y los controles de cantidad.Progreso de compraCarritoPaso actualDirección de envíoNo iniciadoPagoNo iniciadoRevisiónNo iniciadoArtículos del carritoRevisa los productos seleccionados antes de ingresar los detalles de compra.Oficina en casaLámpara de escritorioPrecio unitario: $32.00Máximo 3 por artículo.-1+Total de línea $32.00Resumen del carritoArtículos1 artículoSubtotal$32.00Envío$5.00Total del pedido$37.00R",
+        "section_heading": "Carrito"
+      },
+      "raw_html": "<main class=\"main-content\" data-testid=\"route-cart\"><div class=\"route-heading\"><h1 tabindex=\"-1\">Carrito</h1><p>Revisa los artículos del carrito y los controles de cantidad.</p></div><div class=\"checkout-step-route\"><section class=\"checkout-progress\" aria-labelledby=\"checkout-progress-heading\" data-testid=\"checkout-progress\"><h2 id=\"checkout-progress-heading\">Progreso de compra</h2><ol><li class=\"progress-step is-current\" aria-current=\"step\" data-testid=\"checkout-progress-cart\"><span class=\"prog",
+      "text_sample": "Carrito Revisa los artículos del carrito y los controles de cantidad. Progreso de compra Carrito Paso actual Dirección de envío No iniciado Pago No iniciado Revisión No iniciado Artículos del carrito Revisa los productos seleccionados antes de ingresar los detalles de compra. OFICINA EN CASA Lámpara de escritorio Precio unitario: $32.00 Máximo 3 por artículo. - 1 + Total de línea $32.00 Resumen del carrito Artículos 1 artículo Subtotal $32.00 Envío $5.00 Total del pedido $37.00 Recibo de regalo "
+    },
+    {
+      "element_id": "e_0b11cf54",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]",
+      "text": "Progreso de compra Carrito Paso actual Dirección de envío No iniciado Pago No iniciado Revisión No iniciado",
+      "accessible_name": "Progreso de compra",
+      "aria_label": null,
+      "aria_labelledby": "checkout-progress-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -85.38,
+        "width": 1180,
+        "height": 129
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_e95ccb61",
+          "tag": "h1",
+          "text": "Carrito",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Artículos del carritoRevisa los productos seleccionados antes de ingresar los detalles de compra.Oficina en casaLámpara de escritorioPrecio unitario: $32.00Máximo 3 por artículo.-1+Total de línea $32.00Resumen del carritoArtículos1 artículoSubtotal$3",
+        "parent_text": "Progreso de compraCarritoPaso actualDirección de envíoNo iniciadoPagoNo iniciadoRevisiónNo iniciadoArtículos del carritoRevisa los productos seleccionados antes de ingresar los detalles de compra.Oficina en casaLámpara de escritorioPrecio unitario: $32.00Máximo 3 por artículo.-1+Total de línea $32.00Resumen del carritoArtículos1 artículoSubtotal$32.00Envío$5.00Total del pedido$37.00Recibo de regaloGuardar carritoEstimación de entregaInformación de envíoContinuar a direcciónInformación de envíoEl",
+        "section_heading": "Progreso de compra"
+      },
+      "raw_html": "<section class=\"checkout-progress\" aria-labelledby=\"checkout-progress-heading\" data-testid=\"checkout-progress\"><h2 id=\"checkout-progress-heading\">Progreso de compra</h2><ol><li class=\"progress-step is-current\" aria-current=\"step\" data-testid=\"checkout-progress-cart\"><span class=\"progress-label\">Carrito</span><span class=\"progress-state\">Paso actual</span></li><li class=\"progress-step\" data-testid=\"checkout-progress-address\"><span class=\"progress-label\">Dirección de envío</span><span class=\"progr",
+      "text_sample": "Progreso de compra Carrito Paso actual Dirección de envío No iniciado Pago No iniciado Revisión No iniciado"
+    },
+    {
+      "element_id": "e_f956e90a",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]",
+      "text": "Artículos del carrito Revisa los productos seleccionados antes de ingresar los detalles de compra. OFICINA EN CASA Lámpara de escritorio Precio unitario: $32.00 Máximo 3 por artículo. - 1 + Total de línea $32.00",
+      "accessible_name": "Artículos del carrito",
+      "aria_label": null,
+      "aria_labelledby": "cart-items-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 59.63,
+        "width": 842,
+        "height": 199
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_1d7eb999",
+          "tag": "h2",
+          "text": "Progreso de compra",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Resumen del carritoArtículos1 artículoSubtotal$32.00Envío$5.00Total del pedido$37.00Recibo de regaloGuardar carritoEstimación de entregaInformación de envíoContinuar a dirección",
+        "parent_text": "Artículos del carritoRevisa los productos seleccionados antes de ingresar los detalles de compra.Oficina en casaLámpara de escritorioPrecio unitario: $32.00Máximo 3 por artículo.-1+Total de línea $32.00Resumen del carritoArtículos1 artículoSubtotal$32.00Envío$5.00Total del pedido$37.00Recibo de regaloGuardar carritoEstimación de entregaInformación de envíoContinuar a dirección",
+        "section_heading": "Artículos del carrito"
+      },
+      "raw_html": "<section class=\"cart-section\" aria-labelledby=\"cart-items-heading\"><div class=\"section-heading\"><h2 id=\"cart-items-heading\">Artículos del carrito</h2><p id=\"cart-description\" data-testid=\"cart-description\">Revisa los productos seleccionados antes de ingresar los detalles de compra.</p></div><ul class=\"cart-list\" data-testid=\"cart-list\"><li class=\"cart-item\" data-testid=\"cart-item-prod-desk-lamp\" aria-labelledby=\"cart-item-title-prod-desk-lamp\"><div class=\"cart-item-copy\"><p class=\"product-catego",
+      "text_sample": "Artículos del carrito Revisa los productos seleccionados antes de ingresar los detalles de compra. OFICINA EN CASA Lámpara de escritorio Precio unitario: $32.00 Máximo 3 por artículo. - 1 + Total de línea $32.00"
+    },
+    {
+      "element_id": "e_3154462b",
+      "kind": "landmark",
+      "tag": "aside",
+      "role": null,
+      "selector": "aside:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]",
+      "text": "Resumen del carrito Artículos 1 artículo Subtotal $32.00 Envío $5.00 Total del pedido $37.00 Recibo de regalo Guardar carrito Estimación de entrega Información de envío Continuar a dirección",
+      "accessible_name": "Totales del pedido",
+      "aria_label": "Totales del pedido",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 59.63,
+        "width": 320,
+        "height": 539
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_b0f77077",
+          "tag": "h2",
+          "text": "Lámpara de escritorio",
+          "selector": "h2#cart-item-title-prod-desk-lamp"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Artículos del carritoRevisa los productos seleccionados antes de ingresar los detalles de compra.Oficina en casaLámpara de escritorioPrecio unitario: $32.00Máximo 3 por artículo.-1+Total de línea $32.00",
+        "parent_text": "Artículos del carritoRevisa los productos seleccionados antes de ingresar los detalles de compra.Oficina en casaLámpara de escritorioPrecio unitario: $32.00Máximo 3 por artículo.-1+Total de línea $32.00Resumen del carritoArtículos1 artículoSubtotal$32.00Envío$5.00Total del pedido$37.00Recibo de regaloGuardar carritoEstimación de entregaInformación de envíoContinuar a dirección",
+        "section_heading": "Resumen del carrito"
+      },
+      "raw_html": "<aside class=\"route-aside\" aria-label=\"Totales del pedido\" data-testid=\"cart-totals-region\"><section class=\"cart-summary cart-summary-full\" aria-labelledby=\"cart-summary-heading\" data-testid=\"cart-summary\"><h2 id=\"cart-summary-heading\">Resumen del carrito</h2><dl><div><dt>Artículos</dt><dd data-testid=\"cart-summary-count\">1 artículo</dd></div><div><dt>Subtotal</dt><dd data-testid=\"cart-summary-subtotal\">$32.00</dd></div><div><dt>Envío</dt><dd data-testid=\"cart-summary-shipping\">$5.00</dd></div><",
+      "text_sample": "Resumen del carrito Artículos 1 artículo Subtotal $32.00 Envío $5.00 Total del pedido $37.00 Recibo de regalo Guardar carrito Estimación de entrega Información de envío Continuar a dirección"
+    },
+    {
+      "element_id": "e_02530f23",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/section[1]",
+      "text": "Resumen del carrito Artículos 1 artículo Subtotal $32.00 Envío $5.00 Total del pedido $37.00",
+      "accessible_name": "Resumen del carrito",
+      "aria_label": null,
+      "aria_labelledby": "cart-summary-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 59.63,
+        "width": 320,
+        "height": 190
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "aside",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_b0f77077",
+          "tag": "h2",
+          "text": "Lámpara de escritorio",
+          "selector": "h2#cart-item-title-prod-desk-lamp"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Recibo de regaloGuardar carrito",
+        "parent_text": "Resumen del carritoArtículos1 artículoSubtotal$32.00Envío$5.00Total del pedido$37.00Recibo de regaloGuardar carritoEstimación de entregaInformación de envíoContinuar a dirección",
+        "section_heading": "Resumen del carrito"
+      },
+      "raw_html": "<section class=\"cart-summary cart-summary-full\" aria-labelledby=\"cart-summary-heading\" data-testid=\"cart-summary\"><h2 id=\"cart-summary-heading\">Resumen del carrito</h2><dl><div><dt>Artículos</dt><dd data-testid=\"cart-summary-count\">1 artículo</dd></div><div><dt>Subtotal</dt><dd data-testid=\"cart-summary-subtotal\">$32.00</dd></div><div><dt>Envío</dt><dd data-testid=\"cart-summary-shipping\">$5.00</dd></div><div><dt>Total del pedido</dt><dd data-testid=\"cart-summary-total\">$37.00</dd></div></dl></se",
+      "text_sample": "Resumen del carrito Artículos 1 artículo Subtotal $32.00 Envío $5.00 Total del pedido $37.00"
+    },
+    {
+      "element_id": "e_5b8d9c01",
+      "kind": "landmark",
+      "tag": "footer",
+      "role": null,
+      "selector": "footer:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/footer[1]",
+      "text": "AccessGraph Shop Experiencia de compra de demostración © 2026 AccessGraph Shop",
+      "accessible_name": "AccessGraph Shop Experiencia de compra de demostración © 2026 AccessGraph Shop",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 626.63,
+        "width": 1180,
+        "height": 59
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "14.72px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_20c622c6",
+          "tag": "h2",
+          "text": "Información de envío",
+          "selector": "h2#shipping-information-title"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Brightlane ShopFlujo de compraProductosCarritoCarritoRevisa los artículos del carrito y los controles de cantidad.Progreso de compraCarritoPaso actualDirección de envíoNo iniciadoPagoNo iniciadoRevisiónNo iniciadoArtículos del carritoRevisa los productos seleccionados antes de ingresar los detalles de compra.Oficina en casaLámpara de escritorioPrecio unitario: $32.00Máximo 3 por artículo.-1+Total de línea $32.00Resumen del carritoArtículos1 artículoSubtotal$32.00Envío$5.00Total del pedido$37.00R",
+        "section_heading": "Información de envío"
+      },
+      "raw_html": "<footer class=\"app-footer\" data-testid=\"app-footer\"><div><p class=\"footer-brand\">AccessGraph Shop</p><p>Experiencia de compra de demostración</p></div><p>© 2026 AccessGraph Shop</p></footer>",
+      "text_sample": "AccessGraph Shop Experiencia de compra de demostración © 2026 AccessGraph Shop"
+    }
+  ],
+  "tables": [],
+  "language_samples": [
+    {
+      "element_id": "e_cc342eeb",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/p[1]",
+      "text": "Brightlane Shop",
+      "accessible_name": "Brightlane Shop",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -239,
+        "width": 170.5,
+        "height": 18
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "13.6px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_c3709bcb",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "Brightlane Shop Flujo de compra Productos Carrito",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Flujo de compra",
+        "parent_text": "Brightlane ShopFlujo de compra",
+        "section_heading": ""
+      },
+      "raw_html": "<p class=\"eyebrow\">Brightlane Shop</p>",
+      "language_text": "Brightlane Shop",
+      "word_count": 2,
+      "root_lang": "es",
+      "body_lang": "",
+      "page_lang": "es",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_cb0eddc1",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/p[2]",
+      "text": "Flujo de compra",
+      "accessible_name": "Flujo de compra",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -216,
+        "width": 170.5,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_c3709bcb",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "Brightlane Shop Flujo de compra Productos Carrito",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Brightlane Shop",
+        "parent_text": "Brightlane ShopFlujo de compra",
+        "section_heading": ""
+      },
+      "raw_html": "<p class=\"app-name\">Flujo de compra</p>",
+      "language_text": "Flujo de compra",
+      "word_count": 3,
+      "root_lang": "es",
+      "body_lang": "",
+      "page_lang": "es",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_77c8d683",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/p[1]",
+      "text": "Revisa los artículos del carrito y los controles de cantidad.",
+      "accessible_name": "Revisa los artículos del carrito y los controles de cantidad.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -124.38,
+        "width": 1180,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d17a38f1",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Carrito Revisa los artículos del carrito y los controles de cantidad. Progreso de compra Carrito Paso actual Dirección de envío No iniciado Pago No iniciado Revisión No iniciado Artículos del carrito Revisa los productos seleccionados antes de ingresar los detalles de compra. OFICINA EN CASA Lámpara de escritorio Precio unitario: $32.00 Máximo 3 por artículo. - 1 + Total de línea $32.00 Resumen del carrito Artículos 1 artículo Subtotal $32.00 Envío $5.00 Total del pedido $37.00 Recibo de regalo",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_e95ccb61",
+          "tag": "h1",
+          "text": "Carrito",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Carrito",
+        "parent_text": "CarritoRevisa los artículos del carrito y los controles de cantidad.",
+        "section_heading": "Carrito"
+      },
+      "raw_html": "<p>Revisa los artículos del carrito y los controles de cantidad.</p>",
+      "language_text": "Revisa los artículos del carrito y los controles de cantidad.",
+      "word_count": 10,
+      "root_lang": "es",
+      "body_lang": "",
+      "page_lang": "es",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_1d7eb999",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#checkout-progress-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/h2[1]",
+      "text": "Progreso de compra",
+      "accessible_name": "Progreso de compra",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 67,
+        "y": -70.38,
+        "width": 1146,
+        "height": 23
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "17.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0b11cf54",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Progreso de compra",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_e95ccb61",
+          "tag": "h1",
+          "text": "Carrito",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CarritoPaso actualDirección de envíoNo iniciadoPagoNo iniciadoRevisiónNo iniciado",
+        "parent_text": "Progreso de compraCarritoPaso actualDirección de envíoNo iniciadoPagoNo iniciadoRevisiónNo iniciado",
+        "section_heading": "Progreso de compra"
+      },
+      "raw_html": "<h2 id=\"checkout-progress-heading\">Progreso de compra</h2>",
+      "language_text": "Progreso de compra",
+      "word_count": 3,
+      "root_lang": "es",
+      "body_lang": "",
+      "page_lang": "es",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_00fdfe2d",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/ol[1]/li[1]",
+      "text": "Carrito Paso actual",
+      "accessible_name": "Carrito Paso actual",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 67,
+        "y": -37.38,
+        "width": 279,
+        "height": 66
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(227, 241, 237)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0b11cf54",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Progreso de compra",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1d7eb999",
+          "tag": "h2",
+          "text": "Progreso de compra",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Dirección de envíoNo iniciado",
+        "parent_text": "CarritoPaso actualDirección de envíoNo iniciadoPagoNo iniciadoRevisiónNo iniciado",
+        "section_heading": "Progreso de compra"
+      },
+      "raw_html": "<li class=\"progress-step is-current\" aria-current=\"step\" data-testid=\"checkout-progress-cart\"><span class=\"progress-label\">Carrito</span><span class=\"progress-state\">Paso actual</span></li>",
+      "language_text": "Carrito Paso actual",
+      "word_count": 3,
+      "root_lang": "es",
+      "body_lang": "",
+      "page_lang": "es",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_39f07274",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/ol[1]/li[2]",
+      "text": "Dirección de envío No iniciado",
+      "accessible_name": "Dirección de envío No iniciado",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 356,
+        "y": -37.38,
+        "width": 279,
+        "height": 66
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(248, 250, 249)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0b11cf54",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Progreso de compra",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1d7eb999",
+          "tag": "h2",
+          "text": "Progreso de compra",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CarritoPaso actual PagoNo iniciado",
+        "parent_text": "CarritoPaso actualDirección de envíoNo iniciadoPagoNo iniciadoRevisiónNo iniciado",
+        "section_heading": "Progreso de compra"
+      },
+      "raw_html": "<li class=\"progress-step\" data-testid=\"checkout-progress-address\"><span class=\"progress-label\">Dirección de envío</span><span class=\"progress-state\">No iniciado</span></li>",
+      "language_text": "Dirección de envío No iniciado",
+      "word_count": 5,
+      "root_lang": "es",
+      "body_lang": "",
+      "page_lang": "es",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_372f78dc",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(3)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/ol[1]/li[3]",
+      "text": "Pago No iniciado",
+      "accessible_name": "Pago No iniciado",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 645,
+        "y": -37.38,
+        "width": 279,
+        "height": 66
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(248, 250, 249)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0b11cf54",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Progreso de compra",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1d7eb999",
+          "tag": "h2",
+          "text": "Progreso de compra",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Dirección de envíoNo iniciado RevisiónNo iniciado",
+        "parent_text": "CarritoPaso actualDirección de envíoNo iniciadoPagoNo iniciadoRevisiónNo iniciado",
+        "section_heading": "Progreso de compra"
+      },
+      "raw_html": "<li class=\"progress-step\" data-testid=\"checkout-progress-payment\"><span class=\"progress-label\">Pago</span><span class=\"progress-state\">No iniciado</span></li>",
+      "language_text": "Pago No iniciado",
+      "word_count": 3,
+      "root_lang": "es",
+      "body_lang": "",
+      "page_lang": "es",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_6fcf090d",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(4)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/ol[1]/li[4]",
+      "text": "Revisión No iniciado",
+      "accessible_name": "Revisión No iniciado",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 934,
+        "y": -37.38,
+        "width": 279,
+        "height": 66
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(248, 250, 249)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0b11cf54",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Progreso de compra",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1d7eb999",
+          "tag": "h2",
+          "text": "Progreso de compra",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "PagoNo iniciado",
+        "parent_text": "CarritoPaso actualDirección de envíoNo iniciadoPagoNo iniciadoRevisiónNo iniciado",
+        "section_heading": "Progreso de compra"
+      },
+      "raw_html": "<li class=\"progress-step\" data-testid=\"checkout-progress-review\"><span class=\"progress-label\">Revisión</span><span class=\"progress-state\">No iniciado</span></li>",
+      "language_text": "Revisión No iniciado",
+      "word_count": 3,
+      "root_lang": "es",
+      "body_lang": "",
+      "page_lang": "es",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_071e2ea8",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#cart-items-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/h2[1]",
+      "text": "Artículos del carrito",
+      "accessible_name": "Artículos del carrito",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 59.63,
+        "width": 842,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f956e90a",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Artículos del carrito",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1d7eb999",
+          "tag": "h2",
+          "text": "Progreso de compra",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Revisa los productos seleccionados antes de ingresar los detalles de compra.",
+        "parent_text": "Artículos del carritoRevisa los productos seleccionados antes de ingresar los detalles de compra.",
+        "section_heading": "Artículos del carrito"
+      },
+      "raw_html": "<h2 id=\"cart-items-heading\">Artículos del carrito</h2>",
+      "language_text": "Artículos del carrito",
+      "word_count": 3,
+      "root_lang": "es",
+      "body_lang": "",
+      "page_lang": "es",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_820e4ffc",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p#cart-description",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/div[1]/p[1]",
+      "text": "Revisa los productos seleccionados antes de ingresar los detalles de compra.",
+      "accessible_name": "Revisa los productos seleccionados antes de ingresar los detalles de compra.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 91.63,
+        "width": 842,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f956e90a",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Artículos del carrito",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_071e2ea8",
+          "tag": "h2",
+          "text": "Artículos del carrito",
+          "selector": "h2#cart-items-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Artículos del carrito",
+        "parent_text": "Artículos del carritoRevisa los productos seleccionados antes de ingresar los detalles de compra.",
+        "section_heading": "Artículos del carrito"
+      },
+      "raw_html": "<p id=\"cart-description\" data-testid=\"cart-description\">Revisa los productos seleccionados antes de ingresar los detalles de compra.</p>",
+      "language_text": "Revisa los productos seleccionados antes de ingresar los detalles de compra.",
+      "word_count": 11,
+      "root_lang": "es",
+      "body_lang": "",
+      "page_lang": "es",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_6a26b559",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/ul[1]/li[1]",
+      "text": "OFICINA EN CASA Lámpara de escritorio Precio unitario: $32.00 Máximo 3 por artículo. - 1 + Total de línea $32.00",
+      "accessible_name": "Lámpara de escritorio",
+      "aria_label": null,
+      "aria_labelledby": "cart-item-title-prod-desk-lamp",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 126.63,
+        "width": 842,
+        "height": 132
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f956e90a",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Artículos del carrito",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_071e2ea8",
+          "tag": "h2",
+          "text": "Artículos del carrito",
+          "selector": "h2#cart-items-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Oficina en casaLámpara de escritorioPrecio unitario: $32.00Máximo 3 por artículo.-1+Total de línea $32.00",
+        "section_heading": "Artículos del carrito"
+      },
+      "raw_html": "<li class=\"cart-item\" data-testid=\"cart-item-prod-desk-lamp\" aria-labelledby=\"cart-item-title-prod-desk-lamp\"><div class=\"cart-item-copy\"><p class=\"product-category\">Oficina en casa</p><h2 id=\"cart-item-title-prod-desk-lamp\">Lámpara de escritorio</h2><p>Precio unitario: <span data-testid=\"cart-item-price-prod-desk-lamp\">$32.00</span></p><p class=\"quantity-note\">Máximo 3 por artículo.</p></div><div class=\"quantity-controls\" role=\"group\" aria-label=\"Controles de cantidad de Lámpara de escritorio\">",
+      "language_text": "OFICINA EN CASA Lámpara de escritorio Precio unitario: $32.00 Máximo 3 por artículo. - 1 + Total de línea $32.00",
+      "word_count": 20,
+      "root_lang": "es",
+      "body_lang": "",
+      "page_lang": "es",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_88d2a679",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/ul[1]/li[1]/div[1]/p[1]",
+      "text": "OFICINA EN CASA",
+      "accessible_name": "OFICINA EN CASA",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 147.13,
+        "width": 490,
+        "height": 17
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(124, 81, 28)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "13.12px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f956e90a",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Artículos del carrito",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_071e2ea8",
+          "tag": "h2",
+          "text": "Artículos del carrito",
+          "selector": "h2#cart-items-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Lámpara de escritorio",
+        "parent_text": "Oficina en casaLámpara de escritorioPrecio unitario: $32.00Máximo 3 por artículo.",
+        "section_heading": "Artículos del carrito"
+      },
+      "raw_html": "<p class=\"product-category\">Oficina en casa</p>",
+      "language_text": "OFICINA EN CASA",
+      "word_count": 3,
+      "root_lang": "es",
+      "body_lang": "",
+      "page_lang": "es",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_b0f77077",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#cart-item-title-prod-desk-lamp",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/ul[1]/li[1]/div[1]/h2[1]",
+      "text": "Lámpara de escritorio",
+      "accessible_name": "Lámpara de escritorio",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 164.13,
+        "width": 490,
+        "height": 25
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "18.56px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f956e90a",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Artículos del carrito",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_071e2ea8",
+          "tag": "h2",
+          "text": "Artículos del carrito",
+          "selector": "h2#cart-items-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Oficina en casa Precio unitario: $32.00",
+        "parent_text": "Oficina en casaLámpara de escritorioPrecio unitario: $32.00Máximo 3 por artículo.",
+        "section_heading": "Artículos del carrito"
+      },
+      "raw_html": "<h2 id=\"cart-item-title-prod-desk-lamp\">Lámpara de escritorio</h2>",
+      "language_text": "Lámpara de escritorio",
+      "word_count": 3,
+      "root_lang": "es",
+      "body_lang": "",
+      "page_lang": "es",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_89c4a6b4",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/ul[1]/li[1]/div[1]/p[2]",
+      "text": "Precio unitario: $32.00",
+      "accessible_name": "Precio unitario: $32.00",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 196.13,
+        "width": 490,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f956e90a",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Artículos del carrito",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b0f77077",
+          "tag": "h2",
+          "text": "Lámpara de escritorio",
+          "selector": "h2#cart-item-title-prod-desk-lamp"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Lámpara de escritorio Máximo 3 por artículo.",
+        "parent_text": "Oficina en casaLámpara de escritorioPrecio unitario: $32.00Máximo 3 por artículo.",
+        "section_heading": "Artículos del carrito"
+      },
+      "raw_html": "<p>Precio unitario: <span data-testid=\"cart-item-price-prod-desk-lamp\">$32.00</span></p>",
+      "language_text": "Precio unitario: $32.00",
+      "word_count": 3,
+      "root_lang": "es",
+      "body_lang": "",
+      "page_lang": "es",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_67dffc65",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(3)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/ul[1]/li[1]/div[1]/p[3]",
+      "text": "Máximo 3 por artículo.",
+      "accessible_name": "Máximo 3 por artículo.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 217.13,
+        "width": 490,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f956e90a",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Artículos del carrito",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b0f77077",
+          "tag": "h2",
+          "text": "Lámpara de escritorio",
+          "selector": "h2#cart-item-title-prod-desk-lamp"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Precio unitario: $32.00",
+        "parent_text": "Oficina en casaLámpara de escritorioPrecio unitario: $32.00Máximo 3 por artículo.",
+        "section_heading": "Artículos del carrito"
+      },
+      "raw_html": "<p class=\"quantity-note\">Máximo 3 por artículo.</p>",
+      "language_text": "Máximo 3 por artículo.",
+      "word_count": 4,
+      "root_lang": "es",
+      "body_lang": "",
+      "page_lang": "es",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_97616203",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/ul[1]/li[1]/p[1]",
+      "text": "Total de línea $32.00",
+      "accessible_name": "Total de línea $32.00",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 743,
+        "y": 167.63,
+        "width": 130,
+        "height": 50
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f956e90a",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Artículos del carrito",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b0f77077",
+          "tag": "h2",
+          "text": "Lámpara de escritorio",
+          "selector": "h2#cart-item-title-prod-desk-lamp"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "-1+",
+        "parent_text": "Oficina en casaLámpara de escritorioPrecio unitario: $32.00Máximo 3 por artículo.-1+Total de línea $32.00",
+        "section_heading": "Artículos del carrito"
+      },
+      "raw_html": "<p class=\"line-total\">Total de línea <strong data-testid=\"cart-line-total-prod-desk-lamp\">$32.00</strong></p>",
+      "language_text": "Total de línea $32.00",
+      "word_count": 4,
+      "root_lang": "es",
+      "body_lang": "",
+      "page_lang": "es",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_270cee8a",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#cart-summary-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/section[1]/h2[1]",
+      "text": "Resumen del carrito",
+      "accessible_name": "Resumen del carrito",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 929,
+        "y": 78.63,
+        "width": 282,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_02530f23",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Resumen del carrito",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b0f77077",
+          "tag": "h2",
+          "text": "Lámpara de escritorio",
+          "selector": "h2#cart-item-title-prod-desk-lamp"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Artículos1 artículoSubtotal$32.00Envío$5.00Total del pedido$37.00",
+        "parent_text": "Resumen del carritoArtículos1 artículoSubtotal$32.00Envío$5.00Total del pedido$37.00",
+        "section_heading": "Resumen del carrito"
+      },
+      "raw_html": "<h2 id=\"cart-summary-heading\">Resumen del carrito</h2>",
+      "language_text": "Resumen del carrito",
+      "word_count": 3,
+      "root_lang": "es",
+      "body_lang": "",
+      "page_lang": "es",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_20c622c6",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#shipping-information-title",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[2]/div[1]/h2[1]",
+      "text": "Información de envío",
+      "accessible_name": "Información de envío",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 443,
+        "y": 277.22,
+        "width": 394,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": "dialog",
+        "nearest_landmark": {
+          "element_id": "e_d17a38f1",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Carrito Revisa los artículos del carrito y los controles de cantidad. Progreso de compra Carrito Paso actual Dirección de envío No iniciado Pago No iniciado Revisión No iniciado Artículos del carrito Revisa los productos seleccionados antes de ingresar los detalles de compra. OFICINA EN CASA Lámpara de escritorio Precio unitario: $32.00 Máximo 3 por artículo. - 1 + Total de línea $32.00 Resumen del carrito Artículos 1 artículo Subtotal $32.00 Envío $5.00 Total del pedido $37.00 Recibo de regalo",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_270cee8a",
+          "tag": "h2",
+          "text": "Resumen del carrito",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [
+          "dialog"
+        ],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "El envío estándar se calcula durante la compra. Los detalles de entrega se confirman después de ingresar la dirección de envío.",
+        "parent_text": "Información de envíoEl envío estándar se calcula durante la compra. Los detalles de entrega se confirman después de ingresar la dirección de envío.Cerrar",
+        "section_heading": "Carrito"
+      },
+      "raw_html": "<h2 id=\"shipping-information-title\">Información de envío</h2>",
+      "language_text": "Información de envío",
+      "word_count": 3,
+      "root_lang": "es",
+      "body_lang": "",
+      "page_lang": "es",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_8c387320",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[2]/div[1]/p[1]",
+      "text": "El envío estándar se calcula durante la compra. Los detalles de entrega se confirman después de ingresar la dirección de envío.",
+      "accessible_name": "El envío estándar se calcula durante la compra. Los detalles de entrega se confirman después de ingresar la dirección de envío.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 443,
+        "y": 315.22,
+        "width": 394,
+        "height": 69.56
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": "dialog",
+        "nearest_landmark": {
+          "element_id": "e_d17a38f1",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Carrito Revisa los artículos del carrito y los controles de cantidad. Progreso de compra Carrito Paso actual Dirección de envío No iniciado Pago No iniciado Revisión No iniciado Artículos del carrito Revisa los productos seleccionados antes de ingresar los detalles de compra. OFICINA EN CASA Lámpara de escritorio Precio unitario: $32.00 Máximo 3 por artículo. - 1 + Total de línea $32.00 Resumen del carrito Artículos 1 artículo Subtotal $32.00 Envío $5.00 Total del pedido $37.00 Recibo de regalo",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_20c622c6",
+          "tag": "h2",
+          "text": "Información de envío",
+          "selector": "h2#shipping-information-title"
+        },
+        "ancestor_roles": [
+          "dialog"
+        ],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Información de envío Cerrar",
+        "parent_text": "Información de envíoEl envío estándar se calcula durante la compra. Los detalles de entrega se confirman después de ingresar la dirección de envío.Cerrar",
+        "section_heading": "Carrito"
+      },
+      "raw_html": "<p data-testid=\"shipping-information-body\">El envío estándar se calcula durante la compra. Los detalles de entrega se confirman después de ingresar la dirección de envío.</p>",
+      "language_text": "El envío estándar se calcula durante la compra. Los detalles de entrega se confirman después de ingresar la dirección de envío.",
+      "word_count": 21,
+      "root_lang": "es",
+      "body_lang": "",
+      "page_lang": "es",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_6e360537",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/p[1]",
+      "text": "AccessGraph Shop",
+      "accessible_name": "AccessGraph Shop",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 645.63,
+        "width": 260.19,
+        "height": 20
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "14.72px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_5b8d9c01",
+          "tag": "footer",
+          "role": "",
+          "accessible_name": "AccessGraph Shop Experiencia de compra de demostración © 2026 AccessGraph Shop",
+          "selector": "footer:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_20c622c6",
+          "tag": "h2",
+          "text": "Información de envío",
+          "selector": "h2#shipping-information-title"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Experiencia de compra de demostración",
+        "parent_text": "AccessGraph ShopExperiencia de compra de demostración",
+        "section_heading": "Información de envío"
+      },
+      "raw_html": "<p class=\"footer-brand\">AccessGraph Shop</p>",
+      "language_text": "AccessGraph Shop",
+      "word_count": 2,
+      "root_lang": "es",
+      "body_lang": "",
+      "page_lang": "es",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_331a34f3",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/p[2]",
+      "text": "Experiencia de compra de demostración",
+      "accessible_name": "Experiencia de compra de demostración",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 665.63,
+        "width": 260.19,
+        "height": 20
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "14.72px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_5b8d9c01",
+          "tag": "footer",
+          "role": "",
+          "accessible_name": "AccessGraph Shop Experiencia de compra de demostración © 2026 AccessGraph Shop",
+          "selector": "footer:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_20c622c6",
+          "tag": "h2",
+          "text": "Información de envío",
+          "selector": "h2#shipping-information-title"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph Shop",
+        "parent_text": "AccessGraph ShopExperiencia de compra de demostración",
+        "section_heading": "Información de envío"
+      },
+      "raw_html": "<p>Experiencia de compra de demostración</p>",
+      "language_text": "Experiencia de compra de demostración",
+      "word_count": 5,
+      "root_lang": "es",
+      "body_lang": "",
+      "page_lang": "es",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_98df41f3",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/footer[1]/p[1]",
+      "text": "© 2026 AccessGraph Shop",
+      "accessible_name": "© 2026 AccessGraph Shop",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1056.66,
+        "y": 665.63,
+        "width": 173.34,
+        "height": 20
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "14.72px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "footer",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_5b8d9c01",
+          "tag": "footer",
+          "role": "",
+          "accessible_name": "AccessGraph Shop Experiencia de compra de demostración © 2026 AccessGraph Shop",
+          "selector": "footer:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_20c622c6",
+          "tag": "h2",
+          "text": "Información de envío",
+          "selector": "h2#shipping-information-title"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph ShopExperiencia de compra de demostración",
+        "parent_text": "AccessGraph ShopExperiencia de compra de demostración© 2026 AccessGraph Shop",
+        "section_heading": "Información de envío"
+      },
+      "raw_html": "<p>© 2026 AccessGraph Shop</p>",
+      "language_text": "© 2026 AccessGraph Shop",
+      "word_count": 4,
+      "root_lang": "es",
+      "body_lang": "",
+      "page_lang": "es",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    }
+  ],
+  "visual_cues": [
+    {
+      "element_id": "e_dacb6d82",
+      "kind": "visual_cue",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "text": "Carrito",
+      "accessible_name": "Carrito",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1148.16,
+        "y": -230,
+        "width": 81.84,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(21, 94, 84)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2b46ed30",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Rutas de compra",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Carrito",
+        "section_heading": ""
+      },
+      "raw_html": "<a class=\"nav-link active\" href=\"/cart\" data-testid=\"nav-cart\" aria-current=\"page\">Carrito</a>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "page",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_00fdfe2d",
+      "kind": "visual_cue",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/ol[1]/li[1]",
+      "text": "Carrito Paso actual",
+      "accessible_name": "Carrito Paso actual",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 67,
+        "y": -37.38,
+        "width": 279,
+        "height": 66
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(227, 241, 237)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0b11cf54",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Progreso de compra",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1d7eb999",
+          "tag": "h2",
+          "text": "Progreso de compra",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Dirección de envíoNo iniciado",
+        "parent_text": "CarritoPaso actualDirección de envíoNo iniciadoPagoNo iniciadoRevisiónNo iniciado",
+        "section_heading": "Progreso de compra"
+      },
+      "raw_html": "<li class=\"progress-step is-current\" aria-current=\"step\" data-testid=\"checkout-progress-cart\"><span class=\"progress-label\">Carrito</span><span class=\"progress-state\">Paso actual</span></li>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "step",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_c500b3d1",
+      "kind": "visual_cue",
+      "tag": "div",
+      "role": "group",
+      "selector": "div[role=\"group\"]",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/ul[1]/li[1]/div[2]",
+      "text": "- 1 +",
+      "accessible_name": "Controles de cantidad de Lámpara de escritorio",
+      "aria_label": "Controles de cantidad de Lámpara de escritorio",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 577,
+        "y": 172.63,
+        "width": 148,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f956e90a",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Artículos del carrito",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b0f77077",
+          "tag": "h2",
+          "text": "Lámpara de escritorio",
+          "selector": "h2#cart-item-title-prod-desk-lamp"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Oficina en casaLámpara de escritorioPrecio unitario: $32.00Máximo 3 por artículo. Total de línea $32.00",
+        "parent_text": "Oficina en casaLámpara de escritorioPrecio unitario: $32.00Máximo 3 por artículo.-1+Total de línea $32.00",
+        "section_heading": "Artículos del carrito"
+      },
+      "raw_html": "<div class=\"quantity-controls\" role=\"group\" aria-label=\"Controles de cantidad de Lámpara de escritorio\"><button type=\"button\" class=\"quantity-button\" aria-label=\"Disminuir cantidad de Lámpara de escritorio\" data-testid=\"cart-decrement-prod-desk-lamp\">-</button><output class=\"quantity-output\" data-testid=\"cart-quantity-prod-desk-lamp\" aria-label=\"Cantidad de Lámpara de escritorio\">1</output><button type=\"button\" class=\"quantity-button\" aria-label=\"Aumentar cantidad de Lámpara de escritorio\" data-",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "group",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_5eba4e4c",
+      "kind": "visual_cue",
+      "tag": "button",
+      "role": "switch",
+      "selector": "button[role=\"switch\"]",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/div[1]/div[1]/button[1]",
+      "text": "Recibo de regalo",
+      "accessible_name": "Recibo de regalo",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 290.63,
+        "width": 320,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_3154462b",
+          "tag": "aside",
+          "role": "",
+          "accessible_name": "Totales del pedido",
+          "selector": "aside:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_270cee8a",
+          "tag": "h2",
+          "text": "Resumen del carrito",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Recibo de regalo",
+        "section_heading": "Resumen del carrito"
+      },
+      "raw_html": "<button type=\"button\" class=\"cart-switch\" role=\"switch\" aria-checked=\"false\" data-testid=\"gift-receipt-switch\"><span class=\"cart-switch-track\" aria-hidden=\"true\"><span class=\"cart-switch-thumb\"></span></span><span>Recibo de regalo</span></button>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "switch",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "false",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_d5b5ddd6",
+      "kind": "visual_cue",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/div[1]/div[2]/button[1]",
+      "text": "Guardar carrito",
+      "accessible_name": "Guardar carrito",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 354.63,
+        "width": 320,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_3154462b",
+          "tag": "aside",
+          "role": "",
+          "accessible_name": "Totales del pedido",
+          "selector": "aside:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_270cee8a",
+          "tag": "h2",
+          "text": "Resumen del carrito",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Guardar carrito",
+        "section_heading": "Resumen del carrito"
+      },
+      "raw_html": "<button type=\"button\" class=\"secondary-action checkout-action cart-save-toggle\" aria-pressed=\"false\" data-testid=\"save-cart-toggle\">Guardar carrito</button>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "false",
+        "data_state": "",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_a231475c",
+      "kind": "visual_cue",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/button[1]",
+      "text": "Estimación de entrega",
+      "accessible_name": "Estimación de entrega",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 422.63,
+        "width": 320,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "aside",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_3154462b",
+          "tag": "aside",
+          "role": "",
+          "accessible_name": "Totales del pedido",
+          "selector": "aside:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_270cee8a",
+          "tag": "h2",
+          "text": "Resumen del carrito",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Recibo de regaloGuardar carrito",
+        "parent_text": "Resumen del carritoArtículos1 artículoSubtotal$32.00Envío$5.00Total del pedido$37.00Recibo de regaloGuardar carritoEstimación de entregaInformación de envíoContinuar a dirección",
+        "section_heading": "Resumen del carrito"
+      },
+      "raw_html": "<button type=\"button\" class=\"secondary-action checkout-action\" aria-controls=\"delivery-estimate-panel\" data-testid=\"delivery-estimate-trigger\" aria-expanded=\"false\">Estimación de entrega</button>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "false",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_94e4c7cf",
+      "kind": "visual_cue",
+      "tag": "div",
+      "role": "dialog",
+      "selector": "div[role=\"dialog\"]",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[2]/div[1]",
+      "text": "Información de envío El envío estándar se calcula durante la compra. Los detalles de entrega se confirman después de ingresar la dirección de envío. Cerrar",
+      "accessible_name": "Información de envío",
+      "aria_label": null,
+      "aria_labelledby": "shipping-information-title",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 420,
+        "y": 254.22,
+        "width": 440,
+        "height": 211.56
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d17a38f1",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Carrito Revisa los artículos del carrito y los controles de cantidad. Progreso de compra Carrito Paso actual Dirección de envío No iniciado Pago No iniciado Revisión No iniciado Artículos del carrito Revisa los productos seleccionados antes de ingresar los detalles de compra. OFICINA EN CASA Lámpara de escritorio Precio unitario: $32.00 Máximo 3 por artículo. - 1 + Total de línea $32.00 Resumen del carrito Artículos 1 artículo Subtotal $32.00 Envío $5.00 Total del pedido $37.00 Recibo de regalo",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_270cee8a",
+          "tag": "h2",
+          "text": "Resumen del carrito",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Información de envíoEl envío estándar se calcula durante la compra. Los detalles de entrega se confirman después de ingresar la dirección de envío.Cerrar",
+        "section_heading": "Carrito"
+      },
+      "raw_html": "<div class=\"shipping-information-dialog\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"shipping-information-title\" tabindex=\"-1\" data-testid=\"shipping-information-dialog\"><h2 id=\"shipping-information-title\">Información de envío</h2><p data-testid=\"shipping-information-body\">El envío estándar se calcula durante la compra. Los detalles de entrega se confirman después de ingresar la dirección de envío.</p><div class=\"dialog-actions\"><button type=\"button\" class=\"primary-action\" data-testid=\"shipp",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(31, 37, 40, 0.52)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "dialog",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    }
+  ],
+  "focusables": [
+    {
+      "element_id": "e_55ab90f2",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "text": "Productos",
+      "accessible_name": "Productos",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1034.8,
+        "y": -230,
+        "width": 105.36,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2b46ed30",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Rutas de compra",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Productos",
+        "section_heading": ""
+      },
+      "raw_html": "<a class=\"nav-link\" href=\"/products\" data-testid=\"nav-products\">Productos</a>",
+      "href": "/products",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 0,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_dacb6d82",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "text": "Carrito",
+      "accessible_name": "Carrito",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1148.16,
+        "y": -230,
+        "width": 81.84,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(21, 94, 84)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2b46ed30",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Rutas de compra",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Carrito",
+        "section_heading": ""
+      },
+      "raw_html": "<a class=\"nav-link active\" href=\"/cart\" data-testid=\"nav-cart\" aria-current=\"page\">Carrito</a>",
+      "href": "/cart",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 1,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_1390f4c5",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/ul[1]/li[1]/div[2]/button[1]",
+      "text": "-",
+      "accessible_name": "Disminuir cantidad de Lámpara de escritorio",
+      "aria_label": "Disminuir cantidad de Lámpara de escritorio",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 577,
+        "y": 172.63,
+        "width": 44,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "19.2px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": "group",
+        "nearest_landmark": {
+          "element_id": "e_f956e90a",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Artículos del carrito",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b0f77077",
+          "tag": "h2",
+          "text": "Lámpara de escritorio",
+          "selector": "h2#cart-item-title-prod-desk-lamp"
+        },
+        "ancestor_roles": [
+          "group"
+        ],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "1",
+        "parent_text": "-1+",
+        "section_heading": "Artículos del carrito"
+      },
+      "raw_html": "<button type=\"button\" class=\"quantity-button\" aria-label=\"Disminuir cantidad de Lámpara de escritorio\" data-testid=\"cart-decrement-prod-desk-lamp\">-</button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 2,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_e482e8b1",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/ul[1]/li[1]/div[2]/button[2]",
+      "text": "+",
+      "accessible_name": "Aumentar cantidad de Lámpara de escritorio",
+      "aria_label": "Aumentar cantidad de Lámpara de escritorio",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 681,
+        "y": 172.63,
+        "width": 44,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "19.2px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": "group",
+        "nearest_landmark": {
+          "element_id": "e_f956e90a",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Artículos del carrito",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b0f77077",
+          "tag": "h2",
+          "text": "Lámpara de escritorio",
+          "selector": "h2#cart-item-title-prod-desk-lamp"
+        },
+        "ancestor_roles": [
+          "group"
+        ],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "1",
+        "parent_text": "-1+",
+        "section_heading": "Artículos del carrito"
+      },
+      "raw_html": "<button type=\"button\" class=\"quantity-button\" aria-label=\"Aumentar cantidad de Lámpara de escritorio\" data-testid=\"cart-increment-prod-desk-lamp\">+</button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 3,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_5eba4e4c",
+      "kind": "focusable",
+      "tag": "button",
+      "role": "switch",
+      "selector": "button[role=\"switch\"]",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/div[1]/div[1]/button[1]",
+      "text": "Recibo de regalo",
+      "accessible_name": "Recibo de regalo",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 290.63,
+        "width": 320,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_3154462b",
+          "tag": "aside",
+          "role": "",
+          "accessible_name": "Totales del pedido",
+          "selector": "aside:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_270cee8a",
+          "tag": "h2",
+          "text": "Resumen del carrito",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Recibo de regalo",
+        "section_heading": "Resumen del carrito"
+      },
+      "raw_html": "<button type=\"button\" class=\"cart-switch\" role=\"switch\" aria-checked=\"false\" data-testid=\"gift-receipt-switch\"><span class=\"cart-switch-track\" aria-hidden=\"true\"><span class=\"cart-switch-thumb\"></span></span><span>Recibo de regalo</span></button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 4,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": "false",
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_d5b5ddd6",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/div[1]/div[2]/button[1]",
+      "text": "Guardar carrito",
+      "accessible_name": "Guardar carrito",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 354.63,
+        "width": 320,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_3154462b",
+          "tag": "aside",
+          "role": "",
+          "accessible_name": "Totales del pedido",
+          "selector": "aside:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_270cee8a",
+          "tag": "h2",
+          "text": "Resumen del carrito",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Guardar carrito",
+        "section_heading": "Resumen del carrito"
+      },
+      "raw_html": "<button type=\"button\" class=\"secondary-action checkout-action cart-save-toggle\" aria-pressed=\"false\" data-testid=\"save-cart-toggle\">Guardar carrito</button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 5,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": "false"
+    },
+    {
+      "element_id": "e_a231475c",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/button[1]",
+      "text": "Estimación de entrega",
+      "accessible_name": "Estimación de entrega",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 422.63,
+        "width": 320,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "aside",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_3154462b",
+          "tag": "aside",
+          "role": "",
+          "accessible_name": "Totales del pedido",
+          "selector": "aside:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_270cee8a",
+          "tag": "h2",
+          "text": "Resumen del carrito",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Recibo de regaloGuardar carrito",
+        "parent_text": "Resumen del carritoArtículos1 artículoSubtotal$32.00Envío$5.00Total del pedido$37.00Recibo de regaloGuardar carritoEstimación de entregaInformación de envíoContinuar a dirección",
+        "section_heading": "Resumen del carrito"
+      },
+      "raw_html": "<button type=\"button\" class=\"secondary-action checkout-action\" aria-controls=\"delivery-estimate-panel\" data-testid=\"delivery-estimate-trigger\" aria-expanded=\"false\">Estimación de entrega</button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 6,
+      "checked": null,
+      "selected": null,
+      "aria_controls": "delivery-estimate-panel",
+      "aria_expanded": "false",
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_bf25f327",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/button[2]",
+      "text": "Información de envío",
+      "accessible_name": "Información de envío",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 490.63,
+        "width": 320,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "aside",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_3154462b",
+          "tag": "aside",
+          "role": "",
+          "accessible_name": "Totales del pedido",
+          "selector": "aside:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_270cee8a",
+          "tag": "h2",
+          "text": "Resumen del carrito",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Continuar a dirección",
+        "parent_text": "Resumen del carritoArtículos1 artículoSubtotal$32.00Envío$5.00Total del pedido$37.00Recibo de regaloGuardar carritoEstimación de entregaInformación de envíoContinuar a dirección",
+        "section_heading": "Resumen del carrito"
+      },
+      "raw_html": "<button type=\"button\" class=\"secondary-action checkout-action\" data-testid=\"shipping-information-trigger\">Información de envío</button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 7,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_d51a6199",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(3)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/button[3]",
+      "text": "Continuar a dirección",
+      "accessible_name": "Continuar a dirección",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 558.63,
+        "width": 320,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(21, 94, 84)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "aside",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_3154462b",
+          "tag": "aside",
+          "role": "",
+          "accessible_name": "Totales del pedido",
+          "selector": "aside:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_270cee8a",
+          "tag": "h2",
+          "text": "Resumen del carrito",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Información de envío",
+        "parent_text": "Resumen del carritoArtículos1 artículoSubtotal$32.00Envío$5.00Total del pedido$37.00Recibo de regaloGuardar carritoEstimación de entregaInformación de envíoContinuar a dirección",
+        "section_heading": "Resumen del carrito"
+      },
+      "raw_html": "<button type=\"button\" class=\"primary-action checkout-action\" data-testid=\"continue-to-address\">Continuar a dirección</button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 8,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_6df40e11",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[2]/div[1]/div[1]/button[1]",
+      "text": "Cerrar",
+      "accessible_name": "Cerrar",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 763.89,
+        "y": 402.78,
+        "width": 73.11,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(21, 94, 84)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d17a38f1",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Carrito Revisa los artículos del carrito y los controles de cantidad. Progreso de compra Carrito Paso actual Dirección de envío No iniciado Pago No iniciado Revisión No iniciado Artículos del carrito Revisa los productos seleccionados antes de ingresar los detalles de compra. OFICINA EN CASA Lámpara de escritorio Precio unitario: $32.00 Máximo 3 por artículo. - 1 + Total de línea $32.00 Resumen del carrito Artículos 1 artículo Subtotal $32.00 Envío $5.00 Total del pedido $37.00 Recibo de regalo",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_20c622c6",
+          "tag": "h2",
+          "text": "Información de envío",
+          "selector": "h2#shipping-information-title"
+        },
+        "ancestor_roles": [
+          "dialog"
+        ],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Cerrar",
+        "section_heading": "Carrito"
+      },
+      "raw_html": "<button type=\"button\" class=\"primary-action\" data-testid=\"shipping-information-close\">Cerrar</button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 9,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "focus_order": [
+    {
+      "order": 1,
+      "element_id": "e_55ab90f2"
+    },
+    {
+      "order": 2,
+      "element_id": "e_dacb6d82"
+    },
+    {
+      "order": 3,
+      "element_id": "e_1390f4c5"
+    },
+    {
+      "order": 4,
+      "element_id": "e_e482e8b1"
+    },
+    {
+      "order": 5,
+      "element_id": "e_5eba4e4c"
+    },
+    {
+      "order": 6,
+      "element_id": "e_d5b5ddd6"
+    },
+    {
+      "order": 7,
+      "element_id": "e_a231475c"
+    },
+    {
+      "order": 8,
+      "element_id": "e_bf25f327"
+    },
+    {
+      "order": 9,
+      "element_id": "e_d51a6199"
+    },
+    {
+      "order": 10,
+      "element_id": "e_6df40e11"
+    }
+  ],
+  "focus_traversal": [
+    {
+      "selector": "a.nav-link",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Productos",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 0,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1034.8,
+        "y": 37,
+        "width": 105.36,
+        "height": 42
+      },
+      "order": 1
+    },
+    {
+      "selector": "a.nav-link.active",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Carrito",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 1,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1148.16,
+        "y": 37,
+        "width": 81.84,
+        "height": 42
+      },
+      "order": 2
+    },
+    {
+      "selector": "button.quantity-button",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/ul[1]/li[1]/div[2]/button[1]",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "-",
+      "accessible_name_hint": "Disminuir cantidad de Lámpara de escritorio",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 2,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 577,
+        "y": 439.63,
+        "width": 44,
+        "height": 40
+      },
+      "order": 3
+    },
+    {
+      "selector": "button.quantity-button",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/section[1]/ul[1]/li[1]/div[2]/button[2]",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "+",
+      "accessible_name_hint": "Aumentar cantidad de Lámpara de escritorio",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 3,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 681,
+        "y": 439.63,
+        "width": 44,
+        "height": 40
+      },
+      "order": 4
+    },
+    {
+      "selector": "button.cart-switch",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/div[1]/div[1]/button[1]",
+      "tag": "button",
+      "role": "switch",
+      "type": "button",
+      "text": "Recibo de regalo",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 4,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 910,
+        "y": 557.63,
+        "width": 320,
+        "height": 40
+      },
+      "order": 5
+    },
+    {
+      "selector": "button.secondary-action.checkout-action.cart-save-toggle",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/div[1]/div[2]/button[1]",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "Guardar carrito",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 5,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 910,
+        "y": 621.63,
+        "width": 320,
+        "height": 40
+      },
+      "order": 6
+    },
+    {
+      "selector": "button.secondary-action.checkout-action",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/button[1]",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "Estimación de entrega",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 6,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 910,
+        "y": 679.63,
+        "width": 320,
+        "height": 40
+      },
+      "order": 7
+    },
+    {
+      "selector": "button.secondary-action.checkout-action",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/button[2]",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "Información de envío",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 7,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 910,
+        "y": 490.63,
+        "width": 320,
+        "height": 40
+      },
+      "order": 8
+    },
+    {
+      "selector": "button.primary-action.checkout-action",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/button[3]",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "Continuar a dirección",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 8,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 910,
+        "y": 558.63,
+        "width": 320,
+        "height": 40
+      },
+      "order": 9
+    },
+    {
+      "selector": "button.primary-action",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[2]/div[1]/div[1]/button[1]",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "Cerrar",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 9,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 763.89,
+        "y": 402.78,
+        "width": 73.11,
+        "height": 40
+      },
+      "order": 10
+    }
+  ],
+  "relationships": [
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2b46ed30",
+      "to_element_id": "e_55ab90f2",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2b46ed30",
+      "to_element_id": "e_dacb6d82",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f956e90a",
+      "to_element_id": "e_1390f4c5",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b0f77077",
+      "to_element_id": "e_1390f4c5",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f956e90a",
+      "to_element_id": "e_e482e8b1",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b0f77077",
+      "to_element_id": "e_e482e8b1",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_3154462b",
+      "to_element_id": "e_5eba4e4c",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_270cee8a",
+      "to_element_id": "e_5eba4e4c",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_3154462b",
+      "to_element_id": "e_d5b5ddd6",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_270cee8a",
+      "to_element_id": "e_d5b5ddd6",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "controls",
+      "from_element_id": "e_a231475c",
+      "to_element_id": "e_177be5d6",
+      "method": "aria-controls"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_3154462b",
+      "to_element_id": "e_a231475c",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_270cee8a",
+      "to_element_id": "e_a231475c",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_3154462b",
+      "to_element_id": "e_bf25f327",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_270cee8a",
+      "to_element_id": "e_bf25f327",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_3154462b",
+      "to_element_id": "e_d51a6199",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_270cee8a",
+      "to_element_id": "e_d51a6199",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d17a38f1",
+      "to_element_id": "e_6df40e11",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_20c622c6",
+      "to_element_id": "e_6df40e11",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_1d7eb999",
+      "to_element_id": "e_0b11cf54",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_071e2ea8",
+      "to_element_id": "e_f956e90a",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_270cee8a",
+      "to_element_id": "e_02530f23",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_c3709bcb",
+      "to_element_id": "e_07bead93",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_c3709bcb",
+      "to_element_id": "e_cc342eeb",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_c3709bcb",
+      "to_element_id": "e_cb0eddc1",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2b46ed30",
+      "to_element_id": "e_ec706b93",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2b46ed30",
+      "to_element_id": "e_8367f85f",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d17a38f1",
+      "to_element_id": "e_ec682090",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d17a38f1",
+      "to_element_id": "e_e95ccb61",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d17a38f1",
+      "to_element_id": "e_77c8d683",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_e95ccb61",
+      "to_element_id": "e_77c8d683",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d17a38f1",
+      "to_element_id": "e_ef4be5a1",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_e95ccb61",
+      "to_element_id": "e_ef4be5a1",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0b11cf54",
+      "to_element_id": "e_1d7eb999",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_e95ccb61",
+      "to_element_id": "e_1d7eb999",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0b11cf54",
+      "to_element_id": "e_00fdfe2d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1d7eb999",
+      "to_element_id": "e_00fdfe2d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0b11cf54",
+      "to_element_id": "e_edfd21b1",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1d7eb999",
+      "to_element_id": "e_edfd21b1",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0b11cf54",
+      "to_element_id": "e_9735a57d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1d7eb999",
+      "to_element_id": "e_9735a57d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0b11cf54",
+      "to_element_id": "e_39f07274",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1d7eb999",
+      "to_element_id": "e_39f07274",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0b11cf54",
+      "to_element_id": "e_5815fb2e",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1d7eb999",
+      "to_element_id": "e_5815fb2e",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0b11cf54",
+      "to_element_id": "e_734686c6",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1d7eb999",
+      "to_element_id": "e_734686c6",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0b11cf54",
+      "to_element_id": "e_372f78dc",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1d7eb999",
+      "to_element_id": "e_372f78dc",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0b11cf54",
+      "to_element_id": "e_5b7cb0a6",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1d7eb999",
+      "to_element_id": "e_5b7cb0a6",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0b11cf54",
+      "to_element_id": "e_ed54a20b",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1d7eb999",
+      "to_element_id": "e_ed54a20b",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0b11cf54",
+      "to_element_id": "e_6fcf090d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1d7eb999",
+      "to_element_id": "e_6fcf090d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0b11cf54",
+      "to_element_id": "e_d26a5a7b",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1d7eb999",
+      "to_element_id": "e_d26a5a7b",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0b11cf54",
+      "to_element_id": "e_8173d9b0",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1d7eb999",
+      "to_element_id": "e_8173d9b0",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d17a38f1",
+      "to_element_id": "e_cdb9d1ee",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1d7eb999",
+      "to_element_id": "e_cdb9d1ee",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f956e90a",
+      "to_element_id": "e_12a75c90",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1d7eb999",
+      "to_element_id": "e_12a75c90",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f956e90a",
+      "to_element_id": "e_071e2ea8",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1d7eb999",
+      "to_element_id": "e_071e2ea8",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f956e90a",
+      "to_element_id": "e_820e4ffc",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_071e2ea8",
+      "to_element_id": "e_820e4ffc",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_b0f77077",
+      "to_element_id": "e_6a26b559",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f956e90a",
+      "to_element_id": "e_6a26b559",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_071e2ea8",
+      "to_element_id": "e_6a26b559",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f956e90a",
+      "to_element_id": "e_fe6dc72c",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_071e2ea8",
+      "to_element_id": "e_fe6dc72c",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f956e90a",
+      "to_element_id": "e_88d2a679",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_071e2ea8",
+      "to_element_id": "e_88d2a679",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f956e90a",
+      "to_element_id": "e_b0f77077",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_071e2ea8",
+      "to_element_id": "e_b0f77077",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f956e90a",
+      "to_element_id": "e_89c4a6b4",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b0f77077",
+      "to_element_id": "e_89c4a6b4",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f956e90a",
+      "to_element_id": "e_df6a6fad",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b0f77077",
+      "to_element_id": "e_df6a6fad",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f956e90a",
+      "to_element_id": "e_67dffc65",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b0f77077",
+      "to_element_id": "e_67dffc65",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f956e90a",
+      "to_element_id": "e_c500b3d1",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b0f77077",
+      "to_element_id": "e_c500b3d1",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f956e90a",
+      "to_element_id": "e_68183069",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b0f77077",
+      "to_element_id": "e_68183069",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f956e90a",
+      "to_element_id": "e_97616203",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b0f77077",
+      "to_element_id": "e_97616203",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f956e90a",
+      "to_element_id": "e_f23aa01b",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b0f77077",
+      "to_element_id": "e_f23aa01b",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_02530f23",
+      "to_element_id": "e_270cee8a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b0f77077",
+      "to_element_id": "e_270cee8a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_02530f23",
+      "to_element_id": "e_49ebfabc",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_270cee8a",
+      "to_element_id": "e_49ebfabc",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_02530f23",
+      "to_element_id": "e_753bd96a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_270cee8a",
+      "to_element_id": "e_753bd96a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_02530f23",
+      "to_element_id": "e_3e102dd0",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_270cee8a",
+      "to_element_id": "e_3e102dd0",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_02530f23",
+      "to_element_id": "e_2417e1c9",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_270cee8a",
+      "to_element_id": "e_2417e1c9",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_3154462b",
+      "to_element_id": "e_35845f9a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_270cee8a",
+      "to_element_id": "e_35845f9a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_3154462b",
+      "to_element_id": "e_2f1fad9d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_270cee8a",
+      "to_element_id": "e_2f1fad9d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_3154462b",
+      "to_element_id": "e_3d8cfd07",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_270cee8a",
+      "to_element_id": "e_3d8cfd07",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_3154462b",
+      "to_element_id": "e_62711105",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_270cee8a",
+      "to_element_id": "e_62711105",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_3154462b",
+      "to_element_id": "e_db589b33",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_270cee8a",
+      "to_element_id": "e_db589b33",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d17a38f1",
+      "to_element_id": "e_306fc198",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_270cee8a",
+      "to_element_id": "e_306fc198",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_20c622c6",
+      "to_element_id": "e_94e4c7cf",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d17a38f1",
+      "to_element_id": "e_94e4c7cf",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_270cee8a",
+      "to_element_id": "e_94e4c7cf",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d17a38f1",
+      "to_element_id": "e_20c622c6",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_270cee8a",
+      "to_element_id": "e_20c622c6",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d17a38f1",
+      "to_element_id": "e_8c387320",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_20c622c6",
+      "to_element_id": "e_8c387320",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d17a38f1",
+      "to_element_id": "e_089711da",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_20c622c6",
+      "to_element_id": "e_089711da",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_5b8d9c01",
+      "to_element_id": "e_96ea0031",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_20c622c6",
+      "to_element_id": "e_96ea0031",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_5b8d9c01",
+      "to_element_id": "e_6e360537",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_20c622c6",
+      "to_element_id": "e_6e360537",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_5b8d9c01",
+      "to_element_id": "e_331a34f3",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_20c622c6",
+      "to_element_id": "e_331a34f3",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_5b8d9c01",
+      "to_element_id": "e_98df41f3",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_20c622c6",
+      "to_element_id": "e_98df41f3",
+      "method": "nearest_preceding"
+    }
+  ],
+  "extraction_metadata": {
+    "status": "success",
+    "screenshot_path": "screenshot.png",
+    "truncated": false,
+    "truncation": {},
+    "limits": {
+      "max_text_length": 500,
+      "max_referenced_elements_per_state": 200,
+      "max_images_per_state": 100,
+      "max_videos_per_state": 50,
+      "max_media_cues_per_track": 500,
+      "max_media_track_wait_ms": 1500,
+      "max_links_per_state": 150,
+      "max_buttons_per_state": 100,
+      "max_forms_per_state": 50,
+      "max_form_groups_per_state": 50,
+      "max_form_group_members_per_group": 50,
+      "max_form_controls_per_state": 200,
+      "max_headings_per_state": 100,
+      "max_landmarks_per_state": 50,
+      "max_tables_per_state": 50,
+      "max_language_samples_per_state": 120,
+      "max_visual_cues_per_state": 120,
+      "max_focusables_per_state": 250,
+      "max_focus_traversal_steps": 40,
+      "max_relationships_per_state": 500
+    }
+  },
+  "focus_traversal_metadata": {
+    "start_strategy": "focus_body_scroll_to_top_then_tab",
+    "max_steps": 40,
+    "captured_steps": 10,
+    "traversal_complete": true,
+    "partial": false,
+    "cycle_detected": true,
+    "stop_reason": "cycle_detected",
+    "initial_focus_selector": "button.primary-action",
+    "focus_reset_target": "document.body"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:56114/course/data-analysis/lesson-1",
+      "route": "/course/data-analysis/lesson-1",
+      "title": "Lesson 1: Reading bar charts | Halden Academy",
+      "html_hash": "b45ecd19f6c067bbc2b3aa982ffbb7c0dd0e7eeebfc3c50ecebd70c6845ef113",
+      "dom_identity_hash": "1cee5b1989ff2e065f2a9278fecd5856a7bc4b4ae13b8345ece76deb0edb686a",
+      "stable_state_key": "4b57f97dc13bf171f3f4e27cd8da7289f94b20d12bc1cfebfa589c23f642aea1",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S004",
+      "focused_state_name": "lesson-1"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:56114/course/data-analysis/lesson-1",
+      "route": "/course/data-analysis/lesson-1",
+      "title": "Lesson 1: Reading bar charts | Halden Academy",
+      "html_hash": "242367518ca39a1e7f58a7d6df12ec1e07215579a8b0db75455d38d1d54fb7fc",
+      "dom_identity_hash": "1669e832731525832196e13926dc262dbe7dfc90223164123fc0a7ac46bcb2e0",
+      "stable_state_key": "3a4221c537976e255d30f5e632db1650bae0cf143002c5e227480c51c380a8b0",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Module 2: Mean and median",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"syllabus-header-2\"]",
+          "data_testid": "syllabus-header-2",
+          "dom_path": "button#syllabus-header-2",
+          "text": "Module 2: Mean and median",
+          "accessible_name": "Module 2: Mean and median",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S004",
+      "focused_state_name": "module-2-activated"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Module 2: Mean and median",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"syllabus-header-2\"]",
+          "data_testid": "syllabus-header-2",
+          "dom_path": "button#syllabus-header-2",
+          "text": "Module 2: Mean and median",
+          "accessible_name": "Module 2: Mean and median",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "course-portal-seeded",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

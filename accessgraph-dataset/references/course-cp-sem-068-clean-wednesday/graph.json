@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:59947/grades",
+      "route": "/grades",
+      "title": "Grades - Autumn term | Halden Academy",
+      "html_hash": "f38065a3c894e8661f82b5f339b93e9d9689385dc53e10c716b6be61f6a214a9",
+      "dom_identity_hash": "49b6ecaf1a7dbd927e33d5ccce7778f31c378e568f7fe50c6bb379b90f101b36",
+      "stable_state_key": "db1cc6cd1015de486dcc4b47c75898a67bb9871275c6856afe14673e2c164940",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S009",
+      "focused_state_name": "grades-clean-wednesday-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:59947/grades",
+      "route": "/grades",
+      "title": "Grades - Autumn term | Halden Academy",
+      "html_hash": "1b43ba279ce28ffabfbbc6bced6585fecdb4246d8557b12535ba4240b8f75457",
+      "dom_identity_hash": "5807565240507dc22d9a5f37fc6559c596949c39721d03bdf18fce5190a64a9c",
+      "stable_state_key": "5a80db329a18c1e6ead4a6c4a99158a4074ec218a803336fc097998eb48ce872",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Add Wednesday session to calendar",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"calendar-add-wednesday\"]",
+          "data_testid": "calendar-add-wednesday",
+          "dom_path": "main#main-content>div>section>ul>li:nth-of-type(2)>button",
+          "text": "Add Wednesday session to calendar",
+          "accessible_name": "Add Wednesday session to calendar",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S009",
+      "focused_state_name": "result"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Add Wednesday session to calendar",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"calendar-add-wednesday\"]",
+          "data_testid": "calendar-add-wednesday",
+          "dom_path": "main#main-content>div>section>ul>li:nth-of-type(2)>button",
+          "text": "Add Wednesday session to calendar",
+          "accessible_name": "Add Wednesday session to calendar",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "clean-reference-course-cp-sem-068-clean-wednesday",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

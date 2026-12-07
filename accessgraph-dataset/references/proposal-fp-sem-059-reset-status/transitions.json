@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate Apply filters",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"apply-filters\"]",
+        "data_testid": "apply-filters",
+        "dom_path": "div#filters-panel>button:nth-of-type(1)",
+        "text": "Apply filters",
+        "accessible_name": "Apply filters",
+        "button_type": "button",
+        "tag_name": "button"
+      }
+    }
+  }
+]

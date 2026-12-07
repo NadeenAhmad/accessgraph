@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:54460/transactions?account=everyday",
+      "route": "/transactions",
+      "title": "Everyday account transactions | Fennick Bank",
+      "html_hash": "33e1d4c4a4bf8921379fdb34a51cebf22bdbf19670f16748e50e0cf764b0b54b",
+      "dom_identity_hash": "d19e192cb5df4d321dfcbb63565e29d1faa652605777266524ef76dedfe3ac79",
+      "stable_state_key": "66001416b7906da91ca8565f9798e7e8bd5fdb33a403b288716f52d80eaff7a4",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S002",
+      "focused_state_name": "transactions"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:54460/transactions?account=everyday&page=3",
+      "route": "/transactions",
+      "title": "Everyday account transactions | Fennick Bank",
+      "html_hash": "704438c15dbacec056f769a98006c56cc570d96d9d385848b93d6ae9d89e1dbe",
+      "dom_identity_hash": "fc701cbf9bb320061d3e8961465c2ff518d0832c9c8ab2e7895c89723be8b759",
+      "stable_state_key": "83305aa8c98e74842c08df66e3aa411fdf746408476750263dac816262cf457d",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Page 3",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"pagination-page-3\"]",
+          "data_testid": "pagination-page-3",
+          "dom_path": "main#main-content>div>div>section:nth-of-type(4)>nav>ul>li:nth-of-type(3)>a",
+          "href": "/transactions?account=everyday&page=3",
+          "text": "Page 3",
+          "accessible_name": "Page 3",
+          "tag_name": "a"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S002",
+      "focused_state_name": "transactions-page-3-reference"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Page 3",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"pagination-page-3\"]",
+          "data_testid": "pagination-page-3",
+          "dom_path": "main#main-content>div>div>section:nth-of-type(4)>nav>ul>li:nth-of-type(3)>a",
+          "href": "/transactions?account=everyday&page=3",
+          "text": "Page 3",
+          "accessible_name": "Page 3",
+          "tag_name": "a"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "finance-portal",
+    "benchmark_name": "clean-reference-finance-page-3",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

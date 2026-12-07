@@ -1,0 +1,3506 @@
+{
+  "schema_version": "1",
+  "state_id": "state_0000",
+  "state_context": {
+    "depth": 0,
+    "parent_state": null,
+    "action_from_parent": null
+  },
+  "page": {
+    "url": "http://127.0.0.1:62706/course/spanish",
+    "title": "Conversational Spanish | Halden Academy",
+    "document_lang": "en",
+    "html_lang": "en",
+    "body_lang": null,
+    "page_lang": "en",
+    "body_text_sample": "Skip to main content Halden Academy Catalogue My courses Grades Enroll Help Catalogue Conversational Spanish Español conversacional A1 A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026. Example from the first unit You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?” Key vocabulary la biblioteca: t",
+    "body_text_length": 677
+  },
+  "referenced_elements": [
+    {
+      "element_id": "e_b807968a",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#example-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]/h2[1]",
+      "text": "Example from the first unit",
+      "accessible_name": "Example from the first unit",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 267.17,
+        "width": 1036,
+        "height": 36
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "24px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_4c9a9e11",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Example from the first unit",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_3a778c36",
+          "tag": "h1",
+          "text": "Español conversacional A1",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”",
+        "parent_text": "Example from the first unitYou will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”",
+        "section_heading": "Example from the first unit"
+      },
+      "raw_html": "<h2 id=\"example-heading\">Example from the first unit</h2>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_c07bad87",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#vocabulary-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[2]/h2[1]",
+      "text": "Key vocabulary",
+      "accessible_name": "Key vocabulary",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 366.98,
+        "width": 1036,
+        "height": 36
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "24px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_c2cebe08",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Key vocabulary",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b807968a",
+          "tag": "h2",
+          "text": "Example from the first unit",
+          "selector": "h2#example-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "la biblioteca: the libraryel horario: the timetablela tarea: the homework",
+        "parent_text": "Key vocabularyla biblioteca: the libraryel horario: the timetablela tarea: the homework",
+        "section_heading": "Key vocabulary"
+      },
+      "raw_html": "<h2 id=\"vocabulary-heading\">Key vocabulary</h2>",
+      "reference_type": "aria-labelledby"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "links": [
+    {
+      "element_id": "e_e352f840",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/a[1]",
+      "text": "Skip to main content",
+      "accessible_name": "Skip to main content",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 12,
+        "y": -48,
+        "width": 170.63,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Halden AcademyCatalogueMy coursesGradesEnrollHelp",
+        "parent_text": "Skip to main contentHalden AcademyCatalogueMy coursesGradesEnrollHelpCatalogueConversational SpanishEspañol conversacional A1A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026.Example from the first unitYou will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”Key vocabularyla biblioteca: the libraryel h",
+        "section_heading": ""
+      },
+      "raw_html": "<a class=\"skip-link\" href=\"#main-content\" data-testid=\"skip-link\">Skip to main content</a>",
+      "href": "#main-content",
+      "target": null
+    },
+    {
+      "element_id": "e_a57f6226",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/p[1]/a[1]",
+      "text": "Halden Academy",
+      "accessible_name": "Halden Academy home",
+      "aria_label": "Halden Academy home",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 17,
+        "width": 178.42,
+        "height": 30
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "22.4px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "p",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_c3e549a8",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "Halden Academy Catalogue My courses Grades Enroll Help",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Halden Academy",
+        "section_heading": ""
+      },
+      "raw_html": "<a aria-label=\"Halden Academy home\" data-testid=\"home-link\" href=\"/catalog\">Halden Academy</a>",
+      "href": "/catalog",
+      "target": null
+    },
+    {
+      "element_id": "e_0bb84fd7",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "text": "Catalogue",
+      "accessible_name": "Catalogue",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 804.34,
+        "y": 21.8,
+        "width": 71.7,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a37ea300",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Catalogue",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/catalog\">Catalogue</a>",
+      "href": "/catalog",
+      "target": null
+    },
+    {
+      "element_id": "e_f0da03b7",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "text": "My courses",
+      "accessible_name": "My courses",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 896.05,
+        "y": 21.8,
+        "width": 79.83,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a37ea300",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "My courses",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/my-courses\">My courses</a>",
+      "href": "/my-courses",
+      "target": null
+    },
+    {
+      "element_id": "e_72ac9928",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[3]/a[1]",
+      "text": "Grades",
+      "accessible_name": "Grades",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 995.88,
+        "y": 21.8,
+        "width": 49.27,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a37ea300",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Grades",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/grades\">Grades</a>",
+      "href": "/grades",
+      "target": null
+    },
+    {
+      "element_id": "e_473120c9",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[4]/a[1]",
+      "text": "Enroll",
+      "accessible_name": "Enroll",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1065.14,
+        "y": 21.8,
+        "width": 39.84,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a37ea300",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Enroll",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/enroll\">Enroll</a>",
+      "href": "/enroll",
+      "target": null
+    },
+    {
+      "element_id": "e_122a1efd",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[5]/a[1]",
+      "text": "Help",
+      "accessible_name": "Help",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1124.98,
+        "y": 21.8,
+        "width": 33.02,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a37ea300",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Help",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/help\">Help</a>",
+      "href": "/help",
+      "target": null
+    },
+    {
+      "element_id": "e_0353bdaa",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/nav[1]/ol[1]/li[1]/a[1]",
+      "text": "Catalogue",
+      "accessible_name": "Catalogue",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 80.61,
+        "width": 71.7,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_91fe8d9b",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Breadcrumb",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Catalogue",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/catalog\">Catalogue</a>",
+      "href": "/catalog",
+      "target": null
+    },
+    {
+      "element_id": "e_66cf5fe5",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/p[2]/a[1]",
+      "text": "Read the course introduction (in Spanish)",
+      "accessible_name": "Read the course introduction (in Spanish)",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 511.89,
+        "width": 290.63,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "p",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_21585128",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Catalogue Conversational Spanish Español conversacional A1 A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026. Example from the first unit You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?” Key vocabulary la biblioteca: the library el horario: the timetable la tarea: the homework Read the course",
+          "selector": "main#main-content"
+        },
+        "nearest_heading": {
+          "element_id": "e_c07bad87",
+          "tag": "h2",
+          "text": "Key vocabulary",
+          "selector": "h2#vocabulary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Read the course introduction (in Spanish)",
+        "section_heading": "Español conversacional A1"
+      },
+      "raw_html": "<a data-testid=\"spanish-intro-link\" href=\"/course/spanish/intro\">Read the course introduction (in Spanish)</a>",
+      "href": "/course/spanish/intro",
+      "target": null
+    }
+  ],
+  "buttons": [],
+  "forms": [],
+  "form_controls": [],
+  "headings": [
+    {
+      "element_id": "e_3a778c36",
+      "kind": "heading",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/h1[1]",
+      "text": "Español conversacional A1",
+      "accessible_name": "Español conversacional A1",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 125.05,
+        "width": 1036,
+        "height": 48
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "32px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_21585128",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Catalogue Conversational Spanish Español conversacional A1 A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026. Example from the first unit You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?” Key vocabulary la biblioteca: the library el horario: the timetable la tarea: the homework Read the course",
+          "selector": "main#main-content"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CatalogueConversational Spanish A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026.",
+        "parent_text": "CatalogueConversational SpanishEspañol conversacional A1A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026.Example from the first unitYou will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”Key vocabularyla biblioteca: the libraryel horario: the timetablela tarea: the homeworkRead the course introducti",
+        "section_heading": "Español conversacional A1"
+      },
+      "raw_html": "<h1 tabindex=\"-1\" lang=\"es\">Español conversacional A1</h1>",
+      "level": 1,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?” la biblioteca: the library el horario: the timetable la tarea: the homework Read the course introduction (in Spanish) Read the course introduction (in Spanish)",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 3,
+          "list_items": 3,
+          "buttons": 0,
+          "links": 1,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 7,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_020f7bba",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz"
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_fec13fd7",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_13f6df36",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "la biblioteca: the library"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_63b47141",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "el horario: the timetable"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_6e995caa",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(3)",
+            "text": "la tarea: the homework"
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_715bed17",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(2)",
+            "text": "Read the course introduction (in Spanish)"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_66cf5fe5",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Read the course introduction (in Spanish)"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_b807968a",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#example-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]/h2[1]",
+      "text": "Example from the first unit",
+      "accessible_name": "Example from the first unit",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 267.17,
+        "width": 1036,
+        "height": 36
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "24px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_4c9a9e11",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Example from the first unit",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_3a778c36",
+          "tag": "h1",
+          "text": "Español conversacional A1",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”",
+        "parent_text": "Example from the first unitYou will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”",
+        "section_heading": "Example from the first unit"
+      },
+      "raw_html": "<h2 id=\"example-heading\">Example from the first unit</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 1,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_fec13fd7",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_c07bad87",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#vocabulary-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[2]/h2[1]",
+      "text": "Key vocabulary",
+      "accessible_name": "Key vocabulary",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 366.98,
+        "width": 1036,
+        "height": 36
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "24px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_c2cebe08",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Key vocabulary",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b807968a",
+          "tag": "h2",
+          "text": "Example from the first unit",
+          "selector": "h2#example-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "la biblioteca: the libraryel horario: the timetablela tarea: the homework",
+        "parent_text": "Key vocabularyla biblioteca: the libraryel horario: the timetablela tarea: the homework",
+        "section_heading": "Key vocabulary"
+      },
+      "raw_html": "<h2 id=\"vocabulary-heading\">Key vocabulary</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "la biblioteca: the library el horario: the timetable la tarea: the homework",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 3,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 3,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "list_item",
+            "element_id": "e_13f6df36",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "la biblioteca: the library"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_63b47141",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "el horario: the timetable"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_6e995caa",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(3)",
+            "text": "la tarea: the homework"
+          }
+        ]
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "element_id": "e_c3e549a8",
+      "kind": "landmark",
+      "tag": "header",
+      "role": null,
+      "selector": "header:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]",
+      "text": "Halden Academy Catalogue My courses Grades Enroll Help",
+      "accessible_name": "Halden Academy Catalogue My courses Grades Enroll Help",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 16,
+        "width": 1036,
+        "height": 47.61
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Skip to main content CatalogueConversational SpanishEspañol conversacional A1A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026.Example f",
+        "parent_text": "Skip to main contentHalden AcademyCatalogueMy coursesGradesEnrollHelpCatalogueConversational SpanishEspañol conversacional A1A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026.Example from the first unitYou will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”Key vocabularyla biblioteca: the libraryel h",
+        "section_heading": ""
+      },
+      "raw_html": "<header class=\"site-header\"><p class=\"site-name\"><a aria-label=\"Halden Academy home\" data-testid=\"home-link\" href=\"/catalog\">Halden Academy</a></p><nav aria-label=\"Main\" class=\"main-nav\"><ul><li><a href=\"/catalog\">Catalogue</a></li><li><a href=\"/my-courses\">My courses</a></li><li><a href=\"/grades\">Grades</a></li><li><a href=\"/enroll\">Enroll</a></li><li><a href=\"/help\">Help</a></li></ul></nav></header>",
+      "text_sample": "Halden Academy Catalogue My courses Grades Enroll Help"
+    },
+    {
+      "element_id": "e_a37ea300",
+      "kind": "landmark",
+      "tag": "nav",
+      "role": null,
+      "selector": "nav:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]",
+      "text": "Catalogue My courses Grades Enroll Help",
+      "accessible_name": "Main",
+      "aria_label": "Main",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 804.34,
+        "y": 20.8,
+        "width": 353.66,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "header",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Halden Academy",
+        "parent_text": "Halden AcademyCatalogueMy coursesGradesEnrollHelp",
+        "section_heading": ""
+      },
+      "raw_html": "<nav aria-label=\"Main\" class=\"main-nav\"><ul><li><a href=\"/catalog\">Catalogue</a></li><li><a href=\"/my-courses\">My courses</a></li><li><a href=\"/grades\">Grades</a></li><li><a href=\"/enroll\">Enroll</a></li><li><a href=\"/help\">Help</a></li></ul></nav>",
+      "text_sample": "Catalogue My courses Grades Enroll Help"
+    },
+    {
+      "element_id": "e_21585128",
+      "kind": "landmark",
+      "tag": "main",
+      "role": null,
+      "selector": "main#main-content",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]",
+      "text": "Catalogue Conversational Spanish Español conversacional A1 A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026. Example from the first unit You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?” Key vocabulary la biblioteca: the library el horario: the timetable la tarea: the homework Read the course ",
+      "accessible_name": "Catalogue Conversational Spanish Español conversacional A1 A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026. Example from the first unit You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?” Key vocabulary la biblioteca: the library el horario: the timetable la tarea: the homework Read the course",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 63.61,
+        "width": 1036,
+        "height": 503.28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Halden AcademyCatalogueMy coursesGradesEnrollHelp",
+        "parent_text": "Skip to main contentHalden AcademyCatalogueMy coursesGradesEnrollHelpCatalogueConversational SpanishEspañol conversacional A1A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026.Example from the first unitYou will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”Key vocabularyla biblioteca: the libraryel h",
+        "section_heading": "Español conversacional A1"
+      },
+      "raw_html": "<main id=\"main-content\" tabindex=\"-1\" class=\"site-main\"><div data-testid=\"route-course-spanish\" class=\"route route-course-spanish\"><nav aria-label=\"Breadcrumb\" class=\"breadcrumb\"><ol><li><a href=\"/catalog\">Catalogue</a></li><li><span aria-current=\"page\">Conversational Spanish</span></li></ol></nav><h1 tabindex=\"-1\" lang=\"es\">Español conversacional A1</h1><p class=\"lead\">A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about yo",
+      "text_sample": "Catalogue Conversational Spanish Español conversacional A1 A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026. Example from the first unit You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?” Key vocabulary la biblioteca: the library el horario: the timetable la tarea: the homework Read the course "
+    },
+    {
+      "element_id": "e_91fe8d9b",
+      "kind": "landmark",
+      "tag": "nav",
+      "role": null,
+      "selector": "nav:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/nav[1]",
+      "text": "Catalogue Conversational Spanish",
+      "accessible_name": "Breadcrumb",
+      "aria_label": "Breadcrumb",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 79.61,
+        "width": 1036,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Español conversacional A1",
+        "parent_text": "CatalogueConversational SpanishEspañol conversacional A1A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026.Example from the first unitYou will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”Key vocabularyla biblioteca: the libraryel horario: the timetablela tarea: the homeworkRead the course introducti",
+        "section_heading": ""
+      },
+      "raw_html": "<nav aria-label=\"Breadcrumb\" class=\"breadcrumb\"><ol><li><a href=\"/catalog\">Catalogue</a></li><li><span aria-current=\"page\">Conversational Spanish</span></li></ol></nav>",
+      "text_sample": "Catalogue Conversational Spanish"
+    },
+    {
+      "element_id": "e_4c9a9e11",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]",
+      "text": "Example from the first unit You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”",
+      "accessible_name": "Example from the first unit",
+      "aria_label": null,
+      "aria_labelledby": "example-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 267.17,
+        "width": 1036,
+        "height": 79.91
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_3a778c36",
+          "tag": "h1",
+          "text": "Español conversacional A1",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026. Key vocabularyla biblioteca: the libraryel horario: the timetablela tarea: the homework",
+        "parent_text": "CatalogueConversational SpanishEspañol conversacional A1A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026.Example from the first unitYou will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”Key vocabularyla biblioteca: the libraryel horario: the timetablela tarea: the homeworkRead the course introducti",
+        "section_heading": "Example from the first unit"
+      },
+      "raw_html": "<section aria-labelledby=\"example-heading\"><h2 id=\"example-heading\">Example from the first unit</h2><p>You will learn to ask where places are on campus. For example, <q lang=\"pt\" data-testid=\"example-sentence\">¿Dónde está la biblioteca?</q> means “Where is the library?”</p></section>",
+      "text_sample": "Example from the first unit You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”"
+    },
+    {
+      "element_id": "e_c2cebe08",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[2]",
+      "text": "Key vocabulary la biblioteca: the library el horario: the timetable la tarea: the homework",
+      "accessible_name": "Key vocabulary",
+      "aria_label": null,
+      "aria_labelledby": "vocabulary-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 366.98,
+        "width": 1036,
+        "height": 127.91
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_b807968a",
+          "tag": "h2",
+          "text": "Example from the first unit",
+          "selector": "h2#example-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Example from the first unitYou will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?” Read the course introduction (in Spanish)",
+        "parent_text": "CatalogueConversational SpanishEspañol conversacional A1A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026.Example from the first unitYou will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”Key vocabularyla biblioteca: the libraryel horario: the timetablela tarea: the homeworkRead the course introducti",
+        "section_heading": "Key vocabulary"
+      },
+      "raw_html": "<section aria-labelledby=\"vocabulary-heading\"><h2 id=\"vocabulary-heading\">Key vocabulary</h2><ul class=\"vocabulary\"><li><span lang=\"es\" data-testid=\"vocab-term-library\">la biblioteca</span>: <span data-testid=\"vocab-gloss-library\">the library</span></li><li><span lang=\"es\">el horario</span>: <span>the timetable</span></li><li><span lang=\"es\">la tarea</span>: <span>the homework</span></li></ul></section>",
+      "text_sample": "Key vocabulary la biblioteca: the library el horario: the timetable la tarea: the homework"
+    },
+    {
+      "element_id": "e_24bb74a4",
+      "kind": "landmark",
+      "tag": "footer",
+      "role": null,
+      "selector": "footer#site-footer",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/footer[1]",
+      "text": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+      "accessible_name": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 566.89,
+        "width": 1036,
+        "height": 54
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(79, 86, 80)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_c07bad87",
+          "tag": "h2",
+          "text": "Key vocabulary",
+          "selector": "h2#vocabulary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Skip to main contentHalden AcademyCatalogueMy coursesGradesEnrollHelpCatalogueConversational SpanishEspañol conversacional A1A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026.Example from the first unitYou will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”Key vocabularyla biblioteca: the libraryel h",
+        "section_heading": "Key vocabulary"
+      },
+      "raw_html": "<footer id=\"site-footer\" data-testid=\"site-footer\" class=\"site-footer\"><p>© 2026 Halden Academy. Courses, people and data on this site are fictional.</p></footer>",
+      "text_sample": "© 2026 Halden Academy. Courses, people and data on this site are fictional."
+    }
+  ],
+  "tables": [],
+  "language_samples": [
+    {
+      "element_id": "e_82bac031",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/p[1]",
+      "text": "Halden Academy",
+      "accessible_name": "Halden Academy",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 16,
+        "width": 178.42,
+        "height": 33.61
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "22.4px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "header",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_c3e549a8",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "Halden Academy Catalogue My courses Grades Enroll Help",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CatalogueMy coursesGradesEnrollHelp",
+        "parent_text": "Halden AcademyCatalogueMy coursesGradesEnrollHelp",
+        "section_heading": ""
+      },
+      "raw_html": "<p class=\"site-name\"><a aria-label=\"Halden Academy home\" data-testid=\"home-link\" href=\"/catalog\">Halden Academy</a></p>",
+      "language_text": "Halden Academy",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_fee6481c",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]",
+      "text": "My courses",
+      "accessible_name": "My courses",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 896.05,
+        "y": 20.8,
+        "width": 79.83,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a37ea300",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Catalogue Grades",
+        "parent_text": "CatalogueMy coursesGradesEnrollHelp",
+        "section_heading": ""
+      },
+      "raw_html": "<li><a href=\"/my-courses\">My courses</a></li>",
+      "language_text": "My courses",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_00cf4f0d",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/nav[1]/ol[1]/li[2]",
+      "text": "Conversational Spanish",
+      "accessible_name": "Conversational Spanish",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 201.7,
+        "y": 79.61,
+        "width": 178.05,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_91fe8d9b",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Breadcrumb",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Catalogue",
+        "parent_text": "CatalogueConversational Spanish",
+        "section_heading": ""
+      },
+      "raw_html": "<li><span aria-current=\"page\">Conversational Spanish</span></li>",
+      "language_text": "Conversational Spanish",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_3a778c36",
+      "kind": "language_sample",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/h1[1]",
+      "text": "Español conversacional A1",
+      "accessible_name": "Español conversacional A1",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 125.05,
+        "width": 1036,
+        "height": 48
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "32px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_21585128",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Catalogue Conversational Spanish Español conversacional A1 A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026. Example from the first unit You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?” Key vocabulary la biblioteca: the library el horario: the timetable la tarea: the homework Read the course",
+          "selector": "main#main-content"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CatalogueConversational Spanish A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026.",
+        "parent_text": "CatalogueConversational SpanishEspañol conversacional A1A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026.Example from the first unitYou will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”Key vocabularyla biblioteca: the libraryel horario: the timetablela tarea: the homeworkRead the course introducti",
+        "section_heading": "Español conversacional A1"
+      },
+      "raw_html": "<h1 tabindex=\"-1\" lang=\"es\">Español conversacional A1</h1>",
+      "language_text": "Español conversacional A1",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "es",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_020f7bba",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/p[1]",
+      "text": "A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026.",
+      "accessible_name": "A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 194.48,
+        "width": 1036,
+        "height": 52.78
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "17.6px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_21585128",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Catalogue Conversational Spanish Español conversacional A1 A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026. Example from the first unit You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?” Key vocabulary la biblioteca: the library el horario: the timetable la tarea: the homework Read the course",
+          "selector": "main#main-content"
+        },
+        "nearest_heading": {
+          "element_id": "e_3a778c36",
+          "tag": "h1",
+          "text": "Español conversacional A1",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Español conversacional A1 Example from the first unitYou will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”",
+        "parent_text": "CatalogueConversational SpanishEspañol conversacional A1A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026.Example from the first unitYou will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”Key vocabularyla biblioteca: the libraryel horario: the timetablela tarea: the homeworkRead the course introducti",
+        "section_heading": "Español conversacional A1"
+      },
+      "raw_html": "<p class=\"lead\">A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026.</p>",
+      "language_text": "A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026.",
+      "word_count": 27,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_b807968a",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#example-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]/h2[1]",
+      "text": "Example from the first unit",
+      "accessible_name": "Example from the first unit",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 267.17,
+        "width": 1036,
+        "height": 36
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "24px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_4c9a9e11",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Example from the first unit",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_3a778c36",
+          "tag": "h1",
+          "text": "Español conversacional A1",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”",
+        "parent_text": "Example from the first unitYou will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”",
+        "section_heading": "Example from the first unit"
+      },
+      "raw_html": "<h2 id=\"example-heading\">Example from the first unit</h2>",
+      "language_text": "Example from the first unit",
+      "word_count": 5,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_fec13fd7",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]/p[1]",
+      "text": "You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”",
+      "accessible_name": "You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 323.08,
+        "width": 1036,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_4c9a9e11",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Example from the first unit",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b807968a",
+          "tag": "h2",
+          "text": "Example from the first unit",
+          "selector": "h2#example-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Example from the first unit",
+        "parent_text": "Example from the first unitYou will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”",
+        "section_heading": "Example from the first unit"
+      },
+      "raw_html": "<p>You will learn to ask where places are on campus. For example, <q lang=\"pt\" data-testid=\"example-sentence\">¿Dónde está la biblioteca?</q> means “Where is the library?”</p>",
+      "language_text": "You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”",
+      "word_count": 21,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_c4329d9d",
+      "kind": "language_sample",
+      "tag": "q",
+      "role": null,
+      "selector": "q:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]/p[1]/q[1]",
+      "text": "¿Dónde está la biblioteca?",
+      "accessible_name": "¿Dónde está la biblioteca?",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 567.25,
+        "y": 324.08,
+        "width": 196.86,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "p",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_4c9a9e11",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Example from the first unit",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b807968a",
+          "tag": "h2",
+          "text": "Example from the first unit",
+          "selector": "h2#example-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”",
+        "section_heading": "Example from the first unit"
+      },
+      "raw_html": "<q lang=\"pt\" data-testid=\"example-sentence\">¿Dónde está la biblioteca?</q>",
+      "language_text": "¿Dónde está la biblioteca?",
+      "word_count": 4,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "pt",
+      "ancestor_lang": "",
+      "effective_lang": "pt"
+    },
+    {
+      "element_id": "e_c07bad87",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#vocabulary-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[2]/h2[1]",
+      "text": "Key vocabulary",
+      "accessible_name": "Key vocabulary",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 366.98,
+        "width": 1036,
+        "height": 36
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "24px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_c2cebe08",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Key vocabulary",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b807968a",
+          "tag": "h2",
+          "text": "Example from the first unit",
+          "selector": "h2#example-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "la biblioteca: the libraryel horario: the timetablela tarea: the homework",
+        "parent_text": "Key vocabularyla biblioteca: the libraryel horario: the timetablela tarea: the homework",
+        "section_heading": "Key vocabulary"
+      },
+      "raw_html": "<h2 id=\"vocabulary-heading\">Key vocabulary</h2>",
+      "language_text": "Key vocabulary",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_13f6df36",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[2]/ul[1]/li[1]",
+      "text": "la biblioteca: the library",
+      "accessible_name": "la biblioteca: the library",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 162,
+        "y": 422.89,
+        "width": 996,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_c2cebe08",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Key vocabulary",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c07bad87",
+          "tag": "h2",
+          "text": "Key vocabulary",
+          "selector": "h2#vocabulary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "el horario: the timetable",
+        "parent_text": "la biblioteca: the libraryel horario: the timetablela tarea: the homework",
+        "section_heading": "Key vocabulary"
+      },
+      "raw_html": "<li><span lang=\"es\" data-testid=\"vocab-term-library\">la biblioteca</span>: <span data-testid=\"vocab-gloss-library\">the library</span></li>",
+      "language_text": "la biblioteca: the library",
+      "word_count": 4,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_5dda0d19",
+      "kind": "language_sample",
+      "tag": "span",
+      "role": null,
+      "selector": "span:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[2]/ul[1]/li[1]/span[1]",
+      "text": "la biblioteca",
+      "accessible_name": "la biblioteca",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 162,
+        "y": 423.89,
+        "width": 85.53,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_c2cebe08",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Key vocabulary",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c07bad87",
+          "tag": "h2",
+          "text": "Key vocabulary",
+          "selector": "h2#vocabulary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "the library",
+        "parent_text": "la biblioteca: the library",
+        "section_heading": "Key vocabulary"
+      },
+      "raw_html": "<span lang=\"es\" data-testid=\"vocab-term-library\">la biblioteca</span>",
+      "language_text": "la biblioteca",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "es",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_63b47141",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[2]/ul[1]/li[2]",
+      "text": "el horario: the timetable",
+      "accessible_name": "el horario: the timetable",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 162,
+        "y": 446.89,
+        "width": 996,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_c2cebe08",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Key vocabulary",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c07bad87",
+          "tag": "h2",
+          "text": "Key vocabulary",
+          "selector": "h2#vocabulary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "la biblioteca: the library la tarea: the homework",
+        "parent_text": "la biblioteca: the libraryel horario: the timetablela tarea: the homework",
+        "section_heading": "Key vocabulary"
+      },
+      "raw_html": "<li><span lang=\"es\">el horario</span>: <span>the timetable</span></li>",
+      "language_text": "el horario: the timetable",
+      "word_count": 4,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_6addcf1e",
+      "kind": "language_sample",
+      "tag": "span",
+      "role": null,
+      "selector": "span:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[2]/ul[1]/li[2]/span[1]",
+      "text": "el horario",
+      "accessible_name": "el horario",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 162,
+        "y": 447.89,
+        "width": 67.58,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_c2cebe08",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Key vocabulary",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c07bad87",
+          "tag": "h2",
+          "text": "Key vocabulary",
+          "selector": "h2#vocabulary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "the timetable",
+        "parent_text": "el horario: the timetable",
+        "section_heading": "Key vocabulary"
+      },
+      "raw_html": "<span lang=\"es\">el horario</span>",
+      "language_text": "el horario",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "es",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_6e995caa",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(3)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[2]/ul[1]/li[3]",
+      "text": "la tarea: the homework",
+      "accessible_name": "la tarea: the homework",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 162,
+        "y": 470.89,
+        "width": 996,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_c2cebe08",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Key vocabulary",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c07bad87",
+          "tag": "h2",
+          "text": "Key vocabulary",
+          "selector": "h2#vocabulary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "el horario: the timetable",
+        "parent_text": "la biblioteca: the libraryel horario: the timetablela tarea: the homework",
+        "section_heading": "Key vocabulary"
+      },
+      "raw_html": "<li><span lang=\"es\">la tarea</span>: <span>the homework</span></li>",
+      "language_text": "la tarea: the homework",
+      "word_count": 4,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_bece27e4",
+      "kind": "language_sample",
+      "tag": "span",
+      "role": null,
+      "selector": "span:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[2]/ul[1]/li[3]/span[1]",
+      "text": "la tarea",
+      "accessible_name": "la tarea",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 162,
+        "y": 471.89,
+        "width": 52.03,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_c2cebe08",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Key vocabulary",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c07bad87",
+          "tag": "h2",
+          "text": "Key vocabulary",
+          "selector": "h2#vocabulary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "the homework",
+        "parent_text": "la tarea: the homework",
+        "section_heading": "Key vocabulary"
+      },
+      "raw_html": "<span lang=\"es\">la tarea</span>",
+      "language_text": "la tarea",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "es",
+      "ancestor_lang": "",
+      "effective_lang": "es"
+    },
+    {
+      "element_id": "e_715bed17",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/p[2]",
+      "text": "Read the course introduction (in Spanish)",
+      "accessible_name": "Read the course introduction (in Spanish)",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 510.89,
+        "width": 1036,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_21585128",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Catalogue Conversational Spanish Español conversacional A1 A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026. Example from the first unit You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?” Key vocabulary la biblioteca: the library el horario: the timetable la tarea: the homework Read the course",
+          "selector": "main#main-content"
+        },
+        "nearest_heading": {
+          "element_id": "e_c07bad87",
+          "tag": "h2",
+          "text": "Key vocabulary",
+          "selector": "h2#vocabulary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Key vocabularyla biblioteca: the libraryel horario: the timetablela tarea: the homework",
+        "parent_text": "CatalogueConversational SpanishEspañol conversacional A1A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026.Example from the first unitYou will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”Key vocabularyla biblioteca: the libraryel horario: the timetablela tarea: the homeworkRead the course introducti",
+        "section_heading": "Español conversacional A1"
+      },
+      "raw_html": "<p><a data-testid=\"spanish-intro-link\" href=\"/course/spanish/intro\">Read the course introduction (in Spanish)</a></p>",
+      "language_text": "Read the course introduction (in Spanish)",
+      "word_count": 6,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_6d694b47",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/footer[1]/p[1]",
+      "text": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+      "accessible_name": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 596.89,
+        "width": 1036,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(79, 86, 80)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "footer",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_24bb74a4",
+          "tag": "footer",
+          "role": "",
+          "accessible_name": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+          "selector": "footer#site-footer"
+        },
+        "nearest_heading": {
+          "element_id": "e_c07bad87",
+          "tag": "h2",
+          "text": "Key vocabulary",
+          "selector": "h2#vocabulary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+        "section_heading": "Key vocabulary"
+      },
+      "raw_html": "<p>© 2026 Halden Academy. Courses, people and data on this site are fictional.</p>",
+      "language_text": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+      "word_count": 13,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    }
+  ],
+  "visual_cues": [
+    {
+      "element_id": "e_eeb7cc56",
+      "kind": "visual_cue",
+      "tag": "span",
+      "role": null,
+      "selector": "span:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/nav[1]/ol[1]/li[2]/span[1]",
+      "text": "Conversational Spanish",
+      "accessible_name": "Conversational Spanish",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 215.94,
+        "y": 80.61,
+        "width": 163.81,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_91fe8d9b",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Breadcrumb",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Conversational Spanish",
+        "section_heading": ""
+      },
+      "raw_html": "<span aria-current=\"page\">Conversational Spanish</span>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "page",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    }
+  ],
+  "focusables": [
+    {
+      "element_id": "e_e352f840",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/a[1]",
+      "text": "Skip to main content",
+      "accessible_name": "Skip to main content",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 12,
+        "y": -48,
+        "width": 170.63,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Halden AcademyCatalogueMy coursesGradesEnrollHelp",
+        "parent_text": "Skip to main contentHalden AcademyCatalogueMy coursesGradesEnrollHelpCatalogueConversational SpanishEspañol conversacional A1A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026.Example from the first unitYou will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?”Key vocabularyla biblioteca: the libraryel h",
+        "section_heading": ""
+      },
+      "raw_html": "<a class=\"skip-link\" href=\"#main-content\" data-testid=\"skip-link\">Skip to main content</a>",
+      "href": "#main-content",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 0,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_a57f6226",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/p[1]/a[1]",
+      "text": "Halden Academy",
+      "accessible_name": "Halden Academy home",
+      "aria_label": "Halden Academy home",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 17,
+        "width": 178.42,
+        "height": 30
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "22.4px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "p",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_c3e549a8",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "Halden Academy Catalogue My courses Grades Enroll Help",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Halden Academy",
+        "section_heading": ""
+      },
+      "raw_html": "<a aria-label=\"Halden Academy home\" data-testid=\"home-link\" href=\"/catalog\">Halden Academy</a>",
+      "href": "/catalog",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 1,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_0bb84fd7",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "text": "Catalogue",
+      "accessible_name": "Catalogue",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 804.34,
+        "y": 21.8,
+        "width": 71.7,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a37ea300",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Catalogue",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/catalog\">Catalogue</a>",
+      "href": "/catalog",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 2,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_f0da03b7",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "text": "My courses",
+      "accessible_name": "My courses",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 896.05,
+        "y": 21.8,
+        "width": 79.83,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a37ea300",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "My courses",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/my-courses\">My courses</a>",
+      "href": "/my-courses",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 3,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_72ac9928",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[3]/a[1]",
+      "text": "Grades",
+      "accessible_name": "Grades",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 995.88,
+        "y": 21.8,
+        "width": 49.27,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a37ea300",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Grades",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/grades\">Grades</a>",
+      "href": "/grades",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 4,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_473120c9",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[4]/a[1]",
+      "text": "Enroll",
+      "accessible_name": "Enroll",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1065.14,
+        "y": 21.8,
+        "width": 39.84,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a37ea300",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Enroll",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/enroll\">Enroll</a>",
+      "href": "/enroll",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 5,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_122a1efd",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[5]/a[1]",
+      "text": "Help",
+      "accessible_name": "Help",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1124.98,
+        "y": 21.8,
+        "width": 33.02,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a37ea300",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Help",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/help\">Help</a>",
+      "href": "/help",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 6,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_0353bdaa",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/nav[1]/ol[1]/li[1]/a[1]",
+      "text": "Catalogue",
+      "accessible_name": "Catalogue",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 80.61,
+        "width": 71.7,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_91fe8d9b",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Breadcrumb",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Catalogue",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/catalog\">Catalogue</a>",
+      "href": "/catalog",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 7,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_66cf5fe5",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/p[2]/a[1]",
+      "text": "Read the course introduction (in Spanish)",
+      "accessible_name": "Read the course introduction (in Spanish)",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 511.89,
+        "width": 290.63,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "p",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_21585128",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Catalogue Conversational Spanish Español conversacional A1 A conversational Spanish course for complete beginners. You will practise greetings, asking for directions and talking about your studies. Taught by Carmen Ruiz. Starts 2 November 2026. Example from the first unit You will learn to ask where places are on campus. For example, ¿Dónde está la biblioteca? means “Where is the library?” Key vocabulary la biblioteca: the library el horario: the timetable la tarea: the homework Read the course",
+          "selector": "main#main-content"
+        },
+        "nearest_heading": {
+          "element_id": "e_c07bad87",
+          "tag": "h2",
+          "text": "Key vocabulary",
+          "selector": "h2#vocabulary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Read the course introduction (in Spanish)",
+        "section_heading": "Español conversacional A1"
+      },
+      "raw_html": "<a data-testid=\"spanish-intro-link\" href=\"/course/spanish/intro\">Read the course introduction (in Spanish)</a>",
+      "href": "/course/spanish/intro",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 8,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "focus_order": [
+    {
+      "order": 1,
+      "element_id": "e_e352f840"
+    },
+    {
+      "order": 2,
+      "element_id": "e_a57f6226"
+    },
+    {
+      "order": 3,
+      "element_id": "e_0bb84fd7"
+    },
+    {
+      "order": 4,
+      "element_id": "e_f0da03b7"
+    },
+    {
+      "order": 5,
+      "element_id": "e_72ac9928"
+    },
+    {
+      "order": 6,
+      "element_id": "e_473120c9"
+    },
+    {
+      "order": 7,
+      "element_id": "e_122a1efd"
+    },
+    {
+      "order": 8,
+      "element_id": "e_0353bdaa"
+    },
+    {
+      "order": 9,
+      "element_id": "e_66cf5fe5"
+    }
+  ],
+  "focus_traversal": [
+    {
+      "selector": "a.skip-link",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Skip to main content",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 0,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 12,
+        "y": 12,
+        "width": 170.63,
+        "height": 40
+      },
+      "order": 1
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/p[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Halden Academy",
+      "accessible_name_hint": "Halden Academy home",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 1,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 122,
+        "y": 17,
+        "width": 178.42,
+        "height": 30
+      },
+      "order": 2
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Catalogue",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 2,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 804.34,
+        "y": 21.8,
+        "width": 71.7,
+        "height": 21
+      },
+      "order": 3
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "My courses",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 3,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 896.05,
+        "y": 21.8,
+        "width": 79.83,
+        "height": 21
+      },
+      "order": 4
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[3]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Grades",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 4,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 995.88,
+        "y": 21.8,
+        "width": 49.27,
+        "height": 21
+      },
+      "order": 5
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[4]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Enroll",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 5,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1065.14,
+        "y": 21.8,
+        "width": 39.84,
+        "height": 21
+      },
+      "order": 6
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[5]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Help",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 6,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1124.98,
+        "y": 21.8,
+        "width": 33.02,
+        "height": 21
+      },
+      "order": 7
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/nav[1]/ol[1]/li[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Catalogue",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 7,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 122,
+        "y": 80.61,
+        "width": 71.7,
+        "height": 21
+      },
+      "order": 8
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/p[2]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Read the course introduction (in Spanish)",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 8,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 122,
+        "y": 511.89,
+        "width": 290.63,
+        "height": 21
+      },
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_c3e549a8",
+      "to_element_id": "e_a57f6226",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a37ea300",
+      "to_element_id": "e_0bb84fd7",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a37ea300",
+      "to_element_id": "e_f0da03b7",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a37ea300",
+      "to_element_id": "e_72ac9928",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a37ea300",
+      "to_element_id": "e_473120c9",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a37ea300",
+      "to_element_id": "e_122a1efd",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_91fe8d9b",
+      "to_element_id": "e_0353bdaa",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_21585128",
+      "to_element_id": "e_66cf5fe5",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c07bad87",
+      "to_element_id": "e_66cf5fe5",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_b807968a",
+      "to_element_id": "e_4c9a9e11",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_c07bad87",
+      "to_element_id": "e_c2cebe08",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_c3e549a8",
+      "to_element_id": "e_82bac031",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a37ea300",
+      "to_element_id": "e_c32e94d6",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a37ea300",
+      "to_element_id": "e_fee6481c",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a37ea300",
+      "to_element_id": "e_5336d927",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a37ea300",
+      "to_element_id": "e_4e9e0ca2",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a37ea300",
+      "to_element_id": "e_7d1486c6",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_21585128",
+      "to_element_id": "e_08e6c0e7",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_91fe8d9b",
+      "to_element_id": "e_29e8f08b",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_91fe8d9b",
+      "to_element_id": "e_00cf4f0d",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_91fe8d9b",
+      "to_element_id": "e_eeb7cc56",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_21585128",
+      "to_element_id": "e_3a778c36",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_21585128",
+      "to_element_id": "e_020f7bba",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_3a778c36",
+      "to_element_id": "e_020f7bba",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_4c9a9e11",
+      "to_element_id": "e_b807968a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_3a778c36",
+      "to_element_id": "e_b807968a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_4c9a9e11",
+      "to_element_id": "e_fec13fd7",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b807968a",
+      "to_element_id": "e_fec13fd7",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_c2cebe08",
+      "to_element_id": "e_c07bad87",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b807968a",
+      "to_element_id": "e_c07bad87",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_c2cebe08",
+      "to_element_id": "e_13f6df36",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c07bad87",
+      "to_element_id": "e_13f6df36",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_c2cebe08",
+      "to_element_id": "e_5dda0d19",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c07bad87",
+      "to_element_id": "e_5dda0d19",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_c2cebe08",
+      "to_element_id": "e_50471c0f",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c07bad87",
+      "to_element_id": "e_50471c0f",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_c2cebe08",
+      "to_element_id": "e_63b47141",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c07bad87",
+      "to_element_id": "e_63b47141",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_c2cebe08",
+      "to_element_id": "e_6addcf1e",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c07bad87",
+      "to_element_id": "e_6addcf1e",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_c2cebe08",
+      "to_element_id": "e_5e1bba1c",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c07bad87",
+      "to_element_id": "e_5e1bba1c",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_c2cebe08",
+      "to_element_id": "e_6e995caa",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c07bad87",
+      "to_element_id": "e_6e995caa",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_c2cebe08",
+      "to_element_id": "e_bece27e4",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c07bad87",
+      "to_element_id": "e_bece27e4",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_c2cebe08",
+      "to_element_id": "e_b4e586c8",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c07bad87",
+      "to_element_id": "e_b4e586c8",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_21585128",
+      "to_element_id": "e_715bed17",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c07bad87",
+      "to_element_id": "e_715bed17",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_24bb74a4",
+      "to_element_id": "e_6d694b47",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c07bad87",
+      "to_element_id": "e_6d694b47",
+      "method": "nearest_preceding"
+    }
+  ],
+  "extraction_metadata": {
+    "status": "success",
+    "screenshot_path": "screenshot.png",
+    "truncated": false,
+    "truncation": {},
+    "limits": {
+      "max_text_length": 500,
+      "max_referenced_elements_per_state": 200,
+      "max_images_per_state": 100,
+      "max_videos_per_state": 50,
+      "max_media_cues_per_track": 500,
+      "max_media_track_wait_ms": 1500,
+      "max_links_per_state": 150,
+      "max_buttons_per_state": 100,
+      "max_forms_per_state": 50,
+      "max_form_controls_per_state": 200,
+      "max_headings_per_state": 100,
+      "max_landmarks_per_state": 50,
+      "max_tables_per_state": 50,
+      "max_language_samples_per_state": 120,
+      "max_visual_cues_per_state": 120,
+      "max_focusables_per_state": 250,
+      "max_focus_traversal_steps": 40,
+      "max_relationships_per_state": 500
+    }
+  },
+  "focus_traversal_metadata": {
+    "start_strategy": "focus_body_scroll_to_top_then_tab",
+    "max_steps": 40,
+    "captured_steps": 9,
+    "traversal_complete": true,
+    "partial": false,
+    "cycle_detected": false,
+    "stop_reason": "no_focusable_element",
+    "initial_focus_selector": "",
+    "focus_reset_target": "document.body"
+  }
+}

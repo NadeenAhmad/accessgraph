@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:59947/grades",
+      "route": "/grades",
+      "title": "Grades - Autumn term | Halden Academy",
+      "html_hash": "f38065a3c894e8661f82b5f339b93e9d9689385dc53e10c716b6be61f6a214a9",
+      "dom_identity_hash": "49b6ecaf1a7dbd927e33d5ccce7778f31c378e568f7fe50c6bb379b90f101b36",
+      "stable_state_key": "db1cc6cd1015de486dcc4b47c75898a67bb9871275c6856afe14673e2c164940",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S009",
+      "focused_state_name": "grades-clean-friday-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:59947/grades",
+      "route": "/grades",
+      "title": "Grades - Autumn term | Halden Academy",
+      "html_hash": "898687dfeaec164d3e613e33aec341a2e8c81551f57bd2e2444ca2a2f2719d58",
+      "dom_identity_hash": "630e0a6b08c8eeff1027e501ca62bb406b4c8bf93703fe2a4d57950cba3bfaed",
+      "stable_state_key": "2c06c2123229f7bc36bd41f186b18f1ebd80a741a3d7e8d26d206979c348b833",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Add Friday session to calendar",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"calendar-add-friday\"]",
+          "data_testid": "calendar-add-friday",
+          "dom_path": "main#main-content>div>section>ul>li:nth-of-type(3)>button",
+          "text": "Add Friday session to calendar",
+          "accessible_name": "Add Friday session to calendar",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S009",
+      "focused_state_name": "result"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Add Friday session to calendar",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"calendar-add-friday\"]",
+          "data_testid": "calendar-add-friday",
+          "dom_path": "main#main-content>div>section>ul>li:nth-of-type(3)>button",
+          "text": "Add Friday session to calendar",
+          "accessible_name": "Add Friday session to calendar",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "clean-reference-course-cp-sem-068-seeded-friday",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

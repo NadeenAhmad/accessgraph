@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:50680/enroll",
+      "route": "/enroll",
+      "title": "Enroll | Halden Academy",
+      "html_hash": "1c1f4dd3de540eb111a1ecd405680a3e3e7b24c635cb3f9a929966809f0be1f1",
+      "dom_identity_hash": "c2c93e7a1ac2e07726f05ed2298b382302427a867f2a00ebd58de675a82ccd35",
+      "stable_state_key": "1ab83af3516a1537245ea008fa43a07993989a215fb34f35e2e5d51d35495795",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S010",
+      "focused_state_name": "enroll-submitted"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "course-portal-clean",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}

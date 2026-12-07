@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate Statements in Account sections",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"sections-statements\"]",
+        "data_testid": "sections-statements",
+        "dom_path": "main#main-content>div>div>nav>ul>li:nth-of-type(6)>a",
+        "href": "/statements",
+        "text": "Statements",
+        "accessible_name": "Statements",
+        "tag_name": "a"
+      }
+    }
+  }
+]

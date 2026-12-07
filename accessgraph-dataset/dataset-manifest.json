@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "dataset_id": "accessgraph-controlled-local-spa-benchmark",
+  "release_version": "1.0.0",
+  "export_status": "complete_for_local_research",
+  "case_count": 300,
+  "cases": {
+    "path": "cases.jsonl",
+    "sha256": "65cba27c4185fe78557e78961be57932f571ee0509bdb3282d260425831bc51e"
+  },
+  "annotations": {
+    "path": "annotations.jsonl",
+    "sha256": "8e10aecbd7736b70c5e0f29353862ec3de86d5a0689fabdceba0243f8264fdcf"
+  },
+  "taxonomy": {
+    "path": "taxonomy.json",
+    "sha256": "30bbb7aee5bb022d1d23064f77e11a9e142bcfdef3e402252ccb55469ea04509"
+  },
+  "applications": {
+    "checkout-flow": "Checkout",
+    "course-portal": "Course Portal",
+    "finance-portal": "Finance Portal",
+    "booking-scheduler": "Booking Scheduler",
+    "task-manager": "Task Manager"
+  },
+  "statistics": "dataset-statistics.json",
+  "validation": "validation-summary.json",
+  "selection_note": "Finance fp-sem-029 and fp-sem-063 lacked sufficient independent destination evidence; Booking bs-sem-139 and bs-sem-160 replaced them.",
+  "verification": {
+    "id": "accessgraph-300-v1-verification",
+    "index_sha256": "2ce7a1a80a3428bd47d7417cda901b056e97db133f58a68ec9132069e1f0dc50",
+    "evaluated_membership_sha256": "f86d41d6422ad025ca520cdb30e09c8966883ca45dfbc0729a98be4088125b21",
+    "researcher_acceptance_sha256": "3977c2c7ea5ace7837273802682d9015de33c2aa125c4cce41468e8ddae4a7c2"
+  },
+  "redistribution_permission": "pending",
+  "packaging": "repository_media_reuse",
+  "source_acceptance_commit": "d98f636aaf1a52fadd184270201e6ca88063ef71"
+}

@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:49704/profile",
+      "route": "/profile",
+      "title": "Profile and settings | Fennick Bank",
+      "html_hash": "587e6857ca899033e905d5b77684e2eaf1590fa4eed5d05ccfe192e2d34a8351",
+      "dom_identity_hash": "887ddcb709f6ce8b91df3029e6c04d007a6a49f9e9be58acfc6a521884890217",
+      "stable_state_key": "757b16008a7d2bcfd357909bb60bfb983ca1086d030665eea1268aa8ac918527",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S007",
+      "focused_state_name": "profile-empty-status-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:49704/profile",
+      "route": "/profile",
+      "title": "Profile and settings | Fennick Bank",
+      "html_hash": "ee902a1c2ad02b15e6e4bddcd5d1edce1f9609c8ad5f47a96fe608d1e9b0c0e6",
+      "dom_identity_hash": "e7da6d2fc20c6d7247ecbe51c02f99d733f13d2bc7a11f346c7a7baa3a9e4e5d",
+      "stable_state_key": "426d1095cecbee64c3fee6efb6f1a6796e556e3f5719f7cdd4c7acac5129ff66",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate current Profile navigation",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"nav-profile\"]",
+          "data_testid": "nav-profile",
+          "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(5)>a",
+          "href": "/profile",
+          "text": "Profile",
+          "accessible_name": "Profile",
+          "tag_name": "a"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S007",
+      "focused_state_name": "profile-destination"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate current Profile navigation",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"nav-profile\"]",
+          "data_testid": "nav-profile",
+          "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(5)>a",
+          "href": "/profile",
+          "text": "Profile",
+          "accessible_name": "Profile",
+          "tag_name": "a"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "finance-portal",
+    "benchmark_name": "clean-reference-proposal-fp-sem-058-empty-status",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

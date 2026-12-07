@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:49251/transfer",
+      "route": "/transfer",
+      "title": "Send a transfer | Fennick Bank",
+      "html_hash": "97d8d68cbc50abf4b04890ba3652449129ca3d35fec7131557d383b8ca4cefc3",
+      "dom_identity_hash": "82410101a9e4771df901359d4ecfec2f56eeef16a5fd9523c0930165d995728a",
+      "stable_state_key": "56a3978f84bae477a6d7d0baf963017ffe29e5690e021c904b161748002cf300",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S003",
+      "focused_state_name": "transfer"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "finance-portal",
+    "benchmark_name": "finance-portal-transfer-finance-portal-clean",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}

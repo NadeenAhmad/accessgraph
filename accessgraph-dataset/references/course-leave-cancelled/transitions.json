@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "cancel Leave course dialog",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"leave-dialog-cancel\"]",
+        "data_testid": "leave-dialog-cancel",
+        "dom_path": "main#main-content>div>div:nth-of-type(2)>div>div>button:nth-of-type(2)",
+        "text": "Cancel",
+        "accessible_name": "Cancel",
+        "button_type": "button",
+        "tag_name": "button"
+      }
+    }
+  }
+]

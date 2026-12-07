@@ -1,0 +1,21 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "Choose Spanish products language",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"products-language-es\"]",
+        "data_testid": "products-language-es",
+        "dom_path": "button#products-language-es",
+        "text": "Spanish",
+        "accessible_name": "Spanish",
+        "button_type": "button",
+        "role": "button",
+        "tag_name": "button"
+      }
+    }
+  }
+]

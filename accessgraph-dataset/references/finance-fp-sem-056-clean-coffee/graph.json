@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:58274/transactions?account=everyday",
+      "route": "/transactions",
+      "title": "Everyday account transactions | Fennick Bank",
+      "html_hash": "33e1d4c4a4bf8921379fdb34a51cebf22bdbf19670f16748e50e0cf764b0b54b",
+      "dom_identity_hash": "3a5718872c8ec82c0ec1cb9662b01df8897ff597883ff19a87992baf76ff02e4",
+      "stable_state_key": "b264aa094100c393e44831d789afcdcbcb43abe34662811033526f33a1914c09",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S002",
+      "focused_state_name": "transactions-clean-coffee-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:58274/transaction-details?id=p02",
+      "route": "/transaction-details",
+      "title": "Coffee Corner, transaction details | Fennick Bank",
+      "html_hash": "659281fe4daa4b965234a6cffff170e6803117bde0c01f0934f6cf109c080d9d",
+      "dom_identity_hash": "cc1905f64a1b8a1655004045c9fc9dec82041079ab0bc58eca66689faf04418e",
+      "stable_state_key": "bd134b2a5d2c9822f4d427e5153d8ca2b344d416ab5abcde6cde144fe0e618c6",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate View details for Coffee Corner",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"details-p02\"]",
+          "data_testid": "details-p02",
+          "dom_path": "main#main-content>div>div>section:nth-of-type(1)>ul>li:nth-of-type(1)>a",
+          "href": "/transaction-details?id=p02",
+          "text": "View details",
+          "accessible_name": "View details",
+          "tag_name": "a"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S011",
+      "focused_state_name": "result"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate View details for Coffee Corner",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"details-p02\"]",
+          "data_testid": "details-p02",
+          "dom_path": "main#main-content>div>div>section:nth-of-type(1)>ul>li:nth-of-type(1)>a",
+          "href": "/transaction-details?id=p02",
+          "text": "View details",
+          "accessible_name": "View details",
+          "tag_name": "a"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "finance-portal",
+    "benchmark_name": "clean-reference-finance-fp-sem-056-clean-coffee",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

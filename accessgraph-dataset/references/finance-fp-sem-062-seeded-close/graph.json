@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:60172/accounts",
+      "route": "/accounts",
+      "title": "Accounts overview | Fennick Bank",
+      "html_hash": "fa065372c55ac7dc87b0f4e57f394697644b6e5d4173a7588cc2dc2ad5437435",
+      "dom_identity_hash": "011d7d1c35da21f7ba244974e8cadf64de30bcdb5cac9ea4dc00792104560e71",
+      "stable_state_key": "b1204b7c228faec7b4c1e1d41938faa8b88724572797995641bfb3559194dd75",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S001",
+      "focused_state_name": "accounts-more-actions-open"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:60172/accounts",
+      "route": "/accounts",
+      "title": "Accounts overview | Fennick Bank",
+      "html_hash": "8eb37499e85a26ef2552da55e64da8f5c47ffef567984a71623905728784b513",
+      "dom_identity_hash": "7619852ff16331cf3599383a7c7041ebc0d3b1444441f35a67e5ceb387af4d46",
+      "stable_state_key": "4fb43f5f532b7bd5e703811ba3cc6890a3aff62c4951b481c1f890808c418bb5",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Close account",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"action-close\"]",
+          "data_testid": "action-close",
+          "dom_path": "ul#account-actions-menu>li:nth-of-type(2)",
+          "text": "Close account",
+          "accessible_name": "Close account",
+          "role": "menuitem",
+          "tag_name": "li"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S001",
+      "focused_state_name": "accounts-more-actions-open-destination"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Close account",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"action-close\"]",
+          "data_testid": "action-close",
+          "dom_path": "ul#account-actions-menu>li:nth-of-type(2)",
+          "text": "Close account",
+          "accessible_name": "Close account",
+          "role": "menuitem",
+          "tag_name": "li"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "finance-portal",
+    "benchmark_name": "clean-reference-finance-fp-sem-062-seeded-close",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

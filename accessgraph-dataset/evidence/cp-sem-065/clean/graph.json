@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:58582/course/data-analysis",
+      "route": "/course/data-analysis",
+      "title": "Data Analysis Basics | Halden Academy",
+      "html_hash": "eab852ae7c7dd03b8f93e2349bfd258c85e557f34bc0dbc8b70b6f9fd64063ac",
+      "dom_identity_hash": "2840916163848dbf5059dcc1088e2ce9fe2dbf8af3a9ca0bbac44dcfc236e1ba",
+      "stable_state_key": "240733374e02a3cb83eaf2e38df2db5b3aff8f261ea35b98caf0064418aa2af0",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S003",
+      "focused_state_name": "source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:58582/catalog",
+      "route": "/catalog",
+      "title": "Course catalogue | Halden Academy",
+      "html_hash": "5c40a13367dee91bea87ce5018dbee1dc04c9e3300e6c472af0839c039898359",
+      "dom_identity_hash": "6fb6e21a85d3626aeec7e9fee614c6a0c08b4151a816c004484a3b113993050b",
+      "stable_state_key": "3b2e24adbb9c90c1aba1150b0e75f8ff04c0acf61d83e7b225f47584e3eee8e1",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Halden Academy home",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"home-link\"]",
+          "data_testid": "home-link",
+          "dom_path": "div#root>div>header>p>a",
+          "href": "/catalog",
+          "text": "Halden Academy",
+          "accessible_name": "Halden Academy home",
+          "tag_name": "a"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S001",
+      "focused_state_name": "result"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Halden Academy home",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"home-link\"]",
+          "data_testid": "home-link",
+          "dom_path": "div#root>div>header>p>a",
+          "href": "/catalog",
+          "text": "Halden Academy",
+          "accessible_name": "Halden Academy home",
+          "tag_name": "a"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "course-portal-clean",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

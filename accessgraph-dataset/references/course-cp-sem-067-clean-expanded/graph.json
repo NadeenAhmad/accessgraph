@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:51873/course/data-analysis/lesson-1",
+      "route": "/course/data-analysis/lesson-1",
+      "title": "Lesson 1: Reading bar charts | Halden Academy",
+      "html_hash": "0be503a6837634d299fe3416692b70ef739da540fe1811ac23bf1f2e019a2a34",
+      "dom_identity_hash": "c19d45b594b7deaf3afdf5ac31babaddea304ec331a1e782bd9fe875328bcc1f",
+      "stable_state_key": "e2f98ca3bbaf9a056d32a3abbee3189971bb3fe2eae8ab39382ee6c68e5afc65",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S004",
+      "focused_state_name": "source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:51873/course/data-analysis/lesson-1",
+      "route": "/course/data-analysis/lesson-1",
+      "title": "Lesson 1: Reading bar charts | Halden Academy",
+      "html_hash": "ef6c39c2e671142bbd651aef8c77c23cc8a3bd754cc5514bd878bdf7738c1bf2",
+      "dom_identity_hash": "836c7ae3134ad39868af8642ee00fed8e44d077d8d6be3049a5082ba8d0981fe",
+      "stable_state_key": "3358d0348408aa0c618d5b02c787e106ac3f6720503adac08f7b6b3c7eb9d7d1",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Expand all",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"syllabus-expand-all\"]",
+          "data_testid": "syllabus-expand-all",
+          "dom_path": "main#main-content>div>section:nth-of-type(3)>button",
+          "text": "Expand all",
+          "accessible_name": "Expand all",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S004",
+      "focused_state_name": "result"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Expand all",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"syllabus-expand-all\"]",
+          "data_testid": "syllabus-expand-all",
+          "dom_path": "main#main-content>div>section:nth-of-type(3)>button",
+          "text": "Expand all",
+          "accessible_name": "Expand all",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "clean-reference-course-cp-sem-067-clean-expanded",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

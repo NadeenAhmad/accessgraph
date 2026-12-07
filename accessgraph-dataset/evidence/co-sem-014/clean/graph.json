@@ -1,0 +1,128 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001",
+    "state_0002"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:51852/products",
+      "route": "/products",
+      "title": "Products | Brightlane Checkout",
+      "html_hash": "6faee2d3c83176ddf123e89fc8deb2b5ec8f3afe9a69ae80ebd8e27e5ff3faa9",
+      "dom_identity_hash": "3584dd2de62d7da301bbf5370c8be36d42203ba0a2e8f31ee1f1b28bdc96a04b",
+      "stable_state_key": "2605e673ed9ed7e89d7c6f51c5ac4a2ee15755476275e5a601e61c78b56c3d6e",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S001",
+      "focused_state_name": "products"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:51852/products",
+      "route": "/products",
+      "title": "Productos | Brightlane Checkout",
+      "html_hash": "a68289f1aa3bb8e29d8f0388517303a05311b91f8fabd4debcba72e11e3ec80d",
+      "dom_identity_hash": "cc5c6fa3171d70bbe6099cb1a394bf3c9c69463ef9c22c91f7c4d30e2fe68061",
+      "stable_state_key": "b4b0874935f626ebbb376172fa6c72620eda38a797b27ea96470df4fc3de5989",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "Choose Spanish products language",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"products-language-es\"]",
+          "data_testid": "products-language-es",
+          "dom_path": "button#products-language-es",
+          "text": "Spanish",
+          "accessible_name": "Spanish",
+          "button_type": "button",
+          "role": "button",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S007",
+      "focused_state_name": "products_spanish"
+    },
+    {
+      "state_id": "state_0002",
+      "url": "http://127.0.0.1:51852/cart",
+      "route": "/cart",
+      "title": "Carrito | Brightlane Checkout",
+      "html_hash": "19053b9d19606379f6a5be2a8c32929d313970890c79d0240670e72d926af50f",
+      "dom_identity_hash": "73eff875a6558347d3c0bc3c1320eb6a8f90b0e03b183f9e63e66a988a07deae",
+      "stable_state_key": "282c8f4d89e5bb981423937a3fa9c626d588c31ce757f327e660dfe6f7084e35",
+      "parent_state_id": "state_0001",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "Open cart",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"nav-cart\"]",
+          "data_testid": "nav-cart",
+          "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(2)>a",
+          "href": "/cart",
+          "text": "Carrito",
+          "accessible_name": "Carrito",
+          "tag_name": "a"
+        }
+      },
+      "depth": 2,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S002",
+      "focused_state_name": "cart"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "Choose Spanish products language",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"products-language-es\"]",
+          "data_testid": "products-language-es",
+          "dom_path": "button#products-language-es",
+          "text": "Spanish",
+          "accessible_name": "Spanish",
+          "button_type": "button",
+          "role": "button",
+          "tag_name": "button"
+        }
+      }
+    },
+    {
+      "from": "state_0001",
+      "to": "state_0002",
+      "action": {
+        "type": "focused_script_step",
+        "text": "Open cart",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"nav-cart\"]",
+          "data_testid": "nav-cart",
+          "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(2)>a",
+          "href": "/cart",
+          "text": "Carrito",
+          "accessible_name": "Carrito",
+          "tag_name": "a"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "checkout-flow",
+    "benchmark_name": "controlled-local-spas-checkout-flow",
+    "state_count": 3,
+    "transition_count": 2
+  }
+}

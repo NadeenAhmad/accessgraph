@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:62726/course/data-analysis/lesson-2",
+      "route": "/course/data-analysis/lesson-2",
+      "title": "Lesson 2: Mean and median | Halden Academy",
+      "html_hash": "2c0e123a789d823bd93c06398968c97a651dcef594a2614d9757967ec80a1051",
+      "dom_identity_hash": "f6812126614f8fd623a809cbeefa40fb7a8a40aa4fa213fbe5fb75f6391d7433",
+      "stable_state_key": "5202e4929f2931d7ada9e473100ee279380e3c72a3d7f481c17e4f1f15371dcc",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S005",
+      "focused_state_name": "lesson-2"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "course-portal-seeded",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}

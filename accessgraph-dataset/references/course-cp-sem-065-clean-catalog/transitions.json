@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "open catalogue home",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"home-link\"]",
+        "data_testid": "home-link",
+        "dom_path": "div#root>div>header>p>a",
+        "href": "/catalog",
+        "text": "Halden Academy",
+        "accessible_name": "Halden Academy home",
+        "tag_name": "a"
+      }
+    }
+  }
+]

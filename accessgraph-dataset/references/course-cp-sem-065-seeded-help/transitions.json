@@ -1,0 +1,19 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "open Help",
+      "primary_trigger": {
+        "type": "click",
+        "selector": ".main-nav a[href=\"/help\"]",
+        "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(5)>a",
+        "href": "/help",
+        "text": "Help",
+        "accessible_name": "Help",
+        "tag_name": "a"
+      }
+    }
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate insurance partner link",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"insurance-partner-link\"]",
+        "data_testid": "insurance-partner-link",
+        "dom_path": "main#main-content>div>div>section:nth-of-type(5)>p:nth-of-type(2)>a",
+        "href": "https://insurance.fennick-partner.example/",
+        "text": "Visit our insurance partner (opens partner site)",
+        "accessible_name": "Visit our insurance partner (opens partner site)",
+        "tag_name": "a"
+      }
+    }
+  }
+]

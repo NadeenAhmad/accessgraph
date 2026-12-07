@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate Module 2: Mean and median",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"syllabus-header-2\"]",
+        "data_testid": "syllabus-header-2",
+        "dom_path": "button#syllabus-header-2",
+        "text": "Module 2: Mean and median",
+        "accessible_name": "Module 2: Mean and median",
+        "button_type": "button",
+        "tag_name": "button"
+      }
+    }
+  }
+]

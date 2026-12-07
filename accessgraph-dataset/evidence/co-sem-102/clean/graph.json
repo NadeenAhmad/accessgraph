@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:58303/products",
+      "route": "/products",
+      "title": "Products | Brightlane Checkout",
+      "html_hash": "6faee2d3c83176ddf123e89fc8deb2b5ec8f3afe9a69ae80ebd8e27e5ff3faa9",
+      "dom_identity_hash": "d670a6c504a5bc41f6d8cf0faaef0525cbb7547caa22b4f6de14ccf103c5a770",
+      "stable_state_key": "ed2607fecbabf378d7014b07c5910028ce59f8e2b87185962e3ff79453d53e5d",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S001",
+      "focused_state_name": "products"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:8771/shipping-information.html",
+      "route": "/shipping-information.html",
+      "title": "Shipping information",
+      "html_hash": "8e1fdbfc8749d2f4957a2d5eb43337ee4a836b5aaabf0d1df0e020a4a2a98804",
+      "dom_identity_hash": "dbcfc4fdb9a42e1edd9cb057136ff8ff84a95b9dc43e837752fabb86f2044841",
+      "stable_state_key": "bc77bf6602772621c03258625b71a7d983d575cf6373b49250ef68732137d27e",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "Open controlled support destination",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"support-shipping\"]",
+          "data_testid": "support-shipping",
+          "dom_path": "div#root>div>main>div:nth-of-type(2)>aside>section:nth-of-type(2)>div>a",
+          "href": "http://127.0.0.1:8771/shipping-information.html",
+          "text": "Shipping information",
+          "accessible_name": "Shipping information",
+          "tag_name": "a"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S008",
+      "focused_state_name": "controlled_support_destination"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "Open controlled support destination",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"support-shipping\"]",
+          "data_testid": "support-shipping",
+          "dom_path": "div#root>div>main>div:nth-of-type(2)>aside>section:nth-of-type(2)>div>a",
+          "href": "http://127.0.0.1:8771/shipping-information.html",
+          "text": "Shipping information",
+          "accessible_name": "Shipping information",
+          "tag_name": "a"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "checkout-flow",
+    "benchmark_name": "controlled-local-spas-checkout-flow",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

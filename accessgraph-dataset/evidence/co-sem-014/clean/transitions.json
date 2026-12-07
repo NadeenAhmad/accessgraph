@@ -1,0 +1,39 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "Choose Spanish products language",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"products-language-es\"]",
+        "data_testid": "products-language-es",
+        "dom_path": "button#products-language-es",
+        "text": "Spanish",
+        "accessible_name": "Spanish",
+        "button_type": "button",
+        "role": "button",
+        "tag_name": "button"
+      }
+    }
+  },
+  {
+    "from": "state_0001",
+    "to": "state_0002",
+    "action": {
+      "type": "focused_script_step",
+      "text": "Open cart",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"nav-cart\"]",
+        "data_testid": "nav-cart",
+        "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(2)>a",
+        "href": "/cart",
+        "text": "Carrito",
+        "accessible_name": "Carrito",
+        "tag_name": "a"
+      }
+    }
+  }
+]

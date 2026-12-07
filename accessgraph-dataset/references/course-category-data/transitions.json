@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate Data courses",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"category-link-data\"]",
+        "data_testid": "category-link-data",
+        "dom_path": "main#main-content>div>section:nth-of-type(2)>nav>ul>li:nth-of-type(2)>a",
+        "href": "/catalog?category=data",
+        "text": "Data courses",
+        "accessible_name": "Data courses",
+        "tag_name": "a"
+      }
+    }
+  }
+]

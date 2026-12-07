@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:60761/products",
+      "route": "/products",
+      "title": "Products | Brightlane Checkout",
+      "html_hash": "6faee2d3c83176ddf123e89fc8deb2b5ec8f3afe9a69ae80ebd8e27e5ff3faa9",
+      "dom_identity_hash": "c301f2cb3ae14d45d2652ef50a46bd78e5b772443ea3bd2d936cedc36c69c2ac",
+      "stable_state_key": "c5084ea30785ffe51f9e60e8ca62acd8b98c38f5fe933cf6ef79ae341e409fca",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S001",
+      "focused_state_name": "products-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:8771/returns-and-refunds.html",
+      "route": "/returns-and-refunds.html",
+      "title": "Returns and refunds",
+      "html_hash": "47b9a10797ac48e6941aa93393f2c4c7fb2a8fe379c4fd8894c64f6b6fdd7794",
+      "dom_identity_hash": "9a33f959e0f689e0c115c203b89e504a88ef077ce1a893c27e9f752249928256",
+      "stable_state_key": "470a7542ff65a3209cb740c8e01f452dd33911516c266cbd6cdd38facc61720c",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "Open Returns and refunds",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"support-returns\"]",
+          "data_testid": "support-returns",
+          "dom_path": "div#root>div>main>div:nth-of-type(2)>aside>section:nth-of-type(2)>a",
+          "href": "http://127.0.0.1:8771/returns-and-refunds.html",
+          "text": "Returns and refunds",
+          "accessible_name": "Returns and refunds",
+          "tag_name": "a"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S008",
+      "focused_state_name": "returns-destination"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "Open Returns and refunds",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"support-returns\"]",
+          "data_testid": "support-returns",
+          "dom_path": "div#root>div>main>div:nth-of-type(2)>aside>section:nth-of-type(2)>a",
+          "href": "http://127.0.0.1:8771/returns-and-refunds.html",
+          "text": "Returns and refunds",
+          "accessible_name": "Returns and refunds",
+          "tag_name": "a"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "checkout-flow",
+    "benchmark_name": "clean-reference-checkout-co-sem-102-seeded-returns",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

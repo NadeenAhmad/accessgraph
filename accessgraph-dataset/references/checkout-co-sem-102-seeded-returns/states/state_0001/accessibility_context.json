@@ -1,0 +1,344 @@
+{
+  "schema_version": "1",
+  "state_id": "state_0001",
+  "state_context": {
+    "depth": 1,
+    "parent_state": "state_0000",
+    "action_from_parent": {
+      "type": "focused_script_step",
+      "text": "Open Returns and refunds"
+    }
+  },
+  "page": {
+    "url": "http://127.0.0.1:8771/returns-and-refunds.html",
+    "title": "Returns and refunds",
+    "document_lang": "en",
+    "html_lang": "en",
+    "body_lang": null,
+    "page_lang": "en",
+    "body_text_sample": "Returns and refunds Return eligible checkout items within 30 days for a refund to the original payment method.",
+    "body_text_length": 110
+  },
+  "referenced_elements": [],
+  "images": [],
+  "videos": [],
+  "links": [],
+  "buttons": [],
+  "forms": [],
+  "form_groups": [],
+  "form_controls": [],
+  "headings": [
+    {
+      "element_id": "e_0255a479",
+      "kind": "heading",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/main[1]/h1[1]",
+      "text": "Returns and refunds",
+      "accessible_name": "Returns and refunds",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 8,
+        "y": 21.44,
+        "width": 1264,
+        "height": 37
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "32px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "main",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_4a9bb824",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Returns and refunds Return eligible checkout items within 30 days for a refund to the original payment method.",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Return eligible checkout items within 30 days for a refund to the original payment method.",
+        "parent_text": "Returns and refunds Return eligible checkout items within 30 days for a refund to the original payment method.",
+        "section_heading": "Returns and refunds"
+      },
+      "raw_html": "<h1>Returns and refunds</h1>",
+      "level": 1,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Return eligible checkout items within 30 days for a refund to the original payment method.",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 1,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_fded8e24",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Return eligible checkout items within 30 days for a refund to the original payment method."
+          }
+        ]
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "element_id": "e_4a9bb824",
+      "kind": "landmark",
+      "tag": "main",
+      "role": null,
+      "selector": "main:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/main[1]",
+      "text": "Returns and refunds Return eligible checkout items within 30 days for a refund to the original payment method.",
+      "accessible_name": "Returns and refunds Return eligible checkout items within 30 days for a refund to the original payment method.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 8,
+        "y": 21.44,
+        "width": 1264,
+        "height": 76.44
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "body",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Returns and refunds Return eligible checkout items within 30 days for a refund to the original payment method.",
+        "section_heading": "Returns and refunds"
+      },
+      "raw_html": "<main> <h1>Returns and refunds</h1> <p> Return eligible checkout items within 30 days for a refund to the original payment method. </p> </main>",
+      "text_sample": "Returns and refunds Return eligible checkout items within 30 days for a refund to the original payment method."
+    }
+  ],
+  "tables": [],
+  "language_samples": [
+    {
+      "element_id": "e_0255a479",
+      "kind": "language_sample",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/main[1]/h1[1]",
+      "text": "Returns and refunds",
+      "accessible_name": "Returns and refunds",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 8,
+        "y": 21.44,
+        "width": 1264,
+        "height": 37
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "32px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "main",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_4a9bb824",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Returns and refunds Return eligible checkout items within 30 days for a refund to the original payment method.",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Return eligible checkout items within 30 days for a refund to the original payment method.",
+        "parent_text": "Returns and refunds Return eligible checkout items within 30 days for a refund to the original payment method.",
+        "section_heading": "Returns and refunds"
+      },
+      "raw_html": "<h1>Returns and refunds</h1>",
+      "language_text": "Returns and refunds",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_fded8e24",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/main[1]/p[1]",
+      "text": "Return eligible checkout items within 30 days for a refund to the original payment method.",
+      "accessible_name": "Return eligible checkout items within 30 days for a refund to the original payment method.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 8,
+        "y": 79.88,
+        "width": 1264,
+        "height": 18
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "main",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_4a9bb824",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Returns and refunds Return eligible checkout items within 30 days for a refund to the original payment method.",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_0255a479",
+          "tag": "h1",
+          "text": "Returns and refunds",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Returns and refunds",
+        "parent_text": "Returns and refunds Return eligible checkout items within 30 days for a refund to the original payment method.",
+        "section_heading": "Returns and refunds"
+      },
+      "raw_html": "<p> Return eligible checkout items within 30 days for a refund to the original payment method. </p>",
+      "language_text": "Return eligible checkout items within 30 days for a refund to the original payment method.",
+      "word_count": 15,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    }
+  ],
+  "visual_cues": [],
+  "focusables": [],
+  "focus_order": [],
+  "focus_traversal": [],
+  "relationships": [
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_4a9bb824",
+      "to_element_id": "e_0255a479",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_4a9bb824",
+      "to_element_id": "e_fded8e24",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_0255a479",
+      "to_element_id": "e_fded8e24",
+      "method": "nearest_preceding"
+    }
+  ],
+  "extraction_metadata": {
+    "status": "success",
+    "screenshot_path": "screenshot.png",
+    "truncated": false,
+    "truncation": {},
+    "limits": {
+      "max_text_length": 500,
+      "max_referenced_elements_per_state": 200,
+      "max_images_per_state": 100,
+      "max_videos_per_state": 50,
+      "max_media_cues_per_track": 500,
+      "max_media_track_wait_ms": 1500,
+      "max_links_per_state": 150,
+      "max_buttons_per_state": 100,
+      "max_forms_per_state": 50,
+      "max_form_groups_per_state": 50,
+      "max_form_group_members_per_group": 50,
+      "max_form_controls_per_state": 200,
+      "max_headings_per_state": 100,
+      "max_landmarks_per_state": 50,
+      "max_tables_per_state": 50,
+      "max_language_samples_per_state": 120,
+      "max_visual_cues_per_state": 120,
+      "max_focusables_per_state": 250,
+      "max_focus_traversal_steps": 40,
+      "max_relationships_per_state": 500
+    }
+  },
+  "focus_traversal_metadata": {
+    "start_strategy": "focus_body_scroll_to_top_then_tab",
+    "max_steps": 40,
+    "captured_steps": 0,
+    "traversal_complete": true,
+    "partial": false,
+    "cycle_detected": false,
+    "stop_reason": "no_focusable_element",
+    "initial_focus_selector": "",
+    "focus_reset_target": "document.body"
+  }
+}

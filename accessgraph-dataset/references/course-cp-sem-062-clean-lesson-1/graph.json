@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:64254/course/data-analysis/lesson-2",
+      "route": "/course/data-analysis/lesson-2",
+      "title": "Lesson 2: Mean and median | Halden Academy",
+      "html_hash": "1a5e54d704faee91621b9eeb0c17e49a14f680ad5e53477c41f1236c9d526cd7",
+      "dom_identity_hash": "fd463ac2b3e18312600e4113d306751f478c944261922be06b1d9568e9b343c0",
+      "stable_state_key": "4098f245d4cf2b3b01f2084cf361b1ef563cfe39e3126dd1311f3b863e878362",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S005",
+      "focused_state_name": "course-cp-sem-062-clean-lesson-1-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:64254/course/data-analysis/lesson-1",
+      "route": "/course/data-analysis/lesson-1",
+      "title": "Lesson 1: Reading bar charts | Halden Academy",
+      "html_hash": "3d71d8555bd60162cc7e54c2042888c9281dc778d1232c43b69d3bd33cb70ea4",
+      "dom_identity_hash": "beba2d271f253f66c979f83ad28955c8f804397d4c7caf6b37d05115c4427e0c",
+      "stable_state_key": "a480a731db92e333fa930f7ac9fef02ec4b85be39e2a0849da949760c74f4408",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Previous lesson",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"previous-lesson\"]",
+          "data_testid": "previous-lesson",
+          "dom_path": "main#main-content>div>nav:nth-of-type(2)>a:nth-of-type(1)",
+          "href": "/course/data-analysis/lesson-1",
+          "text": "Previous lesson",
+          "accessible_name": "Previous lesson",
+          "tag_name": "a"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S004",
+      "focused_state_name": "course-cp-sem-062-clean-lesson-1-destination"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Previous lesson",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"previous-lesson\"]",
+          "data_testid": "previous-lesson",
+          "dom_path": "main#main-content>div>nav:nth-of-type(2)>a:nth-of-type(1)",
+          "href": "/course/data-analysis/lesson-1",
+          "text": "Previous lesson",
+          "accessible_name": "Previous lesson",
+          "tag_name": "a"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "clean-reference-course-cp-sem-062-clean-lesson-1",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:56502/products",
+      "route": "/products",
+      "title": "Products | Brightlane Checkout",
+      "html_hash": "6faee2d3c83176ddf123e89fc8deb2b5ec8f3afe9a69ae80ebd8e27e5ff3faa9",
+      "dom_identity_hash": "a6a0a68590df0a554ebe7feb7a441a3e0afd1ede432f236c6d3d0be9b695b2cf",
+      "stable_state_key": "e6017406201389ecb1917edb107e6a8047f17d40daea6c85644f154719f12816",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S001",
+      "focused_state_name": "products"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:56502/products",
+      "route": "/products",
+      "title": "Products | Brightlane Checkout",
+      "html_hash": "a1a7f6d9a989de8fe3dd1057a924f1c1e08f06276ddab1e768f6b9693beceaed",
+      "dom_identity_hash": "01d2eefc1fd02edaca5608a6bc033f47addf2e8a42ad59955162b84c6daa71aa",
+      "stable_state_key": "4eb02d6ad0e78219a311f1f1341c35efc643f502014074c60cb4dce8437a4796",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "Activate Office supplies",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"product-category-tab-office-supplies\"]",
+          "data_testid": "product-category-tab-office-supplies",
+          "dom_path": "button#office-supplies-tab",
+          "text": "Office supplies",
+          "accessible_name": "Office supplies",
+          "button_type": "button",
+          "role": "tab",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S012",
+      "focused_state_name": "products_office_supplies"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "Activate Office supplies",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"product-category-tab-office-supplies\"]",
+          "data_testid": "product-category-tab-office-supplies",
+          "dom_path": "button#office-supplies-tab",
+          "text": "Office supplies",
+          "accessible_name": "Office supplies",
+          "button_type": "button",
+          "role": "tab",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "checkout-flow",
+    "benchmark_name": "controlled-local-spas-checkout-flow",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

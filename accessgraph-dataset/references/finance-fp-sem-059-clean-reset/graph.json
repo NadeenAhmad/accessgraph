@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:49519/transactions?account=everyday",
+      "route": "/transactions",
+      "title": "Everyday account transactions | Fennick Bank",
+      "html_hash": "e49bba6543aad74d9ca21bb8c71837080d6c5f8e8cd37aa90163b4b8e416e548",
+      "dom_identity_hash": "1364639ae727f48c4de7c0a8596acad5cd905629911dc094c6a9e1a910e906bc",
+      "stable_state_key": "ea89523da8b05fbdddd683ade88b785885de0cce343c67c0a06fbe5333ce5782",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S002",
+      "focused_state_name": "transactions-filtered"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:49519/transactions?account=everyday",
+      "route": "/transactions",
+      "title": "Everyday account transactions | Fennick Bank",
+      "html_hash": "612365f5de303befbb26b94696493552105dcbd7d5370c74786c4ffe8533844e",
+      "dom_identity_hash": "47737d12f81fcba42379c8cc1ba1c199ccdf345996af8fa279685833ad064eeb",
+      "stable_state_key": "2ec9433d1696629f76e712cf32c7f04ad058031b34e31f01789c893b11658922",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Reset filters",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"reset-filters\"]",
+          "data_testid": "reset-filters",
+          "dom_path": "div#filters-panel>button:nth-of-type(2)",
+          "text": "Reset filters",
+          "accessible_name": "Reset filters",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S002",
+      "focused_state_name": "transactions-filtered-destination"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Reset filters",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"reset-filters\"]",
+          "data_testid": "reset-filters",
+          "dom_path": "div#filters-panel>button:nth-of-type(2)",
+          "text": "Reset filters",
+          "accessible_name": "Reset filters",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "finance-portal",
+    "benchmark_name": "clean-reference-finance-fp-sem-059-clean-reset",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

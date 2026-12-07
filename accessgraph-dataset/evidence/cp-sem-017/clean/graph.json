@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:51267/catalog",
+      "route": "/catalog",
+      "title": "Course catalogue | Halden Academy",
+      "html_hash": "2da68db19c91a7cf57bf8125c24a9a242902f65489d9d75fbb378e6c68541633",
+      "dom_identity_hash": "f0d2996b526c8b4d57dd53ef5e5ab8ab18721c81cd6e9e4ec8d44aad3eb650cc",
+      "stable_state_key": "238b61cea4cc0a614ea4731de5d837bef731c761d16b01e00954c3f484ac0f7b",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S001",
+      "focused_state_name": "catalog"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "course-portal-clean",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}

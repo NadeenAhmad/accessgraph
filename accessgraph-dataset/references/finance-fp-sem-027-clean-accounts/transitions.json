@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "open Accounts",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"breadcrumb-accounts\"]",
+        "data_testid": "breadcrumb-accounts",
+        "dom_path": "main#main-content>div>div>nav>ol>li:nth-of-type(1)>a",
+        "href": "/accounts",
+        "text": "Accounts",
+        "accessible_name": "Accounts",
+        "tag_name": "a"
+      }
+    }
+  }
+]

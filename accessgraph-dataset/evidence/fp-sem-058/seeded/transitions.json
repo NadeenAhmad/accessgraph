@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate Send code by SMS",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"send-code-sms\"]",
+        "data_testid": "send-code-sms",
+        "dom_path": "main#main-content>div>div>section:nth-of-type(4)>button",
+        "text": "Send code by SMS",
+        "accessible_name": "Send code by SMS",
+        "button_type": "button",
+        "tag_name": "button"
+      }
+    }
+  }
+]

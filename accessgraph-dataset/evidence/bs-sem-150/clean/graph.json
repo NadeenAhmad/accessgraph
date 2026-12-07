@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:63528/help",
+      "route": "/help",
+      "title": "Help & policies | Booking Scheduler Benchmark",
+      "html_hash": "26ac0f25568079413c4b31317f6b9cbbc030a3bda7531074c94656b49310ed58",
+      "dom_identity_hash": "a04f6c3fd1118350372a51890808a066dc34bbb43028471c9908ccd978da3429",
+      "stable_state_key": "73c204013ead9bdb581c1deb827aaa088f759e5e3351f89f63debd19c66232a1",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "",
+      "focused_state_name": "help-document-title"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "booking-scheduler",
+    "benchmark_name": "booking-bs-sem-150-clean",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}

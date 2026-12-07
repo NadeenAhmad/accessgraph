@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "choose German",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"language-option-de\"]",
+        "data_testid": "language-option-de",
+        "dom_path": "li#course-language-de",
+        "text": "German",
+        "accessible_name": "German",
+        "role": "option",
+        "tag_name": "li"
+      }
+    }
+  }
+]

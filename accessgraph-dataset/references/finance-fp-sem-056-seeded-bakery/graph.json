@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:58274/transactions?account=everyday",
+      "route": "/transactions",
+      "title": "Everyday account transactions | Fennick Bank",
+      "html_hash": "33e1d4c4a4bf8921379fdb34a51cebf22bdbf19670f16748e50e0cf764b0b54b",
+      "dom_identity_hash": "3a5718872c8ec82c0ec1cb9662b01df8897ff597883ff19a87992baf76ff02e4",
+      "stable_state_key": "b264aa094100c393e44831d789afcdcbcb43abe34662811033526f33a1914c09",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S002",
+      "focused_state_name": "transactions-clean-bakery-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:58274/transaction-details?id=p01",
+      "route": "/transaction-details",
+      "title": "Bakery Lane, transaction details | Fennick Bank",
+      "html_hash": "d95fb1cc06ba70e497aabb11aaf0192fd6345683cc1293ce82a09aec8ca190cf",
+      "dom_identity_hash": "04148349bf16c9dbea472a96fb15e9144f4b15b7d92df5074ccb71b64af6c78f",
+      "stable_state_key": "f6b8dd70a468bf6edc4f3132136ffafb5e37fadb4f0dbcb5d6ed2cd937029901",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate View details for Bakery Lane",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"details-p01\"]",
+          "data_testid": "details-p01",
+          "dom_path": "main#main-content>div>div>section:nth-of-type(1)>ul>li:nth-of-type(2)>a",
+          "href": "/transaction-details?id=p01",
+          "text": "View details",
+          "accessible_name": "View details",
+          "tag_name": "a"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S011",
+      "focused_state_name": "result"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate View details for Bakery Lane",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"details-p01\"]",
+          "data_testid": "details-p01",
+          "dom_path": "main#main-content>div>div>section:nth-of-type(1)>ul>li:nth-of-type(2)>a",
+          "href": "/transaction-details?id=p01",
+          "text": "View details",
+          "accessible_name": "View details",
+          "tag_name": "a"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "finance-portal",
+    "benchmark_name": "clean-reference-finance-fp-sem-056-seeded-bakery",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

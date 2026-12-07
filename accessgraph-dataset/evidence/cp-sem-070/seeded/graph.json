@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:64516/course/data-analysis/lesson-1",
+      "route": "/course/data-analysis/lesson-1",
+      "title": "Lesson 1: Reading bar charts | Halden Academy",
+      "html_hash": "ec4bae61cf583b8fe8a39b74d105dab206b33956b8a69af17a09a4a731c228b7",
+      "dom_identity_hash": "9c1fdbc4da5fd9482aa7b38a34cc4fca5bfbfd4f1950904778bb282816555891",
+      "stable_state_key": "b98811dff2ee795a826ea42a4cbb80ffab5b9c7a33f63d869827f1e8780b8490",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S004",
+      "focused_state_name": "source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:64516/course/data-analysis/lesson-2",
+      "route": "/course/data-analysis/lesson-2",
+      "title": "Lesson 2: Mean and median | Halden Academy",
+      "html_hash": "0aed803c2655bdd5b8913b0efbf9a778d19709402a3e950ba03f0fab94bb225f",
+      "dom_identity_hash": "d65351311f051da619bbc378d25deac55fb034c90e9f1432eb0bd57acf43221a",
+      "stable_state_key": "b052f6d7abe80e394ae2de6fac9f614427ff8cf6989f309b7ade45469eab5742",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate outline item Lesson 4",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"outline-item-4\"]",
+          "data_testid": "outline-item-4",
+          "dom_path": "main#main-content>div>section:nth-of-type(4)>ul>li:nth-of-type(4)",
+          "text": "Lesson 4: Correlation",
+          "accessible_name": "Lesson 4: Correlation",
+          "role": "treeitem",
+          "tag_name": "li"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S005",
+      "focused_state_name": "result"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate outline item Lesson 4",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"outline-item-4\"]",
+          "data_testid": "outline-item-4",
+          "dom_path": "main#main-content>div>section:nth-of-type(4)>ul>li:nth-of-type(4)",
+          "text": "Lesson 4: Correlation",
+          "accessible_name": "Lesson 4: Correlation",
+          "role": "treeitem",
+          "tag_name": "li"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "course-portal-seeded",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

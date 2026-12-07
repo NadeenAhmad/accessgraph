@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:63528/services",
+      "route": "/services",
+      "title": "Select service | Booking Scheduler Benchmark",
+      "html_hash": "69e6cc9211c00020886d7772ca02a7c5f5aada89e90eacaf69c892372edd9db7",
+      "dom_identity_hash": "62187c3e24cfe6d7f41d116e5fe349c0c184ccc7f35c5f81841248048048466b",
+      "stable_state_key": "6360759b3578fd7dc7f968610331326681373605f480c9d9aeecc3c92f9a0603",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "BS-S001",
+      "focused_state_name": "services-consultation-selected"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:63528/schedule",
+      "route": "/schedule",
+      "title": "Schedule appointment | Booking Scheduler Benchmark",
+      "html_hash": "f543d14e73af4125421ea826568cf2d5cd7bc3d8f2733619b1daf6cfc493c984",
+      "dom_identity_hash": "a458d45651fa6650239eb81eaf36d3f63a1cfad71623dfaae08effd3eb70e601",
+      "stable_state_key": "585d13bbbb0bc23cd99270140d3a3184f79981d7df38093fd772ebcfe776bf24",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Continue to schedule",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"continue-to-schedule\"]",
+          "data_testid": "continue-to-schedule",
+          "dom_path": "div#root>div>main>div:nth-of-type(2)>section>button",
+          "text": "Continue to schedule",
+          "accessible_name": "Continue to schedule",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "BS-S002",
+      "focused_state_name": "schedule-destination-clean"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Continue to schedule",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"continue-to-schedule\"]",
+          "data_testid": "continue-to-schedule",
+          "dom_path": "div#root>div>main>div:nth-of-type(2)>section>button",
+          "text": "Continue to schedule",
+          "accessible_name": "Continue to schedule",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "booking-scheduler",
+    "benchmark_name": "booking-bs-sem-126-clean",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

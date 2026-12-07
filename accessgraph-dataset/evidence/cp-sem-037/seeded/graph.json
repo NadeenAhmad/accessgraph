@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:65272/course/data-analysis/lesson-1",
+      "route": "/course/data-analysis/lesson-1",
+      "title": "Lesson 1: Reading bar charts | Halden Academy",
+      "html_hash": "cc67305527ce90cdf66701fd55a87467d6ab9f6569a52a312477a1bd69d6956a",
+      "dom_identity_hash": "dea7d9a7faf04df9abe323e72f3d356a8b4eb0ea894e8f27ff675c6606f5e5b9",
+      "stable_state_key": "ed9a890c17d72bb22f30dbc64ab00a9ec6015087fd9cd4b66fedf5dc0dc1ffed",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S004",
+      "focused_state_name": "lesson-1"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "course-portal-seeded",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}

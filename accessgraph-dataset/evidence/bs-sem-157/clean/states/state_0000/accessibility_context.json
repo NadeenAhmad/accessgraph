@@ -1,0 +1,2344 @@
+{
+  "schema_version": "1",
+  "state_id": "state_0000",
+  "state_context": {
+    "depth": 0,
+    "parent_state": null,
+    "action_from_parent": null
+  },
+  "page": {
+    "url": "http://127.0.0.1:63528/help",
+    "title": "Help & policies | Booking Scheduler Benchmark",
+    "document_lang": "en",
+    "html_lang": "en",
+    "body_lang": null,
+    "page_lang": "en",
+    "body_text_sample": "AccessGraph local SPA benchmark Booking Scheduler Help & policies Help & policies Find clinic details, appointment policies, preparation guidance, and directions. Clinic information Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Cancellation policy Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking. Rescheduling Contact the clinic before your appointment. Staff will help you choose another available dat",
+    "body_text_length": 832
+  },
+  "referenced_elements": [],
+  "images": [],
+  "videos": [],
+  "links": [
+    {
+      "element_id": "e_19fb441d",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/a[1]",
+      "text": "Help & policies",
+      "accessible_name": "Help & policies",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1112.47,
+        "y": 58,
+        "width": 117.53,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "nav",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a5a4dce7",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "General navigation",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Help & policies",
+        "section_heading": ""
+      },
+      "raw_html": "<a aria-current=\"page\" href=\"/help\">Help &amp; policies</a>",
+      "href": "/help",
+      "target": null,
+      "aria_current": "page",
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/help",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    }
+  ],
+  "buttons": [],
+  "forms": [],
+  "form_groups": [],
+  "form_controls": [],
+  "headings": [
+    {
+      "element_id": "e_9efc952b",
+      "kind": "heading",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/h1[1]",
+      "text": "Help & policies",
+      "accessible_name": "Help & policies",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 99,
+        "width": 1180,
+        "height": 38.72
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "35.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_bcc91bd7",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Help & policies Find clinic details, appointment policies, preparation guidance, and directions. Clinic information Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Cancellation policy Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking. Rescheduling Contact the clinic before your appointment. Staff will help you choose another available date and time. Preparing for your appointment Arrive 10 minutes early",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Find clinic details, appointment policies, preparation guidance, and directions.",
+        "parent_text": "Help & policiesFind clinic details, appointment policies, preparation guidance, and directions.",
+        "section_heading": "Help & policies"
+      },
+      "raw_html": "<h1 tabindex=\"-1\">Help &amp; policies</h1>",
+      "level": 1,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Find clinic details, appointment policies, preparation guidance, and directions. Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking. Contact the clinic before your appointment. Staff will help you choose another available date and time. Arrive 10 minutes early and bring any documents or notes relevant to the service you selected. Harbor Point Clinic 24 Cedar Lane, Northbridge Use the Cedar Lane entrance and check in at",
+        "truncated": true,
+        "content_counts": {
+          "paragraphs": 6,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 6,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_000d1c04",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Find clinic details, appointment policies, preparation guidance, and directions."
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_45c6109f",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking."
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_4fcb26c9",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Contact the clinic before your appointment. Staff will help you choose another available date and time."
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_f677be10",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Arrive 10 minutes early and bring any documents or notes relevant to the service you selected."
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_f19a4386",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Harbor Point Clinic 24 Cedar Lane, Northbridge"
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_4ee93362",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(2)",
+            "text": "Use the Cedar Lane entrance and check in at reception on the ground floor."
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_5036f58e",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/h2[1]",
+      "text": "Clinic information",
+      "accessible_name": "Clinic information",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 71,
+        "y": 209.72,
+        "width": 778,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_35fbb2df",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Clinic information Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_9efc952b",
+          "tag": "h1",
+          "text": "Help & policies",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ClinicHarbor Point ClinicLocation24 Cedar Lane, Northbridge",
+        "parent_text": "Clinic informationClinicHarbor Point ClinicLocation24 Cedar Lane, Northbridge",
+        "section_heading": "Clinic information"
+      },
+      "raw_html": "<h2>Clinic information</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 0,
+          "omitted_items": 0
+        },
+        "sampled_items": []
+      }
+    },
+    {
+      "element_id": "e_cebee8b0",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[2]/h2[1]",
+      "text": "Cancellation policy",
+      "accessible_name": "Cancellation policy",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 71,
+        "y": 332.72,
+        "width": 778,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d84f0989",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Cancellation policy Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.",
+          "selector": "section#cancellation"
+        },
+        "nearest_heading": {
+          "element_id": "e_5036f58e",
+          "tag": "h2",
+          "text": "Clinic information",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.",
+        "parent_text": "Cancellation policyContact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.",
+        "section_heading": "Cancellation policy"
+      },
+      "raw_html": "<h2>Cancellation policy</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 1,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_45c6109f",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking."
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_265d0c55",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[3]/h2[1]",
+      "text": "Rescheduling",
+      "accessible_name": "Rescheduling",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 71,
+        "y": 447.72,
+        "width": 778,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d6c328e3",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Rescheduling Contact the clinic before your appointment. Staff will help you choose another available date and time.",
+          "selector": "section#rescheduling"
+        },
+        "nearest_heading": {
+          "element_id": "e_cebee8b0",
+          "tag": "h2",
+          "text": "Cancellation policy",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Contact the clinic before your appointment. Staff will help you choose another available date and time.",
+        "parent_text": "ReschedulingContact the clinic before your appointment. Staff will help you choose another available date and time.",
+        "section_heading": "Rescheduling"
+      },
+      "raw_html": "<h2>Rescheduling</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Contact the clinic before your appointment. Staff will help you choose another available date and time.",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 1,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_4fcb26c9",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Contact the clinic before your appointment. Staff will help you choose another available date and time."
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_874a795c",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[4]/h2[1]",
+      "text": "Preparing for your appointment",
+      "accessible_name": "Preparing for your appointment",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 71,
+        "y": 541.72,
+        "width": 778,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f74115e6",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Preparing for your appointment Arrive 10 minutes early and bring any documents or notes relevant to the service you selected.",
+          "selector": "section#preparation"
+        },
+        "nearest_heading": {
+          "element_id": "e_265d0c55",
+          "tag": "h2",
+          "text": "Rescheduling",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Arrive 10 minutes early and bring any documents or notes relevant to the service you selected.",
+        "parent_text": "Preparing for your appointmentArrive 10 minutes early and bring any documents or notes relevant to the service you selected.",
+        "section_heading": "Preparing for your appointment"
+      },
+      "raw_html": "<h2>Preparing for your appointment</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Arrive 10 minutes early and bring any documents or notes relevant to the service you selected.",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 1,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_f677be10",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Arrive 10 minutes early and bring any documents or notes relevant to the service you selected."
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_a7d772bc",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[5]/h2[1]",
+      "text": "Contact",
+      "accessible_name": "Contact",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 71,
+        "y": 635.72,
+        "width": 778,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_e595755a",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Contact Email appointments@harborpoint.example Phone 555-0168",
+          "selector": "section#contact"
+        },
+        "nearest_heading": {
+          "element_id": "e_874a795c",
+          "tag": "h2",
+          "text": "Preparing for your appointment",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Emailappointments@harborpoint.examplePhone555-0168",
+        "parent_text": "ContactEmailappointments@harborpoint.examplePhone555-0168",
+        "section_heading": "Contact"
+      },
+      "raw_html": "<h2>Contact</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 0,
+          "omitted_items": 0
+        },
+        "sampled_items": []
+      }
+    },
+    {
+      "element_id": "e_7d4b9b6b",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[6]/h2[1]",
+      "text": "Directions",
+      "accessible_name": "Directions",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 71,
+        "y": 758.72,
+        "width": 778,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_e54285ff",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Directions Harbor Point Clinic 24 Cedar Lane, Northbridge Use the Cedar Lane entrance and check in at reception on the ground floor.",
+          "selector": "section#directions"
+        },
+        "nearest_heading": {
+          "element_id": "e_a7d772bc",
+          "tag": "h2",
+          "text": "Contact",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Harbor Point Clinic24 Cedar Lane, Northbridge",
+        "parent_text": "DirectionsHarbor Point Clinic24 Cedar Lane, NorthbridgeUse the Cedar Lane entrance and check in at reception on the ground floor.",
+        "section_heading": "Directions"
+      },
+      "raw_html": "<h2>Directions</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Harbor Point Clinic 24 Cedar Lane, Northbridge Use the Cedar Lane entrance and check in at reception on the ground floor.",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 2,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 2,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_f19a4386",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Harbor Point Clinic 24 Cedar Lane, Northbridge"
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_4ee93362",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(2)",
+            "text": "Use the Cedar Lane entrance and check in at reception on the ground floor."
+          }
+        ]
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "element_id": "e_238b0863",
+      "kind": "landmark",
+      "tag": "header",
+      "role": null,
+      "selector": "header:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]",
+      "text": "AccessGraph local SPA benchmark Booking Scheduler Help & policies",
+      "accessible_name": "AccessGraph local SPA benchmark Booking Scheduler Help & policies",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 28,
+        "width": 1180,
+        "height": 51
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Help & policiesFind clinic details, appointment policies, preparation guidance, and directions.Clinic informationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyContact the clinic at least 24 hours before your appointmen",
+        "parent_text": "AccessGraph local SPA benchmarkBooking SchedulerHelp & policiesHelp & policiesFind clinic details, appointment policies, preparation guidance, and directions.Clinic informationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyContact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.ReschedulingContact the clinic before your appointment. Staff will help you choose another available date and time.Pr",
+        "section_heading": ""
+      },
+      "raw_html": "<header class=\"app-header\"><div><p class=\"eyebrow\">AccessGraph local SPA benchmark</p><p class=\"app-name\">Booking Scheduler</p></div><nav class=\"global-nav\" aria-label=\"General navigation\" data-testid=\"general-navigation\"><a aria-current=\"page\" href=\"/help\">Help &amp; policies</a></nav></header>",
+      "text_sample": "AccessGraph local SPA benchmark Booking Scheduler Help & policies"
+    },
+    {
+      "element_id": "e_a5a4dce7",
+      "kind": "landmark",
+      "tag": "nav",
+      "role": null,
+      "selector": "nav:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]",
+      "text": "Help & policies",
+      "accessible_name": "General navigation",
+      "aria_label": "General navigation",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1112.47,
+        "y": 58,
+        "width": 117.53,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "header",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph local SPA benchmarkBooking Scheduler",
+        "parent_text": "AccessGraph local SPA benchmarkBooking SchedulerHelp & policies",
+        "section_heading": ""
+      },
+      "raw_html": "<nav class=\"global-nav\" aria-label=\"General navigation\" data-testid=\"general-navigation\"><a aria-current=\"page\" href=\"/help\">Help &amp; policies</a></nav>",
+      "text_sample": "Help & policies"
+    },
+    {
+      "element_id": "e_bcc91bd7",
+      "kind": "landmark",
+      "tag": "main",
+      "role": null,
+      "selector": "main:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]",
+      "text": "Help & policies Find clinic details, appointment policies, preparation guidance, and directions. Clinic information Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Cancellation policy Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking. Rescheduling Contact the clinic before your appointment. Staff will help you choose another available date and time. Preparing for your appointment Arrive 10 minutes early",
+      "accessible_name": "Help & policies Find clinic details, appointment policies, preparation guidance, and directions. Clinic information Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Cancellation policy Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking. Rescheduling Contact the clinic before your appointment. Staff will help you choose another available date and time. Preparing for your appointment Arrive 10 minutes early",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 99,
+        "width": 1180,
+        "height": 801.72
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph local SPA benchmarkBooking SchedulerHelp & policies",
+        "parent_text": "AccessGraph local SPA benchmarkBooking SchedulerHelp & policiesHelp & policiesFind clinic details, appointment policies, preparation guidance, and directions.Clinic informationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyContact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.ReschedulingContact the clinic before your appointment. Staff will help you choose another available date and time.Pr",
+        "section_heading": "Help & policies"
+      },
+      "raw_html": "<main class=\"main-content\" data-testid=\"route-help\"><div class=\"route-heading\"><h1 tabindex=\"-1\">Help &amp; policies</h1><p>Find clinic details, appointment policies, preparation guidance, and directions.</p></div><div class=\"route-layout help-layout\" data-testid=\"help-content\"><section class=\"help-section\"><h2>Clinic information</h2><dl class=\"provider-details\"><div><dt>Clinic</dt><dd data-testid=\"help-provider-name\">Harbor Point Clinic</dd></div><div><dt>Location</dt><dd data-testid=\"help-prov",
+      "text_sample": "Help & policies Find clinic details, appointment policies, preparation guidance, and directions. Clinic information Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Cancellation policy Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking. Rescheduling Contact the clinic before your appointment. Staff will help you choose another available date and time. Preparing for your appointment Arrive 10 minutes early"
+    },
+    {
+      "element_id": "e_35fbb2df",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]",
+      "text": "Clinic information Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge",
+      "accessible_name": "Clinic information Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 71,
+        "y": 191.72,
+        "width": 778,
+        "height": 123
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_9efc952b",
+          "tag": "h1",
+          "text": "Help & policies",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Cancellation policyContact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.",
+        "parent_text": "Clinic informationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyContact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.ReschedulingContact the clinic before your appointment. Staff will help you choose another available date and time.Preparing for your appointmentArrive 10 minutes early and bring any documents or notes relevant to the service you selected.ContactEmailappointments@harborpoint",
+        "section_heading": "Clinic information"
+      },
+      "raw_html": "<section class=\"help-section\"><h2>Clinic information</h2><dl class=\"provider-details\"><div><dt>Clinic</dt><dd data-testid=\"help-provider-name\">Harbor Point Clinic</dd></div><div><dt>Location</dt><dd data-testid=\"help-provider-location\"><address>24 Cedar Lane, Northbridge</address></dd></div></dl></section>",
+      "text_sample": "Clinic information Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge"
+    },
+    {
+      "element_id": "e_d84f0989",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section#cancellation",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[2]",
+      "text": "Cancellation policy Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.",
+      "accessible_name": "Cancellation policy Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 71,
+        "y": 314.72,
+        "width": 778,
+        "height": 115
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_5036f58e",
+          "tag": "h2",
+          "text": "Clinic information",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Clinic informationClinicHarbor Point ClinicLocation24 Cedar Lane, Northbridge ReschedulingContact the clinic before your appointment. Staff will help you choose another available date and time.",
+        "parent_text": "Clinic informationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyContact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.ReschedulingContact the clinic before your appointment. Staff will help you choose another available date and time.Preparing for your appointmentArrive 10 minutes early and bring any documents or notes relevant to the service you selected.ContactEmailappointments@harborpoint",
+        "section_heading": "Cancellation policy"
+      },
+      "raw_html": "<section class=\"help-section\" id=\"cancellation\"><h2>Cancellation policy</h2><p data-testid=\"cancellation-policy-text\">Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.</p></section>",
+      "text_sample": "Cancellation policy Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking."
+    },
+    {
+      "element_id": "e_d6c328e3",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section#rescheduling",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[3]",
+      "text": "Rescheduling Contact the clinic before your appointment. Staff will help you choose another available date and time.",
+      "accessible_name": "Rescheduling Contact the clinic before your appointment. Staff will help you choose another available date and time.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 71,
+        "y": 429.72,
+        "width": 778,
+        "height": 94
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_cebee8b0",
+          "tag": "h2",
+          "text": "Cancellation policy",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Cancellation policyContact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking. Preparing for your appointmentArrive 10 minutes early and bring any documents or notes relevant to the service you selected.",
+        "parent_text": "Clinic informationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyContact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.ReschedulingContact the clinic before your appointment. Staff will help you choose another available date and time.Preparing for your appointmentArrive 10 minutes early and bring any documents or notes relevant to the service you selected.ContactEmailappointments@harborpoint",
+        "section_heading": "Rescheduling"
+      },
+      "raw_html": "<section class=\"help-section\" id=\"rescheduling\"><h2>Rescheduling</h2><p>Contact the clinic before your appointment. Staff will help you choose another available date and time.</p></section>",
+      "text_sample": "Rescheduling Contact the clinic before your appointment. Staff will help you choose another available date and time."
+    },
+    {
+      "element_id": "e_f74115e6",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section#preparation",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[4]",
+      "text": "Preparing for your appointment Arrive 10 minutes early and bring any documents or notes relevant to the service you selected.",
+      "accessible_name": "Preparing for your appointment Arrive 10 minutes early and bring any documents or notes relevant to the service you selected.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 71,
+        "y": 523.72,
+        "width": 778,
+        "height": 94
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_265d0c55",
+          "tag": "h2",
+          "text": "Rescheduling",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ReschedulingContact the clinic before your appointment. Staff will help you choose another available date and time. ContactEmailappointments@harborpoint.examplePhone555-0168",
+        "parent_text": "Clinic informationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyContact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.ReschedulingContact the clinic before your appointment. Staff will help you choose another available date and time.Preparing for your appointmentArrive 10 minutes early and bring any documents or notes relevant to the service you selected.ContactEmailappointments@harborpoint",
+        "section_heading": "Preparing for your appointment"
+      },
+      "raw_html": "<section class=\"help-section\" id=\"preparation\"><h2>Preparing for your appointment</h2><p data-testid=\"preparation-instructions-text\">Arrive 10 minutes early and bring any documents or notes relevant to the service you selected.</p></section>",
+      "text_sample": "Preparing for your appointment Arrive 10 minutes early and bring any documents or notes relevant to the service you selected."
+    },
+    {
+      "element_id": "e_e595755a",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section#contact",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[5]",
+      "text": "Contact Email appointments@harborpoint.example Phone 555-0168",
+      "accessible_name": "Contact Email appointments@harborpoint.example Phone 555-0168",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 71,
+        "y": 617.72,
+        "width": 778,
+        "height": 123
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_874a795c",
+          "tag": "h2",
+          "text": "Preparing for your appointment",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Preparing for your appointmentArrive 10 minutes early and bring any documents or notes relevant to the service you selected. DirectionsHarbor Point Clinic24 Cedar Lane, NorthbridgeUse the Cedar Lane entrance and check in at reception on the ground floor.",
+        "parent_text": "Clinic informationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyContact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.ReschedulingContact the clinic before your appointment. Staff will help you choose another available date and time.Preparing for your appointmentArrive 10 minutes early and bring any documents or notes relevant to the service you selected.ContactEmailappointments@harborpoint",
+        "section_heading": "Contact"
+      },
+      "raw_html": "<section class=\"help-section\" id=\"contact\"><h2>Contact</h2><dl class=\"contact-details\"><div><dt>Email</dt><dd>appointments@harborpoint.example</dd></div><div><dt>Phone</dt><dd>555-0168</dd></div></dl></section>",
+      "text_sample": "Contact Email appointments@harborpoint.example Phone 555-0168"
+    },
+    {
+      "element_id": "e_e54285ff",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section#directions",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[6]",
+      "text": "Directions Harbor Point Clinic 24 Cedar Lane, Northbridge Use the Cedar Lane entrance and check in at reception on the ground floor.",
+      "accessible_name": "Directions Harbor Point Clinic 24 Cedar Lane, Northbridge Use the Cedar Lane entrance and check in at reception on the ground floor.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 71,
+        "y": 740.72,
+        "width": 778,
+        "height": 151
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_a7d772bc",
+          "tag": "h2",
+          "text": "Contact",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ContactEmailappointments@harborpoint.examplePhone555-0168",
+        "parent_text": "Clinic informationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyContact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.ReschedulingContact the clinic before your appointment. Staff will help you choose another available date and time.Preparing for your appointmentArrive 10 minutes early and bring any documents or notes relevant to the service you selected.ContactEmailappointments@harborpoint",
+        "section_heading": "Directions"
+      },
+      "raw_html": "<section class=\"help-section\" id=\"directions\"><h2>Directions</h2><p><strong>Harbor Point Clinic</strong><br>24 Cedar Lane, Northbridge</p><p data-testid=\"arrival-instructions-text\">Use the Cedar Lane entrance and check in at reception on the ground floor.</p></section>",
+      "text_sample": "Directions Harbor Point Clinic 24 Cedar Lane, Northbridge Use the Cedar Lane entrance and check in at reception on the ground floor."
+    }
+  ],
+  "tables": [],
+  "language_samples": [
+    {
+      "element_id": "e_a0c3b434",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/p[1]",
+      "text": "AccessGraph local SPA benchmark",
+      "accessible_name": "AccessGraph local SPA benchmark",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 28,
+        "width": 205.19,
+        "height": 18
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(95, 109, 116)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "13.6px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_238b0863",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "AccessGraph local SPA benchmark Booking Scheduler Help & policies",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Booking Scheduler",
+        "parent_text": "AccessGraph local SPA benchmarkBooking Scheduler",
+        "section_heading": ""
+      },
+      "raw_html": "<p class=\"eyebrow\">AccessGraph local SPA benchmark</p>",
+      "language_text": "AccessGraph local SPA benchmark",
+      "word_count": 4,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_4834a7c3",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/p[2]",
+      "text": "Booking Scheduler",
+      "accessible_name": "Booking Scheduler",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 51,
+        "width": 205.19,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_238b0863",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "AccessGraph local SPA benchmark Booking Scheduler Help & policies",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph local SPA benchmark",
+        "parent_text": "AccessGraph local SPA benchmarkBooking Scheduler",
+        "section_heading": ""
+      },
+      "raw_html": "<p class=\"app-name\">Booking Scheduler</p>",
+      "language_text": "Booking Scheduler",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_9efc952b",
+      "kind": "language_sample",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/h1[1]",
+      "text": "Help & policies",
+      "accessible_name": "Help & policies",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 99,
+        "width": 1180,
+        "height": 38.72
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "35.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_bcc91bd7",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Help & policies Find clinic details, appointment policies, preparation guidance, and directions. Clinic information Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Cancellation policy Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking. Rescheduling Contact the clinic before your appointment. Staff will help you choose another available date and time. Preparing for your appointment Arrive 10 minutes early",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Find clinic details, appointment policies, preparation guidance, and directions.",
+        "parent_text": "Help & policiesFind clinic details, appointment policies, preparation guidance, and directions.",
+        "section_heading": "Help & policies"
+      },
+      "raw_html": "<h1 tabindex=\"-1\">Help &amp; policies</h1>",
+      "language_text": "Help & policies",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_000d1c04",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/p[1]",
+      "text": "Find clinic details, appointment policies, preparation guidance, and directions.",
+      "accessible_name": "Find clinic details, appointment policies, preparation guidance, and directions.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 143.72,
+        "width": 1180,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 107, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_bcc91bd7",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Help & policies Find clinic details, appointment policies, preparation guidance, and directions. Clinic information Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Cancellation policy Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking. Rescheduling Contact the clinic before your appointment. Staff will help you choose another available date and time. Preparing for your appointment Arrive 10 minutes early",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_9efc952b",
+          "tag": "h1",
+          "text": "Help & policies",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Help & policies",
+        "parent_text": "Help & policiesFind clinic details, appointment policies, preparation guidance, and directions.",
+        "section_heading": "Help & policies"
+      },
+      "raw_html": "<p>Find clinic details, appointment policies, preparation guidance, and directions.</p>",
+      "language_text": "Find clinic details, appointment policies, preparation guidance, and directions.",
+      "word_count": 9,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_5036f58e",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/h2[1]",
+      "text": "Clinic information",
+      "accessible_name": "Clinic information",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 71,
+        "y": 209.72,
+        "width": 778,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_35fbb2df",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Clinic information Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_9efc952b",
+          "tag": "h1",
+          "text": "Help & policies",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ClinicHarbor Point ClinicLocation24 Cedar Lane, Northbridge",
+        "parent_text": "Clinic informationClinicHarbor Point ClinicLocation24 Cedar Lane, Northbridge",
+        "section_heading": "Clinic information"
+      },
+      "raw_html": "<h2>Clinic information</h2>",
+      "language_text": "Clinic information",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_cebee8b0",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[2]/h2[1]",
+      "text": "Cancellation policy",
+      "accessible_name": "Cancellation policy",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 71,
+        "y": 332.72,
+        "width": 778,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d84f0989",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Cancellation policy Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.",
+          "selector": "section#cancellation"
+        },
+        "nearest_heading": {
+          "element_id": "e_5036f58e",
+          "tag": "h2",
+          "text": "Clinic information",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.",
+        "parent_text": "Cancellation policyContact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.",
+        "section_heading": "Cancellation policy"
+      },
+      "raw_html": "<h2>Cancellation policy</h2>",
+      "language_text": "Cancellation policy",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_45c6109f",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[2]/p[1]",
+      "text": "Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.",
+      "accessible_name": "Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 71,
+        "y": 368.72,
+        "width": 778,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d84f0989",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Cancellation policy Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.",
+          "selector": "section#cancellation"
+        },
+        "nearest_heading": {
+          "element_id": "e_cebee8b0",
+          "tag": "h2",
+          "text": "Cancellation policy",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Cancellation policy",
+        "parent_text": "Cancellation policyContact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.",
+        "section_heading": "Cancellation policy"
+      },
+      "raw_html": "<p data-testid=\"cancellation-policy-text\">Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.</p>",
+      "language_text": "Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking.",
+      "word_count": 22,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_4fcb26c9",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[3]/p[1]",
+      "text": "Contact the clinic before your appointment. Staff will help you choose another available date and time.",
+      "accessible_name": "Contact the clinic before your appointment. Staff will help you choose another available date and time.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 71,
+        "y": 483.72,
+        "width": 778,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d6c328e3",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Rescheduling Contact the clinic before your appointment. Staff will help you choose another available date and time.",
+          "selector": "section#rescheduling"
+        },
+        "nearest_heading": {
+          "element_id": "e_265d0c55",
+          "tag": "h2",
+          "text": "Rescheduling",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Rescheduling",
+        "parent_text": "ReschedulingContact the clinic before your appointment. Staff will help you choose another available date and time.",
+        "section_heading": "Rescheduling"
+      },
+      "raw_html": "<p>Contact the clinic before your appointment. Staff will help you choose another available date and time.</p>",
+      "language_text": "Contact the clinic before your appointment. Staff will help you choose another available date and time.",
+      "word_count": 16,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_874a795c",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[4]/h2[1]",
+      "text": "Preparing for your appointment",
+      "accessible_name": "Preparing for your appointment",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 71,
+        "y": 541.72,
+        "width": 778,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f74115e6",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Preparing for your appointment Arrive 10 minutes early and bring any documents or notes relevant to the service you selected.",
+          "selector": "section#preparation"
+        },
+        "nearest_heading": {
+          "element_id": "e_265d0c55",
+          "tag": "h2",
+          "text": "Rescheduling",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Arrive 10 minutes early and bring any documents or notes relevant to the service you selected.",
+        "parent_text": "Preparing for your appointmentArrive 10 minutes early and bring any documents or notes relevant to the service you selected.",
+        "section_heading": "Preparing for your appointment"
+      },
+      "raw_html": "<h2>Preparing for your appointment</h2>",
+      "language_text": "Preparing for your appointment",
+      "word_count": 4,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_f677be10",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[4]/p[1]",
+      "text": "Arrive 10 minutes early and bring any documents or notes relevant to the service you selected.",
+      "accessible_name": "Arrive 10 minutes early and bring any documents or notes relevant to the service you selected.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 71,
+        "y": 577.72,
+        "width": 778,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f74115e6",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Preparing for your appointment Arrive 10 minutes early and bring any documents or notes relevant to the service you selected.",
+          "selector": "section#preparation"
+        },
+        "nearest_heading": {
+          "element_id": "e_874a795c",
+          "tag": "h2",
+          "text": "Preparing for your appointment",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Preparing for your appointment",
+        "parent_text": "Preparing for your appointmentArrive 10 minutes early and bring any documents or notes relevant to the service you selected.",
+        "section_heading": "Preparing for your appointment"
+      },
+      "raw_html": "<p data-testid=\"preparation-instructions-text\">Arrive 10 minutes early and bring any documents or notes relevant to the service you selected.</p>",
+      "language_text": "Arrive 10 minutes early and bring any documents or notes relevant to the service you selected.",
+      "word_count": 16,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_f19a4386",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[6]/p[1]",
+      "text": "Harbor Point Clinic 24 Cedar Lane, Northbridge",
+      "accessible_name": "Harbor Point Clinic 24 Cedar Lane, Northbridge",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 71,
+        "y": 794.72,
+        "width": 778,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_e54285ff",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Directions Harbor Point Clinic 24 Cedar Lane, Northbridge Use the Cedar Lane entrance and check in at reception on the ground floor.",
+          "selector": "section#directions"
+        },
+        "nearest_heading": {
+          "element_id": "e_7d4b9b6b",
+          "tag": "h2",
+          "text": "Directions",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Directions Use the Cedar Lane entrance and check in at reception on the ground floor.",
+        "parent_text": "DirectionsHarbor Point Clinic24 Cedar Lane, NorthbridgeUse the Cedar Lane entrance and check in at reception on the ground floor.",
+        "section_heading": "Directions"
+      },
+      "raw_html": "<p><strong>Harbor Point Clinic</strong><br>24 Cedar Lane, Northbridge</p>",
+      "language_text": "Harbor Point Clinic 24 Cedar Lane, Northbridge",
+      "word_count": 7,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_4ee93362",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[6]/p[2]",
+      "text": "Use the Cedar Lane entrance and check in at reception on the ground floor.",
+      "accessible_name": "Use the Cedar Lane entrance and check in at reception on the ground floor.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 71,
+        "y": 852.72,
+        "width": 778,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_e54285ff",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Directions Harbor Point Clinic 24 Cedar Lane, Northbridge Use the Cedar Lane entrance and check in at reception on the ground floor.",
+          "selector": "section#directions"
+        },
+        "nearest_heading": {
+          "element_id": "e_7d4b9b6b",
+          "tag": "h2",
+          "text": "Directions",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Harbor Point Clinic24 Cedar Lane, Northbridge",
+        "parent_text": "DirectionsHarbor Point Clinic24 Cedar Lane, NorthbridgeUse the Cedar Lane entrance and check in at reception on the ground floor.",
+        "section_heading": "Directions"
+      },
+      "raw_html": "<p data-testid=\"arrival-instructions-text\">Use the Cedar Lane entrance and check in at reception on the ground floor.</p>",
+      "language_text": "Use the Cedar Lane entrance and check in at reception on the ground floor.",
+      "word_count": 14,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    }
+  ],
+  "visual_cues": [
+    {
+      "element_id": "e_19fb441d",
+      "kind": "visual_cue",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/a[1]",
+      "text": "Help & policies",
+      "accessible_name": "Help & policies",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1112.47,
+        "y": 58,
+        "width": 117.53,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "nav",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a5a4dce7",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "General navigation",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Help & policies",
+        "section_heading": ""
+      },
+      "raw_html": "<a aria-current=\"page\" href=\"/help\">Help &amp; policies</a>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "page",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    }
+  ],
+  "focusables": [
+    {
+      "element_id": "e_19fb441d",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/a[1]",
+      "text": "Help & policies",
+      "accessible_name": "Help & policies",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1112.47,
+        "y": 58,
+        "width": 117.53,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "nav",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a5a4dce7",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "General navigation",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Help & policies",
+        "section_heading": ""
+      },
+      "raw_html": "<a aria-current=\"page\" href=\"/help\">Help &amp; policies</a>",
+      "href": "/help",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 0,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "focus_order": [
+    {
+      "order": 1,
+      "element_id": "e_19fb441d"
+    }
+  ],
+  "focus_traversal": [
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Help & policies",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 0,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1112.47,
+        "y": 58,
+        "width": 117.53,
+        "height": 21
+      },
+      "order": 1
+    }
+  ],
+  "relationships": [
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a5a4dce7",
+      "to_element_id": "e_19fb441d",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_238b0863",
+      "to_element_id": "e_ca449d41",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_238b0863",
+      "to_element_id": "e_a0c3b434",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_238b0863",
+      "to_element_id": "e_4834a7c3",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_bcc91bd7",
+      "to_element_id": "e_e5c47232",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_bcc91bd7",
+      "to_element_id": "e_9efc952b",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_bcc91bd7",
+      "to_element_id": "e_000d1c04",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_9efc952b",
+      "to_element_id": "e_000d1c04",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_bcc91bd7",
+      "to_element_id": "e_07c6f2a4",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_9efc952b",
+      "to_element_id": "e_07c6f2a4",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_35fbb2df",
+      "to_element_id": "e_5036f58e",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_9efc952b",
+      "to_element_id": "e_5036f58e",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_35fbb2df",
+      "to_element_id": "e_76a44ffc",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_5036f58e",
+      "to_element_id": "e_76a44ffc",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_35fbb2df",
+      "to_element_id": "e_bc1a713d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_5036f58e",
+      "to_element_id": "e_bc1a713d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d84f0989",
+      "to_element_id": "e_cebee8b0",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_5036f58e",
+      "to_element_id": "e_cebee8b0",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d84f0989",
+      "to_element_id": "e_45c6109f",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_cebee8b0",
+      "to_element_id": "e_45c6109f",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d6c328e3",
+      "to_element_id": "e_265d0c55",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_cebee8b0",
+      "to_element_id": "e_265d0c55",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d6c328e3",
+      "to_element_id": "e_4fcb26c9",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_265d0c55",
+      "to_element_id": "e_4fcb26c9",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f74115e6",
+      "to_element_id": "e_874a795c",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_265d0c55",
+      "to_element_id": "e_874a795c",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f74115e6",
+      "to_element_id": "e_f677be10",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_874a795c",
+      "to_element_id": "e_f677be10",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_e595755a",
+      "to_element_id": "e_a7d772bc",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_874a795c",
+      "to_element_id": "e_a7d772bc",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_e595755a",
+      "to_element_id": "e_ad972dde",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_a7d772bc",
+      "to_element_id": "e_ad972dde",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_e595755a",
+      "to_element_id": "e_b478a986",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_a7d772bc",
+      "to_element_id": "e_b478a986",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_e54285ff",
+      "to_element_id": "e_7d4b9b6b",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_a7d772bc",
+      "to_element_id": "e_7d4b9b6b",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_e54285ff",
+      "to_element_id": "e_f19a4386",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_7d4b9b6b",
+      "to_element_id": "e_f19a4386",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_e54285ff",
+      "to_element_id": "e_8daf5d13",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_7d4b9b6b",
+      "to_element_id": "e_8daf5d13",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_e54285ff",
+      "to_element_id": "e_4ee93362",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_7d4b9b6b",
+      "to_element_id": "e_4ee93362",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_7d4b9b6b",
+      "to_element_id": "e_81096aea",
+      "method": "nearest_preceding"
+    }
+  ],
+  "extraction_metadata": {
+    "status": "success",
+    "screenshot_path": "screenshot.png",
+    "truncated": false,
+    "truncation": {},
+    "limits": {
+      "max_text_length": 500,
+      "max_referenced_elements_per_state": 200,
+      "max_images_per_state": 100,
+      "max_videos_per_state": 50,
+      "max_media_cues_per_track": 500,
+      "max_media_track_wait_ms": 1500,
+      "max_links_per_state": 150,
+      "max_buttons_per_state": 100,
+      "max_forms_per_state": 50,
+      "max_form_groups_per_state": 50,
+      "max_form_group_members_per_group": 50,
+      "max_form_controls_per_state": 200,
+      "max_headings_per_state": 100,
+      "max_landmarks_per_state": 50,
+      "max_tables_per_state": 50,
+      "max_language_samples_per_state": 120,
+      "max_visual_cues_per_state": 120,
+      "max_focusables_per_state": 250,
+      "max_focus_traversal_steps": 40,
+      "max_relationships_per_state": 500
+    }
+  },
+  "focus_traversal_metadata": {
+    "start_strategy": "focus_body_scroll_to_top_then_tab",
+    "max_steps": 40,
+    "captured_steps": 1,
+    "traversal_complete": true,
+    "partial": false,
+    "cycle_detected": false,
+    "stop_reason": "no_focusable_element",
+    "initial_focus_selector": "",
+    "focus_reset_target": "document.body"
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate Repeat Rent",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"repeat-rent\"]",
+        "data_testid": "repeat-rent",
+        "dom_path": "main#main-content>div>div>section:nth-of-type(3)>ul>li:nth-of-type(1)>button",
+        "text": "Repeat this transfer",
+        "accessible_name": "Repeat this transfer",
+        "button_type": "button",
+        "tag_name": "button"
+      }
+    }
+  }
+]

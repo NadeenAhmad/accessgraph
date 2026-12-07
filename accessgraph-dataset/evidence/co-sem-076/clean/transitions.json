@@ -1,0 +1,56 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "Open cart",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"nav-cart\"]",
+        "data_testid": "nav-cart",
+        "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(2)>a",
+        "href": "/cart",
+        "text": "Cart",
+        "accessible_name": "Cart",
+        "tag_name": "a"
+      }
+    }
+  },
+  {
+    "from": "state_0001",
+    "to": "state_0002",
+    "action": {
+      "type": "focused_script_step",
+      "text": "Continue to address",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"continue-to-address\"]",
+        "data_testid": "continue-to-address",
+        "dom_path": "div#root>div>main>div:nth-of-type(2)>div>aside>button:nth-of-type(3)",
+        "text": "Continue to address",
+        "accessible_name": "Continue to address",
+        "button_type": "button",
+        "tag_name": "button"
+      }
+    }
+  },
+  {
+    "from": "state_0002",
+    "to": "state_0003",
+    "action": {
+      "type": "focused_script_step",
+      "text": "Submit address with Email empty",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"continue-to-payment\"]",
+        "data_testid": "continue-to-payment",
+        "dom_path": "div#root>div>main>div:nth-of-type(2)>div>section>form>button",
+        "text": "Continue to payment",
+        "accessible_name": "Continue to payment",
+        "button_type": "submit",
+        "tag_name": "button"
+      }
+    }
+  }
+]
