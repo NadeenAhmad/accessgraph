@@ -184,7 +184,7 @@ logs.
 
 Done: the results on our benchmark (D1, [results/d1/](results/d1/)) and the expert-confirmed numbers for the real
 SPAs ([results/d5/RQ4.md](results/d5/RQ4.md)). Still to come: the benchmark files themselves (applications, cases and
-capture scripts, as used for D1), two more trained labellers for the real SPAs, and then AccessGraph's per-item
+capture scripts, as used for D1), two more labellers for the real SPAs, and then AccessGraph's per-item
 verdicts on the real SPAs. See [TODO.md](TODO.md); contributors adding the benchmark follow its instructions.
 
 ## License
