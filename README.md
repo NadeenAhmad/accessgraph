@@ -135,7 +135,10 @@ with unchanged prompts costs nothing.
 | InterA11y's expert-labelled pages, 129 cases (with axe-core) | F1 0.907 | InterA11y 0.920 | comparable (adjusted p = .61) |
 | W3C ACT test cases, 7 rules | F1 0.97 | Rampa + Gemma 0.67 | outperforms (adjusted p = .002) |
 | Rampa's corrupted pairs, 51 | 50 told apart | Rampa + Gemma 36 | outperforms (adjusted p = .002) |
-| 10 real open-source SPAs | 933 states, 79,162 candidates; 600 judged | | expert labels pending (see below) |
+| Our benchmark: 37 transition-dependent cases (seeded, five SPAs) | recall 88.3% (mean of 3 runs) | InterA11y 12.9% | outperforms (adjusted p < .01) |
+| Our benchmark: 266 state-local cases | recall 93.1% (mean of 3 runs) | InterA11y 85.4% (on the 130 cases it covers) | comparable (adjusted p = .15) |
+| Our benchmark: 291 unmodified counterparts | false alarms 0.5% (mean of 3 runs) | InterA11y 1.9% | no significant difference |
+| 10 real open-source SPAs | 52 of 62 violation findings confirmed by labellers; precision 0.79 (weighted, 95% CI 0.66 to 0.91) | | estimated 71% of confirmed violations beyond the initial state, 38% depend on a transition |
 
 Full tables, confidence intervals and per-run results: [results/README.md](results/README.md).
 
@@ -179,8 +182,10 @@ logs.
 
 ## Status
 
-Still to come: the benchmark (D1) and its results, and the expert labels for the real SPAs. See
-[TODO.md](TODO.md); contributors adding the benchmark follow its instructions.
+Done: the results on our benchmark (D1, [results/d1/](results/d1/)) and the expert-confirmed numbers for the real
+SPAs ([results/d5/RQ4.md](results/d5/RQ4.md)). Still to come: the benchmark files themselves (applications, cases and
+capture scripts, as used for D1), two more trained labellers for the real SPAs, and then AccessGraph's per-item
+verdicts on the real SPAs. See [TODO.md](TODO.md); contributors adding the benchmark follow its instructions.
 
 ## License
 
