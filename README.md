@@ -128,6 +128,24 @@ Re-running the experiments themselves needs an OpenRouter key, the apps, and tim
 [docs/evaluation.md](docs/evaluation.md), with the cost of each step. Model answers are cached, so a repeated run
 with unchanged prompts costs nothing.
 
+## Benchmark and Benchmark Explorer
+
+The benchmark (D1) has 300 semantic Web accessibility violations seeded into five working single-page applications
+(checkout flow, booking scheduler, course portal, finance portal, task manager), covering all fifteen types; 35 of
+them are transition-dependent. Each case is paired with the same element in the unmodified application, on which a
+detector should report nothing (288 counterparts).
+
+- `accessgraph-dataset/`: the released dataset: `cases.jsonl` (membership, application, type, transition
+  dependence, target and the selected states), `annotations.jsonl` (expected judgment and rationale), and the
+  recorded evidence of every case, seeded and unmodified.
+- `benchmarks/local-spas/`, `extension/apps/`: the applications; `benchmarks/registry/`, `extension/registry/`:
+  the expected findings per case; `benchmarks/accepted-datasets/`: the accepted 300 cases used for the results.
+- **Benchmark Explorer:** `python scripts/benchmarks/serve_benchmark_explorer.py --port 8765` opens a local page
+  to browse the cases by type and application and to inspect each case, seeded and unmodified, with its evidence.
+  Opening the live applications needs Node.js; see [docs/getting-started.md](docs/getting-started.md).
+
+How the cases were designed, built and checked: [docs/benchmark.md](docs/benchmark.md).
+
 ## Results at a glance
 
 | Dataset | AccessGraph | Strongest baseline (same model) | Result |
@@ -171,7 +189,8 @@ verdicts on these items are published after the review ends, so that reviewers c
 | `eval/` | Evaluation code for every dataset, statistics, the frozen configuration (`FREEZE.json`, `freeze_params.json`), the review site (`d5_site/`) |
 | `results/` | Final results, tables and statistics per dataset; `PAPER_NUMBERS.md` lists every number in the paper |
 | `logs/` | Run log and cost ledger of all model calls |
-| `benchmarks/` | The benchmark SPAs and cases (D1) |
+| `accessgraph-dataset/` | The released benchmark dataset: cases, annotations and recorded evidence |
+| `benchmarks/`, `extension/` | The benchmark applications, case registries, capture scripts and tests; the Benchmark Explorer's fixtures |
 | `docs/` | Setup, architecture, taxonomy, benchmark, evaluation protocol and data description |
 | `tests/`, `eval/tests/` | Tests of the tool and of the evaluation harness |
 
@@ -184,10 +203,9 @@ logs.
 
 ## Status
 
-Done: the results on our benchmark (D1, [results/d1/](results/d1/)) and the expert-confirmed numbers for the real
-SPAs ([results/d5/RQ4.md](results/d5/RQ4.md)). Still to come: the benchmark files themselves (applications, cases and
-capture scripts, as used for D1), two more labellers for the real SPAs, and then AccessGraph's per-item
-verdicts on the real SPAs. See [TODO.md](TODO.md); contributors adding the benchmark follow its instructions.
+Done: the benchmark and its results (D1, [results/d1/](results/d1/)), and the expert-confirmed numbers for the real
+SPAs ([results/d5/RQ4.md](results/d5/RQ4.md)). Still to come: two more labellers for the real SPAs, and then
+AccessGraph's per-item verdicts on the real SPAs. See [TODO.md](TODO.md).
 
 ## License
 

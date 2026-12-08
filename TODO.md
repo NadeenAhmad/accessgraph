@@ -1,12 +1,11 @@
 # Remaining before the final release
 
-## For Andre: add the benchmark (D1)
+## Benchmark Explorer
 
-- [ ] Put the benchmark apps and cases under `benchmarks/` exactly as in the original repository (`benchmarks/local-spas/`, `benchmarks/registry/`, `benchmarks/dataset-manifest.json`), including the extension apps (course portal, finance portal, task manager), the capture harness (`scripts/benchmarks/`, `extension/`) and the capture tests.
-- [ ] Run the checks before pushing: `python -m pytest tests` and `ACCESSGRAPH_EXTENSION_TESTS=1 python -m pytest extension/tests`.
-- [ ] Push to `main` of https://github.com/NadeenAhmad/accessgraph with your own name, in one or a few commits, and describe what was added in the commit message.
-- [ ] Update the benchmark numbers in `README.md` (number of apps and cases) and in `docs/benchmark.md`.
-- [ ] Do not change `src/`, `eval/` or `results/`. The D1 evaluation has been run on the dataset's accepted release at commit `d98f636a` of the dataset repository (`benchmarks/accepted-datasets/accessgraph-300-v1.json`, 300 cases; `eval/d1.py`): add the benchmark exactly as at that commit, so that the results in `results/d1/` can be reproduced.
+- [ ] Three Explorer tests still expect the case list and registry of 5 November (`test_case_metadata.py`, two tests;
+  `test_explorer_session.py::test_all_implemented_booking_cases_have_supported_functional_states`); update them to
+  the accepted release. Three browser and local-server tests fail on macOS (`test_coverage_browser.py`,
+  `test_explorer_server.py`, two tests); they fail on the pushed branch as well.
 
 ## After the expert study (D5)
 
