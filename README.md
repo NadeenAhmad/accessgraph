@@ -140,12 +140,39 @@ detector should report nothing (288 counterparts).
   recorded evidence of every case, seeded and unmodified.
 - `benchmarks/local-spas/`, `extension/apps/`: the applications; `benchmarks/registry/`, `extension/registry/`:
   the expected findings per case; `benchmarks/accepted-datasets/`: the accepted 300 cases used for the results.
-- **Benchmark Explorer:** `python scripts/benchmarks/serve_benchmark_explorer.py --port 8765` opens a local page
+- **Benchmark Explorer:** `python scripts/benchmarks/serve_benchmark_explorer.py --port 8790` opens a local page
   to browse the cases by type and application and to inspect each case, seeded and unmodified, with its evidence.
   Browsing the saved evidence works on every system; launching the live applications from the Explorer currently
   needs Windows and Node.js; see [docs/getting-started.md](docs/getting-started.md).
 
 How the cases were designed, built and checked: [docs/benchmark.md](docs/benchmark.md).
+
+![The Benchmark Explorer's coverage page: 300 researcher-accepted cases, 5 applications and 15 violation families, above a table with one row per violation family and one column per application, each cell giving the number of cases and opening them.](docs/figures/explorer-coverage.png)
+
+<details>
+<summary>Full description of the coverage page</summary>
+
+The page header reads "AccessGraph Benchmark Explorer, Release 1.0.1", with two buttons, Coverage and Cases. Below,
+three figures: 300 researcher-accepted cases, 5 applications and 15 violation families. The table "Application by
+violation family" has one row per violation family, such as aria-state-mismatch (24 cases) or button-label-mismatch
+(30), and one column per application: Checkout, Course Portal, Finance Portal, Booking Scheduler and Task Manager.
+Each non-zero cell is a button that lists those cases.
+</details>
+
+![One case in the Benchmark Explorer, bs-sem-115, a link whose text promises more than it does. Left, the unmodified application: on the Review page, clicking Change service opens Select service. Right, the seeded version: the same link, with the same name, opens Schedule appointment instead. Each side shows the recorded page before and after the click.](docs/figures/explorer-case.png)
+
+<details>
+<summary>Full description of the case view</summary>
+
+The view "Recorded comparison" has two columns, Clean (the unmodified application) and Seeded. Each column starts
+with the recorded transition: source /review, action "Click: Change service", destination /services on the clean
+side and /schedule on the seeded side. Below, each column shows the source capture, the recorded "Review
+appointment" page, which looks the same on both sides, with links to its page code (DOM/HTML), accessibility
+snapshot and semantic context. At the bottom, each column shows the destination capture: "Select service" on the
+clean side, where the user can choose another service, and "Schedule appointment" on the seeded side, where only the
+date and time can be changed. Further down the page (not in the image), the ground truth states that the clean side
+has no violation and the seeded side has the targeted link-text violation, with a short rationale.
+</details>
 
 ## Results at a glance
 
