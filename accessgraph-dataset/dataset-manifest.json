@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "dataset_id": "accessgraph-controlled-local-spa-benchmark",
-  "release_version": "1.0.0",
+  "release_version": "1.0.1",
   "export_status": "complete_for_local_research",
   "case_count": 300,
   "cases": {
@@ -10,7 +10,7 @@
   },
   "annotations": {
     "path": "annotations.jsonl",
-    "sha256": "8e10aecbd7736b70c5e0f29353862ec3de86d5a0689fabdceba0243f8264fdcf"
+    "sha256": "f1f938a3d1c6af3f196310f26f8dc026e0fe562b13240c15953c12ccdb1cd13a"
   },
   "taxonomy": {
     "path": "taxonomy.json",
