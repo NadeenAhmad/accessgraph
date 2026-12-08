@@ -1,0 +1,19 @@
+{
+  "evaluation_index_sha256": "ae7c086fa88074577ae080f078d13bd090005940e5970e2669ac95686448f3dd",
+  "status_counts": {
+    "PASS": 300,
+    "FAIL": 0,
+    "INSUFFICIENT_EVIDENCE": 0
+  },
+  "dom_isolation_pass": 300,
+  "ax_isolation_pass": 300,
+  "graph_transition_and_destination_pass": 35,
+  "reference_checks_pass": 72,
+  "candidate_evidence": {
+    "retained_scorer": 138,
+    "approval_bound": 162,
+    "unresolved": 0,
+    "rescored": false
+  },
+  "methodology": "Previously sealed production evaluation; no new run or semantic assessment."
+}

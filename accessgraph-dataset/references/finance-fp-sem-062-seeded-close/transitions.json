@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate Close account",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"action-close\"]",
+        "data_testid": "action-close",
+        "dom_path": "ul#account-actions-menu>li:nth-of-type(2)",
+        "text": "Close account",
+        "accessible_name": "Close account",
+        "role": "menuitem",
+        "tag_name": "li"
+      }
+    }
+  }
+]

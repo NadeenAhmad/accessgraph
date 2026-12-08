@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "open Statements",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"nav-statements\"]",
+        "data_testid": "nav-statements",
+        "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(4)>a",
+        "href": "/statements",
+        "text": "Statements",
+        "accessible_name": "Statements",
+        "tag_name": "a"
+      }
+    }
+  }
+]

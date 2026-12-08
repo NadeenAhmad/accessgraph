@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:63528/schedule",
+      "route": "/schedule",
+      "title": "Schedule appointment | Booking Scheduler Benchmark",
+      "html_hash": "fe94e0cecefe79412de5889dc450800bb78462bddf346ccf24b5ee8eaca861bb",
+      "dom_identity_hash": "95d03b1e35fbcf10c9feb3b304c8d82520c190d41ed2dddc4186f3ec644435ab",
+      "stable_state_key": "218bb3571c24e7d942078a994e9be5322045b7fcdd09a183d8b1bb3692c2dfd1",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "BS-S002",
+      "focused_state_name": "schedule-june-18"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "booking-scheduler",
+    "benchmark_name": "booking-bs-sem-113-seeded",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}

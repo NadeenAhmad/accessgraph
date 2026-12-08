@@ -1,0 +1,209 @@
+{
+ "candidate_type": "error-message-mismatch",
+ "variants": [
+  {
+   "variant_id": "cp-sem-049",
+   "candidate_type": "error-message-mismatch",
+   "seeded_behavior": "Submitting the already enrolled email shows the message Password must be at least 8 characters.",
+   "expected_candidate": {
+    "candidate_type": "error-message-mismatch",
+    "type": "error-message-mismatch",
+    "selection_reason": "invalid_form_control_with_associated_message_evidence"
+   },
+   "baseline_behavior": "Submitting an already registered email shows: This email is already enrolled.",
+   "why_semantic": "The form has no password field; the invalid control is Email.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-049",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/enroll"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.enroll.email",
+     "mutation_property": "duplicate_message"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "form_controls",
+    "primary_evidence_key": "form_control",
+    "selector_hint": "[data-testid=\"enroll-email\"]",
+    "control": {
+     "id": "email"
+    },
+    "attributes": {
+     "tag": "input",
+     "type": "email",
+     "aria_invalid": "true"
+    },
+    "context": {
+     "route": "/enroll",
+     "submitted_email": "maya@halden.example"
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "error_message_context_v1": {
+       "associated_error_messages": [
+        {
+         "text": "Password must be at least 8 characters."
+        }
+       ]
+      }
+     }
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/enroll Enroll page after submitting the already enrolled email maya@halden.example",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-identification",
+     "criterion": "3.3.1 Error Identification"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-suggestion",
+     "criterion": "3.3.3 Error Suggestion"
+    }
+   ],
+   "validation_approach": "Acquire the Enroll page after submitting the already enrolled email maya@halden.example through real UI actions with the clean and cp-sem-049 profiles, compare the artifacts, build the error-message-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-050",
+   "candidate_type": "error-message-mismatch",
+   "seeded_behavior": "An invalid Student ID shows the message Student ID must be 6 letters.",
+   "expected_candidate": {
+    "candidate_type": "error-message-mismatch",
+    "type": "error-message-mismatch",
+    "selection_reason": "invalid_form_control_with_associated_message_evidence"
+   },
+   "baseline_behavior": "An invalid Student ID shows: Enter 8 digits, for example 20261234 (same as the hint).",
+   "why_semantic": "The visible hint and the validation rule require 8 digits.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-050",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/enroll"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.enroll.studentId",
+     "mutation_property": "format_message"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "form_controls",
+    "primary_evidence_key": "form_control",
+    "selector_hint": "[data-testid=\"enroll-student-id\"]",
+    "control": {
+     "id": "student-id"
+    },
+    "attributes": {
+     "tag": "input",
+     "aria_invalid": "true"
+    },
+    "context": {
+     "route": "/enroll",
+     "submitted_student_id": "ABC",
+     "hint": "8 digits, e.g. 20261234"
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "error_message_context_v1": {
+       "associated_error_messages": [
+        {
+         "text": "Student ID must be 6 letters."
+        }
+       ]
+      }
+     }
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/enroll Enroll page after submitting Student ID ABC",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-identification",
+     "criterion": "3.3.1 Error Identification"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-suggestion",
+     "criterion": "3.3.3 Error Suggestion"
+    }
+   ],
+   "validation_approach": "Acquire the Enroll page after submitting Student ID ABC through real UI actions with the clean and cp-sem-050 profiles, compare the artifacts, build the error-message-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-051",
+   "candidate_type": "error-message-mismatch",
+   "seeded_behavior": "The message associated with the invalid email maya@ reads Looks good!",
+   "expected_candidate": {
+    "candidate_type": "error-message-mismatch",
+    "type": "error-message-mismatch",
+    "selection_reason": "invalid_form_control_with_associated_message_evidence"
+   },
+   "baseline_behavior": "The invalid email maya@ shows: Enter an email address like name@example.com.",
+   "why_semantic": "The field remains invalid (aria-invalid true, native type mismatch) and submission is blocked.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-051",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/enroll"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.enroll.email",
+     "mutation_property": "format_message"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "form_controls",
+    "primary_evidence_key": "form_control",
+    "selector_hint": "[data-testid=\"enroll-email\"]",
+    "control": {
+     "id": "email"
+    },
+    "attributes": {
+     "tag": "input",
+     "type": "email",
+     "aria_invalid": "true"
+    },
+    "context": {
+     "route": "/enroll",
+     "submitted_email": "maya@"
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "error_message_context_v1": {
+       "associated_error_messages": [
+        {
+         "text": "Looks good!"
+        }
+       ]
+      }
+     }
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/enroll Enroll page after submitting the email maya@",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-identification",
+     "criterion": "3.3.1 Error Identification"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-suggestion",
+     "criterion": "3.3.3 Error Suggestion"
+    }
+   ],
+   "validation_approach": "Acquire the Enroll page after submitting the email maya@ through real UI actions with the clean and cp-sem-051 profiles, compare the artifacts, build the error-message-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  }
+ ]
+}

@@ -1,0 +1,5561 @@
+{
+  "schema_version": "1",
+  "state_id": "state_0001",
+  "state_context": {
+    "depth": 1,
+    "parent_state": "state_0000",
+    "action_from_parent": {
+      "type": "focused_script_step",
+      "text": "activate Continue to review"
+    }
+  },
+  "page": {
+    "url": "http://127.0.0.1:52213/review",
+    "title": "Review appointment | Booking Scheduler Benchmark",
+    "document_lang": "en",
+    "html_lang": "en",
+    "body_lang": null,
+    "page_lang": "en",
+    "body_text_sample": "AccessGraph local SPA benchmark Booking Scheduler Help & policies Review appointment Review the selected appointment and submitted customer details. Booking progress Service Completed Schedule Completed Details Completed Review Current step Confirmation Not available Review appointment details Review only. No appointment has been confirmed yet. Service Name Consultation Duration 30 minutes Change service Date and time Date June 16, 2026 Time 09:00 Change appointment Customer details Full name Jo",
+    "body_text_length": 790
+  },
+  "referenced_elements": [
+    {
+      "element_id": "e_efaeb507",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#review-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[1]/h2[1]",
+      "text": "Review appointment details",
+      "accessible_name": "Review appointment details",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 100.72,
+        "width": 804,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_e1f0b3e1",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Review appointment details",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Review only. No appointment has been confirmed yet.",
+        "parent_text": "Review appointment detailsReview only. No appointment has been confirmed yet.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<h2 id=\"review-heading\">Review appointment details</h2>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_cbe6b6cd",
+      "kind": "referenced",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#review-service-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[1]/h3[1]",
+      "text": "Service",
+      "accessible_name": "Service",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 86,
+        "y": 184.72,
+        "width": 770,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_355a5198",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_efaeb507",
+          "tag": "h2",
+          "text": "Review appointment details",
+          "selector": "h2#review-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "NameConsultationDuration30 minutes",
+        "parent_text": "ServiceNameConsultationDuration30 minutesChange service",
+        "section_heading": "Service"
+      },
+      "raw_html": "<h3 id=\"review-service-heading\">Service</h3>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_390c49d7",
+      "kind": "referenced",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#review-schedule-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[2]/h3[1]",
+      "text": "Date and time",
+      "accessible_name": "Date and time",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 86,
+        "y": 351.72,
+        "width": 770,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_096eebb4",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Date and time",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_cbe6b6cd",
+          "tag": "h3",
+          "text": "Service",
+          "selector": "h3#review-service-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "DateJune 16, 2026Time09:00",
+        "parent_text": "Date and timeDateJune 16, 2026Time09:00Change appointment",
+        "section_heading": "Date and time"
+      },
+      "raw_html": "<h3 id=\"review-schedule-heading\">Date and time</h3>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_1b80c6fa",
+      "kind": "referenced",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#review-customer-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[3]/h3[1]",
+      "text": "Customer details",
+      "accessible_name": "Customer details",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 86,
+        "y": 518.72,
+        "width": 770,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_987320f5",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Customer details",
+          "selector": "section:nth-of-type(3)"
+        },
+        "nearest_heading": {
+          "element_id": "e_390c49d7",
+          "tag": "h3",
+          "text": "Date and time",
+          "selector": "h3#review-schedule-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Full nameJordan LeeEmailjordan.lee@example.testPhone555-0134",
+        "parent_text": "Customer detailsFull nameJordan LeeEmailjordan.lee@example.testPhone555-0134Edit details",
+        "section_heading": "Customer details"
+      },
+      "raw_html": "<h3 id=\"review-customer-heading\">Customer details</h3>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_461141ff",
+      "kind": "referenced",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#review-provider-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[4]/h3[1]",
+      "text": "Clinic and location",
+      "accessible_name": "Clinic and location",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 86,
+        "y": 716.72,
+        "width": 770,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_490e0ce8",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Clinic and location",
+          "selector": "section:nth-of-type(4)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1b80c6fa",
+          "tag": "h3",
+          "text": "Customer details",
+          "selector": "h3#review-customer-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ClinicHarbor Point ClinicLocation24 Cedar Lane, Northbridge",
+        "parent_text": "Clinic and locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyRescheduling help",
+        "section_heading": "Clinic and location"
+      },
+      "raw_html": "<h3 id=\"review-provider-heading\">Clinic and location</h3>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_3424e5b8",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#booking-summary-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/aside[1]/section[1]/h2[1]",
+      "text": "Booking summary",
+      "accessible_name": "Booking summary",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 929,
+        "y": -30.28,
+        "width": 282,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8ed5b90b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Booking summary",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_461141ff",
+          "tag": "h3",
+          "text": "Clinic and location",
+          "selector": "h3#review-provider-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceConsultationDuration30 minutesDateJune 16, 2026Time09:00",
+        "parent_text": "Booking summaryServiceConsultationDuration30 minutesDateJune 16, 2026Time09:00",
+        "section_heading": "Booking summary"
+      },
+      "raw_html": "<h2 id=\"booking-summary-heading\">Booking summary</h2>",
+      "reference_type": "aria-labelledby"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "links": [
+    {
+      "element_id": "e_7dd8bb0e",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/a[1]",
+      "text": "Help & policies",
+      "accessible_name": "Help & policies",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1112.47,
+        "y": -174,
+        "width": 117.53,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "nav",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0c310c90",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "General navigation",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Help & policies",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/help\">Help &amp; policies</a>",
+      "href": "/help",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/help",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    },
+    {
+      "element_id": "e_e2779301",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[1]/a[1]",
+      "text": "Service",
+      "accessible_name": "Service",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 78,
+        "y": 11.72,
+        "width": 134.8,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Completed",
+        "parent_text": "ServiceCompleted",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<a class=\"progress-link\" href=\"/services\"><span class=\"progress-label\">Service</span></a>",
+      "href": "/services",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/services",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    },
+    {
+      "element_id": "e_5337bce6",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[2]/a[1]",
+      "text": "Schedule",
+      "accessible_name": "Schedule",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 240.8,
+        "y": 11.72,
+        "width": 134.8,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Completed",
+        "parent_text": "ScheduleCompleted",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<a class=\"progress-link\" href=\"/schedule\"><span class=\"progress-label\">Schedule</span></a>",
+      "href": "/schedule",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/schedule",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    },
+    {
+      "element_id": "e_185e53ae",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[3]/a[1]",
+      "text": "Details",
+      "accessible_name": "Details",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 403.59,
+        "y": 11.72,
+        "width": 134.8,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Completed",
+        "parent_text": "DetailsCompleted",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<a class=\"progress-link\" href=\"/details\"><span class=\"progress-label\">Details</span></a>",
+      "href": "/details",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/details",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    },
+    {
+      "element_id": "e_8efb2e3d",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[1]/a[1]",
+      "text": "Change service",
+      "accessible_name": "Change service",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 86,
+        "y": 284.72,
+        "width": 117.52,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_355a5198",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_cbe6b6cd",
+          "tag": "h3",
+          "text": "Service",
+          "selector": "h3#review-service-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "NameConsultationDuration30 minutes",
+        "parent_text": "ServiceNameConsultationDuration30 minutesChange service",
+        "section_heading": "Service"
+      },
+      "raw_html": "<a class=\"review-edit-link\" data-testid=\"change-service\" href=\"/services\">Change service</a>",
+      "href": "/services",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/services",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    },
+    {
+      "element_id": "e_67d7b57a",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[2]/a[1]",
+      "text": "Change appointment",
+      "accessible_name": "Change appointment",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 86,
+        "y": 451.72,
+        "width": 164.77,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_096eebb4",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Date and time",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_390c49d7",
+          "tag": "h3",
+          "text": "Date and time",
+          "selector": "h3#review-schedule-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "DateJune 16, 2026Time09:00",
+        "parent_text": "Date and timeDateJune 16, 2026Time09:00Change appointment",
+        "section_heading": "Date and time"
+      },
+      "raw_html": "<a class=\"review-edit-link\" data-testid=\"change-appointment\" href=\"/schedule\">Change appointment</a>",
+      "href": "/schedule",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/schedule",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    },
+    {
+      "element_id": "e_d3cba016",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[3]/a[1]",
+      "text": "Edit details",
+      "accessible_name": "Edit details",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 86,
+        "y": 649.72,
+        "width": 87.63,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_987320f5",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Customer details",
+          "selector": "section:nth-of-type(3)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1b80c6fa",
+          "tag": "h3",
+          "text": "Customer details",
+          "selector": "h3#review-customer-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Full nameJordan LeeEmailjordan.lee@example.testPhone555-0134",
+        "parent_text": "Customer detailsFull nameJordan LeeEmailjordan.lee@example.testPhone555-0134Edit details",
+        "section_heading": "Customer details"
+      },
+      "raw_html": "<a class=\"review-edit-link\" data-testid=\"edit-details\" href=\"/details\">Edit details</a>",
+      "href": "/details",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/details",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    },
+    {
+      "element_id": "e_81151ec2",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[4]/ul[1]/li[1]/a[1]",
+      "text": "Cancellation policy",
+      "accessible_name": "Cancellation policy",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 86,
+        "y": 831.72,
+        "width": 148.38,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_490e0ce8",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Clinic and location",
+          "selector": "section:nth-of-type(4)"
+        },
+        "nearest_heading": {
+          "element_id": "e_461141ff",
+          "tag": "h3",
+          "text": "Clinic and location",
+          "selector": "h3#review-provider-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Cancellation policy",
+        "section_heading": "Clinic and location"
+      },
+      "raw_html": "<a data-testid=\"cancellation-policy-link\" href=\"/help#cancellation\">Cancellation policy</a>",
+      "href": "/help#cancellation",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/help#cancellation",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    },
+    {
+      "element_id": "e_3354c074",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[4]/ul[1]/li[2]/a[1]",
+      "text": "Rescheduling help",
+      "accessible_name": "Rescheduling help",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 252.38,
+        "y": 831.72,
+        "width": 143.28,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_490e0ce8",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Clinic and location",
+          "selector": "section:nth-of-type(4)"
+        },
+        "nearest_heading": {
+          "element_id": "e_461141ff",
+          "tag": "h3",
+          "text": "Clinic and location",
+          "selector": "h3#review-provider-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Rescheduling help",
+        "section_heading": "Clinic and location"
+      },
+      "raw_html": "<a data-testid=\"rescheduling-help-link\" href=\"/help#rescheduling\">Rescheduling help</a>",
+      "href": "/help#rescheduling",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/help#rescheduling",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    }
+  ],
+  "buttons": [
+    {
+      "element_id": "e_7f7f7f5a",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/button[1]",
+      "text": "Confirm booking",
+      "accessible_name": "Confirm booking",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 887.72,
+        "width": 171.95,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(30, 92, 101)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_e1f0b3e1",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Review appointment details",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_461141ff",
+          "tag": "h3",
+          "text": "Clinic and location",
+          "selector": "h3#review-provider-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceNameConsultationDuration30 minutesChange serviceDate and timeDateJune 16, 2026Time09:00Change appointmentCustomer detailsFull nameJordan LeeEmailjordan.lee@example.testPhone555-0134Edit detailsClinic and locationClinicHarbor Point ClinicLocati",
+        "parent_text": "Booking progressServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot availableReview appointment detailsReview only. No appointment has been confirmed yet.ServiceNameConsultationDuration30 minutesChange serviceDate and timeDateJune 16, 2026Time09:00Change appointmentCustomer detailsFull nameJordan LeeEmailjordan.lee@example.testPhone555-0134Edit detailsClinic and locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyRescheduling helpC",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<button type=\"button\" class=\"primary-action review-confirm-action\" data-testid=\"confirm-booking\">Confirm booking</button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "forms": [],
+  "form_groups": [],
+  "form_controls": [],
+  "headings": [
+    {
+      "element_id": "e_efa93616",
+      "kind": "heading",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/h1[1]",
+      "text": "Review appointment",
+      "accessible_name": "Review appointment",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -133,
+        "width": 1180,
+        "height": 38.72
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "35.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_15824d06",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Review appointment Review the selected appointment and submitted customer details. Booking progress Service Completed Schedule Completed Details Completed Review Current step Confirmation Not available Review appointment details Review only. No appointment has been confirmed yet. Service Name Consultation Duration 30 minutes Change service Date and time Date June 16, 2026 Time 09:00 Change appointment Customer details Full name Jordan Lee Email jordan.lee@example.test Phone 555-0134 Edit details",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Review the selected appointment and submitted customer details.",
+        "parent_text": "Review appointmentReview the selected appointment and submitted customer details.",
+        "section_heading": "Review appointment"
+      },
+      "raw_html": "<h1 tabindex=\"-1\">Review appointment</h1>",
+      "level": 1,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Review the selected appointment and submitted customer details. Service Completed Service Schedule Completed Schedule Details Completed Details Review Current step",
+        "truncated": true,
+        "content_counts": {
+          "paragraphs": 2,
+          "list_items": 7,
+          "buttons": 1,
+          "links": 8,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 8,
+          "omitted_items": 10
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_05d7bf4a",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Review the selected appointment and submitted customer details."
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_a6738f39",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Service Completed"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_e2779301",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Service"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_248a4588",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "Schedule Completed"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_5337bce6",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Schedule"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_46163a72",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(3)",
+            "text": "Details Completed"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_185e53ae",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Details"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_52305efb",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(4)",
+            "text": "Review Current step"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_b49f8830",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/h2[1]",
+      "text": "Booking progress",
+      "accessible_name": "Booking progress",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": -30.28,
+        "width": 804,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "nav",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_efa93616",
+          "tag": "h1",
+          "text": "Review appointment",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot available",
+        "parent_text": "Booking progressServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<h2>Booking progress</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Service Completed Service Schedule Completed Schedule Details Completed Details Review Current step Confirmation Not available",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 5,
+          "buttons": 0,
+          "links": 3,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 8,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "list_item",
+            "element_id": "e_a6738f39",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Service Completed"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_e2779301",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Service"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_248a4588",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "Schedule Completed"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_5337bce6",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Schedule"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_46163a72",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(3)",
+            "text": "Details Completed"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_185e53ae",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Details"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_52305efb",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(4)",
+            "text": "Review Current step"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_36dafcb6",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(5)",
+            "text": "Confirmation Not available"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_efaeb507",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#review-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[1]/h2[1]",
+      "text": "Review appointment details",
+      "accessible_name": "Review appointment details",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 100.72,
+        "width": 804,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_e1f0b3e1",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Review appointment details",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Review only. No appointment has been confirmed yet.",
+        "parent_text": "Review appointment detailsReview only. No appointment has been confirmed yet.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<h2 id=\"review-heading\">Review appointment details</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Review only. No appointment has been confirmed yet. Change service Change appointment Edit details Cancellation policy Cancellation policy Rescheduling help Rescheduling help",
+        "truncated": true,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 2,
+          "buttons": 1,
+          "links": 5,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 8,
+          "omitted_items": 1
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_724afc6d",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Review only. No appointment has been confirmed yet."
+          },
+          {
+            "kind": "link",
+            "element_id": "e_8efb2e3d",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Change service"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_67d7b57a",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Change appointment"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_d3cba016",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Edit details"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_1b752ac7",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Cancellation policy"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_81151ec2",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Cancellation policy"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_3ed2d8bd",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "Rescheduling help"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_3354c074",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Rescheduling help"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_cbe6b6cd",
+      "kind": "heading",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#review-service-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[1]/h3[1]",
+      "text": "Service",
+      "accessible_name": "Service",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 86,
+        "y": 184.72,
+        "width": 770,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_355a5198",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_efaeb507",
+          "tag": "h2",
+          "text": "Review appointment details",
+          "selector": "h2#review-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "NameConsultationDuration30 minutes",
+        "parent_text": "ServiceNameConsultationDuration30 minutesChange service",
+        "section_heading": "Service"
+      },
+      "raw_html": "<h3 id=\"review-service-heading\">Service</h3>",
+      "level": 3,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Change service",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 1,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 1,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "link",
+            "element_id": "e_8efb2e3d",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Change service"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_390c49d7",
+      "kind": "heading",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#review-schedule-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[2]/h3[1]",
+      "text": "Date and time",
+      "accessible_name": "Date and time",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 86,
+        "y": 351.72,
+        "width": 770,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_096eebb4",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Date and time",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_cbe6b6cd",
+          "tag": "h3",
+          "text": "Service",
+          "selector": "h3#review-service-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "DateJune 16, 2026Time09:00",
+        "parent_text": "Date and timeDateJune 16, 2026Time09:00Change appointment",
+        "section_heading": "Date and time"
+      },
+      "raw_html": "<h3 id=\"review-schedule-heading\">Date and time</h3>",
+      "level": 3,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Change appointment",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 1,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 1,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "link",
+            "element_id": "e_67d7b57a",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Change appointment"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_1b80c6fa",
+      "kind": "heading",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#review-customer-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[3]/h3[1]",
+      "text": "Customer details",
+      "accessible_name": "Customer details",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 86,
+        "y": 518.72,
+        "width": 770,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_987320f5",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Customer details",
+          "selector": "section:nth-of-type(3)"
+        },
+        "nearest_heading": {
+          "element_id": "e_390c49d7",
+          "tag": "h3",
+          "text": "Date and time",
+          "selector": "h3#review-schedule-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Full nameJordan LeeEmailjordan.lee@example.testPhone555-0134",
+        "parent_text": "Customer detailsFull nameJordan LeeEmailjordan.lee@example.testPhone555-0134Edit details",
+        "section_heading": "Customer details"
+      },
+      "raw_html": "<h3 id=\"review-customer-heading\">Customer details</h3>",
+      "level": 3,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Edit details",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 1,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 1,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "link",
+            "element_id": "e_d3cba016",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Edit details"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_461141ff",
+      "kind": "heading",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#review-provider-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[4]/h3[1]",
+      "text": "Clinic and location",
+      "accessible_name": "Clinic and location",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 86,
+        "y": 716.72,
+        "width": 770,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_490e0ce8",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Clinic and location",
+          "selector": "section:nth-of-type(4)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1b80c6fa",
+          "tag": "h3",
+          "text": "Customer details",
+          "selector": "h3#review-customer-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ClinicHarbor Point ClinicLocation24 Cedar Lane, Northbridge",
+        "parent_text": "Clinic and locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyRescheduling help",
+        "section_heading": "Clinic and location"
+      },
+      "raw_html": "<h3 id=\"review-provider-heading\">Clinic and location</h3>",
+      "level": 3,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Cancellation policy Cancellation policy Rescheduling help Rescheduling help",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 2,
+          "buttons": 0,
+          "links": 2,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 4,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "list_item",
+            "element_id": "e_1b752ac7",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Cancellation policy"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_81151ec2",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Cancellation policy"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_3ed2d8bd",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "Rescheduling help"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_3354c074",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Rescheduling help"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_3424e5b8",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#booking-summary-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/aside[1]/section[1]/h2[1]",
+      "text": "Booking summary",
+      "accessible_name": "Booking summary",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 929,
+        "y": -30.28,
+        "width": 282,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8ed5b90b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Booking summary",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_461141ff",
+          "tag": "h3",
+          "text": "Clinic and location",
+          "selector": "h3#review-provider-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceConsultationDuration30 minutesDateJune 16, 2026Time09:00",
+        "parent_text": "Booking summaryServiceConsultationDuration30 minutesDateJune 16, 2026Time09:00",
+        "section_heading": "Booking summary"
+      },
+      "raw_html": "<h2 id=\"booking-summary-heading\">Booking summary</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 0,
+          "omitted_items": 0
+        },
+        "sampled_items": []
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "element_id": "e_0495570a",
+      "kind": "landmark",
+      "tag": "header",
+      "role": null,
+      "selector": "header:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]",
+      "text": "AccessGraph local SPA benchmark Booking Scheduler Help & policies",
+      "accessible_name": "AccessGraph local SPA benchmark Booking Scheduler Help & policies",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -204,
+        "width": 1180,
+        "height": 51
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Review appointmentReview the selected appointment and submitted customer details.Booking progressServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot availableReview appointment detailsReview only. No appointment has bee",
+        "parent_text": "AccessGraph local SPA benchmarkBooking SchedulerHelp & policiesReview appointmentReview the selected appointment and submitted customer details.Booking progressServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot availableReview appointment detailsReview only. No appointment has been confirmed yet.ServiceNameConsultationDuration30 minutesChange serviceDate and timeDateJune 16, 2026Time09:00Change appointmentCustomer detailsFull nameJordan LeeEmailjordan.lee@example.",
+        "section_heading": ""
+      },
+      "raw_html": "<header class=\"app-header\"><div><p class=\"eyebrow\">AccessGraph local SPA benchmark</p><p class=\"app-name\">Booking Scheduler</p></div><nav class=\"global-nav\" aria-label=\"General navigation\" data-testid=\"general-navigation\"><a href=\"/help\">Help &amp; policies</a></nav></header>",
+      "text_sample": "AccessGraph local SPA benchmark Booking Scheduler Help & policies"
+    },
+    {
+      "element_id": "e_0c310c90",
+      "kind": "landmark",
+      "tag": "nav",
+      "role": null,
+      "selector": "nav:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]",
+      "text": "Help & policies",
+      "accessible_name": "General navigation",
+      "aria_label": "General navigation",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1112.47,
+        "y": -174,
+        "width": 117.53,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "header",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph local SPA benchmarkBooking Scheduler",
+        "parent_text": "AccessGraph local SPA benchmarkBooking SchedulerHelp & policies",
+        "section_heading": ""
+      },
+      "raw_html": "<nav class=\"global-nav\" aria-label=\"General navigation\" data-testid=\"general-navigation\"><a href=\"/help\">Help &amp; policies</a></nav>",
+      "text_sample": "Help & policies"
+    },
+    {
+      "element_id": "e_15824d06",
+      "kind": "landmark",
+      "tag": "main",
+      "role": null,
+      "selector": "main:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]",
+      "text": "Review appointment Review the selected appointment and submitted customer details. Booking progress Service Completed Schedule Completed Details Completed Review Current step Confirmation Not available Review appointment details Review only. No appointment has been confirmed yet. Service Name Consultation Duration 30 minutes Change service Date and time Date June 16, 2026 Time 09:00 Change appointment Customer details Full name Jordan Lee Email jordan.lee@example.test Phone 555-0134 Edit details",
+      "accessible_name": "Review appointment Review the selected appointment and submitted customer details. Booking progress Service Completed Schedule Completed Details Completed Review Current step Confirmation Not available Review appointment details Review only. No appointment has been confirmed yet. Service Name Consultation Duration 30 minutes Change service Date and time Date June 16, 2026 Time 09:00 Change appointment Customer details Full name Jordan Lee Email jordan.lee@example.test Phone 555-0134 Edit details",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -133,
+        "width": 1180,
+        "height": 1081.72
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph local SPA benchmarkBooking SchedulerHelp & policies",
+        "parent_text": "AccessGraph local SPA benchmarkBooking SchedulerHelp & policiesReview appointmentReview the selected appointment and submitted customer details.Booking progressServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot availableReview appointment detailsReview only. No appointment has been confirmed yet.ServiceNameConsultationDuration30 minutesChange serviceDate and timeDateJune 16, 2026Time09:00Change appointmentCustomer detailsFull nameJordan LeeEmailjordan.lee@example.",
+        "section_heading": "Review appointment"
+      },
+      "raw_html": "<main class=\"main-content\" data-testid=\"route-review\"><div class=\"route-heading\"><h1 tabindex=\"-1\">Review appointment</h1><p>Review the selected appointment and submitted customer details.</p></div><div class=\"route-layout route-layout-with-aside\"><section class=\"review-section\" aria-labelledby=\"review-heading\"><nav class=\"step-progress\" aria-label=\"Booking progress\" data-testid=\"booking-progress\"><h2>Booking progress</h2><ol><li class=\"progress-step is-completed\" data-state=\"completed\" data-tes",
+      "text_sample": "Review appointment Review the selected appointment and submitted customer details. Booking progress Service Completed Schedule Completed Details Completed Review Current step Confirmation Not available Review appointment details Review only. No appointment has been confirmed yet. Service Name Consultation Duration 30 minutes Change service Date and time Date June 16, 2026 Time 09:00 Change appointment Customer details Full name Jordan Lee Email jordan.lee@example.test Phone 555-0134 Edit details"
+    },
+    {
+      "element_id": "e_e1f0b3e1",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]",
+      "text": "Booking progress Service Completed Schedule Completed Details Completed Review Current step Confirmation Not available Review appointment details Review only. No appointment has been confirmed yet. Service Name Consultation Duration 30 minutes Change service Date and time Date June 16, 2026 Time 09:00 Change appointment Customer details Full name Jordan Lee Email jordan.lee@example.test Phone 555-0134 Edit details Clinic and location Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge",
+      "accessible_name": "Review appointment details",
+      "aria_label": null,
+      "aria_labelledby": "review-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -49.28,
+        "width": 842,
+        "height": 998
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_efa93616",
+          "tag": "h1",
+          "text": "Review appointment",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Booking summaryServiceConsultationDuration30 minutesDateJune 16, 2026Time09:00",
+        "parent_text": "Booking progressServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot availableReview appointment detailsReview only. No appointment has been confirmed yet.ServiceNameConsultationDuration30 minutesChange serviceDate and timeDateJune 16, 2026Time09:00Change appointmentCustomer detailsFull nameJordan LeeEmailjordan.lee@example.testPhone555-0134Edit detailsClinic and locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyRescheduling helpC",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<section class=\"review-section\" aria-labelledby=\"review-heading\"><nav class=\"step-progress\" aria-label=\"Booking progress\" data-testid=\"booking-progress\"><h2>Booking progress</h2><ol><li class=\"progress-step is-completed\" data-state=\"completed\" data-testid=\"booking-progress-services\"><a class=\"progress-link\" href=\"/services\"><span class=\"progress-label\">Service</span></a><span class=\"progress-state\">Completed</span></li><li class=\"progress-step is-completed\" data-state=\"completed\" data-testid=\"bo",
+      "text_sample": "Booking progress Service Completed Schedule Completed Details Completed Review Current step Confirmation Not available Review appointment details Review only. No appointment has been confirmed yet. Service Name Consultation Duration 30 minutes Change service Date and time Date June 16, 2026 Time 09:00 Change appointment Customer details Full name Jordan Lee Email jordan.lee@example.test Phone 555-0134 Edit details Clinic and location Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge"
+    },
+    {
+      "element_id": "e_344153f9",
+      "kind": "landmark",
+      "tag": "nav",
+      "role": null,
+      "selector": "nav:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]",
+      "text": "Booking progress Service Completed Schedule Completed Details Completed Review Current step Confirmation Not available",
+      "accessible_name": "Booking progress",
+      "aria_label": "Booking progress",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": -30.28,
+        "width": 804,
+        "height": 115
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_efa93616",
+          "tag": "h1",
+          "text": "Review appointment",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Review appointment detailsReview only. No appointment has been confirmed yet.",
+        "parent_text": "Booking progressServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot availableReview appointment detailsReview only. No appointment has been confirmed yet.ServiceNameConsultationDuration30 minutesChange serviceDate and timeDateJune 16, 2026Time09:00Change appointmentCustomer detailsFull nameJordan LeeEmailjordan.lee@example.testPhone555-0134Edit detailsClinic and locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyRescheduling helpC",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<nav class=\"step-progress\" aria-label=\"Booking progress\" data-testid=\"booking-progress\"><h2>Booking progress</h2><ol><li class=\"progress-step is-completed\" data-state=\"completed\" data-testid=\"booking-progress-services\"><a class=\"progress-link\" href=\"/services\"><span class=\"progress-label\">Service</span></a><span class=\"progress-state\">Completed</span></li><li class=\"progress-step is-completed\" data-state=\"completed\" data-testid=\"booking-progress-schedule\"><a class=\"progress-link\" href=\"/schedule",
+      "text_sample": "Booking progress Service Completed Schedule Completed Details Completed Review Current step Confirmation Not available"
+    },
+    {
+      "element_id": "e_355a5198",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[1]",
+      "text": "Service Name Consultation Duration 30 minutes Change service",
+      "accessible_name": "Service",
+      "aria_label": null,
+      "aria_labelledby": "review-service-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 167.72,
+        "width": 804,
+        "height": 155
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_efaeb507",
+          "tag": "h2",
+          "text": "Review appointment details",
+          "selector": "h2#review-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Date and timeDateJune 16, 2026Time09:00Change appointment",
+        "parent_text": "ServiceNameConsultationDuration30 minutesChange serviceDate and timeDateJune 16, 2026Time09:00Change appointmentCustomer detailsFull nameJordan LeeEmailjordan.lee@example.testPhone555-0134Edit detailsClinic and locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyRescheduling help",
+        "section_heading": "Service"
+      },
+      "raw_html": "<section class=\"review-summary-panel\" aria-labelledby=\"review-service-heading\" data-testid=\"review-service-summary\"><h3 id=\"review-service-heading\">Service</h3><dl><div><dt>Name</dt><dd data-testid=\"review-service-name\">Consultation</dd></div><div><dt>Duration</dt><dd data-testid=\"review-service-duration\">30 minutes</dd></div></dl><a class=\"review-edit-link\" data-testid=\"change-service\" href=\"/services\">Change service</a></section>",
+      "text_sample": "Service Name Consultation Duration 30 minutes Change service"
+    },
+    {
+      "element_id": "e_096eebb4",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[2]",
+      "text": "Date and time Date June 16, 2026 Time 09:00 Change appointment",
+      "accessible_name": "Date and time",
+      "aria_label": null,
+      "aria_labelledby": "review-schedule-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 334.72,
+        "width": 804,
+        "height": 155
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_cbe6b6cd",
+          "tag": "h3",
+          "text": "Service",
+          "selector": "h3#review-service-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceNameConsultationDuration30 minutesChange service Customer detailsFull nameJordan LeeEmailjordan.lee@example.testPhone555-0134Edit details",
+        "parent_text": "ServiceNameConsultationDuration30 minutesChange serviceDate and timeDateJune 16, 2026Time09:00Change appointmentCustomer detailsFull nameJordan LeeEmailjordan.lee@example.testPhone555-0134Edit detailsClinic and locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyRescheduling help",
+        "section_heading": "Date and time"
+      },
+      "raw_html": "<section class=\"review-summary-panel\" aria-labelledby=\"review-schedule-heading\" data-testid=\"review-schedule-summary\"><h3 id=\"review-schedule-heading\">Date and time</h3><dl><div><dt>Date</dt><dd data-testid=\"review-date\"><time datetime=\"2026-06-16\">June 16, 2026</time></dd></div><div><dt>Time</dt><dd data-testid=\"review-slot\">09:00</dd></div></dl><a class=\"review-edit-link\" data-testid=\"change-appointment\" href=\"/schedule\">Change appointment</a></section>",
+      "text_sample": "Date and time Date June 16, 2026 Time 09:00 Change appointment"
+    },
+    {
+      "element_id": "e_987320f5",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(3)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[3]",
+      "text": "Customer details Full name Jordan Lee Email jordan.lee@example.test Phone 555-0134 Edit details",
+      "accessible_name": "Customer details",
+      "aria_label": null,
+      "aria_labelledby": "review-customer-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 501.72,
+        "width": 804,
+        "height": 186
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_390c49d7",
+          "tag": "h3",
+          "text": "Date and time",
+          "selector": "h3#review-schedule-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Date and timeDateJune 16, 2026Time09:00Change appointment Clinic and locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyRescheduling help",
+        "parent_text": "ServiceNameConsultationDuration30 minutesChange serviceDate and timeDateJune 16, 2026Time09:00Change appointmentCustomer detailsFull nameJordan LeeEmailjordan.lee@example.testPhone555-0134Edit detailsClinic and locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyRescheduling help",
+        "section_heading": "Customer details"
+      },
+      "raw_html": "<section class=\"review-summary-panel\" aria-labelledby=\"review-customer-heading\" data-testid=\"review-customer-summary\"><h3 id=\"review-customer-heading\">Customer details</h3><dl><div><dt>Full name</dt><dd data-testid=\"review-customer-full-name\">Jordan Lee</dd></div><div><dt>Email</dt><dd data-testid=\"review-customer-email\">jordan.lee@example.test</dd></div><div><dt>Phone</dt><dd data-testid=\"review-customer-phone\">555-0134</dd></div></dl><a class=\"review-edit-link\" data-testid=\"edit-details\" href=",
+      "text_sample": "Customer details Full name Jordan Lee Email jordan.lee@example.test Phone 555-0134 Edit details"
+    },
+    {
+      "element_id": "e_490e0ce8",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(4)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[4]",
+      "text": "Clinic and location Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Cancellation policy Rescheduling help",
+      "accessible_name": "Clinic and location",
+      "aria_label": null,
+      "aria_labelledby": "review-provider-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 699.72,
+        "width": 804,
+        "height": 170
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_1b80c6fa",
+          "tag": "h3",
+          "text": "Customer details",
+          "selector": "h3#review-customer-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Customer detailsFull nameJordan LeeEmailjordan.lee@example.testPhone555-0134Edit details",
+        "parent_text": "ServiceNameConsultationDuration30 minutesChange serviceDate and timeDateJune 16, 2026Time09:00Change appointmentCustomer detailsFull nameJordan LeeEmailjordan.lee@example.testPhone555-0134Edit detailsClinic and locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyRescheduling help",
+        "section_heading": "Clinic and location"
+      },
+      "raw_html": "<section class=\"review-summary-panel\" aria-labelledby=\"review-provider-heading\" data-testid=\"review-provider-summary\"><h3 id=\"review-provider-heading\">Clinic and location</h3><dl class=\"provider-details\"><div><dt>Clinic</dt><dd data-testid=\"review-provider-name\">Harbor Point Clinic</dd></div><div><dt>Location</dt><dd data-testid=\"review-provider-location\"><address>24 Cedar Lane, Northbridge</address></dd></div></dl><ul class=\"context-link-list\"><li><a data-testid=\"cancellation-policy-link\" href=",
+      "text_sample": "Clinic and location Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Cancellation policy Rescheduling help"
+    },
+    {
+      "element_id": "e_21b69c62",
+      "kind": "landmark",
+      "tag": "aside",
+      "role": null,
+      "selector": "aside:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/aside[1]",
+      "text": "Booking summary Service Consultation Duration 30 minutes Date June 16, 2026 Time 09:00",
+      "accessible_name": "Current booking summary",
+      "aria_label": "Current booking summary",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": -49.28,
+        "width": 320,
+        "height": 282
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_461141ff",
+          "tag": "h3",
+          "text": "Clinic and location",
+          "selector": "h3#review-provider-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Booking progressServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot availableReview appointment detailsReview only. No appointment has been confirmed yet.ServiceNameConsultationDuration30 minutesChange serviceDate and t",
+        "parent_text": "Booking progressServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot availableReview appointment detailsReview only. No appointment has been confirmed yet.ServiceNameConsultationDuration30 minutesChange serviceDate and timeDateJune 16, 2026Time09:00Change appointmentCustomer detailsFull nameJordan LeeEmailjordan.lee@example.testPhone555-0134Edit detailsClinic and locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyRescheduling helpC",
+        "section_heading": "Booking summary"
+      },
+      "raw_html": "<aside class=\"route-aside\" aria-label=\"Current booking summary\" data-testid=\"review-booking-summary-aside\"><section class=\"booking-summary\" aria-labelledby=\"booking-summary-heading\" data-testid=\"booking-summary\"><h2 id=\"booking-summary-heading\">Booking summary</h2><dl><div><dt>Service</dt><dd data-testid=\"summary-service\">Consultation</dd></div><div><dt>Duration</dt><dd data-testid=\"summary-duration\">30 minutes</dd></div><div><dt>Date</dt><dd data-testid=\"summary-date\"><time datetime=\"2026-06-16",
+      "text_sample": "Booking summary Service Consultation Duration 30 minutes Date June 16, 2026 Time 09:00"
+    },
+    {
+      "element_id": "e_8ed5b90b",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/aside[1]/section[1]",
+      "text": "Booking summary Service Consultation Duration 30 minutes Date June 16, 2026 Time 09:00",
+      "accessible_name": "Booking summary",
+      "aria_label": null,
+      "aria_labelledby": "booking-summary-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": -49.28,
+        "width": 320,
+        "height": 282
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "aside",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_461141ff",
+          "tag": "h3",
+          "text": "Clinic and location",
+          "selector": "h3#review-provider-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Booking summaryServiceConsultationDuration30 minutesDateJune 16, 2026Time09:00",
+        "section_heading": "Booking summary"
+      },
+      "raw_html": "<section class=\"booking-summary\" aria-labelledby=\"booking-summary-heading\" data-testid=\"booking-summary\"><h2 id=\"booking-summary-heading\">Booking summary</h2><dl><div><dt>Service</dt><dd data-testid=\"summary-service\">Consultation</dd></div><div><dt>Duration</dt><dd data-testid=\"summary-duration\">30 minutes</dd></div><div><dt>Date</dt><dd data-testid=\"summary-date\"><time datetime=\"2026-06-16\">June 16, 2026</time></dd></div><div><dt>Time</dt><dd data-testid=\"summary-slot\">09:00</dd></div></dl></se",
+      "text_sample": "Booking summary Service Consultation Duration 30 minutes Date June 16, 2026 Time 09:00"
+    }
+  ],
+  "tables": [],
+  "language_samples": [
+    {
+      "element_id": "e_175e1237",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/p[1]",
+      "text": "AccessGraph local SPA benchmark",
+      "accessible_name": "AccessGraph local SPA benchmark",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -204,
+        "width": 205.19,
+        "height": 18
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(95, 109, 116)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "13.6px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0495570a",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "AccessGraph local SPA benchmark Booking Scheduler Help & policies",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Booking Scheduler",
+        "parent_text": "AccessGraph local SPA benchmarkBooking Scheduler",
+        "section_heading": ""
+      },
+      "raw_html": "<p class=\"eyebrow\">AccessGraph local SPA benchmark</p>",
+      "language_text": "AccessGraph local SPA benchmark",
+      "word_count": 4,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_ab7aac38",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/p[2]",
+      "text": "Booking Scheduler",
+      "accessible_name": "Booking Scheduler",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -181,
+        "width": 205.19,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0495570a",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "AccessGraph local SPA benchmark Booking Scheduler Help & policies",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph local SPA benchmark",
+        "parent_text": "AccessGraph local SPA benchmarkBooking Scheduler",
+        "section_heading": ""
+      },
+      "raw_html": "<p class=\"app-name\">Booking Scheduler</p>",
+      "language_text": "Booking Scheduler",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_efa93616",
+      "kind": "language_sample",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/h1[1]",
+      "text": "Review appointment",
+      "accessible_name": "Review appointment",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -133,
+        "width": 1180,
+        "height": 38.72
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "35.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_15824d06",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Review appointment Review the selected appointment and submitted customer details. Booking progress Service Completed Schedule Completed Details Completed Review Current step Confirmation Not available Review appointment details Review only. No appointment has been confirmed yet. Service Name Consultation Duration 30 minutes Change service Date and time Date June 16, 2026 Time 09:00 Change appointment Customer details Full name Jordan Lee Email jordan.lee@example.test Phone 555-0134 Edit details",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Review the selected appointment and submitted customer details.",
+        "parent_text": "Review appointmentReview the selected appointment and submitted customer details.",
+        "section_heading": "Review appointment"
+      },
+      "raw_html": "<h1 tabindex=\"-1\">Review appointment</h1>",
+      "language_text": "Review appointment",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_05d7bf4a",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/p[1]",
+      "text": "Review the selected appointment and submitted customer details.",
+      "accessible_name": "Review the selected appointment and submitted customer details.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -88.28,
+        "width": 1180,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 107, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_15824d06",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Review appointment Review the selected appointment and submitted customer details. Booking progress Service Completed Schedule Completed Details Completed Review Current step Confirmation Not available Review appointment details Review only. No appointment has been confirmed yet. Service Name Consultation Duration 30 minutes Change service Date and time Date June 16, 2026 Time 09:00 Change appointment Customer details Full name Jordan Lee Email jordan.lee@example.test Phone 555-0134 Edit details",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_efa93616",
+          "tag": "h1",
+          "text": "Review appointment",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Review appointment",
+        "parent_text": "Review appointmentReview the selected appointment and submitted customer details.",
+        "section_heading": "Review appointment"
+      },
+      "raw_html": "<p>Review the selected appointment and submitted customer details.</p>",
+      "language_text": "Review the selected appointment and submitted customer details.",
+      "word_count": 8,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_b49f8830",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/h2[1]",
+      "text": "Booking progress",
+      "accessible_name": "Booking progress",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": -30.28,
+        "width": 804,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "nav",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_efa93616",
+          "tag": "h1",
+          "text": "Review appointment",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot available",
+        "parent_text": "Booking progressServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<h2>Booking progress</h2>",
+      "language_text": "Booking progress",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_a6738f39",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[1]",
+      "text": "Service Completed",
+      "accessible_name": "Service Completed",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 0.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(248, 250, 249)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ScheduleCompleted",
+        "parent_text": "ServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-completed\" data-state=\"completed\" data-testid=\"booking-progress-services\"><a class=\"progress-link\" href=\"/services\"><span class=\"progress-label\">Service</span></a><span class=\"progress-state\">Completed</span></li>",
+      "language_text": "Service Completed",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_248a4588",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[2]",
+      "text": "Schedule Completed",
+      "accessible_name": "Schedule Completed",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 231.8,
+        "y": 0.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(248, 250, 249)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceCompleted DetailsCompleted",
+        "parent_text": "ServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-completed\" data-state=\"completed\" data-testid=\"booking-progress-schedule\"><a class=\"progress-link\" href=\"/schedule\"><span class=\"progress-label\">Schedule</span></a><span class=\"progress-state\">Completed</span></li>",
+      "language_text": "Schedule Completed",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_46163a72",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(3)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[3]",
+      "text": "Details Completed",
+      "accessible_name": "Details Completed",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 394.59,
+        "y": 0.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(248, 250, 249)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ScheduleCompleted ReviewCurrent step",
+        "parent_text": "ServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-completed\" data-state=\"completed\" data-testid=\"booking-progress-details\"><a class=\"progress-link\" href=\"/details\"><span class=\"progress-label\">Details</span></a><span class=\"progress-state\">Completed</span></li>",
+      "language_text": "Details Completed",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_52305efb",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(4)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[4]",
+      "text": "Review Current step",
+      "accessible_name": "Review Current step",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 557.39,
+        "y": 0.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(233, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "DetailsCompleted ConfirmationNot available",
+        "parent_text": "ServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-current\" aria-current=\"step\" data-state=\"current\" data-testid=\"booking-progress-review\"><span class=\"progress-label\">Review</span><span class=\"progress-state\">Current step</span></li>",
+      "language_text": "Review Current step",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_36dafcb6",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(5)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[5]",
+      "text": "Confirmation Not available",
+      "accessible_name": "Confirmation Not available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 720.19,
+        "y": 0.72,
+        "width": 152.81,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(242, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ReviewCurrent step",
+        "parent_text": "ServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-unavailable\" data-state=\"unavailable\" data-testid=\"booking-progress-confirmation\"><span class=\"progress-label\">Confirmation</span><span class=\"progress-state\">Not available</span></li>",
+      "language_text": "Confirmation Not available",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_efaeb507",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#review-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[1]/h2[1]",
+      "text": "Review appointment details",
+      "accessible_name": "Review appointment details",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 100.72,
+        "width": 804,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_e1f0b3e1",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Review appointment details",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Review only. No appointment has been confirmed yet.",
+        "parent_text": "Review appointment detailsReview only. No appointment has been confirmed yet.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<h2 id=\"review-heading\">Review appointment details</h2>",
+      "language_text": "Review appointment details",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_724afc6d",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[1]/p[1]",
+      "text": "Review only. No appointment has been confirmed yet.",
+      "accessible_name": "Review only. No appointment has been confirmed yet.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 132.72,
+        "width": 804,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 107, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_e1f0b3e1",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Review appointment details",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_efaeb507",
+          "tag": "h2",
+          "text": "Review appointment details",
+          "selector": "h2#review-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Review appointment details",
+        "parent_text": "Review appointment detailsReview only. No appointment has been confirmed yet.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<p data-testid=\"review-only-note\">Review only. No appointment has been confirmed yet.</p>",
+      "language_text": "Review only. No appointment has been confirmed yet.",
+      "word_count": 8,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_390c49d7",
+      "kind": "language_sample",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#review-schedule-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[2]/h3[1]",
+      "text": "Date and time",
+      "accessible_name": "Date and time",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 86,
+        "y": 351.72,
+        "width": 770,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_096eebb4",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Date and time",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_cbe6b6cd",
+          "tag": "h3",
+          "text": "Service",
+          "selector": "h3#review-service-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "DateJune 16, 2026Time09:00",
+        "parent_text": "Date and timeDateJune 16, 2026Time09:00Change appointment",
+        "section_heading": "Date and time"
+      },
+      "raw_html": "<h3 id=\"review-schedule-heading\">Date and time</h3>",
+      "language_text": "Date and time",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_1b80c6fa",
+      "kind": "language_sample",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#review-customer-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[3]/h3[1]",
+      "text": "Customer details",
+      "accessible_name": "Customer details",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 86,
+        "y": 518.72,
+        "width": 770,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_987320f5",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Customer details",
+          "selector": "section:nth-of-type(3)"
+        },
+        "nearest_heading": {
+          "element_id": "e_390c49d7",
+          "tag": "h3",
+          "text": "Date and time",
+          "selector": "h3#review-schedule-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Full nameJordan LeeEmailjordan.lee@example.testPhone555-0134",
+        "parent_text": "Customer detailsFull nameJordan LeeEmailjordan.lee@example.testPhone555-0134Edit details",
+        "section_heading": "Customer details"
+      },
+      "raw_html": "<h3 id=\"review-customer-heading\">Customer details</h3>",
+      "language_text": "Customer details",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_461141ff",
+      "kind": "language_sample",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#review-provider-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[4]/h3[1]",
+      "text": "Clinic and location",
+      "accessible_name": "Clinic and location",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 86,
+        "y": 716.72,
+        "width": 770,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_490e0ce8",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Clinic and location",
+          "selector": "section:nth-of-type(4)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1b80c6fa",
+          "tag": "h3",
+          "text": "Customer details",
+          "selector": "h3#review-customer-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ClinicHarbor Point ClinicLocation24 Cedar Lane, Northbridge",
+        "parent_text": "Clinic and locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyRescheduling help",
+        "section_heading": "Clinic and location"
+      },
+      "raw_html": "<h3 id=\"review-provider-heading\">Clinic and location</h3>",
+      "language_text": "Clinic and location",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_1b752ac7",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[4]/ul[1]/li[1]",
+      "text": "Cancellation policy",
+      "accessible_name": "Cancellation policy",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 86,
+        "y": 831.72,
+        "width": 148.38,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_490e0ce8",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Clinic and location",
+          "selector": "section:nth-of-type(4)"
+        },
+        "nearest_heading": {
+          "element_id": "e_461141ff",
+          "tag": "h3",
+          "text": "Clinic and location",
+          "selector": "h3#review-provider-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Rescheduling help",
+        "parent_text": "Cancellation policyRescheduling help",
+        "section_heading": "Clinic and location"
+      },
+      "raw_html": "<li><a data-testid=\"cancellation-policy-link\" href=\"/help#cancellation\">Cancellation policy</a></li>",
+      "language_text": "Cancellation policy",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_3ed2d8bd",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[4]/ul[1]/li[2]",
+      "text": "Rescheduling help",
+      "accessible_name": "Rescheduling help",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 252.38,
+        "y": 831.72,
+        "width": 143.28,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_490e0ce8",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Clinic and location",
+          "selector": "section:nth-of-type(4)"
+        },
+        "nearest_heading": {
+          "element_id": "e_461141ff",
+          "tag": "h3",
+          "text": "Clinic and location",
+          "selector": "h3#review-provider-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Cancellation policy",
+        "parent_text": "Cancellation policyRescheduling help",
+        "section_heading": "Clinic and location"
+      },
+      "raw_html": "<li><a data-testid=\"rescheduling-help-link\" href=\"/help#rescheduling\">Rescheduling help</a></li>",
+      "language_text": "Rescheduling help",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_3424e5b8",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#booking-summary-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/aside[1]/section[1]/h2[1]",
+      "text": "Booking summary",
+      "accessible_name": "Booking summary",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 929,
+        "y": -30.28,
+        "width": 282,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8ed5b90b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Booking summary",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_461141ff",
+          "tag": "h3",
+          "text": "Clinic and location",
+          "selector": "h3#review-provider-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceConsultationDuration30 minutesDateJune 16, 2026Time09:00",
+        "parent_text": "Booking summaryServiceConsultationDuration30 minutesDateJune 16, 2026Time09:00",
+        "section_heading": "Booking summary"
+      },
+      "raw_html": "<h2 id=\"booking-summary-heading\">Booking summary</h2>",
+      "language_text": "Booking summary",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    }
+  ],
+  "visual_cues": [
+    {
+      "element_id": "e_a6738f39",
+      "kind": "visual_cue",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[1]",
+      "text": "Service Completed",
+      "accessible_name": "Service Completed",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 0.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(248, 250, 249)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ScheduleCompleted",
+        "parent_text": "ServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-completed\" data-state=\"completed\" data-testid=\"booking-progress-services\"><a class=\"progress-link\" href=\"/services\"><span class=\"progress-label\">Service</span></a><span class=\"progress-state\">Completed</span></li>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "completed",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_248a4588",
+      "kind": "visual_cue",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[2]",
+      "text": "Schedule Completed",
+      "accessible_name": "Schedule Completed",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 231.8,
+        "y": 0.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(248, 250, 249)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceCompleted DetailsCompleted",
+        "parent_text": "ServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-completed\" data-state=\"completed\" data-testid=\"booking-progress-schedule\"><a class=\"progress-link\" href=\"/schedule\"><span class=\"progress-label\">Schedule</span></a><span class=\"progress-state\">Completed</span></li>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "completed",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_46163a72",
+      "kind": "visual_cue",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(3)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[3]",
+      "text": "Details Completed",
+      "accessible_name": "Details Completed",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 394.59,
+        "y": 0.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(248, 250, 249)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ScheduleCompleted ReviewCurrent step",
+        "parent_text": "ServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-completed\" data-state=\"completed\" data-testid=\"booking-progress-details\"><a class=\"progress-link\" href=\"/details\"><span class=\"progress-label\">Details</span></a><span class=\"progress-state\">Completed</span></li>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "completed",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_52305efb",
+      "kind": "visual_cue",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(4)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[4]",
+      "text": "Review Current step",
+      "accessible_name": "Review Current step",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 557.39,
+        "y": 0.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(233, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "DetailsCompleted ConfirmationNot available",
+        "parent_text": "ServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-current\" aria-current=\"step\" data-state=\"current\" data-testid=\"booking-progress-review\"><span class=\"progress-label\">Review</span><span class=\"progress-state\">Current step</span></li>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "step",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "current",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_36dafcb6",
+      "kind": "visual_cue",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(5)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[5]",
+      "text": "Confirmation Not available",
+      "accessible_name": "Confirmation Not available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 720.19,
+        "y": 0.72,
+        "width": 152.81,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(242, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ReviewCurrent step",
+        "parent_text": "ServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-unavailable\" data-state=\"unavailable\" data-testid=\"booking-progress-confirmation\"><span class=\"progress-label\">Confirmation</span><span class=\"progress-state\">Not available</span></li>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "unavailable",
+        "data_status": ""
+      }
+    }
+  ],
+  "focusables": [
+    {
+      "element_id": "e_7dd8bb0e",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/a[1]",
+      "text": "Help & policies",
+      "accessible_name": "Help & policies",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1112.47,
+        "y": -174,
+        "width": 117.53,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "nav",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0c310c90",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "General navigation",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Help & policies",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/help\">Help &amp; policies</a>",
+      "href": "/help",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 0,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_e2779301",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[1]/a[1]",
+      "text": "Service",
+      "accessible_name": "Service",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 78,
+        "y": 11.72,
+        "width": 134.8,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Completed",
+        "parent_text": "ServiceCompleted",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<a class=\"progress-link\" href=\"/services\"><span class=\"progress-label\">Service</span></a>",
+      "href": "/services",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 1,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_5337bce6",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[2]/a[1]",
+      "text": "Schedule",
+      "accessible_name": "Schedule",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 240.8,
+        "y": 11.72,
+        "width": 134.8,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Completed",
+        "parent_text": "ScheduleCompleted",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<a class=\"progress-link\" href=\"/schedule\"><span class=\"progress-label\">Schedule</span></a>",
+      "href": "/schedule",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 2,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_185e53ae",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[3]/a[1]",
+      "text": "Details",
+      "accessible_name": "Details",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 403.59,
+        "y": 11.72,
+        "width": 134.8,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Completed",
+        "parent_text": "DetailsCompleted",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<a class=\"progress-link\" href=\"/details\"><span class=\"progress-label\">Details</span></a>",
+      "href": "/details",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 3,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_8efb2e3d",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[1]/a[1]",
+      "text": "Change service",
+      "accessible_name": "Change service",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 86,
+        "y": 284.72,
+        "width": 117.52,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_355a5198",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_cbe6b6cd",
+          "tag": "h3",
+          "text": "Service",
+          "selector": "h3#review-service-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "NameConsultationDuration30 minutes",
+        "parent_text": "ServiceNameConsultationDuration30 minutesChange service",
+        "section_heading": "Service"
+      },
+      "raw_html": "<a class=\"review-edit-link\" data-testid=\"change-service\" href=\"/services\">Change service</a>",
+      "href": "/services",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 4,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_67d7b57a",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[2]/a[1]",
+      "text": "Change appointment",
+      "accessible_name": "Change appointment",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 86,
+        "y": 451.72,
+        "width": 164.77,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_096eebb4",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Date and time",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_390c49d7",
+          "tag": "h3",
+          "text": "Date and time",
+          "selector": "h3#review-schedule-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "DateJune 16, 2026Time09:00",
+        "parent_text": "Date and timeDateJune 16, 2026Time09:00Change appointment",
+        "section_heading": "Date and time"
+      },
+      "raw_html": "<a class=\"review-edit-link\" data-testid=\"change-appointment\" href=\"/schedule\">Change appointment</a>",
+      "href": "/schedule",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 5,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_d3cba016",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[3]/a[1]",
+      "text": "Edit details",
+      "accessible_name": "Edit details",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 86,
+        "y": 649.72,
+        "width": 87.63,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_987320f5",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Customer details",
+          "selector": "section:nth-of-type(3)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1b80c6fa",
+          "tag": "h3",
+          "text": "Customer details",
+          "selector": "h3#review-customer-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Full nameJordan LeeEmailjordan.lee@example.testPhone555-0134",
+        "parent_text": "Customer detailsFull nameJordan LeeEmailjordan.lee@example.testPhone555-0134Edit details",
+        "section_heading": "Customer details"
+      },
+      "raw_html": "<a class=\"review-edit-link\" data-testid=\"edit-details\" href=\"/details\">Edit details</a>",
+      "href": "/details",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 6,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_81151ec2",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[4]/ul[1]/li[1]/a[1]",
+      "text": "Cancellation policy",
+      "accessible_name": "Cancellation policy",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 86,
+        "y": 831.72,
+        "width": 148.38,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_490e0ce8",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Clinic and location",
+          "selector": "section:nth-of-type(4)"
+        },
+        "nearest_heading": {
+          "element_id": "e_461141ff",
+          "tag": "h3",
+          "text": "Clinic and location",
+          "selector": "h3#review-provider-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Cancellation policy",
+        "section_heading": "Clinic and location"
+      },
+      "raw_html": "<a data-testid=\"cancellation-policy-link\" href=\"/help#cancellation\">Cancellation policy</a>",
+      "href": "/help#cancellation",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 7,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_3354c074",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[4]/ul[1]/li[2]/a[1]",
+      "text": "Rescheduling help",
+      "accessible_name": "Rescheduling help",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 252.38,
+        "y": 831.72,
+        "width": 143.28,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_490e0ce8",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Clinic and location",
+          "selector": "section:nth-of-type(4)"
+        },
+        "nearest_heading": {
+          "element_id": "e_461141ff",
+          "tag": "h3",
+          "text": "Clinic and location",
+          "selector": "h3#review-provider-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Rescheduling help",
+        "section_heading": "Clinic and location"
+      },
+      "raw_html": "<a data-testid=\"rescheduling-help-link\" href=\"/help#rescheduling\">Rescheduling help</a>",
+      "href": "/help#rescheduling",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 8,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_7f7f7f5a",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/button[1]",
+      "text": "Confirm booking",
+      "accessible_name": "Confirm booking",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 887.72,
+        "width": 171.95,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(30, 92, 101)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_e1f0b3e1",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Review appointment details",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_461141ff",
+          "tag": "h3",
+          "text": "Clinic and location",
+          "selector": "h3#review-provider-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceNameConsultationDuration30 minutesChange serviceDate and timeDateJune 16, 2026Time09:00Change appointmentCustomer detailsFull nameJordan LeeEmailjordan.lee@example.testPhone555-0134Edit detailsClinic and locationClinicHarbor Point ClinicLocati",
+        "parent_text": "Booking progressServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot availableReview appointment detailsReview only. No appointment has been confirmed yet.ServiceNameConsultationDuration30 minutesChange serviceDate and timeDateJune 16, 2026Time09:00Change appointmentCustomer detailsFull nameJordan LeeEmailjordan.lee@example.testPhone555-0134Edit detailsClinic and locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyRescheduling helpC",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<button type=\"button\" class=\"primary-action review-confirm-action\" data-testid=\"confirm-booking\">Confirm booking</button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 9,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "focus_order": [
+    {
+      "order": 1,
+      "element_id": "e_7dd8bb0e"
+    },
+    {
+      "order": 2,
+      "element_id": "e_e2779301"
+    },
+    {
+      "order": 3,
+      "element_id": "e_5337bce6"
+    },
+    {
+      "order": 4,
+      "element_id": "e_185e53ae"
+    },
+    {
+      "order": 5,
+      "element_id": "e_8efb2e3d"
+    },
+    {
+      "order": 6,
+      "element_id": "e_67d7b57a"
+    },
+    {
+      "order": 7,
+      "element_id": "e_d3cba016"
+    },
+    {
+      "order": 8,
+      "element_id": "e_81151ec2"
+    },
+    {
+      "order": 9,
+      "element_id": "e_3354c074"
+    },
+    {
+      "order": 10,
+      "element_id": "e_7f7f7f5a"
+    }
+  ],
+  "focus_traversal": [
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Help & policies",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 0,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1112.47,
+        "y": 58,
+        "width": 117.53,
+        "height": 21
+      },
+      "order": 1
+    },
+    {
+      "selector": "a.progress-link",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Service",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 1,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 78,
+        "y": 243.72,
+        "width": 134.8,
+        "height": 21
+      },
+      "order": 2
+    },
+    {
+      "selector": "a.progress-link",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[2]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Schedule",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 2,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 240.8,
+        "y": 243.72,
+        "width": 134.8,
+        "height": 21
+      },
+      "order": 3
+    },
+    {
+      "selector": "a.progress-link",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[3]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Details",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 3,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 403.59,
+        "y": 243.72,
+        "width": 134.8,
+        "height": 21
+      },
+      "order": 4
+    },
+    {
+      "selector": "a.review-edit-link",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Change service",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 4,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 86,
+        "y": 516.72,
+        "width": 117.52,
+        "height": 21
+      },
+      "order": 5
+    },
+    {
+      "selector": "a.review-edit-link",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[2]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Change appointment",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 5,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 86,
+        "y": 683.72,
+        "width": 164.77,
+        "height": 21
+      },
+      "order": 6
+    },
+    {
+      "selector": "a.review-edit-link",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[3]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Edit details",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 6,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 86,
+        "y": 406.72,
+        "width": 87.63,
+        "height": 21
+      },
+      "order": 7
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[4]/ul[1]/li[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Cancellation policy",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 7,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 86,
+        "y": 588.72,
+        "width": 148.38,
+        "height": 21
+      },
+      "order": 8
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/section[4]/ul[1]/li[2]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Rescheduling help",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 8,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 252.38,
+        "y": 588.72,
+        "width": 143.28,
+        "height": 21
+      },
+      "order": 9
+    },
+    {
+      "selector": "button.primary-action.review-confirm-action",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/button[1]",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "Confirm booking",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 9,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 69,
+        "y": 644.72,
+        "width": 171.95,
+        "height": 42
+      },
+      "order": 10
+    }
+  ],
+  "relationships": [
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0c310c90",
+      "to_element_id": "e_7dd8bb0e",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_e2779301",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_e2779301",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_5337bce6",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_5337bce6",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_185e53ae",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_185e53ae",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_355a5198",
+      "to_element_id": "e_8efb2e3d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_cbe6b6cd",
+      "to_element_id": "e_8efb2e3d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_096eebb4",
+      "to_element_id": "e_67d7b57a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_390c49d7",
+      "to_element_id": "e_67d7b57a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_987320f5",
+      "to_element_id": "e_d3cba016",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1b80c6fa",
+      "to_element_id": "e_d3cba016",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_490e0ce8",
+      "to_element_id": "e_81151ec2",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_461141ff",
+      "to_element_id": "e_81151ec2",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_490e0ce8",
+      "to_element_id": "e_3354c074",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_461141ff",
+      "to_element_id": "e_3354c074",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_e1f0b3e1",
+      "to_element_id": "e_7f7f7f5a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_461141ff",
+      "to_element_id": "e_7f7f7f5a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_efaeb507",
+      "to_element_id": "e_e1f0b3e1",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_cbe6b6cd",
+      "to_element_id": "e_355a5198",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_390c49d7",
+      "to_element_id": "e_096eebb4",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_1b80c6fa",
+      "to_element_id": "e_987320f5",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_461141ff",
+      "to_element_id": "e_490e0ce8",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_3424e5b8",
+      "to_element_id": "e_8ed5b90b",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0495570a",
+      "to_element_id": "e_5351df3c",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0495570a",
+      "to_element_id": "e_175e1237",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0495570a",
+      "to_element_id": "e_ab7aac38",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_15824d06",
+      "to_element_id": "e_6c99e292",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_15824d06",
+      "to_element_id": "e_efa93616",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_15824d06",
+      "to_element_id": "e_05d7bf4a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_efa93616",
+      "to_element_id": "e_05d7bf4a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_15824d06",
+      "to_element_id": "e_1af72f5a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_efa93616",
+      "to_element_id": "e_1af72f5a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_b49f8830",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_efa93616",
+      "to_element_id": "e_b49f8830",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_a6738f39",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_a6738f39",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_e541bd9e",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_e541bd9e",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_140971df",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_140971df",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_248a4588",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_248a4588",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_6990d7b9",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_6990d7b9",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_987cac24",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_987cac24",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_46163a72",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_46163a72",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_d88b365d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_d88b365d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_611335d9",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_611335d9",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_52305efb",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_52305efb",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_a7dfab1d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_a7dfab1d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_0659e9d1",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_0659e9d1",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_36dafcb6",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_36dafcb6",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_583a8e27",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_583a8e27",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_fd157da3",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_fd157da3",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_e1f0b3e1",
+      "to_element_id": "e_919b2bf3",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_919b2bf3",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_e1f0b3e1",
+      "to_element_id": "e_efaeb507",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_efaeb507",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_e1f0b3e1",
+      "to_element_id": "e_724afc6d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_efaeb507",
+      "to_element_id": "e_724afc6d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_e1f0b3e1",
+      "to_element_id": "e_8859d1db",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_efaeb507",
+      "to_element_id": "e_8859d1db",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_355a5198",
+      "to_element_id": "e_cbe6b6cd",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_efaeb507",
+      "to_element_id": "e_cbe6b6cd",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_355a5198",
+      "to_element_id": "e_e1a281ba",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_cbe6b6cd",
+      "to_element_id": "e_e1a281ba",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_355a5198",
+      "to_element_id": "e_10162a9d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_cbe6b6cd",
+      "to_element_id": "e_10162a9d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_096eebb4",
+      "to_element_id": "e_390c49d7",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_cbe6b6cd",
+      "to_element_id": "e_390c49d7",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_096eebb4",
+      "to_element_id": "e_1f44b136",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_390c49d7",
+      "to_element_id": "e_1f44b136",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_096eebb4",
+      "to_element_id": "e_8f718366",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_390c49d7",
+      "to_element_id": "e_8f718366",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_987320f5",
+      "to_element_id": "e_1b80c6fa",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_390c49d7",
+      "to_element_id": "e_1b80c6fa",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_987320f5",
+      "to_element_id": "e_b9d52854",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1b80c6fa",
+      "to_element_id": "e_b9d52854",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_987320f5",
+      "to_element_id": "e_8f3cd257",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1b80c6fa",
+      "to_element_id": "e_8f3cd257",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_987320f5",
+      "to_element_id": "e_8a4a1d4e",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1b80c6fa",
+      "to_element_id": "e_8a4a1d4e",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_490e0ce8",
+      "to_element_id": "e_461141ff",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1b80c6fa",
+      "to_element_id": "e_461141ff",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_490e0ce8",
+      "to_element_id": "e_b1dde13d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_461141ff",
+      "to_element_id": "e_b1dde13d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_490e0ce8",
+      "to_element_id": "e_d730d742",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_461141ff",
+      "to_element_id": "e_d730d742",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_490e0ce8",
+      "to_element_id": "e_1b752ac7",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_461141ff",
+      "to_element_id": "e_1b752ac7",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_490e0ce8",
+      "to_element_id": "e_3ed2d8bd",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_461141ff",
+      "to_element_id": "e_3ed2d8bd",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8ed5b90b",
+      "to_element_id": "e_3424e5b8",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_461141ff",
+      "to_element_id": "e_3424e5b8",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8ed5b90b",
+      "to_element_id": "e_7041d6ad",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_3424e5b8",
+      "to_element_id": "e_7041d6ad",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8ed5b90b",
+      "to_element_id": "e_bc4e6b7c",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_3424e5b8",
+      "to_element_id": "e_bc4e6b7c",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8ed5b90b",
+      "to_element_id": "e_c3732216",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_3424e5b8",
+      "to_element_id": "e_c3732216",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8ed5b90b",
+      "to_element_id": "e_415a2aca",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_3424e5b8",
+      "to_element_id": "e_415a2aca",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_3424e5b8",
+      "to_element_id": "e_0bdfc481",
+      "method": "nearest_preceding"
+    }
+  ],
+  "extraction_metadata": {
+    "status": "success",
+    "screenshot_path": "screenshot.png",
+    "truncated": false,
+    "truncation": {},
+    "limits": {
+      "max_text_length": 500,
+      "max_referenced_elements_per_state": 200,
+      "max_images_per_state": 100,
+      "max_videos_per_state": 50,
+      "max_media_cues_per_track": 500,
+      "max_media_track_wait_ms": 1500,
+      "max_links_per_state": 150,
+      "max_buttons_per_state": 100,
+      "max_forms_per_state": 50,
+      "max_form_groups_per_state": 50,
+      "max_form_group_members_per_group": 50,
+      "max_form_controls_per_state": 200,
+      "max_headings_per_state": 100,
+      "max_landmarks_per_state": 50,
+      "max_tables_per_state": 50,
+      "max_language_samples_per_state": 120,
+      "max_visual_cues_per_state": 120,
+      "max_focusables_per_state": 250,
+      "max_focus_traversal_steps": 40,
+      "max_relationships_per_state": 500
+    }
+  },
+  "focus_traversal_metadata": {
+    "start_strategy": "focus_body_scroll_to_top_then_tab",
+    "max_steps": 40,
+    "captured_steps": 10,
+    "traversal_complete": true,
+    "partial": false,
+    "cycle_detected": false,
+    "stop_reason": "no_focusable_element",
+    "initial_focus_selector": "h1:nth-of-type(1)",
+    "focus_reset_target": "document.body"
+  }
+}

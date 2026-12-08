@@ -1,0 +1,126 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001",
+    "state_0002"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:58444/products",
+      "route": "/products",
+      "title": "Products | Brightlane Checkout",
+      "html_hash": "6faee2d3c83176ddf123e89fc8deb2b5ec8f3afe9a69ae80ebd8e27e5ff3faa9",
+      "dom_identity_hash": "81416b5ed00be16d69b49880feb12c324c1eea41cd24b97040c9b271ad696209",
+      "stable_state_key": "8838c62325e3bf6a81af77e78624faa9327cac432ba54ebb0c5f1aec982eb7ea",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S001",
+      "focused_state_name": "products"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:58444/cart",
+      "route": "/cart",
+      "title": "Cart | Brightlane Checkout",
+      "html_hash": "c673e0668028236260c8bcdd5f90634943053f9525c0f32a287e7df77fc9f1d3",
+      "dom_identity_hash": "4caf55d035cc420dd43ce70e20312dff6eb4bb1d82676dc7460370b588e6da70",
+      "stable_state_key": "6932c1ba493bb0c30ca68680589067436778f85b074e85d58b96b6699d25fdfc",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "Open cart",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"nav-cart\"]",
+          "data_testid": "nav-cart",
+          "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(2)>a",
+          "href": "/cart",
+          "text": "Cart",
+          "accessible_name": "Cart",
+          "tag_name": "a"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S002",
+      "focused_state_name": "cart"
+    },
+    {
+      "state_id": "state_0002",
+      "url": "http://127.0.0.1:58444/cart",
+      "route": "/cart",
+      "title": "Cart | Brightlane Checkout",
+      "html_hash": "84459661c69f4a95a291af5c08eafcc5d3338257068457cbe74540a78ef16efa",
+      "dom_identity_hash": "60e2cf692df682a418753475fb3f811ddd134c11fe9beecf7e3beed7d1d83475",
+      "stable_state_key": "9e23ff050f9b420dfd3005e2d5dcb7b0b7dfacd85e630a8e1951ff1def428edf",
+      "parent_state_id": "state_0001",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "Activate Increase Desk lamp quantity",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"cart-increment-prod-desk-lamp\"]",
+          "data_testid": "cart-increment-prod-desk-lamp",
+          "dom_path": "main>div:nth-of-type(2)>div>section>ul>li:nth-of-type(1)>div:nth-of-type(2)>button:nth-of-type(2)",
+          "text": "+",
+          "accessible_name": "Increase Desk lamp quantity",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      },
+      "depth": 2,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S019",
+      "focused_state_name": "cart_quantity_result"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "Open cart",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"nav-cart\"]",
+          "data_testid": "nav-cart",
+          "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(2)>a",
+          "href": "/cart",
+          "text": "Cart",
+          "accessible_name": "Cart",
+          "tag_name": "a"
+        }
+      }
+    },
+    {
+      "from": "state_0001",
+      "to": "state_0002",
+      "action": {
+        "type": "focused_script_step",
+        "text": "Activate Increase Desk lamp quantity",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"cart-increment-prod-desk-lamp\"]",
+          "data_testid": "cart-increment-prod-desk-lamp",
+          "dom_path": "main>div:nth-of-type(2)>div>section>ul>li:nth-of-type(1)>div:nth-of-type(2)>button:nth-of-type(2)",
+          "text": "+",
+          "accessible_name": "Increase Desk lamp quantity",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "checkout-flow",
+    "benchmark_name": "controlled-local-spas-checkout-flow",
+    "state_count": 3,
+    "transition_count": 2
+  }
+}

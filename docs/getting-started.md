@@ -152,14 +152,106 @@ Validate a representative Checkout case without contacting a model:
 python scripts/benchmarks/checkout/validate_batch.py --profile checkout-co-sem-052
 ```
 
-List the current benchmark catalogue:
+Open the researcher-accepted dataset in Benchmark Explorer:
 
 ```powershell
-python scripts/benchmarks/inspect_case.py --help
 python scripts/benchmarks/serve_benchmark_explorer.py --port 8765
 ```
 
-The Explorer catalogue reports all 166 tracked designs and can launch all 135 implemented cases: 108 Checkout and 27 Booking Scheduler variants. Select a case and choose **Open Variant**; for Booking cases the launcher follows the normal workflow to the route declared by the registry. Choose **Stop** to close the active session, or open another case to stop the current session and switch profiles. Planned, blocked, and rejected cases remain visible but cannot be launched. Two historical pilot configurations, `co-sem-001` and `co-sem-002`, remain executable configuration fixtures outside the tracker catalogue.
+The server prints its loopback URL and opens the default browser. Choose a coverage
+cell to open its matching cases, or use **Cases** to search and filter directly.
+Select a case to compare saved clean and seeded screenshots, then expand the DOM,
+AX, or semantic-context evidence as needed. Interaction cases show the recorded
+source, action, and destination for each variant, with destination screenshots
+where captured. Independent references remain in the dataset and are not shown
+in the case view. The affected-element outline
+is available only when the capture records enough information to align the
+element's bounds with the image; otherwise the locator remains visible.
+Multimedia cases provide
+captions, narration, and the original video when it is available and verified.
+
+The Explorer loads the canonical `accessgraph-dataset/` next to the repository
+scripts; no per-case registration is needed. A later release on the same schema
+is discoverable after checkout and restart with its updated cases, annotations,
+taxonomy, manifest, and statistics. Saved inspection needs only Python (3.11+)
+and a browser, not Node, Playwright, the crawler, credentials, or the separate
+verification bundle.
+
+### Optional: Windows-managed live exploration
+
+Use the Node.js version required by the fixture lockfiles. From the repository
+root, install the locked dependencies for the apps you want to explore:
+
+```powershell
+python -m pip install playwright
+python -m playwright install chromium
+npm ci --prefix benchmarks/explorer-fixtures/checkout-flow
+npm ci --prefix benchmarks/explorer-fixtures/booking-scheduler
+npm ci --prefix extension/apps/course-portal
+npm ci --prefix extension/apps/finance-portal
+npm ci --prefix extension/apps/task-manager
+```
+
+Start the Explorer with the command above. Select a case, choose **Clean** or
+**Seeded**, then select **Launch SPA** above the recorded comparison. The launcher
+opens a separate Chromium window with the selected profile. Use that window,
+including its DevTools accessibility inspector, rather than copying the URL into
+a new browser that does not have the profile. Follow the recorded state and
+interaction information in the case. Checkout starts at Products; the other
+runners navigate to their configured workflow state. Additional interaction
+may be needed, such as activating **Change service** on Booking Review. Use
+**Stop** to close the active session before launching another variant. If
+cleanup fails, use **Retry cleanup**; new launches stay blocked until the
+current session's cleanup is confirmed.
+
+Managed live launching is Windows-only and requires a private Job Object. If
+the host cannot establish or verify ownership, live execution fails closed.
+Native POSIX managed launching is deferred because process groups do not
+contain all descendants. Saved evidence remains available across platforms,
+without live dependencies.
+
+The Explorer uses release-specific Checkout and Booking fixtures so the original
+apps and the legacy `inspect_case.py` workflow remain unchanged. The five
+fixtures and launcher workflows are based on the source release
+`d98f636aaf1a52fadd184270201e6ca88063ef71`. The release Checkout fixture reuses
+the identical existing public assets rather than duplicating the video. Live launch
+does not recreate historical browser, timing, capture, or environment state.
+The optional five-app live browser tests run on Windows when
+`ACCESSGRAPH_LIVE_SMOKE=1` is set and the locked installs and Chromium are available.
+
+The sequential launch audit covered all 300 published cases across five
+applications: 300 clean launches and 300 seeded launches, for 600 successful
+launch-and-stop sessions with verified runtime profiles. It confirmed 386
+arrivals at configured workflow routes and 214 Checkout arrivals at Products.
+These results establish launch compatibility on the audited implementation
+and environment, not exact historical interaction replay, semantic detection
+accuracy, or independent fresh-host reproducibility. The subsequent
+cleanup corrections have separate regression and representative five-app
+browser coverage on Windows, not a second 600-session audit.
+
+### Manual SPA setup
+
+From the repository root, use the matching application directory listed in the
+Windows setup above. For example, to start the Booking Scheduler fixture without
+the Explorer launcher:
+
+```sh
+cd benchmarks/explorer-fixtures/booking-scheduler
+npm ci
+npm run dev
+```
+
+Open the loopback URL printed by Vite and stop the server with Ctrl+C in the
+same terminal. This starts the app separately; it does not select or inject a
+case-specific seeded profile, navigate the recorded workflow, or replay the
+saved evidence. Manual execution on native POSIX was not verified for this
+release.
+
+This is a research inspection interface, not a blinded study or evaluation
+pipeline. Ground truth describes the targeted condition, not overall
+accessibility. Saved evidence can support offline semantic evaluation, but
+cannot rescue missed states in end-to-end evaluation. Production validation
+PASS results do not measure automated detection accuracy.
 
 See [Implementing benchmark cases](benchmarks/implementing-benchmark-cases.md) before changing a controlled case.
 
@@ -174,7 +266,9 @@ python -m pytest -q tests/benchmarks/explorer
 python -m pytest --collect-only -q
 ```
 
-Browser-backed tests require Playwright Chromium and installed SPA dependencies. Model-backed confirmation is not required for ordinary unit, registry, crawler, or deterministic recovery tests.
+Explorer browser tests need Playwright Chromium, but no SPA dependencies. Live
+fixture tests also need their app dependencies. Ordinary unit, registry,
+crawler, and deterministic recovery tests do not need model-backed confirmation.
 
 ## Troubleshooting
 

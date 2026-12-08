@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:49786/profile",
+      "route": "/profile",
+      "title": "Profile and settings | Fennick Bank",
+      "html_hash": "7b395b84fa648c23c11ecbf134b258452ed00029e73deb35b430ada97a3d247e",
+      "dom_identity_hash": "b4ac2b851a302a505066a0d025d495f91cfc6f46ce17f73bf5df52c45574e504",
+      "stable_state_key": "9f7354ddec0c0094523255fb8645634fee68680f9f08ddc3c0b98cd5cf27071d",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S007",
+      "focused_state_name": "profile"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "finance-portal",
+    "benchmark_name": "finance-portal-profile-finance-portal-clean",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "Continue to payment",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"continue-to-payment\"]",
+        "data_testid": "continue-to-payment",
+        "dom_path": "div#root>div>main>div:nth-of-type(2)>div>section>form>button",
+        "text": "Continue to payment",
+        "accessible_name": "Continue to payment",
+        "button_type": "submit",
+        "tag_name": "button"
+      }
+    }
+  }
+]

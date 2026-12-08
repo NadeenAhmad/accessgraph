@@ -1,0 +1,121 @@
+{
+  "candidate_type": "error-message-mismatch",
+  "variants": [
+    {
+      "variant_id": "tm-sem-112",
+      "candidate_type": "error-message-mismatch",
+      "app": "task-manager",
+      "profile": "task-manager-tm-sem-112",
+      "workflow_state": "TM-S4 /tasks Create task validation",
+      "baseline_behavior": "Submitting the Create task form with an empty Task title keeps the field invalid and shows the associated message Enter a task title.",
+      "seeded_behavior": "Keep the empty invalid Task title field, association, dialog, focus behavior, and validation flow unchanged, but show Enter a valid email address.",
+      "expected_candidate": {
+        "candidate_type": "error-message-mismatch",
+        "type": "error-message-mismatch",
+        "selection_reason": "invalid_form_control_with_associated_message_evidence"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": ["TM-S4"],
+        "routes": ["/tasks"]
+      },
+      "mutation_targets": [
+        {
+          "subject": "taskManager.createDialog.titleError",
+          "mutation_property": "textContent"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "form_controls",
+        "primary_evidence_key": "form_control",
+        "selector_hint": "[data-testid=\"create-task-dialog-title-field\"]",
+        "control": {
+          "id": "create-task-title-field-create"
+        },
+        "attributes": {
+          "type": "text",
+          "accessible_name": "Task title",
+          "aria_invalid": "true",
+          "aria_describedby": "create-task-title-error",
+          "has_value": false
+        },
+        "candidate_evidence": {
+          "primary": {
+            "form_control": {
+              "tag": "input",
+              "type": "text",
+              "id": "create-task-title-field-create",
+              "accessible_name": "Task title",
+              "aria_invalid": "true",
+              "aria_describedby": "create-task-title-error",
+              "required": true,
+              "invalid": true,
+              "has_value": false
+            },
+            "error_message": {
+              "selector": "p#create-task-title-error",
+              "text": "Enter a valid email address.",
+              "relationship_type": "describes",
+              "method": "aria-describedby"
+            }
+          },
+          "supporting": {
+            "context": {
+              "section_heading": "Create task"
+            },
+            "structure": {
+              "nearest_heading": {
+                "tag": "h2",
+                "text": "Create task",
+                "selector": "h2#create-task-dialog-title-create"
+              }
+            },
+            "error_message_context_v1": {
+              "schema_version": "error_message_context_v1",
+              "control": {
+                "tag": "input",
+                "type": "text",
+                "id": "create-task-title-field-create",
+                "label": "Task title",
+                "aria_invalid": "true",
+                "invalid": true,
+                "value_state": "empty"
+              },
+              "associated_error_messages": [
+                {
+                  "selector": "p#create-task-title-error",
+                  "text": "Enter a valid email address.",
+                  "relationship_type": "describes",
+                  "method": "aria-describedby"
+                }
+              ],
+              "validation_state_observations": {
+                "aria_invalid": "true",
+                "has_value": false
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/tasks",
+          "canonical_state": "TM-S4",
+          "dialog": "Create task",
+          "purpose_evidence": "The empty invalid control is the Task title field in the Create task dialog, while its associated error requests an email address."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-identification",
+          "criterion": "3.3.1 Error Identification"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-suggestion",
+          "criterion": "3.3.3 Error Suggestion"
+        }
+      ],
+      "validation_approach": "Capture clean and task-manager-tm-sem-112 at TM-S4 after submitting an empty Task title, require the exact invalid empty field and its associated seeded message in Create task context, and recover only the seeded contradiction."
+    }
+  ]
+}

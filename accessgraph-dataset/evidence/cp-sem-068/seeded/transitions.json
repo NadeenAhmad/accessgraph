@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate Add Wednesday session to calendar",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"calendar-add-wednesday\"]",
+        "data_testid": "calendar-add-wednesday",
+        "dom_path": "main#main-content>div>section>ul>li:nth-of-type(2)>button",
+        "text": "Add Wednesday session to calendar",
+        "accessible_name": "Add Wednesday session to calendar",
+        "button_type": "button",
+        "tag_name": "button"
+      }
+    }
+  }
+]

@@ -1,0 +1,347 @@
+{
+  "candidate_type": "form-label-mismatch",
+  "variants": [
+    {
+      "variant_id": "fp-sem-036",
+      "candidate_type": "form-label-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-036",
+      "workflow_state": "FP-S003 /transfer Send a transfer",
+      "baseline_behavior": "The native transfer-speed fieldset is named Transfer speed by its first direct-child legend and contains Standard and Instant radio choices.",
+      "seeded_behavior": "Only the legend text and derived group name become Notification preference; both radios and transfer behavior remain unchanged.",
+      "expected_candidate": {
+        "candidate_type": "form-label-mismatch",
+        "selection_reason": "form_group_with_label_and_member_context_evidence",
+        "type": "form-label-mismatch"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S003"
+        ],
+        "routes": [
+          "/transfer"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.transfer.speedLegend",
+          "mutation_property": "text"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "form_groups",
+        "primary_evidence_key": "form_group",
+        "selector_hint": "[data-testid=\"transfer-speed-legend\"]",
+        "attributes": {
+          "tag": "fieldset",
+          "role": "group",
+          "accessible_name": "Notification preference"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "form_group": {
+              "tag": "fieldset",
+              "role": "group",
+              "accessible_name": "Notification preference",
+              "naming_source": {
+                "type": "legend",
+                "text": "Notification preference",
+                "data_testid": "transfer-speed-legend"
+              },
+              "legend": {
+                "tag": "legend",
+                "text": "Notification preference",
+                "data_testid": "transfer-speed-legend"
+              },
+              "members": [
+                {
+                  "tag": "input",
+                  "role": "radio",
+                  "type": "radio",
+                  "name": "transfer-speed",
+                  "data_testid": "speed-standard",
+                  "accessible_name": "Standard (1-2 days)",
+                  "label": "Standard (1-2 days)"
+                },
+                {
+                  "tag": "input",
+                  "role": "radio",
+                  "type": "radio",
+                  "name": "transfer-speed",
+                  "data_testid": "speed-instant",
+                  "accessible_name": "Instant (0.50 euro fee)",
+                  "label": "Instant (0.50 euro fee)"
+                }
+              ],
+              "member_coverage": {
+                "total_count": 2,
+                "included_count": 2,
+                "truncated": false
+              }
+            }
+          },
+          "supporting": {
+            "parent_form": {
+              "data_testid": "transfer-form"
+            },
+            "form_group_label_context_v1": {
+              "naming": {
+                "accessible_name": "Notification preference",
+                "source": {
+                  "type": "legend",
+                  "text": "Notification preference",
+                  "data_testid": "transfer-speed-legend"
+                },
+                "legend": {
+                  "tag": "legend",
+                  "text": "Notification preference",
+                  "data_testid": "transfer-speed-legend"
+                }
+              },
+              "members": [
+                {
+                  "role": "radio",
+                  "type": "radio",
+                  "name": "transfer-speed",
+                  "data_testid": "speed-standard",
+                  "accessible_name": "Standard (1-2 days)",
+                  "label": "Standard (1-2 days)"
+                },
+                {
+                  "role": "radio",
+                  "type": "radio",
+                  "name": "transfer-speed",
+                  "data_testid": "speed-instant",
+                  "accessible_name": "Instant (0.50 euro fee)",
+                  "label": "Instant (0.50 euro fee)"
+                }
+              ],
+              "member_relationships": [
+                {
+                  "type": "form_group_contains",
+                  "method": "descendant",
+                  "member": {
+                    "name": "transfer-speed",
+                    "data_testid": "speed-standard",
+                    "accessible_name": "Standard (1-2 days)"
+                  }
+                },
+                {
+                  "type": "form_group_contains",
+                  "method": "descendant",
+                  "member": {
+                    "name": "transfer-speed",
+                    "data_testid": "speed-instant",
+                    "accessible_name": "Instant (0.50 euro fee)"
+                  }
+                }
+              ],
+              "relationship_coverage": {
+                "expected_member_count": 2,
+                "included_relationship_count": 2,
+                "complete": true
+              },
+              "parent_form": {
+                "data_testid": "transfer-form"
+              },
+              "purpose_context": {
+                "nearest_heading": {
+                  "text": "Send a transfer"
+                },
+                "section_heading": "Send a transfer"
+              },
+              "evidence_coverage": {
+                "total_count": 2,
+                "included_count": 2,
+                "truncated": false
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/transfer",
+          "purpose_evidence": "The group changes transfer timing and fees through Standard and Instant choices; it does not configure notifications."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+          "criterion": "1.3.1 Info and Relationships"
+        }
+      ],
+      "validation_approach": "Reach Transfer (FP-S003) for clean and finance-portal-fp-sem-036, build one named-form-group candidate for the native fieldset, and require the legend source, both transfer-speed members, their containment relationships, transfer form, and heading context in one candidate."
+    },
+    {
+      "variant_id": "fp-sem-037",
+      "candidate_type": "form-label-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-037",
+      "workflow_state": "FP-S003 /transfer Send a transfer",
+      "baseline_behavior": "On Transfer, selecting International relabels the recipient field IBAN and switches its hint and pattern to IBAN.",
+      "seeded_behavior": "After selecting International, the hint and pattern switch to IBAN but the label stays Account number.",
+      "expected_candidate": {
+        "candidate_type": "form-label-mismatch",
+        "selection_reason": "form_control_with_label_and_context_evidence",
+        "type": "form-label-mismatch"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S003"
+        ],
+        "routes": [
+          "/transfer"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.transfer.recipientAccount",
+          "mutation_property": "label_text_after_switch"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "form_controls",
+        "primary_evidence_key": "form_control",
+        "selector_hint": "[data-testid=\"recipient-account\"]",
+        "control": {
+          "id": "recipient-account"
+        },
+        "attributes": {
+          "accessible_name": "Account number",
+          "label": "Account number"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "form_control": {
+              "id": "recipient-account",
+              "accessible_name": "Account number"
+            }
+          },
+          "supporting": {
+            "descriptions": [
+              {
+                "text": "Starts with a 2-letter country code, for example DE89 3704 0044 0532 0130 00"
+              }
+            ],
+            "form_label_context_v1": {
+              "control": {
+                "selector": "input#recipient-account",
+                "tag": "input",
+                "type": "text",
+                "id": "recipient-account",
+                "autocomplete": "off",
+                "required": false,
+                "disabled": false,
+                "readonly": false,
+                "value_state": "empty"
+              },
+              "labeling": {
+                "visible_label": "Account number",
+                "computed_accessible_name": "Account number",
+                "label_element_text": "Account number"
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/transfer",
+          "interaction": "select recipient type International",
+          "purpose_evidence": "The field now expects an IBAN, as its hint and pattern show, but is labelled Account number."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions",
+          "criterion": "3.3.2 Labels or Instructions"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+          "criterion": "1.3.1 Info and Relationships"
+        }
+      ],
+      "validation_approach": "Reach Transfer (FP-S003) for clean and finance-portal-fp-sem-037, build form-label candidates and require the target control with the seeded label evidence."
+    },
+    {
+      "variant_id": "fp-sem-051",
+      "candidate_type": "form-label-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-051",
+      "workflow_state": "FP-S002 /transactions Everyday account transactions",
+      "baseline_behavior": "The search input above the transactions table (type search, in a search form with a Search button) is labelled Search transactions.",
+      "seeded_behavior": "Keep the input type, the Search button and the search behaviour unchanged, but label the field Recipient IBAN.",
+      "expected_candidate": {
+        "candidate_type": "form-label-mismatch",
+        "type": "form-label-mismatch",
+        "selection_reason": "form_control_with_label_and_context_evidence"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S002"
+        ],
+        "routes": [
+          "/transactions"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.transactions.searchInput",
+          "mutation_property": "label_text"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "form_controls",
+        "primary_evidence_key": "form_control",
+        "selector_hint": "[data-testid=\"transaction-search-input\"]",
+        "control": {
+          "id": "transaction-search-input"
+        },
+        "attributes": {
+          "type": "search",
+          "accessible_name": "Recipient IBAN",
+          "label": "Recipient IBAN"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "form_control": {
+              "id": "transaction-search-input",
+              "type": "search",
+              "accessible_name": "Recipient IBAN"
+            }
+          },
+          "supporting": {
+            "parent_form": {
+              "selector": "form[role=\"search\"]",
+              "accessible_name": "Recipient IBAN Search"
+            },
+            "context": {
+              "section_heading": "Everyday account transactions"
+            }
+          }
+        },
+        "context": {
+          "route": "/transactions",
+          "purpose_evidence": "The field is a search box in a search form that filters the transaction list by description."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions",
+          "criterion": "3.3.2 Labels or Instructions"
+        }
+      ],
+      "validation_approach": "Reach /transactions (open Transactions) for clean and finance-portal-fp-sem-051, build form-label-mismatch candidates and require the target with the seeded evidence."
+    }
+  ]
+}

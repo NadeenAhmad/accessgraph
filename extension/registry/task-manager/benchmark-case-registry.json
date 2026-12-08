@@ -1,0 +1,25 @@
+{
+  "description": "Controlled benchmark recovery registry for implemented Task Manager cases.",
+  "schema_version": "benchmark-case-registry-v1",
+  "benchmark_generation": "controlled-local-spas-extension",
+  "family_files": [
+    "families/button-label-mismatch.json",
+    "families/link-text-mismatch.json",
+    "families/image-alt-not-descriptive.json",
+    "families/lang-mismatch.json",
+    "families/landmark-purpose-mismatch.json",
+    "families/error-message-mismatch.json",
+    "families/heading-not-descriptive.json",
+    "families/widget-label-purpose-mismatch.json",
+    "families/aria-state-mismatch.json",
+    "families/form-label-mismatch.json",
+    "families/page-title-not-descriptive.json"
+  ],
+  "explicit_seeded_configurations": [],
+  "notes": [
+    "Runtime profile membership is owned by extension/apps/task-manager/src/benchmark/profiles.js.",
+    "The clean runtime profile is the literal JavaScript null and is not scoreable.",
+    "The historical task-manager-evaluation-v1 profile remains a separate compatibility path.",
+    "Ground-truth fields are for scoring only and stay out of runtime and candidate artifacts."
+  ]
+}

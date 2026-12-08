@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:61644/statements",
+      "route": "/statements",
+      "title": "Statements | Fennick Bank",
+      "html_hash": "0c6381cf6521234ee52218b2ab59edbb1e4d18b355881da28ce12b2fd757c050",
+      "dom_identity_hash": "ec52faa33797e0f977b276e556e1abd80ace18456c0f1c223f03531a28c1ae33",
+      "stable_state_key": "9435bd3adb180f1239930d6efbfce1a9973b8695650c45dfe0e7699e6dfcffb7",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S006",
+      "focused_state_name": "statements"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "finance-portal",
+    "benchmark_name": "finance-portal-statements-finance-portal-fp-sem-026",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}

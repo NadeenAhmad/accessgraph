@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:64254/catalog",
+      "route": "/catalog",
+      "title": "Course catalogue | Halden Academy",
+      "html_hash": "433c909b3b2c257f4139f020faf19ab96c435bf02371764aaa2bb10671459f5f",
+      "dom_identity_hash": "f8a19bb3e5ee9898b500c4bd7b31fcc025d28b0eb09c64a2b0ec2c37da3818de",
+      "stable_state_key": "a8bc48bba3912d1e55bbd841dd937f937a5e4f4ad8c8e06c2e207940b340c0f2",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S001",
+      "focused_state_name": "category-data-reference-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:64254/catalog?category=data",
+      "route": "/catalog",
+      "title": "Course catalogue | Halden Academy",
+      "html_hash": "0afa3c2e6ca048a1cd155f69f41b8dd3d5ab93eabc4bc2c0a23b6c77c7509938",
+      "dom_identity_hash": "bdd28405e2a3e00aeab9a38f10e36b5781b96e67e3e50b5a489cc6c9f961cc34",
+      "stable_state_key": "78db9a419b55b68939de41e8e90cda8f0366fd31af41e32e85b4d31b3ea85c3f",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Data courses",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"category-link-data\"]",
+          "data_testid": "category-link-data",
+          "dom_path": "main#main-content>div>section:nth-of-type(2)>nav>ul>li:nth-of-type(2)>a",
+          "href": "/catalog?category=data",
+          "text": "Data courses",
+          "accessible_name": "Data courses",
+          "tag_name": "a"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S001",
+      "focused_state_name": "category-data-reference-destination"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Data courses",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"category-link-data\"]",
+          "data_testid": "category-link-data",
+          "dom_path": "main#main-content>div>section:nth-of-type(2)>nav>ul>li:nth-of-type(2)>a",
+          "href": "/catalog?category=data",
+          "text": "Data courses",
+          "accessible_name": "Data courses",
+          "tag_name": "a"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "clean-reference-course-category-data",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

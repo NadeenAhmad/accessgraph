@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:63528/review",
+      "route": "/review",
+      "title": "Review appointment | Booking Scheduler Benchmark",
+      "html_hash": "dad9d5bff08017607d3555546c3b96cb3fea29d7d13cf6f3dd7d89dff1353128",
+      "dom_identity_hash": "05ef0def88cd3c7544d09e580e08ad261a934756b1dbf4f24bcf41c47dffc0c4",
+      "stable_state_key": "5679db861e5c9297e8f82bf92f21a77e4cb8fffac8414c1217dc0275cd114c00",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "BS-S004",
+      "focused_state_name": "review"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "booking-scheduler",
+    "benchmark_name": "booking-bs-sem-121-seeded",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "candidate_type": "language-of-parts-mismatch",
+  "variants": [
+    {
+      "variant_id": "fp-sem-023",
+      "candidate_type": "language-of-parts-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-023",
+      "workflow_state": "FP-S008 /help Help and support",
+      "baseline_behavior": "On Help, the Arabic support notice paragraph has lang ar and dir rtl.",
+      "seeded_behavior": "Keep the Arabic text and dir rtl unchanged, but declare the paragraph lang fa (Persian).",
+      "expected_candidate": {
+        "candidate_type": "language-of-parts-mismatch",
+        "type": "language-of-parts-mismatch"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S008"
+        ],
+        "routes": [
+          "/help"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.help.arabicNotice",
+          "mutation_property": "lang"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "language_samples",
+        "primary_evidence_key": "language_sample",
+        "selector_hint": "[data-testid=\"arabic-support-notice\"]",
+        "attributes": {
+          "tag": "p",
+          "text": "يمكنكم التحدث مع فريق خدمة العملاء باللغة العربية من الاثنين إلى الجمعة، من الساعة التاسعة صباحاً حتى الساعة الخامسة مساءً.",
+          "root_lang": "en",
+          "local_lang": "fa",
+          "effective_lang": "fa"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "language_sample": {
+              "text": "يمكنكم التحدث مع فريق خدمة العملاء باللغة العربية من الاثنين إلى الجمعة، من الساعة التاسعة صباحاً حتى الساعة الخامسة مساءً.",
+              "local_lang": "fa",
+              "root_lang": "en"
+            }
+          }
+        },
+        "context": {
+          "route": "/help",
+          "passage_language": "Arabic (ar), dir rtl",
+          "purpose_evidence": "The notice is Arabic; Persian (fa) shares the script but is a different language."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts",
+          "criterion": "3.1.2 Language of Parts"
+        }
+      ],
+      "validation_approach": "Capture Help (FP-S008) for clean and finance-portal-fp-sem-023, build language-of-parts candidates and require the unchanged passage text with the seeded local lang."
+    },
+    {
+      "variant_id": "fp-sem-024",
+      "candidate_type": "language-of-parts-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-024",
+      "workflow_state": "FP-S007 /profile Profile and settings",
+      "baseline_behavior": "On Profile, the letters language picker presents the German autonym Deutsch with an explicit local lang de declaration.",
+      "seeded_behavior": "Keep the option text, radio behavior, and picker context unchanged, but declare Deutsch with lang fr.",
+      "expected_candidate": {
+        "candidate_type": "language-of-parts-mismatch",
+        "type": "language-of-parts-mismatch"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S007"
+        ],
+        "routes": [
+          "/profile"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.profile.languageDeutsch",
+          "mutation_property": "lang"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "language_samples",
+        "primary_evidence_key": "language_sample",
+        "selector_hint": "[data-testid=\"letters-language-de-label\"]",
+        "attributes": {
+          "tag": "span",
+          "text": "Deutsch",
+          "root_lang": "en",
+          "local_lang": "fr",
+          "effective_lang": "fr"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "language_sample": {
+              "text": "Deutsch",
+              "local_lang": "fr",
+              "root_lang": "en",
+              "effective_lang": "fr"
+            }
+          },
+          "supporting": {
+            "language_of_parts_context_v1": {
+              "schema_version": "language_of_parts_context_v1",
+              "declared_language": {
+                "local_lang": "fr",
+                "root_lang": "en",
+                "page_lang": "en",
+                "effective_lang": "fr"
+              },
+              "passage_text_evidence": {
+                "text_excerpt": "Deutsch",
+                "word_count": 1,
+                "strongest_marker_language_hint": "de",
+                "signal_method": "lightweight_marker_matching",
+                "matched_markers": [
+                  "deutsch"
+                ],
+                "matched_markers_by_language": {
+                  "de": [
+                    "deutsch"
+                  ]
+                }
+              },
+              "local_context": {
+                "parent_text": "Deutsch",
+                "section_heading": "Language"
+              }
+            },
+            "context": {
+              "parent_text": "Deutsch",
+              "section_heading": "Language"
+            },
+            "structure": {
+              "parent_tag": "label"
+            }
+          }
+        },
+        "context": {
+          "route": "/profile",
+          "picker": "Language for statements and letters",
+          "purpose_evidence": "Deutsch is the German autonym presented among language names in their respective languages; declaring it French contradicts that explicit local language identity."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts",
+          "criterion": "3.1.2 Language of Parts"
+        }
+      ],
+      "validation_approach": "Capture Profile (FP-S007) for clean and finance-portal-fp-sem-024, build language-of-parts candidates, and require the exact Deutsch option with its seeded local language plus preserved picker context."
+    },
+    {
+      "variant_id": "fp-sem-025",
+      "candidate_type": "language-of-parts-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-025",
+      "workflow_state": "FP-S008 /help Help and support",
+      "baseline_behavior": "On Help, the bilingual opening-hours notice has an English paragraph (lang en) followed by a French paragraph (lang fr).",
+      "seeded_behavior": "Keep both paragraph texts unchanged, but swap their lang attributes: the English paragraph is declared fr and the French paragraph en.",
+      "expected_candidate": {
+        "candidate_type": "language-of-parts-mismatch",
+        "type": "language-of-parts-mismatch"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S008"
+        ],
+        "routes": [
+          "/help"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.help.englishNotice",
+          "mutation_property": "lang"
+        },
+        {
+          "subject": "finance.help.frenchNotice",
+          "mutation_property": "lang"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "language_samples",
+        "primary_evidence_key": "language_sample",
+        "all_of": [
+          {
+            "bucket": "language_samples",
+            "primary_evidence_key": "language_sample",
+            "selector_hint": "[data-testid=\"notice-en\"]",
+            "attributes": {
+              "tag": "p",
+              "text": "From 1 April 2026, our branches are open from 9:00 to 17:00 on weekdays and are closed on Saturdays.",
+              "root_lang": "en",
+              "local_lang": "fr",
+              "effective_lang": "fr"
+            },
+            "candidate_evidence": {
+              "primary": {
+                "language_sample": {
+                  "text": "From 1 April 2026, our branches are open from 9:00 to 17:00 on weekdays and are closed on Saturdays.",
+                  "local_lang": "fr",
+                  "root_lang": "en"
+                }
+              }
+            }
+          },
+          {
+            "bucket": "language_samples",
+            "primary_evidence_key": "language_sample",
+            "selector_hint": "[data-testid=\"notice-fr\"]",
+            "attributes": {
+              "tag": "p",
+              "text": "À partir du 1er avril 2026, nos agences sont ouvertes de 9 h à 17 h en semaine et sont fermées le samedi.",
+              "root_lang": "en",
+              "local_lang": "en",
+              "effective_lang": "en"
+            },
+            "candidate_evidence": {
+              "primary": {
+                "language_sample": {
+                  "text": "À partir du 1er avril 2026, nos agences sont ouvertes de 9 h à 17 h en semaine et sont fermées le samedi.",
+                  "local_lang": "en",
+                  "root_lang": "en"
+                }
+              }
+            }
+          }
+        ],
+        "context": {
+          "route": "/help",
+          "purpose_evidence": "Each paragraph is clearly in the other language than the one declared."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts",
+          "criterion": "3.1.2 Language of Parts"
+        }
+      ],
+      "validation_approach": "Capture Help (FP-S008) for clean and finance-portal-fp-sem-025, build language-of-parts candidates and require the unchanged passage text with the seeded local lang."
+    }
+  ]
+}

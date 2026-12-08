@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:61859/tasks/completed",
+      "route": "/tasks/completed",
+      "title": "Completed tasks | Task Manager Benchmark",
+      "html_hash": "eec6674a320f1a394b3513c5515e3b435fbd389951bad8c750c18aa39a842e5f",
+      "dom_identity_hash": "f3c1ba006479677605836dc9370052ff4a60553692168d208bee27246c2e73fe",
+      "stable_state_key": "d4d8a67e386d4b157f6f48bed338bceb6d8f2b8b46c01b19766dfa2bb275b168",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "TM-S11",
+      "focused_state_name": "tm_s11_delete_confirmation_open"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:61859/tasks/completed",
+      "route": "/tasks/completed",
+      "title": "Completed tasks | Task Manager Benchmark",
+      "html_hash": "1c92c5028e0b9525cf4eb7d894641c65af2b3acaa472c961c132effbe316004b",
+      "dom_identity_hash": "0cc873b6af5b90a17b897cf089b689587fb13ec8d826979c9cf100585bd9e150",
+      "stable_state_key": "745f6d91af1fedab0f7c4a87dfed264c37957408578a6537fc9d070d0a819822",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "confirm deletion of Archive crawl notes",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"delete-task-dialog-confirm\"]",
+          "data_testid": "delete-task-dialog-confirm",
+          "dom_path": "div#root>div>dialog>div:nth-of-type(3)>button:nth-of-type(2)",
+          "text": "Delete",
+          "accessible_name": "Delete",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "TM-S13",
+      "focused_state_name": "tm_s13_completed_empty_after_delete"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "confirm deletion of Archive crawl notes",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"delete-task-dialog-confirm\"]",
+          "data_testid": "delete-task-dialog-confirm",
+          "dom_path": "div#root>div>dialog>div:nth-of-type(3)>button:nth-of-type(2)",
+          "text": "Delete",
+          "accessible_name": "Delete",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "task-manager",
+    "benchmark_name": "Task Manager focused acquisition",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

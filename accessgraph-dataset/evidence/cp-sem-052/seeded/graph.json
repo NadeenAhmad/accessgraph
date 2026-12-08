@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:61229/course/data-analysis",
+      "route": "/course/data-analysis",
+      "title": "Data Analysis Basics | Halden Academy",
+      "html_hash": "d04a81a0a94b794eaf37a06dd26b3ca522afda65c4b9a5b8a6b66123fa5c324f",
+      "dom_identity_hash": "2bd2024de9ec2e5d65d7fa2644432c3b1d1b44e5755d2ca4a5ddcb6005e486db",
+      "stable_state_key": "2c6a3ef5e0082d61584d45f2ca4e77bee7680192737f5dfa013ae159d994ba9d",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S003",
+      "focused_state_name": "course"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "course-portal-seeded",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}

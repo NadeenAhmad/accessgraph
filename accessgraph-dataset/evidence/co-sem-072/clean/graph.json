@@ -1,0 +1,126 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001",
+    "state_0002"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:56185/products",
+      "route": "/products",
+      "title": "Products | Brightlane Checkout",
+      "html_hash": "6faee2d3c83176ddf123e89fc8deb2b5ec8f3afe9a69ae80ebd8e27e5ff3faa9",
+      "dom_identity_hash": "8d369e9cbfc40c449a463b2b3fb426a0287fc537552206e37b258d01cb5e775d",
+      "stable_state_key": "97fee55f381dfd4074afd574a5fe0b47db2cc56379f43ff0839d53197f2aa1a0",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S001",
+      "focused_state_name": "products"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:56185/cart",
+      "route": "/cart",
+      "title": "Cart | Brightlane Checkout",
+      "html_hash": "1f1639302d21ff46855902cd91e0b66a91f04667aef99c0c4700edd704ea8004",
+      "dom_identity_hash": "3ec0e756ac0b35b3a056aac3a10f391f0fa6614d89be087eb081c026d0d7b59a",
+      "stable_state_key": "91a0f907d756f9650018da98ca3f78502daecbbeda909400fc05b93dc9574dd3",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "Open cart",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"nav-cart\"]",
+          "data_testid": "nav-cart",
+          "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(2)>a",
+          "href": "/cart",
+          "text": "Cart",
+          "accessible_name": "Cart",
+          "tag_name": "a"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S002",
+      "focused_state_name": "cart"
+    },
+    {
+      "state_id": "state_0002",
+      "url": "http://127.0.0.1:56185/cart",
+      "route": "/cart",
+      "title": "Cart | Brightlane Checkout",
+      "html_hash": "2689c082587c52a64d439536c5fb0555643d456b5c1668a6393bee7d5d6b766a",
+      "dom_identity_hash": "e0edfceae70cb7cbb40a736e2528cc70b0766c70e3e16e12a805885ec3097976",
+      "stable_state_key": "e82c97a5e0d17746c9bf5d0e0dd5b5c3627c401702898d60a6fd2efc054ca825",
+      "parent_state_id": "state_0001",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "Activate Save cart",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"save-cart-toggle\"]",
+          "data_testid": "save-cart-toggle",
+          "dom_path": "div>main>div:nth-of-type(2)>div>aside>div:nth-of-type(1)>div:nth-of-type(2)>button",
+          "text": "Save cart",
+          "accessible_name": "Save cart",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      },
+      "depth": 2,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S015",
+      "focused_state_name": "cart_saved"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "Open cart",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"nav-cart\"]",
+          "data_testid": "nav-cart",
+          "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(2)>a",
+          "href": "/cart",
+          "text": "Cart",
+          "accessible_name": "Cart",
+          "tag_name": "a"
+        }
+      }
+    },
+    {
+      "from": "state_0001",
+      "to": "state_0002",
+      "action": {
+        "type": "focused_script_step",
+        "text": "Activate Save cart",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"save-cart-toggle\"]",
+          "data_testid": "save-cart-toggle",
+          "dom_path": "div>main>div:nth-of-type(2)>div>aside>div:nth-of-type(1)>div:nth-of-type(2)>button",
+          "text": "Save cart",
+          "accessible_name": "Save cart",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "checkout-flow",
+    "benchmark_name": "controlled-local-spas-checkout-flow",
+    "state_count": 3,
+    "transition_count": 2
+  }
+}

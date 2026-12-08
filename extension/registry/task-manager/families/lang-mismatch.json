@@ -1,0 +1,95 @@
+{
+  "candidate_type": "lang-mismatch",
+  "variants": [
+    {
+      "variant_id": "tm-sem-107",
+      "candidate_type": "lang-mismatch",
+      "app": "task-manager",
+      "profile": "task-manager-tm-sem-107",
+      "workflow_state": "TM-S6 /tasks after creating Draft benchmark note",
+      "baseline_behavior": "After creating a task, the all-tasks page declares document language en and presents English content.",
+      "seeded_behavior": "Keep the English content and successful task-creation workflow unchanged, but declare the document root language as French.",
+      "why_semantic": "The document declares French while its title, headings, filters, task content, and creation status remain English.",
+      "expected_candidate": {
+        "candidate_type": "lang-mismatch",
+        "type": "lang-mismatch",
+        "selection_reason": "page_language_declaration_with_visible_text_evidence",
+        "html_lang": "fr",
+        "document_lang": "fr"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": ["TM-S6"],
+        "routes": ["/tasks"]
+      },
+      "mutation_targets": [
+        {
+          "subject": "taskManager.document",
+          "mutation_property": "lang"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "page",
+        "attributes": {
+          "html_lang": "fr",
+          "document_lang": "fr",
+          "title": "All tasks | Task Manager Benchmark"
+        },
+        "attribute_contains": {
+          "body_text_sample": "Draft benchmark note"
+        },
+        "candidate_evidence": {
+          "supporting": {
+            "lang_mismatch_context_v1": {
+              "declared_page_language": {
+                "html_lang": "fr",
+                "document_lang": "fr",
+                "title": "All tasks | Task Manager Benchmark",
+                "route": "/tasks"
+              },
+              "state_context": {
+                "route": "/tasks",
+                "benchmark_state": "TM-S6"
+              },
+              "representative_text_samples": [
+                {
+                  "text_excerpt": "Task Manager",
+                  "selector": "h1:nth-of-type(1)",
+                  "tag": "h1",
+                  "is_visible": true
+                },
+                {
+                  "text_excerpt": "Prepare slide outline Active Priority: High Due: 2026-06-03 Edit Delete",
+                  "selector": "li:nth-of-type(1)",
+                  "tag": "li",
+                  "is_visible": true
+                }
+              ]
+            }
+          }
+        },
+        "content_markers": {
+          "english": [
+            "Task Manager",
+            "All tasks",
+            "Create task",
+            "Draft benchmark note"
+          ]
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/language-of-page",
+          "criterion": "3.1.1 Language of Page"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Techniques/html/H57",
+          "technique": "H57"
+        }
+      ],
+      "validation_approach": "Capture equivalent clean and task-manager-tm-sem-107 create-success transitions, verify that only the root lang changes from en to fr while the English title, page content, created task, status, route, and canonical TM-S6 identity remain unchanged, build production lang-mismatch candidates, and recover only the seeded page candidate."
+    }
+  ]
+}

@@ -1,0 +1,4809 @@
+{
+  "schema_version": "1",
+  "state_id": "state_0000",
+  "state_context": {
+    "depth": 0,
+    "parent_state": null,
+    "action_from_parent": null
+  },
+  "page": {
+    "url": "http://127.0.0.1:63528/schedule",
+    "title": "Schedule appointment | Booking Scheduler Benchmark",
+    "document_lang": "en",
+    "html_lang": "en",
+    "body_lang": null,
+    "page_lang": "en",
+    "body_text_sample": "AccessGraph local SPA benchmark Booking Scheduler Help & policies Schedule appointment Choose a supported fixture date and one available appointment time. Booking progress Service Completed Schedule Current step Details Not available Review Not available Confirmation Not available Back to services Choose a date and time This baseline slice exposes deterministic fixture dates with mixed slot availability. Appointment date Supported fixture dates: June 16, 2026 and June 18, 2026. Available times f",
+    "body_text_length": 758
+  },
+  "referenced_elements": [
+    {
+      "element_id": "e_265f5c91",
+      "kind": "referenced",
+      "tag": "p",
+      "role": null,
+      "selector": "p#booking-date-help",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/p[1]",
+      "text": "Supported fixture dates: June 16, 2026 and June 18, 2026.",
+      "accessible_name": "Supported fixture dates: June 16, 2026 and June 18, 2026.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 511.72,
+        "width": 330,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 107, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2151e757",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a date and time",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_91cf6309",
+          "tag": "h2",
+          "text": "Choose a date and time",
+          "selector": "h2#schedule-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Appointment dateSupported fixture dates: June 16, 2026 and June 18, 2026.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<p id=\"booking-date-help\" class=\"field-help\">Supported fixture dates: June 16, 2026 and June 18, 2026.</p>",
+      "reference_type": "aria-describedby"
+    },
+    {
+      "element_id": "e_220ffd3d",
+      "kind": "referenced",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/label[1]",
+      "text": "Appointment date",
+      "accessible_name": "Appointment date",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 434.72,
+        "width": 330,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2151e757",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a date and time",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_91cf6309",
+          "tag": "h2",
+          "text": "Choose a date and time",
+          "selector": "h2#schedule-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Appointment dateSupported fixture dates: June 16, 2026 and June 18, 2026.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<label for=\"booking-date\">Appointment date</label>",
+      "reference_type": "label-wrapper",
+      "text_segments": [
+        "Appointment date"
+      ]
+    },
+    {
+      "element_id": "e_91cf6309",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#schedule-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[1]/h2[1]",
+      "text": "Choose a date and time",
+      "accessible_name": "Choose a date and time",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 367.72,
+        "width": 804,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2151e757",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a date and time",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f368c1b1",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "This baseline slice exposes deterministic fixture dates with mixed slot availability.",
+        "parent_text": "Choose a date and timeThis baseline slice exposes deterministic fixture dates with mixed slot availability.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<h2 id=\"schedule-heading\">Choose a date and time</h2>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_82d225e3",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#slot-list-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/section[1]/div[1]/h2[1]",
+      "text": "Available times for June 18, 2026",
+      "accessible_name": "Available times for June 18, 2026",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 571.72,
+        "width": 804,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d99fee6d",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Available times for June 18, 2026",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_91cf6309",
+          "tag": "h2",
+          "text": "Choose a date and time",
+          "selector": "h2#schedule-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Choose one available appointment time.",
+        "parent_text": "Available times for June 18, 2026Choose one available appointment time.",
+        "section_heading": "Available times for June 18, 2026"
+      },
+      "raw_html": "<h2 id=\"slot-list-heading\">Available times for June 18, 2026</h2>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_d74df933",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#booking-summary-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/aside[1]/section[1]/h2[1]",
+      "text": "Booking summary",
+      "accessible_name": "Booking summary",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 929,
+        "y": 201.72,
+        "width": 282,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_e91796f6",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Booking summary",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_82d225e3",
+          "tag": "h2",
+          "text": "Available times for June 18, 2026",
+          "selector": "h2#slot-list-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceConsultationDuration30 minutesDateJune 16, 2026TimeNo time selected",
+        "parent_text": "Booking summaryServiceConsultationDuration30 minutesDateJune 16, 2026TimeNo time selected",
+        "section_heading": "Booking summary"
+      },
+      "raw_html": "<h2 id=\"booking-summary-heading\">Booking summary</h2>",
+      "reference_type": "aria-labelledby"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "links": [
+    {
+      "element_id": "e_19fb441d",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/a[1]",
+      "text": "Help & policies",
+      "accessible_name": "Help & policies",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1112.47,
+        "y": 58,
+        "width": 117.53,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "nav",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a5a4dce7",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "General navigation",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Help & policies",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/help\">Help &amp; policies</a>",
+      "href": "/help",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/help",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    },
+    {
+      "element_id": "e_19b4ddaa",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[1]/a[1]",
+      "text": "Service",
+      "accessible_name": "Service",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 78,
+        "y": 243.72,
+        "width": 134.8,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_933a6a7e",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f368c1b1",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Completed",
+        "parent_text": "ServiceCompleted",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<a class=\"progress-link\" href=\"/services\"><span class=\"progress-label\">Service</span></a>",
+      "href": "/services",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/services",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    },
+    {
+      "element_id": "e_a78a9180",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/a[1]",
+      "text": "Back to services",
+      "accessible_name": "Back to services",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 332.72,
+        "width": 125.75,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2151e757",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a date and time",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f368c1b1",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Booking progressServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot available Choose a date and timeThis baseline slice exposes deterministic fixture dates with mixed slot availability.",
+        "parent_text": "Booking progressServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot availableBack to servicesChoose a date and timeThis baseline slice exposes deterministic fixture dates with mixed slot availability.Appointment dateSupported fixture dates: June 16, 2026 and June 18, 2026.Available times for June 18, 2026Choose one available appointment time.09:00Available10:30Unavailable13:00Available15:30Available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<a class=\"workflow-back-link\" data-testid=\"back-to-services\" href=\"/services\">Back to services</a>",
+      "href": "/services",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/services",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    }
+  ],
+  "buttons": [
+    {
+      "element_id": "e_3347e031",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/section[1]/ul[1]/li[1]/button[1]",
+      "text": "09:00 Available",
+      "accessible_name": "09:00 Available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 634.72,
+        "width": 396,
+        "height": 58
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d99fee6d",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Available times for June 18, 2026",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_82d225e3",
+          "tag": "h2",
+          "text": "Available times for June 18, 2026",
+          "selector": "h2#slot-list-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "09:00Available",
+        "section_heading": "Available times for June 18, 2026"
+      },
+      "raw_html": "<button type=\"button\" class=\"slot-button\" data-testid=\"slot-button-0900\"><span class=\"slot-time\">09:00</span><span class=\"slot-state\">Available</span></button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_46e46b46",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/section[1]/ul[1]/li[3]/button[1]",
+      "text": "13:00 Available",
+      "accessible_name": "13:00 Available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 704.72,
+        "width": 396,
+        "height": 58
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d99fee6d",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Available times for June 18, 2026",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_82d225e3",
+          "tag": "h2",
+          "text": "Available times for June 18, 2026",
+          "selector": "h2#slot-list-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "13:00Available",
+        "section_heading": "Available times for June 18, 2026"
+      },
+      "raw_html": "<button type=\"button\" class=\"slot-button\" data-testid=\"slot-button-1300\"><span class=\"slot-time\">13:00</span><span class=\"slot-state\">Available</span></button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_52d9f3a0",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/section[1]/ul[1]/li[4]/button[1]",
+      "text": "15:30 Available",
+      "accessible_name": "15:30 Available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 477,
+        "y": 704.72,
+        "width": 396,
+        "height": 58
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d99fee6d",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Available times for June 18, 2026",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_82d225e3",
+          "tag": "h2",
+          "text": "Available times for June 18, 2026",
+          "selector": "h2#slot-list-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "15:30Available",
+        "section_heading": "Available times for June 18, 2026"
+      },
+      "raw_html": "<button type=\"button\" class=\"slot-button\" data-testid=\"slot-button-1530\"><span class=\"slot-time\">15:30</span><span class=\"slot-state\">Available</span></button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "forms": [],
+  "form_groups": [],
+  "form_controls": [
+    {
+      "element_id": "e_7d3be855",
+      "kind": "form_control",
+      "tag": "input",
+      "role": null,
+      "selector": "input#booking-date",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/input[1]",
+      "text": "",
+      "accessible_name": "Appointment date",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": "booking-date-help",
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 462.72,
+        "width": 330,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2151e757",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a date and time",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_91cf6309",
+          "tag": "h2",
+          "text": "Choose a date and time",
+          "selector": "h2#schedule-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Appointment date Supported fixture dates: June 16, 2026 and June 18, 2026.",
+        "parent_text": "Appointment dateSupported fixture dates: June 16, 2026 and June 18, 2026.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<input id=\"booking-date\" min=\"2026-06-16\" max=\"2026-06-18\" step=\"2\" aria-describedby=\"booking-date-help\" data-testid=\"schedule-date-input\" type=\"date\">",
+      "type": "date",
+      "name": null,
+      "id": "booking-date",
+      "label": "Appointment date",
+      "wrapping_label": null,
+      "placeholder": null,
+      "autocomplete": null,
+      "required": false,
+      "disabled": false,
+      "readonly": false,
+      "aria_invalid": null,
+      "invalid": false,
+      "native_validity": {
+        "valid": true,
+        "value_missing": false,
+        "type_mismatch": false,
+        "pattern_mismatch": false,
+        "too_long": false,
+        "too_short": false,
+        "range_underflow": false,
+        "range_overflow": false,
+        "step_mismatch": false,
+        "bad_input": false,
+        "custom_error": false
+      },
+      "parent_form": null,
+      "has_value": true,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "headings": [
+    {
+      "element_id": "e_45ed3d0a",
+      "kind": "heading",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/h1[1]",
+      "text": "Schedule appointment",
+      "accessible_name": "Schedule appointment",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 99,
+        "width": 1180,
+        "height": 38.72
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "35.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_78789817",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Schedule appointment Choose a supported fixture date and one available appointment time. Booking progress Service Completed Schedule Current step Details Not available Review Not available Confirmation Not available Back to services Choose a date and time This baseline slice exposes deterministic fixture dates with mixed slot availability. Appointment date Supported fixture dates: June 16, 2026 and June 18, 2026. Available times for June 18, 2026 Choose one available appointment time. 09:00 Avai",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Choose a supported fixture date and one available appointment time.",
+        "parent_text": "Schedule appointmentChoose a supported fixture date and one available appointment time.",
+        "section_heading": "Schedule appointment"
+      },
+      "raw_html": "<h1 tabindex=\"-1\">Schedule appointment</h1>",
+      "level": 1,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Choose a supported fixture date and one available appointment time. Service Completed Service Schedule Current step Details Not available Review Not available Confirmation Not available Back to services",
+        "truncated": true,
+        "content_counts": {
+          "paragraphs": 4,
+          "list_items": 9,
+          "buttons": 3,
+          "links": 2,
+          "form_controls": 1,
+          "labels": 1,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 8,
+          "omitted_items": 12
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_89af5459",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Choose a supported fixture date and one available appointment time."
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_7c9f5e6e",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Service Completed"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_19b4ddaa",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Service"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_0f1e011d",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "Schedule Current step"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_d3d2c62a",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(3)",
+            "text": "Details Not available"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_462bc6e1",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(4)",
+            "text": "Review Not available"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_a127076f",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(5)",
+            "text": "Confirmation Not available"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_a78a9180",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Back to services"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_f368c1b1",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/h2[1]",
+      "text": "Booking progress",
+      "accessible_name": "Booking progress",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 201.72,
+        "width": 804,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "nav",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_933a6a7e",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_45ed3d0a",
+          "tag": "h1",
+          "text": "Schedule appointment",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot available",
+        "parent_text": "Booking progressServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<h2>Booking progress</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Service Completed Service Schedule Current step Details Not available Review Not available Confirmation Not available",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 5,
+          "buttons": 0,
+          "links": 1,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 6,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "list_item",
+            "element_id": "e_7c9f5e6e",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Service Completed"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_19b4ddaa",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Service"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_0f1e011d",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "Schedule Current step"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_d3d2c62a",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(3)",
+            "text": "Details Not available"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_462bc6e1",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(4)",
+            "text": "Review Not available"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_a127076f",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(5)",
+            "text": "Confirmation Not available"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_91cf6309",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#schedule-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[1]/h2[1]",
+      "text": "Choose a date and time",
+      "accessible_name": "Choose a date and time",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 367.72,
+        "width": 804,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2151e757",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a date and time",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f368c1b1",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "This baseline slice exposes deterministic fixture dates with mixed slot availability.",
+        "parent_text": "Choose a date and timeThis baseline slice exposes deterministic fixture dates with mixed slot availability.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<h2 id=\"schedule-heading\">Choose a date and time</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "This baseline slice exposes deterministic fixture dates with mixed slot availability. Appointment date Appointment date date Supported fixture dates: June 16, 2026 and June 18, 2026.",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 2,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 1,
+          "labels": 1,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 4,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_138028a1",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "This baseline slice exposes deterministic fixture dates with mixed slot availability."
+          },
+          {
+            "kind": "label",
+            "element_id": "e_220ffd3d",
+            "tag": "label",
+            "role": null,
+            "selector": "label:nth-of-type(1)",
+            "text": "Appointment date"
+          },
+          {
+            "kind": "form_control",
+            "element_id": "e_7d3be855",
+            "tag": "input",
+            "role": null,
+            "selector": "input#booking-date",
+            "text": "Appointment date date"
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_265f5c91",
+            "tag": "p",
+            "role": null,
+            "selector": "p#booking-date-help",
+            "text": "Supported fixture dates: June 16, 2026 and June 18, 2026."
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_82d225e3",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#slot-list-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/section[1]/div[1]/h2[1]",
+      "text": "Available times for June 18, 2026",
+      "accessible_name": "Available times for June 18, 2026",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 571.72,
+        "width": 804,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d99fee6d",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Available times for June 18, 2026",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_91cf6309",
+          "tag": "h2",
+          "text": "Choose a date and time",
+          "selector": "h2#schedule-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Choose one available appointment time.",
+        "parent_text": "Available times for June 18, 2026Choose one available appointment time.",
+        "section_heading": "Available times for June 18, 2026"
+      },
+      "raw_html": "<h2 id=\"slot-list-heading\">Available times for June 18, 2026</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Choose one available appointment time. 09:00 Available 09:00 Available 10:30 Unavailable 13:00 Available 13:00 Available 15:30 Available 15:30 Available",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 4,
+          "buttons": 3,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 8,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_56700b2a",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Choose one available appointment time."
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_6533da08",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "09:00 Available"
+          },
+          {
+            "kind": "button",
+            "element_id": "e_3347e031",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(1)",
+            "text": "09:00 Available"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_656560cf",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "10:30 Unavailable"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_6775fe3b",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(3)",
+            "text": "13:00 Available"
+          },
+          {
+            "kind": "button",
+            "element_id": "e_46e46b46",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(1)",
+            "text": "13:00 Available"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_68da2439",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(4)",
+            "text": "15:30 Available"
+          },
+          {
+            "kind": "button",
+            "element_id": "e_52d9f3a0",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(1)",
+            "text": "15:30 Available"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_d74df933",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#booking-summary-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/aside[1]/section[1]/h2[1]",
+      "text": "Booking summary",
+      "accessible_name": "Booking summary",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 929,
+        "y": 201.72,
+        "width": 282,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_e91796f6",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Booking summary",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_82d225e3",
+          "tag": "h2",
+          "text": "Available times for June 18, 2026",
+          "selector": "h2#slot-list-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceConsultationDuration30 minutesDateJune 16, 2026TimeNo time selected",
+        "parent_text": "Booking summaryServiceConsultationDuration30 minutesDateJune 16, 2026TimeNo time selected",
+        "section_heading": "Booking summary"
+      },
+      "raw_html": "<h2 id=\"booking-summary-heading\">Booking summary</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 0,
+          "omitted_items": 0
+        },
+        "sampled_items": []
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "element_id": "e_238b0863",
+      "kind": "landmark",
+      "tag": "header",
+      "role": null,
+      "selector": "header:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]",
+      "text": "AccessGraph local SPA benchmark Booking Scheduler Help & policies",
+      "accessible_name": "AccessGraph local SPA benchmark Booking Scheduler Help & policies",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 28,
+        "width": 1180,
+        "height": 51
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Schedule appointmentChoose a supported fixture date and one available appointment time.Booking progressServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot availableBack to servicesChoose a date and timeThis base",
+        "parent_text": "AccessGraph local SPA benchmarkBooking SchedulerHelp & policiesSchedule appointmentChoose a supported fixture date and one available appointment time.Booking progressServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot availableBack to servicesChoose a date and timeThis baseline slice exposes deterministic fixture dates with mixed slot availability.Appointment dateSupported fixture dates: June 16, 2026 and June 18, 2026.Available times for June 18, 2026Choos",
+        "section_heading": ""
+      },
+      "raw_html": "<header class=\"app-header\"><div><p class=\"eyebrow\">AccessGraph local SPA benchmark</p><p class=\"app-name\">Booking Scheduler</p></div><nav class=\"global-nav\" aria-label=\"General navigation\" data-testid=\"general-navigation\"><a href=\"/help\">Help &amp; policies</a></nav></header>",
+      "text_sample": "AccessGraph local SPA benchmark Booking Scheduler Help & policies"
+    },
+    {
+      "element_id": "e_a5a4dce7",
+      "kind": "landmark",
+      "tag": "nav",
+      "role": null,
+      "selector": "nav:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]",
+      "text": "Help & policies",
+      "accessible_name": "General navigation",
+      "aria_label": "General navigation",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1112.47,
+        "y": 58,
+        "width": 117.53,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "header",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph local SPA benchmarkBooking Scheduler",
+        "parent_text": "AccessGraph local SPA benchmarkBooking SchedulerHelp & policies",
+        "section_heading": ""
+      },
+      "raw_html": "<nav class=\"global-nav\" aria-label=\"General navigation\" data-testid=\"general-navigation\"><a href=\"/help\">Help &amp; policies</a></nav>",
+      "text_sample": "Help & policies"
+    },
+    {
+      "element_id": "e_78789817",
+      "kind": "landmark",
+      "tag": "main",
+      "role": null,
+      "selector": "main:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]",
+      "text": "Schedule appointment Choose a supported fixture date and one available appointment time. Booking progress Service Completed Schedule Current step Details Not available Review Not available Confirmation Not available Back to services Choose a date and time This baseline slice exposes deterministic fixture dates with mixed slot availability. Appointment date Supported fixture dates: June 16, 2026 and June 18, 2026. Available times for June 18, 2026 Choose one available appointment time. 09:00 Avai",
+      "accessible_name": "Schedule appointment Choose a supported fixture date and one available appointment time. Booking progress Service Completed Schedule Current step Details Not available Review Not available Confirmation Not available Back to services Choose a date and time This baseline slice exposes deterministic fixture dates with mixed slot availability. Appointment date Supported fixture dates: June 16, 2026 and June 18, 2026. Available times for June 18, 2026 Choose one available appointment time. 09:00 Avai",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 99,
+        "width": 1180,
+        "height": 682.72
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph local SPA benchmarkBooking SchedulerHelp & policies Availability loaded for June 16, 2026.",
+        "parent_text": "AccessGraph local SPA benchmarkBooking SchedulerHelp & policiesSchedule appointmentChoose a supported fixture date and one available appointment time.Booking progressServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot availableBack to servicesChoose a date and timeThis baseline slice exposes deterministic fixture dates with mixed slot availability.Appointment dateSupported fixture dates: June 16, 2026 and June 18, 2026.Available times for June 18, 2026Choos",
+        "section_heading": "Schedule appointment"
+      },
+      "raw_html": "<main class=\"main-content\" data-testid=\"route-schedule\"><div class=\"route-heading\"><h1 tabindex=\"-1\">Schedule appointment</h1><p>Choose a supported fixture date and one available appointment time.</p></div><div class=\"route-layout route-layout-with-aside\"><section class=\"schedule-section\" aria-labelledby=\"schedule-heading\"><nav class=\"step-progress\" aria-label=\"Booking progress\" data-testid=\"booking-progress\"><h2>Booking progress</h2><ol><li class=\"progress-step is-completed\" data-state=\"complet",
+      "text_sample": "Schedule appointment Choose a supported fixture date and one available appointment time. Booking progress Service Completed Schedule Current step Details Not available Review Not available Confirmation Not available Back to services Choose a date and time This baseline slice exposes deterministic fixture dates with mixed slot availability. Appointment date Supported fixture dates: June 16, 2026 and June 18, 2026. Available times for June 18, 2026 Choose one available appointment time. 09:00 Avai"
+    },
+    {
+      "element_id": "e_2151e757",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]",
+      "text": "Booking progress Service Completed Schedule Current step Details Not available Review Not available Confirmation Not available Back to services Choose a date and time This baseline slice exposes deterministic fixture dates with mixed slot availability. Appointment date Supported fixture dates: June 16, 2026 and June 18, 2026. Available times for June 18, 2026 Choose one available appointment time. 09:00 Available 10:30 Unavailable 13:00 Available 15:30 Available",
+      "accessible_name": "Choose a date and time",
+      "aria_label": null,
+      "aria_labelledby": "schedule-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 182.72,
+        "width": 842,
+        "height": 599
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_45ed3d0a",
+          "tag": "h1",
+          "text": "Schedule appointment",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Booking summaryServiceConsultationDuration30 minutesDateJune 16, 2026TimeNo time selected",
+        "parent_text": "Booking progressServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot availableBack to servicesChoose a date and timeThis baseline slice exposes deterministic fixture dates with mixed slot availability.Appointment dateSupported fixture dates: June 16, 2026 and June 18, 2026.Available times for June 18, 2026Choose one available appointment time.09:00Available10:30Unavailable13:00Available15:30AvailableBooking summaryServiceConsultationDuration30 minutesDateJun",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<section class=\"schedule-section\" aria-labelledby=\"schedule-heading\"><nav class=\"step-progress\" aria-label=\"Booking progress\" data-testid=\"booking-progress\"><h2>Booking progress</h2><ol><li class=\"progress-step is-completed\" data-state=\"completed\" data-testid=\"booking-progress-services\"><a class=\"progress-link\" href=\"/services\"><span class=\"progress-label\">Service</span></a><span class=\"progress-state\">Completed</span></li><li class=\"progress-step is-current\" aria-current=\"step\" data-state=\"curr",
+      "text_sample": "Booking progress Service Completed Schedule Current step Details Not available Review Not available Confirmation Not available Back to services Choose a date and time This baseline slice exposes deterministic fixture dates with mixed slot availability. Appointment date Supported fixture dates: June 16, 2026 and June 18, 2026. Available times for June 18, 2026 Choose one available appointment time. 09:00 Available 10:30 Unavailable 13:00 Available 15:30 Available"
+    },
+    {
+      "element_id": "e_933a6a7e",
+      "kind": "landmark",
+      "tag": "nav",
+      "role": null,
+      "selector": "nav:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]",
+      "text": "Booking progress Service Completed Schedule Current step Details Not available Review Not available Confirmation Not available",
+      "accessible_name": "Booking progress",
+      "aria_label": "Booking progress",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 201.72,
+        "width": 804,
+        "height": 115
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_45ed3d0a",
+          "tag": "h1",
+          "text": "Schedule appointment",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Back to services",
+        "parent_text": "Booking progressServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot availableBack to servicesChoose a date and timeThis baseline slice exposes deterministic fixture dates with mixed slot availability.Appointment dateSupported fixture dates: June 16, 2026 and June 18, 2026.Available times for June 18, 2026Choose one available appointment time.09:00Available10:30Unavailable13:00Available15:30Available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<nav class=\"step-progress\" aria-label=\"Booking progress\" data-testid=\"booking-progress\"><h2>Booking progress</h2><ol><li class=\"progress-step is-completed\" data-state=\"completed\" data-testid=\"booking-progress-services\"><a class=\"progress-link\" href=\"/services\"><span class=\"progress-label\">Service</span></a><span class=\"progress-state\">Completed</span></li><li class=\"progress-step is-current\" aria-current=\"step\" data-state=\"current\" data-testid=\"booking-progress-schedule\"><span class=\"progress-la",
+      "text_sample": "Booking progress Service Completed Schedule Current step Details Not available Review Not available Confirmation Not available"
+    },
+    {
+      "element_id": "e_d99fee6d",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/section[1]",
+      "text": "Available times for June 18, 2026 Choose one available appointment time. 09:00 Available 10:30 Unavailable 13:00 Available 15:30 Available",
+      "accessible_name": "Available times for June 18, 2026",
+      "aria_label": null,
+      "aria_labelledby": "slot-list-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 571.72,
+        "width": 804,
+        "height": 191
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_91cf6309",
+          "tag": "h2",
+          "text": "Choose a date and time",
+          "selector": "h2#schedule-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Appointment dateSupported fixture dates: June 16, 2026 and June 18, 2026.",
+        "parent_text": "Booking progressServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot availableBack to servicesChoose a date and timeThis baseline slice exposes deterministic fixture dates with mixed slot availability.Appointment dateSupported fixture dates: June 16, 2026 and June 18, 2026.Available times for June 18, 2026Choose one available appointment time.09:00Available10:30Unavailable13:00Available15:30Available",
+        "section_heading": "Available times for June 18, 2026"
+      },
+      "raw_html": "<section class=\"slot-section\" aria-labelledby=\"slot-list-heading\" data-testid=\"slot-list\"><div class=\"section-heading compact\"><h2 id=\"slot-list-heading\">Available times for June 18, 2026</h2><p>Choose one available appointment time.</p></div><ul class=\"slot-list\"><li><button type=\"button\" class=\"slot-button\" data-testid=\"slot-button-0900\"><span class=\"slot-time\">09:00</span><span class=\"slot-state\">Available</span></button></li><li><div class=\"slot-unavailable\" data-testid=\"slot-unavailable-103",
+      "text_sample": "Available times for June 18, 2026 Choose one available appointment time. 09:00 Available 10:30 Unavailable 13:00 Available 15:30 Available"
+    },
+    {
+      "element_id": "e_6402173d",
+      "kind": "landmark",
+      "tag": "aside",
+      "role": null,
+      "selector": "aside:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/aside[1]",
+      "text": "Booking summary Service Consultation Duration 30 minutes Date June 16, 2026 Time No time selected",
+      "accessible_name": "Current booking summary",
+      "aria_label": "Current booking summary",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 182.72,
+        "width": 320,
+        "height": 282
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_82d225e3",
+          "tag": "h2",
+          "text": "Available times for June 18, 2026",
+          "selector": "h2#slot-list-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Booking progressServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot availableBack to servicesChoose a date and timeThis baseline slice exposes deterministic fixture dates with mixed slot availability.Appointment",
+        "parent_text": "Booking progressServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot availableBack to servicesChoose a date and timeThis baseline slice exposes deterministic fixture dates with mixed slot availability.Appointment dateSupported fixture dates: June 16, 2026 and June 18, 2026.Available times for June 18, 2026Choose one available appointment time.09:00Available10:30Unavailable13:00Available15:30AvailableBooking summaryServiceConsultationDuration30 minutesDateJun",
+        "section_heading": "Booking summary"
+      },
+      "raw_html": "<aside class=\"route-aside\" aria-label=\"Current booking summary\"><section class=\"booking-summary\" aria-labelledby=\"booking-summary-heading\" data-testid=\"booking-summary\"><h2 id=\"booking-summary-heading\">Booking summary</h2><dl><div><dt>Service</dt><dd data-testid=\"summary-service\">Consultation</dd></div><div><dt>Duration</dt><dd data-testid=\"summary-duration\">30 minutes</dd></div><div><dt>Date</dt><dd data-testid=\"summary-date\"><time datetime=\"2026-06-16\">June 16, 2026</time></dd></div><div><dt>T",
+      "text_sample": "Booking summary Service Consultation Duration 30 minutes Date June 16, 2026 Time No time selected"
+    },
+    {
+      "element_id": "e_e91796f6",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/aside[1]/section[1]",
+      "text": "Booking summary Service Consultation Duration 30 minutes Date June 16, 2026 Time No time selected",
+      "accessible_name": "Booking summary",
+      "aria_label": null,
+      "aria_labelledby": "booking-summary-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 182.72,
+        "width": 320,
+        "height": 282
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "aside",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_82d225e3",
+          "tag": "h2",
+          "text": "Available times for June 18, 2026",
+          "selector": "h2#slot-list-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Booking summaryServiceConsultationDuration30 minutesDateJune 16, 2026TimeNo time selected",
+        "section_heading": "Booking summary"
+      },
+      "raw_html": "<section class=\"booking-summary\" aria-labelledby=\"booking-summary-heading\" data-testid=\"booking-summary\"><h2 id=\"booking-summary-heading\">Booking summary</h2><dl><div><dt>Service</dt><dd data-testid=\"summary-service\">Consultation</dd></div><div><dt>Duration</dt><dd data-testid=\"summary-duration\">30 minutes</dd></div><div><dt>Date</dt><dd data-testid=\"summary-date\"><time datetime=\"2026-06-16\">June 16, 2026</time></dd></div><div><dt>Time</dt><dd data-testid=\"summary-slot\">No time selected</dd></di",
+      "text_sample": "Booking summary Service Consultation Duration 30 minutes Date June 16, 2026 Time No time selected"
+    }
+  ],
+  "tables": [],
+  "language_samples": [
+    {
+      "element_id": "e_a0c3b434",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/p[1]",
+      "text": "AccessGraph local SPA benchmark",
+      "accessible_name": "AccessGraph local SPA benchmark",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 28,
+        "width": 205.19,
+        "height": 18
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(95, 109, 116)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "13.6px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_238b0863",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "AccessGraph local SPA benchmark Booking Scheduler Help & policies",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Booking Scheduler",
+        "parent_text": "AccessGraph local SPA benchmarkBooking Scheduler",
+        "section_heading": ""
+      },
+      "raw_html": "<p class=\"eyebrow\">AccessGraph local SPA benchmark</p>",
+      "language_text": "AccessGraph local SPA benchmark",
+      "word_count": 4,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_4834a7c3",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/p[2]",
+      "text": "Booking Scheduler",
+      "accessible_name": "Booking Scheduler",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 51,
+        "width": 205.19,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_238b0863",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "AccessGraph local SPA benchmark Booking Scheduler Help & policies",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph local SPA benchmark",
+        "parent_text": "AccessGraph local SPA benchmarkBooking Scheduler",
+        "section_heading": ""
+      },
+      "raw_html": "<p class=\"app-name\">Booking Scheduler</p>",
+      "language_text": "Booking Scheduler",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_45ed3d0a",
+      "kind": "language_sample",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/h1[1]",
+      "text": "Schedule appointment",
+      "accessible_name": "Schedule appointment",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 99,
+        "width": 1180,
+        "height": 38.72
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "35.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_78789817",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Schedule appointment Choose a supported fixture date and one available appointment time. Booking progress Service Completed Schedule Current step Details Not available Review Not available Confirmation Not available Back to services Choose a date and time This baseline slice exposes deterministic fixture dates with mixed slot availability. Appointment date Supported fixture dates: June 16, 2026 and June 18, 2026. Available times for June 18, 2026 Choose one available appointment time. 09:00 Avai",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Choose a supported fixture date and one available appointment time.",
+        "parent_text": "Schedule appointmentChoose a supported fixture date and one available appointment time.",
+        "section_heading": "Schedule appointment"
+      },
+      "raw_html": "<h1 tabindex=\"-1\">Schedule appointment</h1>",
+      "language_text": "Schedule appointment",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_89af5459",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/p[1]",
+      "text": "Choose a supported fixture date and one available appointment time.",
+      "accessible_name": "Choose a supported fixture date and one available appointment time.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 143.72,
+        "width": 1180,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 107, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_78789817",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Schedule appointment Choose a supported fixture date and one available appointment time. Booking progress Service Completed Schedule Current step Details Not available Review Not available Confirmation Not available Back to services Choose a date and time This baseline slice exposes deterministic fixture dates with mixed slot availability. Appointment date Supported fixture dates: June 16, 2026 and June 18, 2026. Available times for June 18, 2026 Choose one available appointment time. 09:00 Avai",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_45ed3d0a",
+          "tag": "h1",
+          "text": "Schedule appointment",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Schedule appointment",
+        "parent_text": "Schedule appointmentChoose a supported fixture date and one available appointment time.",
+        "section_heading": "Schedule appointment"
+      },
+      "raw_html": "<p>Choose a supported fixture date and one available appointment time.</p>",
+      "language_text": "Choose a supported fixture date and one available appointment time.",
+      "word_count": 10,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_f368c1b1",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/h2[1]",
+      "text": "Booking progress",
+      "accessible_name": "Booking progress",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 201.72,
+        "width": 804,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "nav",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_933a6a7e",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_45ed3d0a",
+          "tag": "h1",
+          "text": "Schedule appointment",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot available",
+        "parent_text": "Booking progressServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<h2>Booking progress</h2>",
+      "language_text": "Booking progress",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_7c9f5e6e",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[1]",
+      "text": "Service Completed",
+      "accessible_name": "Service Completed",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 232.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(248, 250, 249)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_933a6a7e",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f368c1b1",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ScheduleCurrent step",
+        "parent_text": "ServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-completed\" data-state=\"completed\" data-testid=\"booking-progress-services\"><a class=\"progress-link\" href=\"/services\"><span class=\"progress-label\">Service</span></a><span class=\"progress-state\">Completed</span></li>",
+      "language_text": "Service Completed",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_0f1e011d",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[2]",
+      "text": "Schedule Current step",
+      "accessible_name": "Schedule Current step",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 231.8,
+        "y": 232.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(233, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_933a6a7e",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f368c1b1",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceCompleted DetailsNot available",
+        "parent_text": "ServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-current\" aria-current=\"step\" data-state=\"current\" data-testid=\"booking-progress-schedule\"><span class=\"progress-label\">Schedule</span><span class=\"progress-state\">Current step</span></li>",
+      "language_text": "Schedule Current step",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_d3d2c62a",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(3)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[3]",
+      "text": "Details Not available",
+      "accessible_name": "Details Not available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 394.59,
+        "y": 232.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(242, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_933a6a7e",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f368c1b1",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ScheduleCurrent step ReviewNot available",
+        "parent_text": "ServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-unavailable\" data-state=\"unavailable\" data-testid=\"booking-progress-details\"><span class=\"progress-label\">Details</span><span class=\"progress-state\">Not available</span></li>",
+      "language_text": "Details Not available",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_462bc6e1",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(4)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[4]",
+      "text": "Review Not available",
+      "accessible_name": "Review Not available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 557.39,
+        "y": 232.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(242, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_933a6a7e",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f368c1b1",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "DetailsNot available ConfirmationNot available",
+        "parent_text": "ServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-unavailable\" data-state=\"unavailable\" data-testid=\"booking-progress-review\"><span class=\"progress-label\">Review</span><span class=\"progress-state\">Not available</span></li>",
+      "language_text": "Review Not available",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_a127076f",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(5)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[5]",
+      "text": "Confirmation Not available",
+      "accessible_name": "Confirmation Not available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 720.19,
+        "y": 232.72,
+        "width": 152.81,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(242, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_933a6a7e",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f368c1b1",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ReviewNot available",
+        "parent_text": "ServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-unavailable\" data-state=\"unavailable\" data-testid=\"booking-progress-confirmation\"><span class=\"progress-label\">Confirmation</span><span class=\"progress-state\">Not available</span></li>",
+      "language_text": "Confirmation Not available",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_91cf6309",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#schedule-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[1]/h2[1]",
+      "text": "Choose a date and time",
+      "accessible_name": "Choose a date and time",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 367.72,
+        "width": 804,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2151e757",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a date and time",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f368c1b1",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "This baseline slice exposes deterministic fixture dates with mixed slot availability.",
+        "parent_text": "Choose a date and timeThis baseline slice exposes deterministic fixture dates with mixed slot availability.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<h2 id=\"schedule-heading\">Choose a date and time</h2>",
+      "language_text": "Choose a date and time",
+      "word_count": 5,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_138028a1",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[1]/p[1]",
+      "text": "This baseline slice exposes deterministic fixture dates with mixed slot availability.",
+      "accessible_name": "This baseline slice exposes deterministic fixture dates with mixed slot availability.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 399.72,
+        "width": 804,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 107, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2151e757",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a date and time",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_91cf6309",
+          "tag": "h2",
+          "text": "Choose a date and time",
+          "selector": "h2#schedule-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Choose a date and time",
+        "parent_text": "Choose a date and timeThis baseline slice exposes deterministic fixture dates with mixed slot availability.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<p>This baseline slice exposes deterministic fixture dates with mixed slot availability.</p>",
+      "language_text": "This baseline slice exposes deterministic fixture dates with mixed slot availability.",
+      "word_count": 11,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_220ffd3d",
+      "kind": "language_sample",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/label[1]",
+      "text": "Appointment date",
+      "accessible_name": "Appointment date",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 434.72,
+        "width": 330,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2151e757",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a date and time",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_91cf6309",
+          "tag": "h2",
+          "text": "Choose a date and time",
+          "selector": "h2#schedule-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Appointment dateSupported fixture dates: June 16, 2026 and June 18, 2026.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<label for=\"booking-date\">Appointment date</label>",
+      "language_text": "Appointment date",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_265f5c91",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p#booking-date-help",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/p[1]",
+      "text": "Supported fixture dates: June 16, 2026 and June 18, 2026.",
+      "accessible_name": "Supported fixture dates: June 16, 2026 and June 18, 2026.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 511.72,
+        "width": 330,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 107, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2151e757",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a date and time",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_91cf6309",
+          "tag": "h2",
+          "text": "Choose a date and time",
+          "selector": "h2#schedule-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Appointment dateSupported fixture dates: June 16, 2026 and June 18, 2026.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<p id=\"booking-date-help\" class=\"field-help\">Supported fixture dates: June 16, 2026 and June 18, 2026.</p>",
+      "language_text": "Supported fixture dates: June 16, 2026 and June 18, 2026.",
+      "word_count": 10,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_82d225e3",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#slot-list-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/section[1]/div[1]/h2[1]",
+      "text": "Available times for June 18, 2026",
+      "accessible_name": "Available times for June 18, 2026",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 571.72,
+        "width": 804,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d99fee6d",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Available times for June 18, 2026",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_91cf6309",
+          "tag": "h2",
+          "text": "Choose a date and time",
+          "selector": "h2#schedule-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Choose one available appointment time.",
+        "parent_text": "Available times for June 18, 2026Choose one available appointment time.",
+        "section_heading": "Available times for June 18, 2026"
+      },
+      "raw_html": "<h2 id=\"slot-list-heading\">Available times for June 18, 2026</h2>",
+      "language_text": "Available times for June 18, 2026",
+      "word_count": 6,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_56700b2a",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/section[1]/div[1]/p[1]",
+      "text": "Choose one available appointment time.",
+      "accessible_name": "Choose one available appointment time.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 603.72,
+        "width": 804,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 107, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d99fee6d",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Available times for June 18, 2026",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_82d225e3",
+          "tag": "h2",
+          "text": "Available times for June 18, 2026",
+          "selector": "h2#slot-list-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Available times for June 18, 2026",
+        "parent_text": "Available times for June 18, 2026Choose one available appointment time.",
+        "section_heading": "Available times for June 18, 2026"
+      },
+      "raw_html": "<p>Choose one available appointment time.</p>",
+      "language_text": "Choose one available appointment time.",
+      "word_count": 5,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_6533da08",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/section[1]/ul[1]/li[1]",
+      "text": "09:00 Available",
+      "accessible_name": "09:00 Available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 634.72,
+        "width": 396,
+        "height": 58
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d99fee6d",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Available times for June 18, 2026",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_82d225e3",
+          "tag": "h2",
+          "text": "Available times for June 18, 2026",
+          "selector": "h2#slot-list-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "10:30Unavailable",
+        "parent_text": "09:00Available10:30Unavailable13:00Available15:30Available",
+        "section_heading": "Available times for June 18, 2026"
+      },
+      "raw_html": "<li><button type=\"button\" class=\"slot-button\" data-testid=\"slot-button-0900\"><span class=\"slot-time\">09:00</span><span class=\"slot-state\">Available</span></button></li>",
+      "language_text": "09:00 Available",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_656560cf",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/section[1]/ul[1]/li[2]",
+      "text": "10:30 Unavailable",
+      "accessible_name": "10:30 Unavailable",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 477,
+        "y": 634.72,
+        "width": 396,
+        "height": 58
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d99fee6d",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Available times for June 18, 2026",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_82d225e3",
+          "tag": "h2",
+          "text": "Available times for June 18, 2026",
+          "selector": "h2#slot-list-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "09:00Available 13:00Available",
+        "parent_text": "09:00Available10:30Unavailable13:00Available15:30Available",
+        "section_heading": "Available times for June 18, 2026"
+      },
+      "raw_html": "<li><div class=\"slot-unavailable\" data-testid=\"slot-unavailable-1030\"><span class=\"slot-time\">10:30</span><span class=\"slot-state\">Unavailable</span></div></li>",
+      "language_text": "10:30 Unavailable",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_6775fe3b",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(3)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/section[1]/ul[1]/li[3]",
+      "text": "13:00 Available",
+      "accessible_name": "13:00 Available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 704.72,
+        "width": 396,
+        "height": 58
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d99fee6d",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Available times for June 18, 2026",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_82d225e3",
+          "tag": "h2",
+          "text": "Available times for June 18, 2026",
+          "selector": "h2#slot-list-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "10:30Unavailable 15:30Available",
+        "parent_text": "09:00Available10:30Unavailable13:00Available15:30Available",
+        "section_heading": "Available times for June 18, 2026"
+      },
+      "raw_html": "<li><button type=\"button\" class=\"slot-button\" data-testid=\"slot-button-1300\"><span class=\"slot-time\">13:00</span><span class=\"slot-state\">Available</span></button></li>",
+      "language_text": "13:00 Available",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_68da2439",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(4)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/section[1]/ul[1]/li[4]",
+      "text": "15:30 Available",
+      "accessible_name": "15:30 Available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 477,
+        "y": 704.72,
+        "width": 396,
+        "height": 58
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d99fee6d",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Available times for June 18, 2026",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_82d225e3",
+          "tag": "h2",
+          "text": "Available times for June 18, 2026",
+          "selector": "h2#slot-list-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "13:00Available",
+        "parent_text": "09:00Available10:30Unavailable13:00Available15:30Available",
+        "section_heading": "Available times for June 18, 2026"
+      },
+      "raw_html": "<li><button type=\"button\" class=\"slot-button\" data-testid=\"slot-button-1530\"><span class=\"slot-time\">15:30</span><span class=\"slot-state\">Available</span></button></li>",
+      "language_text": "15:30 Available",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_d74df933",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#booking-summary-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/aside[1]/section[1]/h2[1]",
+      "text": "Booking summary",
+      "accessible_name": "Booking summary",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 929,
+        "y": 201.72,
+        "width": 282,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_e91796f6",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Booking summary",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_82d225e3",
+          "tag": "h2",
+          "text": "Available times for June 18, 2026",
+          "selector": "h2#slot-list-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceConsultationDuration30 minutesDateJune 16, 2026TimeNo time selected",
+        "parent_text": "Booking summaryServiceConsultationDuration30 minutesDateJune 16, 2026TimeNo time selected",
+        "section_heading": "Booking summary"
+      },
+      "raw_html": "<h2 id=\"booking-summary-heading\">Booking summary</h2>",
+      "language_text": "Booking summary",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    }
+  ],
+  "visual_cues": [
+    {
+      "element_id": "e_7c9f5e6e",
+      "kind": "visual_cue",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[1]",
+      "text": "Service Completed",
+      "accessible_name": "Service Completed",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 232.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(248, 250, 249)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_933a6a7e",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f368c1b1",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ScheduleCurrent step",
+        "parent_text": "ServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-completed\" data-state=\"completed\" data-testid=\"booking-progress-services\"><a class=\"progress-link\" href=\"/services\"><span class=\"progress-label\">Service</span></a><span class=\"progress-state\">Completed</span></li>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "completed",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_0f1e011d",
+      "kind": "visual_cue",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[2]",
+      "text": "Schedule Current step",
+      "accessible_name": "Schedule Current step",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 231.8,
+        "y": 232.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(233, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_933a6a7e",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f368c1b1",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceCompleted DetailsNot available",
+        "parent_text": "ServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-current\" aria-current=\"step\" data-state=\"current\" data-testid=\"booking-progress-schedule\"><span class=\"progress-label\">Schedule</span><span class=\"progress-state\">Current step</span></li>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "step",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "current",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_d3d2c62a",
+      "kind": "visual_cue",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(3)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[3]",
+      "text": "Details Not available",
+      "accessible_name": "Details Not available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 394.59,
+        "y": 232.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(242, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_933a6a7e",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f368c1b1",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ScheduleCurrent step ReviewNot available",
+        "parent_text": "ServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-unavailable\" data-state=\"unavailable\" data-testid=\"booking-progress-details\"><span class=\"progress-label\">Details</span><span class=\"progress-state\">Not available</span></li>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "unavailable",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_462bc6e1",
+      "kind": "visual_cue",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(4)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[4]",
+      "text": "Review Not available",
+      "accessible_name": "Review Not available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 557.39,
+        "y": 232.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(242, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_933a6a7e",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f368c1b1",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "DetailsNot available ConfirmationNot available",
+        "parent_text": "ServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-unavailable\" data-state=\"unavailable\" data-testid=\"booking-progress-review\"><span class=\"progress-label\">Review</span><span class=\"progress-state\">Not available</span></li>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "unavailable",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_a127076f",
+      "kind": "visual_cue",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(5)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[5]",
+      "text": "Confirmation Not available",
+      "accessible_name": "Confirmation Not available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 720.19,
+        "y": 232.72,
+        "width": 152.81,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(242, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_933a6a7e",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f368c1b1",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ReviewNot available",
+        "parent_text": "ServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-unavailable\" data-state=\"unavailable\" data-testid=\"booking-progress-confirmation\"><span class=\"progress-label\">Confirmation</span><span class=\"progress-state\">Not available</span></li>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "unavailable",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_60defb66",
+      "kind": "visual_cue",
+      "tag": "div",
+      "role": "status",
+      "selector": "div[role=\"status\"]",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]",
+      "text": "Availability loaded for June 16, 2026.",
+      "accessible_name": "Availability loaded for June 16, 2026.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 799.72,
+        "width": 1180,
+        "height": 45
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(24, 63, 69)",
+        "background_color": "rgb(233, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_d74df933",
+          "tag": "h2",
+          "text": "Booking summary",
+          "selector": "h2#booking-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Schedule appointmentChoose a supported fixture date and one available appointment time.Booking progressServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot availableBack to servicesChoose a date and timeThis base",
+        "parent_text": "AccessGraph local SPA benchmarkBooking SchedulerHelp & policiesSchedule appointmentChoose a supported fixture date and one available appointment time.Booking progressServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot availableBack to servicesChoose a date and timeThis baseline slice exposes deterministic fixture dates with mixed slot availability.Appointment dateSupported fixture dates: June 16, 2026 and June 18, 2026.Available times for June 18, 2026Choos",
+        "section_heading": "Booking summary"
+      },
+      "raw_html": "<div class=\"status-region\" role=\"status\" aria-live=\"polite\" data-testid=\"status-region\">Availability loaded for June 16, 2026.</div>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "status",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    }
+  ],
+  "focusables": [
+    {
+      "element_id": "e_19fb441d",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/a[1]",
+      "text": "Help & policies",
+      "accessible_name": "Help & policies",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1112.47,
+        "y": 58,
+        "width": 117.53,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "nav",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a5a4dce7",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "General navigation",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Help & policies",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/help\">Help &amp; policies</a>",
+      "href": "/help",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 0,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_19b4ddaa",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[1]/a[1]",
+      "text": "Service",
+      "accessible_name": "Service",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 78,
+        "y": 243.72,
+        "width": 134.8,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_933a6a7e",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f368c1b1",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Completed",
+        "parent_text": "ServiceCompleted",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<a class=\"progress-link\" href=\"/services\"><span class=\"progress-label\">Service</span></a>",
+      "href": "/services",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 1,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_a78a9180",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/a[1]",
+      "text": "Back to services",
+      "accessible_name": "Back to services",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 332.72,
+        "width": 125.75,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2151e757",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a date and time",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f368c1b1",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Booking progressServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot available Choose a date and timeThis baseline slice exposes deterministic fixture dates with mixed slot availability.",
+        "parent_text": "Booking progressServiceCompletedScheduleCurrent stepDetailsNot availableReviewNot availableConfirmationNot availableBack to servicesChoose a date and timeThis baseline slice exposes deterministic fixture dates with mixed slot availability.Appointment dateSupported fixture dates: June 16, 2026 and June 18, 2026.Available times for June 18, 2026Choose one available appointment time.09:00Available10:30Unavailable13:00Available15:30Available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<a class=\"workflow-back-link\" data-testid=\"back-to-services\" href=\"/services\">Back to services</a>",
+      "href": "/services",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 2,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_7d3be855",
+      "kind": "focusable",
+      "tag": "input",
+      "role": null,
+      "selector": "input#booking-date",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/input[1]",
+      "text": "",
+      "accessible_name": "Appointment date",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": "booking-date-help",
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 462.72,
+        "width": 330,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2151e757",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a date and time",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_91cf6309",
+          "tag": "h2",
+          "text": "Choose a date and time",
+          "selector": "h2#schedule-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Appointment date Supported fixture dates: June 16, 2026 and June 18, 2026.",
+        "parent_text": "Appointment dateSupported fixture dates: June 16, 2026 and June 18, 2026.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<input id=\"booking-date\" min=\"2026-06-16\" max=\"2026-06-18\" step=\"2\" aria-describedby=\"booking-date-help\" data-testid=\"schedule-date-input\" type=\"date\">",
+      "href": "",
+      "type": "date",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 3,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_3347e031",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/section[1]/ul[1]/li[1]/button[1]",
+      "text": "09:00 Available",
+      "accessible_name": "09:00 Available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 634.72,
+        "width": 396,
+        "height": 58
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d99fee6d",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Available times for June 18, 2026",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_82d225e3",
+          "tag": "h2",
+          "text": "Available times for June 18, 2026",
+          "selector": "h2#slot-list-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "09:00Available",
+        "section_heading": "Available times for June 18, 2026"
+      },
+      "raw_html": "<button type=\"button\" class=\"slot-button\" data-testid=\"slot-button-0900\"><span class=\"slot-time\">09:00</span><span class=\"slot-state\">Available</span></button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 4,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_46e46b46",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/section[1]/ul[1]/li[3]/button[1]",
+      "text": "13:00 Available",
+      "accessible_name": "13:00 Available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 704.72,
+        "width": 396,
+        "height": 58
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d99fee6d",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Available times for June 18, 2026",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_82d225e3",
+          "tag": "h2",
+          "text": "Available times for June 18, 2026",
+          "selector": "h2#slot-list-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "13:00Available",
+        "section_heading": "Available times for June 18, 2026"
+      },
+      "raw_html": "<button type=\"button\" class=\"slot-button\" data-testid=\"slot-button-1300\"><span class=\"slot-time\">13:00</span><span class=\"slot-state\">Available</span></button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 5,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_52d9f3a0",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/section[1]/ul[1]/li[4]/button[1]",
+      "text": "15:30 Available",
+      "accessible_name": "15:30 Available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 477,
+        "y": 704.72,
+        "width": 396,
+        "height": 58
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d99fee6d",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Available times for June 18, 2026",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_82d225e3",
+          "tag": "h2",
+          "text": "Available times for June 18, 2026",
+          "selector": "h2#slot-list-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "15:30Available",
+        "section_heading": "Available times for June 18, 2026"
+      },
+      "raw_html": "<button type=\"button\" class=\"slot-button\" data-testid=\"slot-button-1530\"><span class=\"slot-time\">15:30</span><span class=\"slot-state\">Available</span></button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 6,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "focus_order": [
+    {
+      "order": 1,
+      "element_id": "e_19fb441d"
+    },
+    {
+      "order": 2,
+      "element_id": "e_19b4ddaa"
+    },
+    {
+      "order": 3,
+      "element_id": "e_a78a9180"
+    },
+    {
+      "order": 4,
+      "element_id": "e_7d3be855"
+    },
+    {
+      "order": 5,
+      "element_id": "e_3347e031"
+    },
+    {
+      "order": 6,
+      "element_id": "e_46e46b46"
+    },
+    {
+      "order": 7,
+      "element_id": "e_52d9f3a0"
+    }
+  ],
+  "focus_traversal": [
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Help & policies",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 0,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1112.47,
+        "y": 58,
+        "width": 117.53,
+        "height": 21
+      },
+      "order": 1
+    },
+    {
+      "selector": "a.progress-link",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Service",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 1,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 78,
+        "y": 243.72,
+        "width": 134.8,
+        "height": 21
+      },
+      "order": 2
+    },
+    {
+      "selector": "a.workflow-back-link",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Back to services",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 2,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 69,
+        "y": 332.72,
+        "width": 125.75,
+        "height": 21
+      },
+      "order": 3
+    },
+    {
+      "selector": "input#booking-date",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/input[1]",
+      "tag": "input",
+      "role": null,
+      "type": "date",
+      "text": "",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 3,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 69,
+        "y": 462.72,
+        "width": 330,
+        "height": 42
+      },
+      "order": 4
+    }
+  ],
+  "relationships": [
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a5a4dce7",
+      "to_element_id": "e_19fb441d",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_933a6a7e",
+      "to_element_id": "e_19b4ddaa",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f368c1b1",
+      "to_element_id": "e_19b4ddaa",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2151e757",
+      "to_element_id": "e_a78a9180",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f368c1b1",
+      "to_element_id": "e_a78a9180",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d99fee6d",
+      "to_element_id": "e_3347e031",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_82d225e3",
+      "to_element_id": "e_3347e031",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d99fee6d",
+      "to_element_id": "e_46e46b46",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_82d225e3",
+      "to_element_id": "e_46e46b46",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d99fee6d",
+      "to_element_id": "e_52d9f3a0",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_82d225e3",
+      "to_element_id": "e_52d9f3a0",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "describes",
+      "from_element_id": "e_265f5c91",
+      "to_element_id": "e_7d3be855",
+      "method": "aria-describedby"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_220ffd3d",
+      "to_element_id": "e_7d3be855",
+      "method": "for"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2151e757",
+      "to_element_id": "e_7d3be855",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_91cf6309",
+      "to_element_id": "e_7d3be855",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_91cf6309",
+      "to_element_id": "e_2151e757",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_82d225e3",
+      "to_element_id": "e_d99fee6d",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_d74df933",
+      "to_element_id": "e_e91796f6",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_238b0863",
+      "to_element_id": "e_ca449d41",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_238b0863",
+      "to_element_id": "e_a0c3b434",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_238b0863",
+      "to_element_id": "e_4834a7c3",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_78789817",
+      "to_element_id": "e_0f877388",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_78789817",
+      "to_element_id": "e_45ed3d0a",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_78789817",
+      "to_element_id": "e_89af5459",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_45ed3d0a",
+      "to_element_id": "e_89af5459",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_78789817",
+      "to_element_id": "e_5540ee64",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_45ed3d0a",
+      "to_element_id": "e_5540ee64",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_933a6a7e",
+      "to_element_id": "e_f368c1b1",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_45ed3d0a",
+      "to_element_id": "e_f368c1b1",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_933a6a7e",
+      "to_element_id": "e_7c9f5e6e",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f368c1b1",
+      "to_element_id": "e_7c9f5e6e",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_933a6a7e",
+      "to_element_id": "e_c6776927",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f368c1b1",
+      "to_element_id": "e_c6776927",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_933a6a7e",
+      "to_element_id": "e_441784e4",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f368c1b1",
+      "to_element_id": "e_441784e4",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_933a6a7e",
+      "to_element_id": "e_0f1e011d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f368c1b1",
+      "to_element_id": "e_0f1e011d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_933a6a7e",
+      "to_element_id": "e_8223312f",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f368c1b1",
+      "to_element_id": "e_8223312f",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_933a6a7e",
+      "to_element_id": "e_49016fde",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f368c1b1",
+      "to_element_id": "e_49016fde",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_933a6a7e",
+      "to_element_id": "e_d3d2c62a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f368c1b1",
+      "to_element_id": "e_d3d2c62a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_933a6a7e",
+      "to_element_id": "e_60e79db5",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f368c1b1",
+      "to_element_id": "e_60e79db5",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_933a6a7e",
+      "to_element_id": "e_634d7dd2",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f368c1b1",
+      "to_element_id": "e_634d7dd2",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_933a6a7e",
+      "to_element_id": "e_462bc6e1",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f368c1b1",
+      "to_element_id": "e_462bc6e1",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_933a6a7e",
+      "to_element_id": "e_e18d7990",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f368c1b1",
+      "to_element_id": "e_e18d7990",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_933a6a7e",
+      "to_element_id": "e_a9a253e9",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f368c1b1",
+      "to_element_id": "e_a9a253e9",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_933a6a7e",
+      "to_element_id": "e_a127076f",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f368c1b1",
+      "to_element_id": "e_a127076f",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_933a6a7e",
+      "to_element_id": "e_0c50a30a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f368c1b1",
+      "to_element_id": "e_0c50a30a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_933a6a7e",
+      "to_element_id": "e_cdb37b64",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f368c1b1",
+      "to_element_id": "e_cdb37b64",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2151e757",
+      "to_element_id": "e_cd1f54bc",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f368c1b1",
+      "to_element_id": "e_cd1f54bc",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2151e757",
+      "to_element_id": "e_91cf6309",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f368c1b1",
+      "to_element_id": "e_91cf6309",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2151e757",
+      "to_element_id": "e_138028a1",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_91cf6309",
+      "to_element_id": "e_138028a1",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2151e757",
+      "to_element_id": "e_6fdfede3",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_91cf6309",
+      "to_element_id": "e_6fdfede3",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_220ffd3d",
+      "to_element_id": "e_220ffd3d",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2151e757",
+      "to_element_id": "e_220ffd3d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_91cf6309",
+      "to_element_id": "e_220ffd3d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2151e757",
+      "to_element_id": "e_265f5c91",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_91cf6309",
+      "to_element_id": "e_265f5c91",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d99fee6d",
+      "to_element_id": "e_eaebfabc",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_91cf6309",
+      "to_element_id": "e_eaebfabc",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d99fee6d",
+      "to_element_id": "e_82d225e3",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_91cf6309",
+      "to_element_id": "e_82d225e3",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d99fee6d",
+      "to_element_id": "e_56700b2a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_82d225e3",
+      "to_element_id": "e_56700b2a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d99fee6d",
+      "to_element_id": "e_6533da08",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_82d225e3",
+      "to_element_id": "e_6533da08",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d99fee6d",
+      "to_element_id": "e_53a90b82",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_82d225e3",
+      "to_element_id": "e_53a90b82",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d99fee6d",
+      "to_element_id": "e_e8e25455",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_82d225e3",
+      "to_element_id": "e_e8e25455",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d99fee6d",
+      "to_element_id": "e_656560cf",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_82d225e3",
+      "to_element_id": "e_656560cf",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d99fee6d",
+      "to_element_id": "e_1e6e57de",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_82d225e3",
+      "to_element_id": "e_1e6e57de",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d99fee6d",
+      "to_element_id": "e_d5d544cf",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_82d225e3",
+      "to_element_id": "e_d5d544cf",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d99fee6d",
+      "to_element_id": "e_88198f58",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_82d225e3",
+      "to_element_id": "e_88198f58",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d99fee6d",
+      "to_element_id": "e_6775fe3b",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_82d225e3",
+      "to_element_id": "e_6775fe3b",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d99fee6d",
+      "to_element_id": "e_f4017b35",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_82d225e3",
+      "to_element_id": "e_f4017b35",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d99fee6d",
+      "to_element_id": "e_bff54ffb",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_82d225e3",
+      "to_element_id": "e_bff54ffb",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d99fee6d",
+      "to_element_id": "e_68da2439",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_82d225e3",
+      "to_element_id": "e_68da2439",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d99fee6d",
+      "to_element_id": "e_fa4972cb",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_82d225e3",
+      "to_element_id": "e_fa4972cb",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d99fee6d",
+      "to_element_id": "e_e66889b8",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_82d225e3",
+      "to_element_id": "e_e66889b8",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_e91796f6",
+      "to_element_id": "e_d74df933",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_82d225e3",
+      "to_element_id": "e_d74df933",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_e91796f6",
+      "to_element_id": "e_e5d2c294",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d74df933",
+      "to_element_id": "e_e5d2c294",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_e91796f6",
+      "to_element_id": "e_7bf60f07",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d74df933",
+      "to_element_id": "e_7bf60f07",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_e91796f6",
+      "to_element_id": "e_2f53d2c3",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d74df933",
+      "to_element_id": "e_2f53d2c3",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_e91796f6",
+      "to_element_id": "e_7ce414ad",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d74df933",
+      "to_element_id": "e_7ce414ad",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d74df933",
+      "to_element_id": "e_60defb66",
+      "method": "nearest_preceding"
+    }
+  ],
+  "extraction_metadata": {
+    "status": "success",
+    "screenshot_path": "screenshot.png",
+    "truncated": false,
+    "truncation": {},
+    "limits": {
+      "max_text_length": 500,
+      "max_referenced_elements_per_state": 200,
+      "max_images_per_state": 100,
+      "max_videos_per_state": 50,
+      "max_media_cues_per_track": 500,
+      "max_media_track_wait_ms": 1500,
+      "max_links_per_state": 150,
+      "max_buttons_per_state": 100,
+      "max_forms_per_state": 50,
+      "max_form_groups_per_state": 50,
+      "max_form_group_members_per_group": 50,
+      "max_form_controls_per_state": 200,
+      "max_headings_per_state": 100,
+      "max_landmarks_per_state": 50,
+      "max_tables_per_state": 50,
+      "max_language_samples_per_state": 120,
+      "max_visual_cues_per_state": 120,
+      "max_focusables_per_state": 250,
+      "max_focus_traversal_steps": 40,
+      "max_relationships_per_state": 500
+    }
+  },
+  "focus_traversal_metadata": {
+    "start_strategy": "focus_body_scroll_to_top_then_tab",
+    "max_steps": 40,
+    "captured_steps": 4,
+    "traversal_complete": true,
+    "partial": false,
+    "cycle_detected": true,
+    "stop_reason": "cycle_detected",
+    "initial_focus_selector": "input#booking-date",
+    "focus_reset_target": "document.body"
+  }
+}

@@ -1,0 +1,134 @@
+{
+ "candidate_type": "lang-mismatch",
+ "variants": [
+  {
+   "variant_id": "cp-sem-044",
+   "candidate_type": "lang-mismatch",
+   "seeded_behavior": "The Help route does not declare its language, so after leaving the Spanish introduction the document lang stays es.",
+   "expected_candidate": {
+    "candidate_type": "lang-mismatch",
+    "type": "lang-mismatch",
+    "selection_reason": "page_language_declaration_with_text_evidence"
+   },
+   "baseline_behavior": "The Spanish course introduction sets lang es; navigating to Help sets lang en.",
+   "why_semantic": "The Help content is entirely English.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-044",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/help"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.page.help",
+     "mutation_property": "declares_document_language"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "page",
+    "attributes": {
+     "html_lang": "es",
+     "document_lang": "es",
+     "title": "Help | Halden Academy"
+    },
+    "attribute_contains": {
+     "body_text_sample": "Frequently asked questions"
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "lang_mismatch_context_v1": {
+       "declared_page_language": {
+        "html_lang": "es",
+        "document_lang": "es",
+        "route": "/help"
+       },
+       "page_text_evidence": {
+        "strongest_marker_language_hint": "en"
+       }
+      }
+     }
+    },
+    "context": {
+     "route": "/help",
+     "previous_route": "/course/spanish/intro"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/help Help page reached from the Spanish course introduction through the main navigation",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/language-of-page",
+     "criterion": "3.1.1 Language of Page"
+    }
+   ],
+   "validation_approach": "Acquire the Help page reached from the Spanish course introduction through the main navigation through real UI actions with the clean and cp-sem-044 profiles, compare the artifacts, build the lang-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-045",
+   "candidate_type": "lang-mismatch",
+   "seeded_behavior": "The Conversational Spanish course page (English content, Spanish course name) declares document lang es.",
+   "expected_candidate": {
+    "candidate_type": "lang-mismatch",
+    "type": "lang-mismatch",
+    "selection_reason": "page_language_declaration_with_text_evidence"
+   },
+   "baseline_behavior": "The Conversational Spanish course page has lang en; only the course name and examples are marked es.",
+   "why_semantic": "All descriptive content is English; only the course name, example sentence and vocabulary are Spanish.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-045",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/spanish"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.page.spanish",
+     "mutation_property": "lang"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "page",
+    "attributes": {
+     "html_lang": "es",
+     "document_lang": "es",
+     "title": "Conversational Spanish | Halden Academy"
+    },
+    "attribute_contains": {
+     "body_text_sample": "A conversational Spanish course for complete beginners."
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "lang_mismatch_context_v1": {
+       "declared_page_language": {
+        "html_lang": "es",
+        "document_lang": "es",
+        "route": "/course/spanish"
+       },
+       "page_text_evidence": {
+        "strongest_marker_language_hint": "en"
+       }
+      }
+     }
+    },
+    "context": {
+     "route": "/course/spanish"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/spanish Conversational Spanish course page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/language-of-page",
+     "criterion": "3.1.1 Language of Page"
+    }
+   ],
+   "validation_approach": "Acquire the Conversational Spanish course page (initial state) through real UI actions with the clean and cp-sem-045 profiles, compare the artifacts, build the lang-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  }
+ ]
+}

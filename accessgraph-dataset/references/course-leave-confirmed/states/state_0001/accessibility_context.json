@@ -1,0 +1,2311 @@
+{
+  "schema_version": "1",
+  "state_id": "state_0001",
+  "state_context": {
+    "depth": 1,
+    "parent_state": "state_0000",
+    "action_from_parent": {
+      "type": "focused_script_step",
+      "text": "activate Leave"
+    }
+  },
+  "page": {
+    "url": "http://127.0.0.1:63430/my-courses",
+    "title": "My courses | Halden Academy",
+    "document_lang": "en",
+    "html_lang": "en",
+    "body_lang": null,
+    "page_lang": "en",
+    "body_text_sample": "Skip to main content Halden Academy Catalogue My courses Grades Enroll Help My courses Enrolled courses Statistics for Research (starts 17 August 2026) You left Data Analysis Basics. © 2026 Halden Academy. Courses, people and data on this site are fictional.",
+    "body_text_length": 258
+  },
+  "referenced_elements": [
+    {
+      "element_id": "e_d3f260df",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#enrolled-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]/h2[1]",
+      "text": "Enrolled courses",
+      "accessible_name": "Enrolled courses",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 170.48,
+        "width": 1036,
+        "height": 36
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "24px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_e85b01d0",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Enrolled courses",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_882c0957",
+          "tag": "h1",
+          "text": "My courses",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Statistics for Research (starts 17 August 2026)",
+        "parent_text": "Enrolled coursesStatistics for Research (starts 17 August 2026)",
+        "section_heading": "Enrolled courses"
+      },
+      "raw_html": "<h2 id=\"enrolled-heading\">Enrolled courses</h2>",
+      "reference_type": "aria-labelledby"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "links": [
+    {
+      "element_id": "e_3b4ee8bb",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/a[1]",
+      "text": "Skip to main content",
+      "accessible_name": "Skip to main content",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 12,
+        "y": -48,
+        "width": 170.63,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Halden AcademyCatalogueMy coursesGradesEnrollHelp",
+        "parent_text": "Skip to main contentHalden AcademyCatalogueMy coursesGradesEnrollHelpMy coursesEnrolled coursesStatistics for Research (starts 17 August 2026)You left Data Analysis Basics.© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+        "section_heading": ""
+      },
+      "raw_html": "<a class=\"skip-link\" href=\"#main-content\" data-testid=\"skip-link\">Skip to main content</a>",
+      "href": "#main-content",
+      "target": null
+    },
+    {
+      "element_id": "e_3ea8e90d",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/p[1]/a[1]",
+      "text": "Halden Academy",
+      "accessible_name": "Halden Academy home",
+      "aria_label": "Halden Academy home",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 17,
+        "width": 178.42,
+        "height": 30
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "22.4px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "p",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0ad225ef",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "Halden Academy Catalogue My courses Grades Enroll Help",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Halden Academy",
+        "section_heading": ""
+      },
+      "raw_html": "<a aria-label=\"Halden Academy home\" data-testid=\"home-link\" href=\"/catalog\">Halden Academy</a>",
+      "href": "/catalog",
+      "target": null
+    },
+    {
+      "element_id": "e_8b573adc",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "text": "Catalogue",
+      "accessible_name": "Catalogue",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 799.5,
+        "y": 21.8,
+        "width": 71.7,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Catalogue",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/catalog\">Catalogue</a>",
+      "href": "/catalog",
+      "target": null
+    },
+    {
+      "element_id": "e_d65069ea",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "text": "My courses",
+      "accessible_name": "My courses",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 891.2,
+        "y": 21.8,
+        "width": 84.67,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "My courses",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/my-courses\" aria-current=\"page\">My courses</a>",
+      "href": "/my-courses",
+      "target": null
+    },
+    {
+      "element_id": "e_7927a9cd",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[3]/a[1]",
+      "text": "Grades",
+      "accessible_name": "Grades",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 995.88,
+        "y": 21.8,
+        "width": 49.27,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Grades",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/grades\">Grades</a>",
+      "href": "/grades",
+      "target": null
+    },
+    {
+      "element_id": "e_4158c724",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[4]/a[1]",
+      "text": "Enroll",
+      "accessible_name": "Enroll",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1065.14,
+        "y": 21.8,
+        "width": 39.84,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Enroll",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/enroll\">Enroll</a>",
+      "href": "/enroll",
+      "target": null
+    },
+    {
+      "element_id": "e_84e62074",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[5]/a[1]",
+      "text": "Help",
+      "accessible_name": "Help",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1124.98,
+        "y": 21.8,
+        "width": 33.02,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Help",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/help\">Help</a>",
+      "href": "/help",
+      "target": null
+    },
+    {
+      "element_id": "e_ed4842ef",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]/ul[1]/li[1]/a[1]",
+      "text": "Statistics for Research",
+      "accessible_name": "Statistics for Research",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 162,
+        "y": 227.39,
+        "width": 152.59,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_e85b01d0",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Enrolled courses",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_d3f260df",
+          "tag": "h2",
+          "text": "Enrolled courses",
+          "selector": "h2#enrolled-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Statistics for Research (starts 17 August 2026)",
+        "section_heading": "Enrolled courses"
+      },
+      "raw_html": "<a href=\"/course/statistics\">Statistics for Research</a>",
+      "href": "/course/statistics",
+      "target": null
+    }
+  ],
+  "buttons": [],
+  "forms": [],
+  "form_controls": [],
+  "headings": [
+    {
+      "element_id": "e_882c0957",
+      "kind": "heading",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/h1[1]",
+      "text": "My courses",
+      "accessible_name": "My courses",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 101.05,
+        "width": 1036,
+        "height": 48
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "32px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_7882a1e6",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "My courses Enrolled courses Statistics for Research (starts 17 August 2026)",
+          "selector": "main#main-content"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Enrolled coursesStatistics for Research (starts 17 August 2026)",
+        "parent_text": "My coursesEnrolled coursesStatistics for Research (starts 17 August 2026)",
+        "section_heading": "My courses"
+      },
+      "raw_html": "<h1 tabindex=\"-1\">My courses</h1>",
+      "level": 1,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Statistics for Research (starts 17 August 2026) Statistics for Research",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 1,
+          "buttons": 0,
+          "links": 1,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 2,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "list_item",
+            "element_id": "e_36644417",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Statistics for Research (starts 17 August 2026)"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_ed4842ef",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Statistics for Research"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_d3f260df",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#enrolled-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]/h2[1]",
+      "text": "Enrolled courses",
+      "accessible_name": "Enrolled courses",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 170.48,
+        "width": 1036,
+        "height": 36
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "24px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_e85b01d0",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Enrolled courses",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_882c0957",
+          "tag": "h1",
+          "text": "My courses",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Statistics for Research (starts 17 August 2026)",
+        "parent_text": "Enrolled coursesStatistics for Research (starts 17 August 2026)",
+        "section_heading": "Enrolled courses"
+      },
+      "raw_html": "<h2 id=\"enrolled-heading\">Enrolled courses</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Statistics for Research (starts 17 August 2026) Statistics for Research",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 1,
+          "buttons": 0,
+          "links": 1,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 2,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "list_item",
+            "element_id": "e_36644417",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Statistics for Research (starts 17 August 2026)"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_ed4842ef",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Statistics for Research"
+          }
+        ]
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "element_id": "e_0ad225ef",
+      "kind": "landmark",
+      "tag": "header",
+      "role": null,
+      "selector": "header:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]",
+      "text": "Halden Academy Catalogue My courses Grades Enroll Help",
+      "accessible_name": "Halden Academy Catalogue My courses Grades Enroll Help",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 16,
+        "width": 1036,
+        "height": 47.61
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Skip to main content My coursesEnrolled coursesStatistics for Research (starts 17 August 2026)",
+        "parent_text": "Skip to main contentHalden AcademyCatalogueMy coursesGradesEnrollHelpMy coursesEnrolled coursesStatistics for Research (starts 17 August 2026)You left Data Analysis Basics.© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+        "section_heading": ""
+      },
+      "raw_html": "<header class=\"site-header\"><p class=\"site-name\"><a aria-label=\"Halden Academy home\" data-testid=\"home-link\" href=\"/catalog\">Halden Academy</a></p><nav aria-label=\"Main\" class=\"main-nav\"><ul><li><a href=\"/catalog\">Catalogue</a></li><li><a href=\"/my-courses\" aria-current=\"page\">My courses</a></li><li><a href=\"/grades\">Grades</a></li><li><a href=\"/enroll\">Enroll</a></li><li><a href=\"/help\">Help</a></li></ul></nav></header>",
+      "text_sample": "Halden Academy Catalogue My courses Grades Enroll Help"
+    },
+    {
+      "element_id": "e_d29d395f",
+      "kind": "landmark",
+      "tag": "nav",
+      "role": null,
+      "selector": "nav:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]",
+      "text": "Catalogue My courses Grades Enroll Help",
+      "accessible_name": "Main",
+      "aria_label": "Main",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 799.5,
+        "y": 20.8,
+        "width": 358.5,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "header",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Halden Academy",
+        "parent_text": "Halden AcademyCatalogueMy coursesGradesEnrollHelp",
+        "section_heading": ""
+      },
+      "raw_html": "<nav aria-label=\"Main\" class=\"main-nav\"><ul><li><a href=\"/catalog\">Catalogue</a></li><li><a href=\"/my-courses\" aria-current=\"page\">My courses</a></li><li><a href=\"/grades\">Grades</a></li><li><a href=\"/enroll\">Enroll</a></li><li><a href=\"/help\">Help</a></li></ul></nav>",
+      "text_sample": "Catalogue My courses Grades Enroll Help"
+    },
+    {
+      "element_id": "e_7882a1e6",
+      "kind": "landmark",
+      "tag": "main",
+      "role": null,
+      "selector": "main#main-content",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]",
+      "text": "My courses Enrolled courses Statistics for Research (starts 17 August 2026)",
+      "accessible_name": "My courses Enrolled courses Statistics for Research (starts 17 August 2026)",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 63.61,
+        "width": 1036,
+        "height": 218.78
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Halden AcademyCatalogueMy coursesGradesEnrollHelp You left Data Analysis Basics.",
+        "parent_text": "Skip to main contentHalden AcademyCatalogueMy coursesGradesEnrollHelpMy coursesEnrolled coursesStatistics for Research (starts 17 August 2026)You left Data Analysis Basics.© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+        "section_heading": "My courses"
+      },
+      "raw_html": "<main id=\"main-content\" tabindex=\"-1\" class=\"site-main\"><div data-testid=\"route-my-courses\" class=\"route route-my-courses\"><h1 tabindex=\"-1\">My courses</h1><section aria-labelledby=\"enrolled-heading\"><h2 id=\"enrolled-heading\">Enrolled courses</h2><ul data-testid=\"enrolled-courses\"><li data-testid=\"enrolled-course-statistics\"><a href=\"/course/statistics\">Statistics for Research</a> (starts 17 August 2026)</li></ul></section></div></main>",
+      "text_sample": "My courses Enrolled courses Statistics for Research (starts 17 August 2026)"
+    },
+    {
+      "element_id": "e_e85b01d0",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]",
+      "text": "Enrolled courses Statistics for Research (starts 17 August 2026)",
+      "accessible_name": "Enrolled courses",
+      "aria_label": null,
+      "aria_labelledby": "enrolled-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 170.48,
+        "width": 1036,
+        "height": 79.91
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_882c0957",
+          "tag": "h1",
+          "text": "My courses",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "My courses",
+        "parent_text": "My coursesEnrolled coursesStatistics for Research (starts 17 August 2026)",
+        "section_heading": "Enrolled courses"
+      },
+      "raw_html": "<section aria-labelledby=\"enrolled-heading\"><h2 id=\"enrolled-heading\">Enrolled courses</h2><ul data-testid=\"enrolled-courses\"><li data-testid=\"enrolled-course-statistics\"><a href=\"/course/statistics\">Statistics for Research</a> (starts 17 August 2026)</li></ul></section>",
+      "text_sample": "Enrolled courses Statistics for Research (starts 17 August 2026)"
+    },
+    {
+      "element_id": "e_8f3067c1",
+      "kind": "landmark",
+      "tag": "footer",
+      "role": null,
+      "selector": "footer#site-footer",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/footer[1]",
+      "text": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+      "accessible_name": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 306.39,
+        "width": 1036,
+        "height": 54
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(79, 86, 80)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_d3f260df",
+          "tag": "h2",
+          "text": "Enrolled courses",
+          "selector": "h2#enrolled-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "You left Data Analysis Basics.",
+        "parent_text": "Skip to main contentHalden AcademyCatalogueMy coursesGradesEnrollHelpMy coursesEnrolled coursesStatistics for Research (starts 17 August 2026)You left Data Analysis Basics.© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+        "section_heading": "Enrolled courses"
+      },
+      "raw_html": "<footer id=\"site-footer\" data-testid=\"site-footer\" class=\"site-footer\"><p>© 2026 Halden Academy. Courses, people and data on this site are fictional.</p></footer>",
+      "text_sample": "© 2026 Halden Academy. Courses, people and data on this site are fictional."
+    }
+  ],
+  "tables": [],
+  "language_samples": [
+    {
+      "element_id": "e_044da53e",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/p[1]",
+      "text": "Halden Academy",
+      "accessible_name": "Halden Academy",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 16,
+        "width": 178.42,
+        "height": 33.61
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "22.4px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "header",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0ad225ef",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "Halden Academy Catalogue My courses Grades Enroll Help",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CatalogueMy coursesGradesEnrollHelp",
+        "parent_text": "Halden AcademyCatalogueMy coursesGradesEnrollHelp",
+        "section_heading": ""
+      },
+      "raw_html": "<p class=\"site-name\"><a aria-label=\"Halden Academy home\" data-testid=\"home-link\" href=\"/catalog\">Halden Academy</a></p>",
+      "language_text": "Halden Academy",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_d5189345",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]",
+      "text": "My courses",
+      "accessible_name": "My courses",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 891.2,
+        "y": 20.8,
+        "width": 84.67,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Catalogue Grades",
+        "parent_text": "CatalogueMy coursesGradesEnrollHelp",
+        "section_heading": ""
+      },
+      "raw_html": "<li><a href=\"/my-courses\" aria-current=\"page\">My courses</a></li>",
+      "language_text": "My courses",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_882c0957",
+      "kind": "language_sample",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/h1[1]",
+      "text": "My courses",
+      "accessible_name": "My courses",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 101.05,
+        "width": 1036,
+        "height": 48
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "32px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_7882a1e6",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "My courses Enrolled courses Statistics for Research (starts 17 August 2026)",
+          "selector": "main#main-content"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Enrolled coursesStatistics for Research (starts 17 August 2026)",
+        "parent_text": "My coursesEnrolled coursesStatistics for Research (starts 17 August 2026)",
+        "section_heading": "My courses"
+      },
+      "raw_html": "<h1 tabindex=\"-1\">My courses</h1>",
+      "language_text": "My courses",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_d3f260df",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#enrolled-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]/h2[1]",
+      "text": "Enrolled courses",
+      "accessible_name": "Enrolled courses",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 170.48,
+        "width": 1036,
+        "height": 36
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "24px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_e85b01d0",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Enrolled courses",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_882c0957",
+          "tag": "h1",
+          "text": "My courses",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Statistics for Research (starts 17 August 2026)",
+        "parent_text": "Enrolled coursesStatistics for Research (starts 17 August 2026)",
+        "section_heading": "Enrolled courses"
+      },
+      "raw_html": "<h2 id=\"enrolled-heading\">Enrolled courses</h2>",
+      "language_text": "Enrolled courses",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_36644417",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]/ul[1]/li[1]",
+      "text": "Statistics for Research (starts 17 August 2026)",
+      "accessible_name": "Statistics for Research (starts 17 August 2026)",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 162,
+        "y": 226.39,
+        "width": 996,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_e85b01d0",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Enrolled courses",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_d3f260df",
+          "tag": "h2",
+          "text": "Enrolled courses",
+          "selector": "h2#enrolled-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Statistics for Research (starts 17 August 2026)",
+        "section_heading": "Enrolled courses"
+      },
+      "raw_html": "<li data-testid=\"enrolled-course-statistics\"><a href=\"/course/statistics\">Statistics for Research</a> (starts 17 August 2026)</li>",
+      "language_text": "Statistics for Research (starts 17 August 2026)",
+      "word_count": 7,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_f1353d0e",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/footer[1]/p[1]",
+      "text": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+      "accessible_name": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 336.39,
+        "width": 1036,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(79, 86, 80)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "footer",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8f3067c1",
+          "tag": "footer",
+          "role": "",
+          "accessible_name": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+          "selector": "footer#site-footer"
+        },
+        "nearest_heading": {
+          "element_id": "e_d3f260df",
+          "tag": "h2",
+          "text": "Enrolled courses",
+          "selector": "h2#enrolled-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+        "section_heading": "Enrolled courses"
+      },
+      "raw_html": "<p>© 2026 Halden Academy. Courses, people and data on this site are fictional.</p>",
+      "language_text": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+      "word_count": 13,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    }
+  ],
+  "visual_cues": [
+    {
+      "element_id": "e_d65069ea",
+      "kind": "visual_cue",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "text": "My courses",
+      "accessible_name": "My courses",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 891.2,
+        "y": 21.8,
+        "width": 84.67,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "My courses",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/my-courses\" aria-current=\"page\">My courses</a>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "page",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_1a6acf24",
+      "kind": "visual_cue",
+      "tag": "div",
+      "role": "status",
+      "selector": "div[role=\"status\"]",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]",
+      "text": "You left Data Analysis Basics.",
+      "accessible_name": "You left Data Analysis Basics.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 282.39,
+        "width": 1036,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_d3f260df",
+          "tag": "h2",
+          "text": "Enrolled courses",
+          "selector": "h2#enrolled-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "My coursesEnrolled coursesStatistics for Research (starts 17 August 2026) © 2026 Halden Academy. Courses, people and data on this site are fictional.",
+        "parent_text": "Skip to main contentHalden AcademyCatalogueMy coursesGradesEnrollHelpMy coursesEnrolled coursesStatistics for Research (starts 17 August 2026)You left Data Analysis Basics.© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+        "section_heading": "Enrolled courses"
+      },
+      "raw_html": "<div role=\"status\" aria-live=\"polite\" class=\"status-region\" data-testid=\"status-region\">You left Data Analysis Basics.</div>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "status",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    }
+  ],
+  "focusables": [
+    {
+      "element_id": "e_3b4ee8bb",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/a[1]",
+      "text": "Skip to main content",
+      "accessible_name": "Skip to main content",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 12,
+        "y": -48,
+        "width": 170.63,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Halden AcademyCatalogueMy coursesGradesEnrollHelp",
+        "parent_text": "Skip to main contentHalden AcademyCatalogueMy coursesGradesEnrollHelpMy coursesEnrolled coursesStatistics for Research (starts 17 August 2026)You left Data Analysis Basics.© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+        "section_heading": ""
+      },
+      "raw_html": "<a class=\"skip-link\" href=\"#main-content\" data-testid=\"skip-link\">Skip to main content</a>",
+      "href": "#main-content",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 0,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_3ea8e90d",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/p[1]/a[1]",
+      "text": "Halden Academy",
+      "accessible_name": "Halden Academy home",
+      "aria_label": "Halden Academy home",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 17,
+        "width": 178.42,
+        "height": 30
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "22.4px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "p",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0ad225ef",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "Halden Academy Catalogue My courses Grades Enroll Help",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Halden Academy",
+        "section_heading": ""
+      },
+      "raw_html": "<a aria-label=\"Halden Academy home\" data-testid=\"home-link\" href=\"/catalog\">Halden Academy</a>",
+      "href": "/catalog",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 1,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_8b573adc",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "text": "Catalogue",
+      "accessible_name": "Catalogue",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 799.5,
+        "y": 21.8,
+        "width": 71.7,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Catalogue",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/catalog\">Catalogue</a>",
+      "href": "/catalog",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 2,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_d65069ea",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "text": "My courses",
+      "accessible_name": "My courses",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 891.2,
+        "y": 21.8,
+        "width": 84.67,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "My courses",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/my-courses\" aria-current=\"page\">My courses</a>",
+      "href": "/my-courses",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 3,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_7927a9cd",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[3]/a[1]",
+      "text": "Grades",
+      "accessible_name": "Grades",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 995.88,
+        "y": 21.8,
+        "width": 49.27,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Grades",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/grades\">Grades</a>",
+      "href": "/grades",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 4,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_4158c724",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[4]/a[1]",
+      "text": "Enroll",
+      "accessible_name": "Enroll",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1065.14,
+        "y": 21.8,
+        "width": 39.84,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Enroll",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/enroll\">Enroll</a>",
+      "href": "/enroll",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 5,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_84e62074",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[5]/a[1]",
+      "text": "Help",
+      "accessible_name": "Help",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1124.98,
+        "y": 21.8,
+        "width": 33.02,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Help",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/help\">Help</a>",
+      "href": "/help",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 6,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_ed4842ef",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]/ul[1]/li[1]/a[1]",
+      "text": "Statistics for Research",
+      "accessible_name": "Statistics for Research",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 162,
+        "y": 227.39,
+        "width": 152.59,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_e85b01d0",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Enrolled courses",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_d3f260df",
+          "tag": "h2",
+          "text": "Enrolled courses",
+          "selector": "h2#enrolled-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Statistics for Research (starts 17 August 2026)",
+        "section_heading": "Enrolled courses"
+      },
+      "raw_html": "<a href=\"/course/statistics\">Statistics for Research</a>",
+      "href": "/course/statistics",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 7,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "focus_order": [
+    {
+      "order": 1,
+      "element_id": "e_3b4ee8bb"
+    },
+    {
+      "order": 2,
+      "element_id": "e_3ea8e90d"
+    },
+    {
+      "order": 3,
+      "element_id": "e_8b573adc"
+    },
+    {
+      "order": 4,
+      "element_id": "e_d65069ea"
+    },
+    {
+      "order": 5,
+      "element_id": "e_7927a9cd"
+    },
+    {
+      "order": 6,
+      "element_id": "e_4158c724"
+    },
+    {
+      "order": 7,
+      "element_id": "e_84e62074"
+    },
+    {
+      "order": 8,
+      "element_id": "e_ed4842ef"
+    }
+  ],
+  "focus_traversal": [
+    {
+      "selector": "a.skip-link",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Skip to main content",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 0,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 12,
+        "y": 12,
+        "width": 170.63,
+        "height": 40
+      },
+      "order": 1
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/p[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Halden Academy",
+      "accessible_name_hint": "Halden Academy home",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 1,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 122,
+        "y": 17,
+        "width": 178.42,
+        "height": 30
+      },
+      "order": 2
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Catalogue",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 2,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 799.5,
+        "y": 21.8,
+        "width": 71.7,
+        "height": 21
+      },
+      "order": 3
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "My courses",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 3,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 891.2,
+        "y": 21.8,
+        "width": 84.67,
+        "height": 21
+      },
+      "order": 4
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[3]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Grades",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 4,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 995.88,
+        "y": 21.8,
+        "width": 49.27,
+        "height": 21
+      },
+      "order": 5
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[4]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Enroll",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 5,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1065.14,
+        "y": 21.8,
+        "width": 39.84,
+        "height": 21
+      },
+      "order": 6
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[5]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Help",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 6,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1124.98,
+        "y": 21.8,
+        "width": 33.02,
+        "height": 21
+      },
+      "order": 7
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]/ul[1]/li[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Statistics for Research",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 7,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 162,
+        "y": 227.39,
+        "width": 152.59,
+        "height": 21
+      },
+      "order": 8
+    }
+  ],
+  "relationships": [
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0ad225ef",
+      "to_element_id": "e_3ea8e90d",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_8b573adc",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_d65069ea",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_7927a9cd",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_4158c724",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_84e62074",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_e85b01d0",
+      "to_element_id": "e_ed4842ef",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d3f260df",
+      "to_element_id": "e_ed4842ef",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_d3f260df",
+      "to_element_id": "e_e85b01d0",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0ad225ef",
+      "to_element_id": "e_044da53e",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_6cd1e2d5",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_d5189345",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_cc20ebce",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_ca9bf8eb",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_415100db",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_7882a1e6",
+      "to_element_id": "e_107436fd",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_7882a1e6",
+      "to_element_id": "e_882c0957",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_e85b01d0",
+      "to_element_id": "e_d3f260df",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_882c0957",
+      "to_element_id": "e_d3f260df",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_e85b01d0",
+      "to_element_id": "e_36644417",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d3f260df",
+      "to_element_id": "e_36644417",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d3f260df",
+      "to_element_id": "e_1a6acf24",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8f3067c1",
+      "to_element_id": "e_f1353d0e",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d3f260df",
+      "to_element_id": "e_f1353d0e",
+      "method": "nearest_preceding"
+    }
+  ],
+  "extraction_metadata": {
+    "status": "success",
+    "screenshot_path": "screenshot.png",
+    "truncated": false,
+    "truncation": {},
+    "limits": {
+      "max_text_length": 500,
+      "max_referenced_elements_per_state": 200,
+      "max_images_per_state": 100,
+      "max_videos_per_state": 50,
+      "max_media_cues_per_track": 500,
+      "max_media_track_wait_ms": 1500,
+      "max_links_per_state": 150,
+      "max_buttons_per_state": 100,
+      "max_forms_per_state": 50,
+      "max_form_controls_per_state": 200,
+      "max_headings_per_state": 100,
+      "max_landmarks_per_state": 50,
+      "max_tables_per_state": 50,
+      "max_language_samples_per_state": 120,
+      "max_visual_cues_per_state": 120,
+      "max_focusables_per_state": 250,
+      "max_focus_traversal_steps": 40,
+      "max_relationships_per_state": 500
+    }
+  },
+  "focus_traversal_metadata": {
+    "start_strategy": "focus_body_scroll_to_top_then_tab",
+    "max_steps": 40,
+    "captured_steps": 8,
+    "traversal_complete": true,
+    "partial": false,
+    "cycle_detected": false,
+    "stop_reason": "no_focusable_element",
+    "initial_focus_selector": "h1:nth-of-type(1)",
+    "focus_reset_target": "document.body"
+  }
+}

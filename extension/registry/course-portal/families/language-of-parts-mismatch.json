@@ -1,0 +1,225 @@
+{
+ "candidate_type": "language-of-parts-mismatch",
+ "variants": [
+  {
+   "variant_id": "cp-sem-031",
+   "candidate_type": "language-of-parts-mismatch",
+   "seeded_behavior": "The Spanish example sentence ¿Dónde está la biblioteca? is declared lang pt.",
+   "expected_candidate": {
+    "candidate_type": "language-of-parts-mismatch",
+    "type": "language-of-parts-mismatch",
+    "selection_reason": "visible_passage_with_local_language_declaration"
+   },
+   "baseline_behavior": "The example sentence ¿Dónde está la biblioteca? (Spanish) has lang es.",
+   "why_semantic": "The sentence is Spanish in a Spanish course; Portuguese would be Onde fica a biblioteca.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-031",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/spanish"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.spanish.exampleSentence",
+     "mutation_property": "lang"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "language_samples",
+    "primary_evidence_key": "language_sample",
+    "selector_hint": "[data-testid=\"example-sentence\"]",
+    "attributes": {
+     "tag": "q",
+     "text": "¿Dónde está la biblioteca?",
+     "local_lang": "pt"
+    },
+    "context": {
+     "route": "/course/spanish",
+     "course": "Español conversacional A1"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/spanish Conversational Spanish course page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts",
+     "criterion": "3.1.2 Language of Parts"
+    }
+   ],
+   "validation_approach": "Acquire the Conversational Spanish course page (initial state) through real UI actions with the clean and cp-sem-031 profiles, compare the artifacts, build the language-of-parts-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-032",
+   "candidate_type": "language-of-parts-mismatch",
+   "seeded_behavior": "In the vocabulary item, the Spanish term la biblioteca is declared lang en and its English gloss the library is declared lang es.",
+   "expected_candidate": {
+    "candidate_type": "language-of-parts-mismatch",
+    "type": "language-of-parts-mismatch",
+    "selection_reason": "visible_passage_with_local_language_declaration"
+   },
+   "baseline_behavior": "Vocabulary item: Spanish term la biblioteca has lang es and the English gloss the library inherits en.",
+   "why_semantic": "Each part is clearly in the other language than the one declared.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-032",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/spanish"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.spanish.vocab.library.term",
+     "mutation_property": "lang"
+    },
+    {
+     "subject": "course.spanish.vocab.library.gloss",
+     "mutation_property": "lang"
+    }
+   ],
+   "expected_evidence": {
+    "all_of": [
+     {
+      "bucket": "language_samples",
+      "primary_evidence_key": "language_sample",
+      "selector_hint": "[data-testid=\"vocab-term-library\"]",
+      "attributes": {
+       "tag": "span",
+       "text": "la biblioteca",
+       "local_lang": "en"
+      }
+     },
+     {
+      "bucket": "language_samples",
+      "primary_evidence_key": "language_sample",
+      "selector_hint": "[data-testid=\"vocab-gloss-library\"]",
+      "attributes": {
+       "tag": "span",
+       "text": "the library",
+       "local_lang": "es"
+      }
+     }
+    ],
+    "context": {
+     "route": "/course/spanish",
+     "pair": "la biblioteca: the library"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/spanish Conversational Spanish course page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts",
+     "criterion": "3.1.2 Language of Parts"
+    }
+   ],
+   "validation_approach": "Acquire the Conversational Spanish course page (initial state) through real UI actions with the clean and cp-sem-032 profiles, compare the artifacts, build the language-of-parts-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-033",
+   "candidate_type": "language-of-parts-mismatch",
+   "seeded_behavior": "The revealed English Lesson 1 transcript container is declared lang es.",
+   "expected_candidate": {
+    "candidate_type": "language-of-parts-mismatch",
+    "type": "language-of-parts-mismatch",
+    "selection_reason": "visible_passage_with_local_language_declaration"
+   },
+   "baseline_behavior": "Show transcript reveals the English Lesson 1 transcript, which inherits en.",
+   "why_semantic": "The transcript is the English narration of an English lesson.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-033",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis/lesson-1"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.lesson.transcript",
+     "mutation_property": "lang"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "language_samples",
+    "primary_evidence_key": "language_sample",
+    "selector_hint": "[data-testid=\"lesson-transcript\"]",
+    "attributes": {
+     "tag": "div",
+     "local_lang": "es"
+    },
+    "attribute_contains": {
+     "text": "This chart compares sales across four regions."
+    },
+    "context": {
+     "route": "/course/data-analysis/lesson-1",
+     "interaction": "activate Show transcript"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis/lesson-1 Lesson 1 page after activating Show transcript",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts",
+     "criterion": "3.1.2 Language of Parts"
+    }
+   ],
+   "validation_approach": "Acquire the Lesson 1 page after activating Show transcript through real UI actions with the clean and cp-sem-033 profiles, compare the artifacts, build the language-of-parts-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-060",
+   "candidate_type": "language-of-parts-mismatch",
+   "seeded_behavior": "The English saying Practice makes perfect quoted on the Spanish introduction page is declared lang es; the page stays lang es.",
+   "expected_candidate": {
+    "candidate_type": "language-of-parts-mismatch",
+    "type": "language-of-parts-mismatch",
+    "selection_reason": "visible_passage_with_local_language_declaration"
+   },
+   "baseline_behavior": "The Spanish-language introduction page (lang es) quotes the English saying Practice makes perfect, marked lang en.",
+   "why_semantic": "The quote is English inside an otherwise Spanish page.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-060",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/spanish/intro"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.spanish.intro.englishSaying",
+     "mutation_property": "lang"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "language_samples",
+    "primary_evidence_key": "language_sample",
+    "selector_hint": "[data-testid=\"english-saying\"]",
+    "attributes": {
+     "tag": "q",
+     "text": "Practice makes perfect",
+     "local_lang": "es"
+    },
+    "context": {
+     "route": "/course/spanish/intro",
+     "page_lang": "es"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/spanish/intro Spanish course introduction page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/language-of-parts",
+     "criterion": "3.1.2 Language of Parts"
+    }
+   ],
+   "validation_approach": "Acquire the Spanish course introduction page (initial state) through real UI actions with the clean and cp-sem-060 profiles, compare the artifacts, build the language-of-parts-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  }
+ ]
+}

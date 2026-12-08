@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate Decrease amount by 10 euros",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"decrease-amount\"]",
+        "data_testid": "decrease-amount",
+        "dom_path": "main#main-content>div>div>form>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(1)",
+        "text": "Decrease amount by 10 euros",
+        "accessible_name": "Decrease amount by 10 euros",
+        "button_type": "button",
+        "tag_name": "button"
+      }
+    }
+  }
+]

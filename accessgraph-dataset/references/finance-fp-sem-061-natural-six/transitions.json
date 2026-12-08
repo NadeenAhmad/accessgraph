@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate Show more statements",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"show-more-statements\"]",
+        "data_testid": "show-more-statements",
+        "dom_path": "main#main-content>div>div>section:nth-of-type(3)>button",
+        "text": "Show more statements",
+        "accessible_name": "Show more statements",
+        "button_type": "button",
+        "tag_name": "button"
+      }
+    }
+  }
+]

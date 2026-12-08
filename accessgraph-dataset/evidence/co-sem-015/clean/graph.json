@@ -1,0 +1,81 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:63138/products",
+      "route": "/products",
+      "title": "Products | Brightlane Checkout",
+      "html_hash": "6faee2d3c83176ddf123e89fc8deb2b5ec8f3afe9a69ae80ebd8e27e5ff3faa9",
+      "dom_identity_hash": "4efb77322fd21f4b856a23e77d24130928f8aa422f9e8b4c7d9673949cb0ce4f",
+      "stable_state_key": "f3a911885c9b1baea971b71e01945bae2d6f09b3c4444d3786f5637381bd1749",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S001",
+      "focused_state_name": "products"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:63138/products",
+      "route": "/products",
+      "title": "Productos | Brightlane Checkout",
+      "html_hash": "a68289f1aa3bb8e29d8f0388517303a05311b91f8fabd4debcba72e11e3ec80d",
+      "dom_identity_hash": "b0d6441a2c903f769a9ee2f4f26e0ff8925b9a49b88d0883951a1d633ef35a8f",
+      "stable_state_key": "f9e52f879c64342cbf9c3f72960f58fc1644c1d012a145eca2546d20fdc63d2e",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "Choose Spanish products language",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"products-language-es\"]",
+          "data_testid": "products-language-es",
+          "dom_path": "button#products-language-es",
+          "text": "Spanish",
+          "accessible_name": "Spanish",
+          "button_type": "button",
+          "role": "button",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S007",
+      "focused_state_name": "products_spanish"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "Choose Spanish products language",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"products-language-es\"]",
+          "data_testid": "products-language-es",
+          "dom_path": "button#products-language-es",
+          "text": "Spanish",
+          "accessible_name": "Spanish",
+          "button_type": "button",
+          "role": "button",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "checkout-flow",
+    "benchmark_name": "controlled-local-spas-checkout-flow",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

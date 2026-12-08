@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate Leave",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"leave-dialog-confirm\"]",
+        "data_testid": "leave-dialog-confirm",
+        "dom_path": "main#main-content>div>div:nth-of-type(2)>div>div>button:nth-of-type(1)",
+        "text": "Leave",
+        "accessible_name": "Leave",
+        "button_type": "button",
+        "tag_name": "button"
+      }
+    }
+  }
+]

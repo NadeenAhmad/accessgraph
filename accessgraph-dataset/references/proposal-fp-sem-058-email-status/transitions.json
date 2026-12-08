@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate current Profile navigation",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"nav-profile\"]",
+        "data_testid": "nav-profile",
+        "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(5)>a",
+        "href": "/profile",
+        "text": "Profile",
+        "accessible_name": "Profile",
+        "tag_name": "a"
+      }
+    }
+  }
+]

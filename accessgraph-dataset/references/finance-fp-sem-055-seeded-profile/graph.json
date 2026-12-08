@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:58274/accounts",
+      "route": "/accounts",
+      "title": "Accounts overview | Fennick Bank",
+      "html_hash": "c0de192e1d205a97fc38afa019e00e281baff26bb6c272dc945b0d758c762d0b",
+      "dom_identity_hash": "d5427ebc04cfde361aa74510077c523f91ef1ffddca4ebc0c778d4bd0a6f86f3",
+      "stable_state_key": "6991c01b368aaf52a7aff430f458330c054de4d442c4e13f92323475b872b495",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S001",
+      "focused_state_name": "accounts-clean-profile-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:58274/profile",
+      "route": "/profile",
+      "title": "Profile and settings | Fennick Bank",
+      "html_hash": "0e86cc125ae122ce65ba510247dbed019e245249d07f0637b99efde65123e642",
+      "dom_identity_hash": "24d223fd484ab5262c7af8f6627e1277a290a58f242c2aab03df1ee961dcd2fc",
+      "stable_state_key": "ce12c0d1f0131f1cb2a4dd16adddab8c66258a139a63dcf02f300c9a9c2e9116",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Profile in primary navigation",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"nav-profile\"]",
+          "data_testid": "nav-profile",
+          "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(5)>a",
+          "href": "/profile",
+          "text": "Profile",
+          "accessible_name": "Profile",
+          "tag_name": "a"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S007",
+      "focused_state_name": "result"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Profile in primary navigation",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"nav-profile\"]",
+          "data_testid": "nav-profile",
+          "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(5)>a",
+          "href": "/profile",
+          "text": "Profile",
+          "accessible_name": "Profile",
+          "tag_name": "a"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "finance-portal",
+    "benchmark_name": "clean-reference-finance-fp-sem-055-seeded-profile",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

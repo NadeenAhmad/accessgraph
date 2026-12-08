@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:58274/help",
+      "route": "/help",
+      "title": "Help and support | Fennick Bank",
+      "html_hash": "28cb5a79b4cb96e7cd638441dd32524aff0d275f8121a606f1949f7e1c8e96ce",
+      "dom_identity_hash": "b21dddde6a6c006c4dac81916b017591df6c9933d74d425488e6e9db6666da05",
+      "stable_state_key": "1bc14d2707bf3f46b1841695fbb6dc055bafb38fa70b7aba30009a8cad533926",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S008",
+      "focused_state_name": "help-clean-accounts-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:58274/accounts",
+      "route": "/accounts",
+      "title": "Accounts overview | Fennick Bank",
+      "html_hash": "7c96be7327ee2c3ad1c66d2df21f2ffe52657d696e3202d65a159508141a17a0",
+      "dom_identity_hash": "d5427ebc04cfde361aa74510077c523f91ef1ffddca4ebc0c778d4bd0a6f86f3",
+      "stable_state_key": "6991c01b368aaf52a7aff430f458330c054de4d442c4e13f92323475b872b495",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Accounts in primary navigation",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"nav-accounts\"]",
+          "data_testid": "nav-accounts",
+          "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(1)>a",
+          "href": "/accounts",
+          "text": "Accounts",
+          "accessible_name": "Accounts",
+          "tag_name": "a"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S001",
+      "focused_state_name": "result"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Accounts in primary navigation",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"nav-accounts\"]",
+          "data_testid": "nav-accounts",
+          "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(1)>a",
+          "href": "/accounts",
+          "text": "Accounts",
+          "accessible_name": "Accounts",
+          "tag_name": "a"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "finance-portal",
+    "benchmark_name": "clean-reference-finance-fp-sem-057-seeded-accounts",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

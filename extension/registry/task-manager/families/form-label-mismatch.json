@@ -1,0 +1,146 @@
+{
+  "candidate_type": "form-label-mismatch",
+  "variants": [
+    {
+      "variant_id": "tm-sem-111",
+      "candidate_type": "form-label-mismatch",
+      "app": "task-manager",
+      "profile": "task-manager-tm-sem-111",
+      "workflow_state": "TM-S7 /tasks Edit Review consent wording dialog",
+      "baseline_behavior": "The inspection-only Edit dialog labels the populated read-only existing-task field Task title.",
+      "seeded_behavior": "Keep the selected task, field value, read-only state, dialog description, controls, route, and behavior unchanged, but change only the field label and derived accessible name to New task title.",
+      "why_semantic": "The field displays the selected existing task and cannot collect a replacement title, while its label describes entry of a new task title.",
+      "expected_candidate": {
+        "candidate_type": "form-label-mismatch",
+        "type": "form-label-mismatch",
+        "selection_reason": "form_control_with_label_and_context_evidence",
+        "selector_hint": "input#edit-task-title-field-task-review-copy",
+        "label": "New task title"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": ["TM-S7"],
+        "routes": ["/tasks"]
+      },
+      "mutation_targets": [
+        {
+          "subject": "taskManager.editDialog.titleFieldLabel",
+          "mutation_property": "labelText"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "form_controls",
+        "primary_evidence_key": "form_control",
+        "selector_hint": "input#edit-task-title-field-task-review-copy",
+        "control": {
+          "id": "edit-task-title-field-task-review-copy"
+        },
+        "attributes": {
+          "tag": "input",
+          "type": "text",
+          "id": "edit-task-title-field-task-review-copy",
+          "accessible_name": "New task title",
+          "label": "New task title",
+          "wrapping_label": "New task title",
+          "readonly": true,
+          "disabled": false,
+          "required": false,
+          "has_value": true
+        },
+        "candidate_evidence": {
+          "primary": {
+            "form_control": {
+              "selector": "input#edit-task-title-field-task-review-copy",
+              "tag": "input",
+              "type": "text",
+              "id": "edit-task-title-field-task-review-copy",
+              "accessible_name": "New task title",
+              "label": "New task title",
+              "wrapping_label": "New task title",
+              "readonly": true,
+              "disabled": false,
+              "required": false,
+              "has_value": true
+            }
+          },
+          "supporting": {
+            "labels": [
+              {
+                "text": "New task title",
+                "relationship_type": "labels",
+                "method": "for",
+                "text_segments": ["New task title"]
+              }
+            ],
+            "parent_form": {
+              "accessible_name": "Task selected: Review consent wording. New task title Priority Cancel Save"
+            },
+            "structure": {
+              "nearest_heading": {
+                "selector": "h2#edit-task-dialog-title-task-review-copy",
+                "text": "Edit Review consent wording"
+              }
+            },
+            "form_label_context_v1": {
+              "schema_version": "form_label_context_v1",
+              "control": {
+                "selector": "input#edit-task-title-field-task-review-copy",
+                "tag": "input",
+                "type": "text",
+                "id": "edit-task-title-field-task-review-copy",
+                "required": false,
+                "disabled": false,
+                "readonly": true,
+                "value_state": "filled"
+              },
+              "labeling": {
+                "visible_label": "New task title",
+                "computed_accessible_name": "New task title",
+                "label_element_text": "New task title",
+                "label_sources": [
+                  {
+                    "text": "New task title",
+                    "relationship_type": "labels",
+                    "method": "for",
+                    "text_segments": ["New task title"]
+                  }
+                ],
+                "visible_label_in_accessible_name": true
+              },
+              "field_purpose_evidence": {
+                "type": "text",
+                "id": "edit-task-title-field-task-review-copy",
+                "form_context": {
+                  "accessible_name": "Task selected: Review consent wording. New task title Priority Cancel Save"
+                },
+                "form_step_or_route_context": {
+                  "route": "/tasks",
+                  "title": "All tasks | Task Manager Benchmark",
+                  "section_heading": "Edit Review consent wording"
+                }
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/tasks",
+          "canonical_state": "TM-S7",
+          "purpose_evidence": "The exact read-only filled field, task-specific ID, Edit heading, selected-task form name, route, and state establish inspection of the existing Review consent wording task."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+          "criterion": "1.3.1 Info and Relationships"
+        }
+      ],
+      "validation_approach": "Acquire clean and task-manager-tm-sem-111 at TM-S7, verify only the native label text and derived textbox name change, preserve the exact existing-task value and inspection-only behavior in browser checks, and recover only the seeded field through its stable identity, native association, read-only filled state, Edit heading, selected-task form context, route, and canonical state."
+    }
+  ]
+}

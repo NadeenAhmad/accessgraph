@@ -1,0 +1,21 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "Activate Office supplies",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"product-category-tab-office-supplies\"]",
+        "data_testid": "product-category-tab-office-supplies",
+        "dom_path": "button#office-supplies-tab",
+        "text": "Office supplies",
+        "accessible_name": "Office supplies",
+        "button_type": "button",
+        "role": "tab",
+        "tag_name": "button"
+      }
+    }
+  }
+]

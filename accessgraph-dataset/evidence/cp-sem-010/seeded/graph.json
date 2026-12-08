@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:58243/grades",
+      "route": "/grades",
+      "title": "Grades - Autumn term | Halden Academy",
+      "html_hash": "01918e518274577a2bc80cd4b9bf5e2015ab6cccfb82103f38bd0e9e1230aa6b",
+      "dom_identity_hash": "642999b6db9478e6daeb1191d1f2ab77d740c4e278a4e8acd5ec99f2397a2216",
+      "stable_state_key": "11dd750e11de8c191850d9d625d4b6b773bce3129e8a687cd965c0cd1405e3c8",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S009",
+      "focused_state_name": "grades"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "course-portal-seeded",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}

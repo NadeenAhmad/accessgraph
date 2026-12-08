@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:58274/transactions?account=everyday",
+      "route": "/transactions",
+      "title": "Everyday account transactions | Fennick Bank",
+      "html_hash": "33e1d4c4a4bf8921379fdb34a51cebf22bdbf19670f16748e50e0cf764b0b54b",
+      "dom_identity_hash": "3a5718872c8ec82c0ec1cb9662b01df8897ff597883ff19a87992baf76ff02e4",
+      "stable_state_key": "b264aa094100c393e44831d789afcdcbcb43abe34662811033526f33a1914c09",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S002",
+      "focused_state_name": "transactions-clean-rent-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:58274/transfer",
+      "route": "/transfer",
+      "title": "Send a transfer | Fennick Bank",
+      "html_hash": "54b82875d37a6a951dcfaf9a77f55a3ea0edc3b0a59803b69d9c9fd566ff3739",
+      "dom_identity_hash": "8825ec4d50a7f99af492085432768230c3168786e9deb7c98c22262006879d1b",
+      "stable_state_key": "fcc583b0ee55608d02ced6ade83c2cbdebeffc1f5b8c917ab1f6375f8021a306",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Repeat Rent",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"repeat-rent\"]",
+          "data_testid": "repeat-rent",
+          "dom_path": "main#main-content>div>div>section:nth-of-type(3)>ul>li:nth-of-type(1)>button",
+          "text": "Repeat this transfer",
+          "accessible_name": "Repeat this transfer",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S003",
+      "focused_state_name": "result"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Repeat Rent",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"repeat-rent\"]",
+          "data_testid": "repeat-rent",
+          "dom_path": "main#main-content>div>div>section:nth-of-type(3)>ul>li:nth-of-type(1)>button",
+          "text": "Repeat this transfer",
+          "accessible_name": "Repeat this transfer",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "finance-portal",
+    "benchmark_name": "clean-reference-finance-fp-sem-060-clean-rent",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

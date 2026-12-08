@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate Next lesson",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"next-lesson\"]",
+        "data_testid": "next-lesson",
+        "dom_path": "main#main-content>div>nav:nth-of-type(2)>a:nth-of-type(2)",
+        "href": "/course/data-analysis/lesson-3",
+        "text": "Next lesson",
+        "accessible_name": "Next lesson",
+        "tag_name": "a"
+      }
+    }
+  }
+]

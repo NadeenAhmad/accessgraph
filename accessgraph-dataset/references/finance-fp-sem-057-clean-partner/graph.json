@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:51634/help",
+      "route": "/help",
+      "title": "Help and support | Fennick Bank",
+      "html_hash": "28cb5a79b4cb96e7cd638441dd32524aff0d275f8121a606f1949f7e1c8e96ce",
+      "dom_identity_hash": "062c4027b121ebb7c38556a276767e41ff218eefb3cbbc36da1ee915529a71d1",
+      "stable_state_key": "cadc01a992e81f2d927c53a162bc7afe2fbf7d8777c522b4a099f2bacf7e4ccb",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S008",
+      "focused_state_name": "help-clean-partner-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "https://insurance.fennick-partner.example/",
+      "route": "/",
+      "title": "Fennick insurance partner",
+      "html_hash": "9c1bedc78de78701e3cc3044f871d60eeb577795bb5dd8288992b06ad5563165",
+      "dom_identity_hash": "9384218d7971e9c83b85269d5dbd72b505ec0f0345742abe29c0e318241107aa",
+      "stable_state_key": "bef563416c7535981d7aa5627a85563af82bcaedc74e0e9f477a79882489413c",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate insurance partner link",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"insurance-partner-link\"]",
+          "data_testid": "insurance-partner-link",
+          "dom_path": "main#main-content>div>div>section:nth-of-type(5)>p:nth-of-type(2)>a",
+          "href": "https://insurance.fennick-partner.example/",
+          "text": "Visit our insurance partner (opens partner site)",
+          "accessible_name": "Visit our insurance partner (opens partner site)",
+          "tag_name": "a"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-X001",
+      "focused_state_name": "result"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate insurance partner link",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"insurance-partner-link\"]",
+          "data_testid": "insurance-partner-link",
+          "dom_path": "main#main-content>div>div>section:nth-of-type(5)>p:nth-of-type(2)>a",
+          "href": "https://insurance.fennick-partner.example/",
+          "text": "Visit our insurance partner (opens partner site)",
+          "accessible_name": "Visit our insurance partner (opens partner site)",
+          "tag_name": "a"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "finance-portal",
+    "benchmark_name": "clean-reference-finance-fp-sem-057-clean-partner",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "candidate_type": "heading-not-descriptive",
+  "variants": [
+    {
+      "variant_id": "tm-sem-005",
+      "candidate_type": "heading-not-descriptive",
+      "app": "task-manager",
+      "profile": "task-manager-tm-sem-005",
+      "workflow_state": "TM-S13 /tasks/completed after deleting Archive crawl notes",
+      "baseline_behavior": "After deleting the only completed task, the empty Completed tasks view is headed No completed tasks and explains where completed tasks will appear.",
+      "seeded_behavior": "Keep the completed filter, empty list, description, navigation, route, and behavior unchanged, but replace only the empty-state heading with No active tasks.",
+      "why_semantic": "The Completed filter is current and its empty section contains no completed tasks, while the local empty-state heading incorrectly identifies active tasks.",
+      "expected_candidate": {
+        "candidate_type": "heading-not-descriptive",
+        "type": "heading-not-descriptive",
+        "selection_reason": "heading_with_section_context_evidence"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": ["TM-S13"],
+        "routes": ["/tasks/completed"]
+      },
+      "mutation_targets": [
+        {
+          "subject": "taskManager.completed.emptyHeading",
+          "mutation_property": "textContent"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "headings",
+        "primary_evidence_key": "heading",
+        "selector_hint": "[data-testid=\"empty-state-heading\"]",
+        "attributes": {
+          "tag": "h3",
+          "text": "No active tasks",
+          "accessible_name": "No active tasks",
+          "level": 3
+        },
+        "candidate_evidence": {
+          "primary": {
+            "heading": {
+              "selector": "h3:nth-of-type(1)",
+              "tag": "h3",
+              "text": "No active tasks",
+              "level": 3,
+              "accessible_name": "No active tasks"
+            }
+          },
+          "supporting": {
+            "page": {
+              "title": "Completed tasks | Task Manager Benchmark"
+            },
+            "state_current_navigation_v1": {
+              "schema_version": "state_current_navigation_v1",
+              "source_bucket": "links",
+              "items": [
+                {
+                  "kind": "link",
+                  "tag": "a",
+                  "text": "Completed",
+                  "accessible_name": "Completed",
+                  "href": "/tasks/completed",
+                  "aria_current": "page",
+                  "visible": true,
+                  "navigation_landmark": {
+                    "tag": "nav",
+                    "accessible_name": "Task filters"
+                  }
+                }
+              ]
+            },
+            "context": {
+              "nearby_text": "Completed tasks will appear here after they are marked done.",
+              "parent_text": "No active tasksCompleted tasks will appear here after they are marked done.",
+              "section_heading": "Completed tasks"
+            },
+            "structure": {
+              "parent_tag": "div",
+              "nearest_landmark": {
+                "tag": "section",
+                "accessible_name": "Completed tasks"
+              },
+              "nearest_heading": {
+                "tag": "h2",
+                "text": "Completed tasks",
+                "selector": "h2#task-view-heading"
+              }
+            },
+            "heading_outline": {
+              "schema_version": "heading_outline_v1",
+              "normalized_text_duplicate_count": 1,
+              "window": [
+                {
+                  "position": "previous",
+                  "level": 2,
+                  "tag": "h2",
+                  "text": "Completed tasks",
+                  "accessible_name": "Completed tasks"
+                },
+                {
+                  "position": "current",
+                  "level": 3,
+                  "tag": "h3",
+                  "text": "No active tasks",
+                  "accessible_name": "No active tasks"
+                }
+              ]
+            },
+            "heading_scoped_content": {
+              "schema_version": "heading_scoped_content_v1",
+              "source": "nearest_landmark_text_sample",
+              "source_element_ref": {
+                "bucket": "landmarks",
+                "selector": "section:nth-of-type(1)",
+                "tag": "section"
+              },
+              "text_excerpt": "Completed tasks 0 completed tasks visible Create task No active tasks Completed tasks will appear here after they are marked done."
+            }
+          }
+        },
+        "context": {
+          "route": "/tasks/completed",
+          "canonical_state": "TM-S13",
+          "purpose_evidence": "The Completed route and canonical completed-empty state, preceding Completed tasks H2, zero completed-task count, and unchanged empty-state description establish that the H3 describes the empty Completed view rather than the genuine Active view."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Acquire clean and task-manager-tm-sem-005 through the same TM-S11 to TM-S13 deletion transition, verify only the H3 text and directly derived AX heading name change, build production heading candidates, and recover only the seeded Completed-empty H3 through its exact identity, level, Completed section context, route, and canonical state."
+    },
+    {
+      "variant_id": "tm-sem-104",
+      "candidate_type": "heading-not-descriptive",
+      "app": "task-manager",
+      "profile": "task-manager-tm-sem-104",
+      "workflow_state": "TM-S7 /tasks Edit Review consent wording dialog",
+      "baseline_behavior": "Activating Edit for Review consent wording opens the existing-task dialog with the H2 Edit Review consent wording, the description Task selected: Review consent wording., populated read-only Task title and Priority fields, Cancel, and a disabled Save control.",
+      "seeded_behavior": "Keep the selected task, dialog description, read-only field values, labels, controls, route, and behavior unchanged, but replace only the Edit-dialog H2 text with Create task.",
+      "why_semantic": "The exact dialog contains and describes the existing Review consent wording task while its heading incorrectly identifies the workflow as creating a new task.",
+      "expected_candidate": {
+        "candidate_type": "heading-not-descriptive",
+        "type": "heading-not-descriptive",
+        "selection_reason": "heading_with_section_context_evidence"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": ["TM-S7"],
+        "routes": ["/tasks"]
+      },
+      "mutation_targets": [
+        {
+          "subject": "taskManager.editDialog.heading",
+          "mutation_property": "textContent"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "headings",
+        "primary_evidence_key": "heading",
+        "selector_hint": "h2#edit-task-dialog-title-task-review-copy",
+        "attributes": {
+          "tag": "h2",
+          "text": "Create task",
+          "accessible_name": "Create task",
+          "level": 2
+        },
+        "candidate_evidence": {
+          "primary": {
+            "heading": {
+              "selector": "h2#edit-task-dialog-title-task-review-copy",
+              "tag": "h2",
+              "text": "Create task",
+              "level": 2,
+              "accessible_name": "Create task"
+            }
+          },
+          "supporting": {
+            "page": {
+              "title": "All tasks | Task Manager Benchmark"
+            },
+            "state_current_navigation_v1": {
+              "schema_version": "state_current_navigation_v1",
+              "source_bucket": "links",
+              "items": [
+                {
+                  "kind": "link",
+                  "tag": "a",
+                  "text": "All",
+                  "accessible_name": "All",
+                  "href": "/tasks",
+                  "aria_current": "page",
+                  "visible": true,
+                  "navigation_landmark": {
+                    "tag": "nav",
+                    "accessible_name": "Task filters"
+                  }
+                }
+              ]
+            },
+            "heading_scope": {
+              "schema_version": "heading_scope_v1",
+              "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+              "text_excerpt": "Task selected: Review consent wording. Task title Task title text Priority Priority text Cancel Save",
+              "truncated": false,
+              "content_counts": {
+                "paragraphs": 1,
+                "buttons": 2,
+                "form_controls": 2,
+                "labels": 2
+              },
+              "sampled_items": [
+                {
+                  "kind": "paragraph",
+                  "tag": "p",
+                  "selector": "p#edit-task-dialog-description-task-review-copy",
+                  "text": "Task selected: Review consent wording."
+                },
+                {
+                  "kind": "label",
+                  "tag": "label",
+                  "text": "Task title"
+                },
+                {
+                  "kind": "form_control",
+                  "tag": "input",
+                  "selector": "input#edit-task-title-field-task-review-copy",
+                  "text": "Task title text"
+                },
+                {
+                  "kind": "label",
+                  "tag": "label",
+                  "text": "Priority"
+                },
+                {
+                  "kind": "form_control",
+                  "tag": "input",
+                  "text": "Priority text"
+                },
+                {
+                  "kind": "button",
+                  "tag": "button",
+                  "text": "Cancel"
+                },
+                {
+                  "kind": "button",
+                  "tag": "button",
+                  "text": "Save"
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/tasks",
+          "canonical_state": "TM-S7",
+          "purpose_evidence": "The stable Edit-dialog heading ID names task-review-copy, while the unchanged description, task-specific title field, Priority field, Cancel action, and disabled Save control establish an existing-task inspection workflow rather than the genuine empty Create dialog."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Acquire clean and task-manager-tm-sem-104 at TM-S7, verify only the task-specific H2 text and the directly derived dialog and heading AX names change, build production heading candidates, and recover only the seeded Edit-dialog H2 through its exact identity, level, existing-task description, scoped form and actions, current All navigation, route, and canonical state."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:62920/help",
+      "route": "/help",
+      "title": "Help | Halden Academy",
+      "html_hash": "96e2b51fb5880bf45be8c18dd0bf0af18ea3478e8dc017fa315cb8d3a34a194c",
+      "dom_identity_hash": "efab06194bc44f10a8146d6034dc5c18910fcffce8f0eba5aa8b6d0ca628bc1f",
+      "stable_state_key": "89c8cc1521c6f5ea8d0d14b6f4c28bbe24843b7fd00be78c924f393714a126f6",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S011",
+      "focused_state_name": "help"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "course-portal-seeded",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}

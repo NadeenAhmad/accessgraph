@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:61859/tasks",
+      "route": "/tasks",
+      "title": "All tasks | Task Manager Benchmark",
+      "html_hash": "e8161655b890ed089318e870a2cc8dbfbcb8a040f74d42770aa1f8738b351c86",
+      "dom_identity_hash": "68797b016bbdb0d246bb585360c3a059c431217723ddb95b3ac816fae3018bd5",
+      "stable_state_key": "6bea73ba86b7d824d066cf760b4767b3a7d289e5719b081de32b7f0da271848a",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "TM-S7",
+      "focused_state_name": "tm_s7_edit_dialog_open"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "task-manager",
+    "benchmark_name": "Task Manager Phase A clean acquisition",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}

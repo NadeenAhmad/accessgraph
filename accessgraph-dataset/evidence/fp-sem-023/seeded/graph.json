@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:55701/help",
+      "route": "/help",
+      "title": "Help and support | Fennick Bank",
+      "html_hash": "003fdade0d4160fbb1baa1a50ea0cd85f45b31c1fd7faf8facd8f08faa858617",
+      "dom_identity_hash": "35a91800ece221084dad5058323328b3a33eb7f4512c1e0fbfc78970eb760a1f",
+      "stable_state_key": "3d10a39eb32548eb02a6903beeac7c9fe3f17685a54d81072f5a1c111c706d92",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S008",
+      "focused_state_name": "help"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "finance-portal",
+    "benchmark_name": "finance-portal-help-finance-portal-fp-sem-023",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate Copy link",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"share-copy-link\"]",
+        "data_testid": "share-copy-link",
+        "dom_path": "ul#share-menu>li:nth-of-type(1)",
+        "text": "Copy link",
+        "accessible_name": "Copy link",
+        "role": "menuitem",
+        "tag_name": "li"
+      }
+    }
+  }
+]

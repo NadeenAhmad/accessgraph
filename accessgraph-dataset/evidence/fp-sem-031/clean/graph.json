@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:61644/transfer/review",
+      "route": "/transfer/review",
+      "title": "Review your transfer | Fennick Bank",
+      "html_hash": "0efff511b57abffe8ec92ced7094188ea611b9d86f04f83dd031661c6a8975e9",
+      "dom_identity_hash": "5e8b390815258c420bbc7484dc2afb41ff1781a9c9c10e932eb11a3151a5cd41",
+      "stable_state_key": "699d2ea6703f504f073370dad73ed3f8b4b27bd93e60a0211edded717ef74f81",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S004",
+      "focused_state_name": "transfer-review"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "finance-portal",
+    "benchmark_name": "finance-portal-transfer-review-finance-portal-clean",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}

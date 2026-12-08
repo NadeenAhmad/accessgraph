@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:52213/details",
+      "route": "/details",
+      "title": "Booking details | Booking Scheduler Benchmark",
+      "html_hash": "ac23fc5876a6ac2ce0034bfa41e6d80be034abb925543add6b85f9856ccbb851",
+      "dom_identity_hash": "efad9e47b8a1d9f405231965212614e9b942156cdc9f64247ab9c7382911af19",
+      "stable_state_key": "9c71513ec2230ba19a9d37de00957dc1ce89d330ccd9cf0891eb0a720a24bb5c",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "BS-S003",
+      "focused_state_name": "details-submit"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:52213/review",
+      "route": "/review",
+      "title": "Review appointment | Booking Scheduler Benchmark",
+      "html_hash": "db3a9d31d00e28ded246bbcd5e4c28f13e100e37e66107281b8fc010ea4c83da",
+      "dom_identity_hash": "0956766307ea0ef854c841aec7103c9f65b8214e4ba19ede27da0b73858b2efa",
+      "stable_state_key": "df901f98d47e067262c806ba21bef2e5d4136b2831ff6214217ae2481e695969",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Continue to review",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"details-submit\"]",
+          "data_testid": "details-submit",
+          "dom_path": "div#root>div>main>div:nth-of-type(2)>section>form>button",
+          "text": "Continue to review",
+          "accessible_name": "Continue to review",
+          "button_type": "submit",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "BS-S004",
+      "focused_state_name": "review-unconfirmed"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Continue to review",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"details-submit\"]",
+          "data_testid": "details-submit",
+          "dom_path": "div#root>div>main>div:nth-of-type(2)>section>form>button",
+          "text": "Continue to review",
+          "accessible_name": "Continue to review",
+          "button_type": "submit",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "booking-scheduler",
+    "benchmark_name": "booking-bs-sem-123-clean",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

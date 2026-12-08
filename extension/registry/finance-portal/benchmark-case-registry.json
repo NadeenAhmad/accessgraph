@@ -1,0 +1,29 @@
+{
+  "description": "Controlled benchmark recovery registry for implemented Finance Portal (Fennick Bank) cases.",
+  "schema_version": "benchmark-case-registry-v1",
+  "benchmark_generation": "controlled-local-spas-extension",
+  "family_files": [
+    "families/aria-state-mismatch.json",
+    "families/autocomplete-purpose-mismatch.json",
+    "families/button-label-mismatch.json",
+    "families/error-message-mismatch.json",
+    "families/form-label-mismatch.json",
+    "families/heading-not-descriptive.json",
+    "families/image-alt-not-descriptive.json",
+    "families/landmark-purpose-mismatch.json",
+    "families/lang-mismatch.json",
+    "families/language-of-parts-mismatch.json",
+    "families/link-text-mismatch.json",
+    "families/page-title-not-descriptive.json",
+    "families/table-header-association-mismatch.json",
+    "families/video-captions-inaccurate.json",
+    "families/widget-label-purpose-mismatch.json"
+  ],
+  "explicit_seeded_configurations": [],
+  "notes": [
+    "Same schema as benchmarks/registry; loaded with load_benchmark_registry(path).",
+    "Runtime profile membership is owned by the SPA benchmark layer; each case profile finance-portal-<case id> activates exactly one seed.",
+    "The clean runtime profile finance-portal-clean is intentionally not a scoreable seeded configuration.",
+    "Ground-truth fields are for scoring only and must stay out of crawler input, runtime behavior and model prompts."
+  ]
+}

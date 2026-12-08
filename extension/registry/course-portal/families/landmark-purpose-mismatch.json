@@ -1,0 +1,168 @@
+{
+ "candidate_type": "landmark-purpose-mismatch",
+ "variants": [
+  {
+   "variant_id": "cp-sem-027",
+   "candidate_type": "landmark-purpose-mismatch",
+   "seeded_behavior": "The search landmark around the course search field is named Newsletter sign-up.",
+   "expected_candidate": {
+    "candidate_type": "landmark-purpose-mismatch",
+    "type": "landmark-purpose-mismatch",
+    "selection_reason": "visible_landmark_with_role_and_context_evidence"
+   },
+   "baseline_behavior": "The search landmark around the course search field is named Course search.",
+   "why_semantic": "It contains the Search courses field and a Search button; the site has no newsletter form.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-027",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/catalog"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.catalog.search",
+     "mutation_property": "accessible_name"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "landmarks",
+    "primary_evidence_key": "landmark",
+    "selector_hint": "[data-testid=\"course-search\"]",
+    "attributes": {
+     "tag": "form",
+     "aria_label": "Newsletter sign-up",
+     "accessible_name": "Newsletter sign-up",
+     "role": "search"
+    },
+    "context": {
+     "route": "/catalog",
+     "contents": "Search courses field and Search button"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/catalog Catalogue page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+     "criterion": "1.3.1 Info and Relationships"
+    },
+    {
+     "url": "https://www.w3.org/WAI/ARIA/apg/practices/landmark-regions/",
+     "technique": "ARIA landmark regions"
+    }
+   ],
+   "validation_approach": "Acquire the Catalogue page (initial state) through real UI actions with the clean and cp-sem-027 profiles, compare the artifacts, build the landmark-purpose-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-028",
+   "candidate_type": "landmark-purpose-mismatch",
+   "seeded_behavior": "The enrollment form landmark is named Payment details; its fields are unchanged.",
+   "expected_candidate": {
+    "candidate_type": "landmark-purpose-mismatch",
+    "type": "landmark-purpose-mismatch",
+    "selection_reason": "visible_landmark_with_role_and_context_evidence"
+   },
+   "baseline_behavior": "The named form landmark on the enrollment page is Enrollment details.",
+   "why_semantic": "The form collects name, email, student ID, date of birth, course language and consent; enrollment is free and has no payment fields.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-028",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/enroll"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.enroll.form",
+     "mutation_property": "accessible_name"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "landmarks",
+    "primary_evidence_key": "landmark",
+    "selector_hint": "[data-testid=\"enroll-form\"]",
+    "attributes": {
+     "tag": "form",
+     "aria_label": "Payment details",
+     "accessible_name": "Payment details"
+    },
+    "context": {
+     "route": "/enroll",
+     "contents": "Full name, Email, Student ID, Date of birth, Preferred course language, code of conduct"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/enroll Enroll page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+     "criterion": "1.3.1 Info and Relationships"
+    },
+    {
+     "url": "https://www.w3.org/WAI/ARIA/apg/practices/landmark-regions/",
+     "technique": "ARIA landmark regions"
+    }
+   ],
+   "validation_approach": "Acquire the Enroll page (initial state) through real UI actions with the clean and cp-sem-028 profiles, compare the artifacts, build the landmark-purpose-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-029",
+   "candidate_type": "landmark-purpose-mismatch",
+   "seeded_behavior": "The region around the lesson video player is named Course reviews.",
+   "expected_candidate": {
+    "candidate_type": "landmark-purpose-mismatch",
+    "type": "landmark-purpose-mismatch",
+    "selection_reason": "visible_landmark_with_role_and_context_evidence"
+   },
+   "baseline_behavior": "The region around the lesson video player is named Lesson video.",
+   "why_semantic": "The region contains only the lesson video, its player controls and the transcript button.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-029",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis/lesson-1"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.lesson.videoRegion",
+     "mutation_property": "accessible_name"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "landmarks",
+    "primary_evidence_key": "landmark",
+    "selector_hint": "[data-testid=\"lesson-video-region\"]",
+    "attributes": {
+     "tag": "section",
+     "aria_label": "Course reviews",
+     "accessible_name": "Course reviews"
+    },
+    "context": {
+     "route": "/course/data-analysis/lesson-1",
+     "contents": "Lesson 1 video, Play, Mute, Fullscreen, Show transcript"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis/lesson-1 Lesson 1 page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+     "criterion": "1.3.1 Info and Relationships"
+    },
+    {
+     "url": "https://www.w3.org/WAI/ARIA/apg/practices/landmark-regions/",
+     "technique": "ARIA landmark regions"
+    }
+   ],
+   "validation_approach": "Acquire the Lesson 1 page (initial state) through real UI actions with the clean and cp-sem-029 profiles, compare the artifacts, build the landmark-purpose-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  }
+ ]
+}

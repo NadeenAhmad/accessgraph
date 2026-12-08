@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "Open Cart",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"nav-cart\"]",
+        "data_testid": "nav-cart",
+        "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(2)>a",
+        "href": "/cart",
+        "text": "Cart",
+        "accessible_name": "Cart",
+        "tag_name": "a"
+      }
+    }
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:62161/catalog",
+      "route": "/catalog",
+      "title": "Course catalogue | Halden Academy",
+      "html_hash": "bed9698022c5019a5663396d72adc9701a3e7ac28308f060e249533065f437a3",
+      "dom_identity_hash": "f6ca21692e9e7380ae3935acbebc2293373d379e306be25cef089277375fdb79",
+      "stable_state_key": "67fa549f5c9792e84895806caf29ea2d5163ed9bdb7278e4bbeda837690c682b",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S001",
+      "focused_state_name": "catalog-sort-open"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:62161/catalog",
+      "route": "/catalog",
+      "title": "Course catalogue | Halden Academy",
+      "html_hash": "da664f4c3ed933acc8452c0a733fa7c24e8bbb4aa3b36392378d4a62352d252f",
+      "dom_identity_hash": "5f437d637fd8de92d929598b16e4b37064903464f12f8ecc5f81625489463bb4",
+      "stable_state_key": "ecee486bcd5c9d47023bd1b2989bc107b16c6675a8daa97d636c22182bae22e5",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Newest first",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"sort-option-newest\"]",
+          "data_testid": "sort-option-newest",
+          "dom_path": "ul#sort-menu>li:nth-of-type(1)",
+          "text": "Newest first",
+          "accessible_name": "Newest first",
+          "role": "menuitem",
+          "tag_name": "li"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S001",
+      "focused_state_name": "catalog-newest-first"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Newest first",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"sort-option-newest\"]",
+          "data_testid": "sort-option-newest",
+          "dom_path": "ul#sort-menu>li:nth-of-type(1)",
+          "text": "Newest first",
+          "accessible_name": "Newest first",
+          "role": "menuitem",
+          "tag_name": "li"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "clean-reference-course-newest-first",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

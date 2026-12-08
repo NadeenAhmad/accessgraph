@@ -1,0 +1,322 @@
+{
+ "candidate_type": "autocomplete-purpose-mismatch",
+ "variants": [
+  {
+   "variant_id": "cp-sem-054",
+   "candidate_type": "autocomplete-purpose-mismatch",
+   "seeded_behavior": "The Date of birth Day field declares autocomplete bday-month.",
+   "expected_candidate": {
+    "candidate_type": "autocomplete-purpose-mismatch",
+    "type": "autocomplete-purpose-mismatch",
+    "selection_reason": "control_with_autocomplete_and_purpose_context"
+   },
+   "baseline_behavior": "The Date of birth fields Day, Month and Year use bday-day, bday-month and bday-year.",
+   "why_semantic": "The field is labeled Day and accepts 1 to 31; Month has its own field with bday-month.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-054",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/enroll"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.enroll.birthDay",
+     "mutation_property": "autocomplete"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "form_controls",
+    "primary_evidence_key": "form_control",
+    "selector_hint": "[data-testid=\"enroll-birth-day\"]",
+    "control": {
+     "id": "birth-day"
+    },
+    "attributes": {
+     "tag": "input",
+     "type": "number",
+     "label": "Day",
+     "autocomplete": "bday-month"
+    },
+    "context": {
+     "route": "/enroll",
+     "fieldset": "Date of birth (optional)"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/enroll Enroll page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/identify-input-purpose",
+     "criterion": "1.3.5 Identify Input Purpose"
+    }
+   ],
+   "validation_approach": "Acquire the Enroll page (initial state) through real UI actions with the clean and cp-sem-054 profiles, compare the artifacts, build the autocomplete-purpose-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-077",
+   "candidate_type": "autocomplete-purpose-mismatch",
+   "seeded_behavior": "The Date of birth Year field keeps its number control, Year label, birthYear identity, and date-group context but declares autocomplete cc-exp-year.",
+   "expected_candidate": {
+    "candidate_type": "autocomplete-purpose-mismatch",
+    "type": "autocomplete-purpose-mismatch",
+    "selection_reason": "control_with_autocomplete_and_purpose_context"
+   },
+   "baseline_behavior": "The optional Date of birth fieldset contains separate Day, Month, and Year controls whose autocomplete purposes are bday-day, bday-month, and bday-year.",
+   "why_semantic": "The exact number input is labelled Year inside the Date of birth group beside Day and Month, while cc-exp-year identifies a payment-card expiration year. Both tokens are valid for number controls, so the fault is the contextual purpose rather than token syntax or control compatibility.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-077",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "benchmark_state_ids": [
+     "CP-S010"
+    ],
+    "routes": [
+     "/enroll"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.enroll.birthYear",
+     "mutation_property": "autocomplete"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "form_controls",
+    "primary_evidence_key": "form_control",
+    "selector_hint": "[data-testid=\"enroll-birth-year\"]",
+    "control": {
+     "id": "birth-year",
+     "name": "birthYear"
+    },
+    "attributes": {
+     "tag": "input",
+     "type": "number",
+     "label": "Year",
+     "accessible_name": "Year",
+     "autocomplete": "cc-exp-year"
+    },
+    "candidate_evidence": {
+     "primary": {
+      "form_control": {
+       "selector": "input#birth-year",
+       "tag": "input",
+       "type": "number",
+       "name": "birthYear",
+       "id": "birth-year",
+       "autocomplete": "cc-exp-year",
+       "required": false,
+       "accessible_name": "Year",
+       "label": "Year"
+      }
+     },
+     "supporting": {
+      "parent_form": {
+       "accessible_name": "Enrollment details"
+      },
+      "autocomplete_purpose_context_v1": {
+       "schema_version": "autocomplete_purpose_context_v1",
+       "control": {
+        "selector": "input#birth-year",
+        "tag": "input",
+        "type": "number",
+        "name": "birthYear",
+        "id": "birth-year",
+        "autocomplete": "cc-exp-year",
+        "required": false,
+        "value_state": "empty"
+       },
+       "labeling": {
+        "visible_label": "Year",
+        "computed_accessible_name": "Year",
+        "label_sources": [
+         {
+          "relationship_type": "labels",
+          "method": "for"
+         }
+        ]
+       },
+       "field_purpose_evidence": {
+        "input_type": "number",
+        "name": "birthYear",
+        "id": "birth-year",
+        "visible_label": "Year",
+        "computed_accessible_name": "Year",
+        "form_context": {
+         "accessible_name": "Enrollment details"
+        },
+        "form_step_or_route_context": {
+         "route": "/enroll",
+         "title": "Enroll | Halden Academy",
+         "section_heading": "Step 1 of 2: Your details"
+        },
+        "containing_form_group": {
+         "schema_version": "form_group_label_context_v1",
+         "group": {
+          "tag": "fieldset",
+          "role": "group",
+          "accessible_name": "Date of birth (optional)",
+          "legend": {
+           "text": "Date of birth (optional)"
+          },
+          "members": [
+           {
+            "tag": "input",
+            "type": "number",
+            "name": "birthDay",
+            "id": "birth-day",
+            "accessible_name": "Day",
+            "label": "Day"
+           },
+           {
+            "tag": "select",
+            "name": "birthMonth",
+            "id": "birth-month",
+            "accessible_name": "Month",
+            "label": "Month"
+           },
+           {
+            "tag": "input",
+            "type": "number",
+            "name": "birthYear",
+            "id": "birth-year",
+            "accessible_name": "Year",
+            "label": "Year"
+           }
+          ]
+         },
+         "members": [
+          {
+           "tag": "input",
+           "type": "number",
+           "name": "birthDay",
+           "id": "birth-day",
+           "accessible_name": "Day",
+           "label": "Day"
+          },
+          {
+           "tag": "select",
+           "name": "birthMonth",
+           "id": "birth-month",
+           "accessible_name": "Month",
+           "label": "Month"
+          },
+          {
+           "tag": "input",
+           "type": "number",
+           "name": "birthYear",
+           "id": "birth-year",
+           "accessible_name": "Year",
+           "label": "Year"
+          }
+         ],
+         "member_relationships": [
+          {
+           "type": "form_group_contains",
+           "method": "descendant",
+           "group": {
+            "selector": "fieldset:nth-of-type(1)",
+            "tag": "fieldset",
+            "role": "group",
+            "accessible_name": "Date of birth (optional)"
+           },
+           "member": {
+            "tag": "input",
+            "type": "number",
+            "name": "birthDay",
+            "id": "birth-day",
+            "accessible_name": "Day",
+            "label": "Day"
+           }
+          },
+          {
+           "type": "form_group_contains",
+           "method": "descendant",
+           "group": {
+            "selector": "fieldset:nth-of-type(1)",
+            "tag": "fieldset",
+            "role": "group",
+            "accessible_name": "Date of birth (optional)"
+           },
+           "member": {
+            "tag": "select",
+            "name": "birthMonth",
+            "id": "birth-month",
+            "accessible_name": "Month",
+            "label": "Month"
+           }
+          },
+          {
+           "type": "form_group_contains",
+           "method": "descendant",
+           "group": {
+            "selector": "fieldset:nth-of-type(1)",
+            "tag": "fieldset",
+            "role": "group",
+            "accessible_name": "Date of birth (optional)"
+           },
+           "member": {
+            "tag": "input",
+            "type": "number",
+            "name": "birthYear",
+            "id": "birth-year",
+            "accessible_name": "Year",
+            "label": "Year"
+           }
+          }
+         ],
+         "relationship_coverage": {
+          "expected_member_count": 3,
+          "included_relationship_count": 3,
+          "complete": true
+         },
+         "parent_form": {
+          "accessible_name": "Enrollment details"
+         }
+        }
+       },
+       "autocomplete_evidence": {
+        "raw_value": "cc-exp-year",
+        "tokens": [
+         "cc-exp-year"
+        ],
+        "section_tokens": [],
+        "context_tokens": [],
+        "purpose_token": "cc-exp-year",
+        "recognized_purpose": "payment card expiration year",
+        "token_category": "payment",
+        "is_known_token": true,
+        "unknown_tokens": []
+       }
+      }
+     }
+    },
+    "context": {
+     "route": "/enroll",
+     "fieldset": "Date of birth (optional)",
+     "form": "Enrollment details"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "CP-S010 /enroll Enroll page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#autofill",
+     "requirement": "bday-year and cc-exp-year are valid Numeric control-group autofill field names"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/identify-input-purpose",
+     "criterion": "1.3.5 Identify Input Purpose"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Techniques/failures/F107",
+     "failure": "F107"
+    }
+   ],
+   "validation_approach": "Acquire CP-S010 /enroll through real Chromium with clean, cp-sem-077, clean-after-seeded, and sibling cp-sem-054 profiles; verify an autocomplete-only mutation from bday-year to cc-exp-year; require complete native Date of birth fieldset evidence with Day, Month, and Year members; build production autocomplete-purpose candidates; and recover clean 0/1 and seeded 1/1 with strict identity, purpose-token, form, route, state, and group counterfactuals."
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "description": "Controlled benchmark recovery registry for implemented Course Portal (Halden Academy) extension cases.",
+ "schema_version": "benchmark-case-registry-v1",
+ "benchmark_generation": "controlled-local-spas-extension",
+ "benchmark_state_ids_by_route": {
+  "/catalog": "CP-S001",
+  "/my-courses": "CP-S002",
+  "/course/data-analysis": "CP-S003",
+  "/course/data-analysis/lesson-1": "CP-S004",
+  "/course/data-analysis/lesson-2": "CP-S005",
+  "/course/statistics": "CP-S006",
+  "/course/spanish": "CP-S007",
+  "/course/spanish/intro": "CP-S008",
+  "/grades": "CP-S009",
+  "/enroll": "CP-S010",
+  "/help": "CP-S011"
+ },
+ "family_files": [
+  "families/aria-state-mismatch.json",
+  "families/autocomplete-purpose-mismatch.json",
+  "families/button-label-mismatch.json",
+  "families/error-message-mismatch.json",
+  "families/form-label-mismatch.json",
+  "families/heading-not-descriptive.json",
+  "families/image-alt-not-descriptive.json",
+  "families/landmark-purpose-mismatch.json",
+  "families/lang-mismatch.json",
+  "families/language-of-parts-mismatch.json",
+  "families/link-text-mismatch.json",
+  "families/page-title-not-descriptive.json",
+  "families/table-header-association-mismatch.json",
+  "families/video-captions-inaccurate.json",
+  "families/widget-label-purpose-mismatch.json"
+ ],
+ "explicit_seeded_configurations": [],
+ "notes": [
+  "Runtime profile membership is owned by extension/apps/course-portal/src/benchmark/profiles.js, not this registry.",
+  "Single-case seeded configurations are synthesized by the student's registry loader from each variant's profile.",
+  "The clean runtime profile course-portal-clean is intentionally not listed as a scoreable seeded configuration.",
+  "Ground-truth fields are for scoring/evaluation only and must stay out of crawler input, runtime behavior, and model prompts."
+ ]
+}

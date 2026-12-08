@@ -1,0 +1,4909 @@
+{
+  "schema_version": "1",
+  "state_id": "state_0001",
+  "state_context": {
+    "depth": 1,
+    "parent_state": "state_0000",
+    "action_from_parent": {
+      "type": "focused_script_step",
+      "text": "activate View appointment"
+    }
+  },
+  "page": {
+    "url": "http://127.0.0.1:63528/services",
+    "title": "Select service | Booking Scheduler Benchmark",
+    "document_lang": "en",
+    "html_lang": "en",
+    "body_lang": null,
+    "page_lang": "en",
+    "body_text_sample": "AccessGraph local SPA benchmark Booking Scheduler Help & policies Select service Choose one deterministic service fixture before scheduling. Booking progress Service Current step Schedule Not available Details Not available Review Not available Confirmation Not available Choose a service Select one deterministic fixture service before scheduling. Appointment location Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Preparation information Available services Consultation 30 minutes ",
+    "body_text_length": 856
+  },
+  "referenced_elements": [
+    {
+      "element_id": "e_b74dd640",
+      "kind": "referenced",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/ul[1]/li[1]/label[1]",
+      "text": "Consultation 30 minutes Initial planning appointment for the benchmark fixture.",
+      "accessible_name": "Consultation30 minutesInitial planning appointment for the benchmark fixture.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 441.72,
+        "width": 730,
+        "height": 73
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Consultation30 minutesInitial planning appointment for the benchmark fixture.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<label for=\"service-svc-consultation\"><span class=\"service-name\">Consultation</span><span class=\"service-duration\">30 minutes</span><span class=\"service-description\">Initial planning appointment for the benchmark fixture.</span></label>",
+      "reference_type": "label-wrapper",
+      "text_segments": [
+        "Consultation",
+        "30 minutes",
+        "Initial planning appointment for the benchmark fixture."
+      ]
+    },
+    {
+      "element_id": "e_29f36f3e",
+      "kind": "referenced",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/ul[1]/li[2]/label[1]",
+      "text": "Repair assessment 45 minutes Assessment appointment with a longer fixed duration.",
+      "accessible_name": "Repair assessment45 minutesAssessment appointment with a longer fixed duration.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 561.72,
+        "width": 730,
+        "height": 73
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Repair assessment45 minutesAssessment appointment with a longer fixed duration.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<label for=\"service-svc-repair-assessment\"><span class=\"service-name\">Repair assessment</span><span class=\"service-duration\">45 minutes</span><span class=\"service-description\">Assessment appointment with a longer fixed duration.</span></label>",
+      "reference_type": "label-wrapper",
+      "text_segments": [
+        "Repair assessment",
+        "45 minutes",
+        "Assessment appointment with a longer fixed duration."
+      ]
+    },
+    {
+      "element_id": "e_0c3978d1",
+      "kind": "referenced",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/ul[1]/li[3]/label[1]",
+      "text": "Follow-up call 15 minutes Short follow-up appointment for contrast in the service list.",
+      "accessible_name": "Follow-up call15 minutesShort follow-up appointment for contrast in the service list.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 681.72,
+        "width": 730,
+        "height": 73
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Follow-up call15 minutesShort follow-up appointment for contrast in the service list.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<label for=\"service-svc-follow-up-call\"><span class=\"service-name\">Follow-up call</span><span class=\"service-duration\">15 minutes</span><span class=\"service-description\">Short follow-up appointment for contrast in the service list.</span></label>",
+      "reference_type": "label-wrapper",
+      "text_segments": [
+        "Follow-up call",
+        "15 minutes",
+        "Short follow-up appointment for contrast in the service list."
+      ]
+    },
+    {
+      "element_id": "e_a8bded16",
+      "kind": "referenced",
+      "tag": "legend",
+      "role": null,
+      "selector": "legend:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/legend[1]",
+      "text": "Available services",
+      "accessible_name": "Available services",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 393.72,
+        "width": 144.44,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "fieldset",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Consultation30 minutesInitial planning appointment for the benchmark fixture.Repair assessment45 minutesAssessment appointment with a longer fixed duration.Follow-up call15 minutesShort follow-up appointment for contrast in the service list.",
+        "parent_text": "Available servicesConsultation30 minutesInitial planning appointment for the benchmark fixture.Repair assessment45 minutesAssessment appointment with a longer fixed duration.Follow-up call15 minutesShort follow-up appointment for contrast in the service list.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<legend>Available services</legend>",
+      "reference_type": "legend"
+    },
+    {
+      "element_id": "e_b76568d5",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#service-selection-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[1]/h2[1]",
+      "text": "Choose a service",
+      "accessible_name": "Choose a service",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 161.72,
+        "width": 804,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Select one deterministic fixture service before scheduling.",
+        "parent_text": "Choose a serviceSelect one deterministic fixture service before scheduling.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<h2 id=\"service-selection-heading\">Choose a service</h2>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_3424e5b8",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#booking-summary-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/aside[1]/section[1]/h2[1]",
+      "text": "Booking summary",
+      "accessible_name": "Booking summary",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 929,
+        "y": 30.72,
+        "width": 282,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8ed5b90b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Booking summary",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceNo service selectedDurationNot selectedDateNo date selectedTimeNo time selected",
+        "parent_text": "Booking summaryServiceNo service selectedDurationNot selectedDateNo date selectedTimeNo time selected",
+        "section_heading": "Booking summary"
+      },
+      "raw_html": "<h2 id=\"booking-summary-heading\">Booking summary</h2>",
+      "reference_type": "aria-labelledby"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "links": [
+    {
+      "element_id": "e_7dd8bb0e",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/a[1]",
+      "text": "Help & policies",
+      "accessible_name": "Help & policies",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1112.47,
+        "y": -113,
+        "width": 117.53,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "nav",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0c310c90",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "General navigation",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Help & policies",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/help\">Help &amp; policies</a>",
+      "href": "/help",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/help",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    },
+    {
+      "element_id": "e_efd0d204",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/a[1]",
+      "text": "Preparation information",
+      "accessible_name": "Preparation information",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 341.72,
+        "width": 192.73,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ClinicHarbor Point ClinicLocation24 Cedar Lane, Northbridge",
+        "parent_text": "Appointment locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgePreparation information",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<a class=\"context-link\" data-testid=\"preparation-link\" href=\"/help#preparation\">Preparation information</a>",
+      "href": "/help#preparation",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/help#preparation",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    }
+  ],
+  "buttons": [
+    {
+      "element_id": "e_9b8a45bc",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/button[1]",
+      "text": "Continue to schedule",
+      "accessible_name": "Continue to schedule",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 788.72,
+        "width": 203.2,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(101, 113, 116)",
+        "background_color": "rgb(233, 238, 236)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Available servicesConsultation30 minutesInitial planning appointment for the benchmark fixture.Repair assessment45 minutesAssessment appointment with a longer fixed duration.Follow-up call15 minutesShort follow-up appointment for contrast in the serv",
+        "parent_text": "Booking progressServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot availableChoose a serviceSelect one deterministic fixture service before scheduling.Appointment locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgePreparation informationAvailable servicesConsultation30 minutesInitial planning appointment for the benchmark fixture.Repair assessment45 minutesAssessment appointment with a longer fixed duration.Follow-up call15 minutesShort",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<button type=\"button\" class=\"primary-action\" disabled=\"\" data-testid=\"continue-to-schedule\">Continue to schedule</button>",
+      "type": "button",
+      "value": "",
+      "disabled": true,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "forms": [],
+  "form_groups": [
+    {
+      "element_id": "e_95e8351f",
+      "kind": "form_group",
+      "tag": "fieldset",
+      "role": "group",
+      "selector": "fieldset:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]",
+      "text": "Available services Consultation 30 minutes Initial planning appointment for the benchmark fixture. Repair assessment 45 minutes Assessment appointment with a longer fixed duration. Follow-up call 15 minutes Short follow-up appointment for contrast in the service list.",
+      "accessible_name": "Available services",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 393.72,
+        "width": 804,
+        "height": 379
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Appointment locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgePreparation information Continue to schedule",
+        "parent_text": "Booking progressServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot availableChoose a serviceSelect one deterministic fixture service before scheduling.Appointment locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgePreparation informationAvailable servicesConsultation30 minutesInitial planning appointment for the benchmark fixture.Repair assessment45 minutesAssessment appointment with a longer fixed duration.Follow-up call15 minutesShort",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<fieldset class=\"service-fieldset\" data-testid=\"service-radio-group\"><legend>Available services</legend><ul class=\"service-list\" data-testid=\"service-list\"><li class=\"service-card\" data-testid=\"service-option-svc-consultation\"><input id=\"service-svc-consultation\" data-testid=\"service-radio-svc-consultation\" type=\"radio\" name=\"service\"><label for=\"service-svc-consultation\"><span class=\"service-name\">Consultation</span><span class=\"service-duration\">30 minutes</span><span class=\"service-descriptio",
+      "data_testid": "service-radio-group",
+      "description": null,
+      "naming_source": {
+        "type": "legend",
+        "element_id": "e_a8bded16",
+        "selector": "legend:nth-of-type(1)",
+        "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/legend[1]",
+        "tag": "legend",
+        "role": null,
+        "text": "Available services",
+        "data_testid": null
+      },
+      "legend": {
+        "element_id": "e_a8bded16",
+        "selector": "legend:nth-of-type(1)",
+        "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/legend[1]",
+        "tag": "legend",
+        "role": null,
+        "text": "Available services",
+        "data_testid": null
+      },
+      "parent_form": null,
+      "members": [
+        {
+          "element_id": "e_f6bb4a48",
+          "selector": "input#service-svc-consultation",
+          "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/ul[1]/li[1]/input[1]",
+          "tag": "input",
+          "role": "radio",
+          "type": "radio",
+          "name": "service",
+          "id": "service-svc-consultation",
+          "data_testid": "service-radio-svc-consultation",
+          "accessible_name": "Consultation30 minutesInitial planning appointment for the benchmark fixture.",
+          "label": "Consultation30 minutesInitial planning appointment for the benchmark fixture.",
+          "disabled": false,
+          "checked": false
+        },
+        {
+          "element_id": "e_5f2b33d6",
+          "selector": "input#service-svc-repair-assessment",
+          "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/ul[1]/li[2]/input[1]",
+          "tag": "input",
+          "role": "radio",
+          "type": "radio",
+          "name": "service",
+          "id": "service-svc-repair-assessment",
+          "data_testid": "service-radio-svc-repair-assessment",
+          "accessible_name": "Repair assessment45 minutesAssessment appointment with a longer fixed duration.",
+          "label": "Repair assessment45 minutesAssessment appointment with a longer fixed duration.",
+          "disabled": false,
+          "checked": false
+        },
+        {
+          "element_id": "e_359cafc1",
+          "selector": "input#service-svc-follow-up-call",
+          "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/ul[1]/li[3]/input[1]",
+          "tag": "input",
+          "role": "radio",
+          "type": "radio",
+          "name": "service",
+          "id": "service-svc-follow-up-call",
+          "data_testid": "service-radio-svc-follow-up-call",
+          "accessible_name": "Follow-up call15 minutesShort follow-up appointment for contrast in the service list.",
+          "label": "Follow-up call15 minutesShort follow-up appointment for contrast in the service list.",
+          "disabled": false,
+          "checked": false
+        }
+      ],
+      "member_coverage": {
+        "total_count": 3,
+        "included_count": 3,
+        "truncated": false,
+        "limit": 50
+      }
+    }
+  ],
+  "form_controls": [
+    {
+      "element_id": "e_f6bb4a48",
+      "kind": "form_control",
+      "tag": "input",
+      "role": null,
+      "selector": "input#service-svc-consultation",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/ul[1]/li[1]/input[1]",
+      "text": "",
+      "accessible_name": "Consultation30 minutesInitial planning appointment for the benchmark fixture.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 91,
+        "y": 445.72,
+        "width": 20,
+        "height": 20
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Consultation30 minutesInitial planning appointment for the benchmark fixture.",
+        "parent_text": "Consultation30 minutesInitial planning appointment for the benchmark fixture.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<input id=\"service-svc-consultation\" data-testid=\"service-radio-svc-consultation\" type=\"radio\" name=\"service\">",
+      "type": "radio",
+      "name": "service",
+      "id": "service-svc-consultation",
+      "label": "Consultation30 minutesInitial planning appointment for the benchmark fixture.",
+      "wrapping_label": null,
+      "placeholder": null,
+      "autocomplete": null,
+      "required": false,
+      "disabled": false,
+      "readonly": false,
+      "aria_invalid": null,
+      "invalid": false,
+      "native_validity": {
+        "valid": true,
+        "value_missing": false,
+        "type_mismatch": false,
+        "pattern_mismatch": false,
+        "too_long": false,
+        "too_short": false,
+        "range_underflow": false,
+        "range_overflow": false,
+        "step_mismatch": false,
+        "bad_input": false,
+        "custom_error": false
+      },
+      "parent_form": null,
+      "has_value": false,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_5f2b33d6",
+      "kind": "form_control",
+      "tag": "input",
+      "role": null,
+      "selector": "input#service-svc-repair-assessment",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/ul[1]/li[2]/input[1]",
+      "text": "",
+      "accessible_name": "Repair assessment45 minutesAssessment appointment with a longer fixed duration.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 91,
+        "y": 565.72,
+        "width": 20,
+        "height": 20
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Repair assessment45 minutesAssessment appointment with a longer fixed duration.",
+        "parent_text": "Repair assessment45 minutesAssessment appointment with a longer fixed duration.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<input id=\"service-svc-repair-assessment\" data-testid=\"service-radio-svc-repair-assessment\" type=\"radio\" name=\"service\">",
+      "type": "radio",
+      "name": "service",
+      "id": "service-svc-repair-assessment",
+      "label": "Repair assessment45 minutesAssessment appointment with a longer fixed duration.",
+      "wrapping_label": null,
+      "placeholder": null,
+      "autocomplete": null,
+      "required": false,
+      "disabled": false,
+      "readonly": false,
+      "aria_invalid": null,
+      "invalid": false,
+      "native_validity": {
+        "valid": true,
+        "value_missing": false,
+        "type_mismatch": false,
+        "pattern_mismatch": false,
+        "too_long": false,
+        "too_short": false,
+        "range_underflow": false,
+        "range_overflow": false,
+        "step_mismatch": false,
+        "bad_input": false,
+        "custom_error": false
+      },
+      "parent_form": null,
+      "has_value": false,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_359cafc1",
+      "kind": "form_control",
+      "tag": "input",
+      "role": null,
+      "selector": "input#service-svc-follow-up-call",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/ul[1]/li[3]/input[1]",
+      "text": "",
+      "accessible_name": "Follow-up call15 minutesShort follow-up appointment for contrast in the service list.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 91,
+        "y": 685.72,
+        "width": 20,
+        "height": 20
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Follow-up call15 minutesShort follow-up appointment for contrast in the service list.",
+        "parent_text": "Follow-up call15 minutesShort follow-up appointment for contrast in the service list.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<input id=\"service-svc-follow-up-call\" data-testid=\"service-radio-svc-follow-up-call\" type=\"radio\" name=\"service\">",
+      "type": "radio",
+      "name": "service",
+      "id": "service-svc-follow-up-call",
+      "label": "Follow-up call15 minutesShort follow-up appointment for contrast in the service list.",
+      "wrapping_label": null,
+      "placeholder": null,
+      "autocomplete": null,
+      "required": false,
+      "disabled": false,
+      "readonly": false,
+      "aria_invalid": null,
+      "invalid": false,
+      "native_validity": {
+        "valid": true,
+        "value_missing": false,
+        "type_mismatch": false,
+        "pattern_mismatch": false,
+        "too_long": false,
+        "too_short": false,
+        "range_underflow": false,
+        "range_overflow": false,
+        "step_mismatch": false,
+        "bad_input": false,
+        "custom_error": false
+      },
+      "parent_form": null,
+      "has_value": false,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "headings": [
+    {
+      "element_id": "e_ff686868",
+      "kind": "heading",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/h1[1]",
+      "text": "Select service",
+      "accessible_name": "Select service",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -72,
+        "width": 1180,
+        "height": 38.72
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "35.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8eb17d35",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Select service Choose one deterministic service fixture before scheduling. Booking progress Service Current step Schedule Not available Details Not available Review Not available Confirmation Not available Choose a service Select one deterministic fixture service before scheduling. Appointment location Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Preparation information Available services Consultation 30 minutes Initial planning appointment for the benchmark fixture. Repair ass",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Choose one deterministic service fixture before scheduling.",
+        "parent_text": "Select serviceChoose one deterministic service fixture before scheduling.",
+        "section_heading": "Select service"
+      },
+      "raw_html": "<h1 tabindex=\"-1\">Select service</h1>",
+      "level": 1,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Choose one deterministic service fixture before scheduling. Service Current step Schedule Not available Details Not available Review Not available Confirmation Not available Select one deterministic fixture service before scheduling. Preparation information",
+        "truncated": true,
+        "content_counts": {
+          "paragraphs": 2,
+          "list_items": 8,
+          "buttons": 1,
+          "links": 1,
+          "form_controls": 3,
+          "labels": 3,
+          "legends": 1,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 8,
+          "omitted_items": 11
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_194f784f",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Choose one deterministic service fixture before scheduling."
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_1163b5fd",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Service Current step"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_351ab48b",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "Schedule Not available"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_b6c6b8b5",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(3)",
+            "text": "Details Not available"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_d820f428",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(4)",
+            "text": "Review Not available"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_36dafcb6",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(5)",
+            "text": "Confirmation Not available"
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_98ae1161",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Select one deterministic fixture service before scheduling."
+          },
+          {
+            "kind": "link",
+            "element_id": "e_efd0d204",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Preparation information"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_b49f8830",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/h2[1]",
+      "text": "Booking progress",
+      "accessible_name": "Booking progress",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 30.72,
+        "width": 804,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "nav",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_ff686868",
+          "tag": "h1",
+          "text": "Select service",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot available",
+        "parent_text": "Booking progressServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<h2>Booking progress</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Service Current step Schedule Not available Details Not available Review Not available Confirmation Not available",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 5,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 5,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "list_item",
+            "element_id": "e_1163b5fd",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Service Current step"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_351ab48b",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "Schedule Not available"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_b6c6b8b5",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(3)",
+            "text": "Details Not available"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_d820f428",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(4)",
+            "text": "Review Not available"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_36dafcb6",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(5)",
+            "text": "Confirmation Not available"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_b76568d5",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#service-selection-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[1]/h2[1]",
+      "text": "Choose a service",
+      "accessible_name": "Choose a service",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 161.72,
+        "width": 804,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Select one deterministic fixture service before scheduling.",
+        "parent_text": "Choose a serviceSelect one deterministic fixture service before scheduling.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<h2 id=\"service-selection-heading\">Choose a service</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Select one deterministic fixture service before scheduling. Preparation information Available services Consultation 30 minutes Initial planning appointment for the benchmark fixture. Consultation30 minutesInitial planning appointment for the benchmark fixture. radio Consultation30 minutesInitial planning appointment for the benchmark fixture. Repair assessment 45 minutes Assessment appointment with a longer fixed duration. Repair assessment45 minutesAssessment appointment with a longer fixed dur",
+        "truncated": true,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 3,
+          "buttons": 1,
+          "links": 1,
+          "form_controls": 3,
+          "labels": 3,
+          "legends": 1,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 8,
+          "omitted_items": 5
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_98ae1161",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Select one deterministic fixture service before scheduling."
+          },
+          {
+            "kind": "link",
+            "element_id": "e_efd0d204",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Preparation information"
+          },
+          {
+            "kind": "legend",
+            "element_id": "e_a8bded16",
+            "tag": "legend",
+            "role": null,
+            "selector": "legend:nth-of-type(1)",
+            "text": "Available services"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_d16e8777",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Consultation 30 minutes Initial planning appointment for the benchmark fixture."
+          },
+          {
+            "kind": "form_control",
+            "element_id": "e_f6bb4a48",
+            "tag": "input",
+            "role": null,
+            "selector": "input#service-svc-consultation",
+            "text": "Consultation30 minutesInitial planning appointment for the benchmark fixture. radio"
+          },
+          {
+            "kind": "label",
+            "element_id": "e_b74dd640",
+            "tag": "label",
+            "role": null,
+            "selector": "label:nth-of-type(1)",
+            "text": "Consultation30 minutesInitial planning appointment for the benchmark fixture."
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_15854e5d",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "Repair assessment 45 minutes Assessment appointment with a longer fixed duration."
+          },
+          {
+            "kind": "form_control",
+            "element_id": "e_5f2b33d6",
+            "tag": "input",
+            "role": null,
+            "selector": "input#service-svc-repair-assessment",
+            "text": "Repair assessment45 minutesAssessment appointment with a longer fixed duration. radio"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_c52e614d",
+      "kind": "heading",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/h3[1]",
+      "text": "Appointment location",
+      "accessible_name": "Appointment location",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 243.72,
+        "width": 804,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b76568d5",
+          "tag": "h2",
+          "text": "Choose a service",
+          "selector": "h2#service-selection-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ClinicHarbor Point ClinicLocation24 Cedar Lane, Northbridge",
+        "parent_text": "Appointment locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgePreparation information",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<h3>Appointment location</h3>",
+      "level": 3,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Preparation information Available services Consultation 30 minutes Initial planning appointment for the benchmark fixture. Consultation30 minutesInitial planning appointment for the benchmark fixture. radio Consultation30 minutesInitial planning appointment for the benchmark fixture. Repair assessment 45 minutes Assessment appointment with a longer fixed duration. Repair assessment45 minutesAssessment appointment with a longer fixed duration. radio Repair assessment45 minutesAssessment appointme",
+        "truncated": true,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 3,
+          "buttons": 1,
+          "links": 1,
+          "form_controls": 3,
+          "labels": 3,
+          "legends": 1,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 8,
+          "omitted_items": 4
+        },
+        "sampled_items": [
+          {
+            "kind": "link",
+            "element_id": "e_efd0d204",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Preparation information"
+          },
+          {
+            "kind": "legend",
+            "element_id": "e_a8bded16",
+            "tag": "legend",
+            "role": null,
+            "selector": "legend:nth-of-type(1)",
+            "text": "Available services"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_d16e8777",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Consultation 30 minutes Initial planning appointment for the benchmark fixture."
+          },
+          {
+            "kind": "form_control",
+            "element_id": "e_f6bb4a48",
+            "tag": "input",
+            "role": null,
+            "selector": "input#service-svc-consultation",
+            "text": "Consultation30 minutesInitial planning appointment for the benchmark fixture. radio"
+          },
+          {
+            "kind": "label",
+            "element_id": "e_b74dd640",
+            "tag": "label",
+            "role": null,
+            "selector": "label:nth-of-type(1)",
+            "text": "Consultation30 minutesInitial planning appointment for the benchmark fixture."
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_15854e5d",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "Repair assessment 45 minutes Assessment appointment with a longer fixed duration."
+          },
+          {
+            "kind": "form_control",
+            "element_id": "e_5f2b33d6",
+            "tag": "input",
+            "role": null,
+            "selector": "input#service-svc-repair-assessment",
+            "text": "Repair assessment45 minutesAssessment appointment with a longer fixed duration. radio"
+          },
+          {
+            "kind": "label",
+            "element_id": "e_29f36f3e",
+            "tag": "label",
+            "role": null,
+            "selector": "label:nth-of-type(1)",
+            "text": "Repair assessment45 minutesAssessment appointment with a longer fixed duration."
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_3424e5b8",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#booking-summary-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/aside[1]/section[1]/h2[1]",
+      "text": "Booking summary",
+      "accessible_name": "Booking summary",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 929,
+        "y": 30.72,
+        "width": 282,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8ed5b90b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Booking summary",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceNo service selectedDurationNot selectedDateNo date selectedTimeNo time selected",
+        "parent_text": "Booking summaryServiceNo service selectedDurationNot selectedDateNo date selectedTimeNo time selected",
+        "section_heading": "Booking summary"
+      },
+      "raw_html": "<h2 id=\"booking-summary-heading\">Booking summary</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 0,
+          "omitted_items": 0
+        },
+        "sampled_items": []
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "element_id": "e_0495570a",
+      "kind": "landmark",
+      "tag": "header",
+      "role": null,
+      "selector": "header:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]",
+      "text": "AccessGraph local SPA benchmark Booking Scheduler Help & policies",
+      "accessible_name": "AccessGraph local SPA benchmark Booking Scheduler Help & policies",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -143,
+        "width": 1180,
+        "height": 51
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Select serviceChoose one deterministic service fixture before scheduling.Booking progressServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot availableChoose a serviceSelect one deterministic fixture service",
+        "parent_text": "AccessGraph local SPA benchmarkBooking SchedulerHelp & policiesSelect serviceChoose one deterministic service fixture before scheduling.Booking progressServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot availableChoose a serviceSelect one deterministic fixture service before scheduling.Appointment locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgePreparation informationAvailable servicesConsultation30 minutesInitial planning appointmen",
+        "section_heading": ""
+      },
+      "raw_html": "<header class=\"app-header\"><div><p class=\"eyebrow\">AccessGraph local SPA benchmark</p><p class=\"app-name\">Booking Scheduler</p></div><nav class=\"global-nav\" aria-label=\"General navigation\" data-testid=\"general-navigation\"><a href=\"/help\">Help &amp; policies</a></nav></header>",
+      "text_sample": "AccessGraph local SPA benchmark Booking Scheduler Help & policies"
+    },
+    {
+      "element_id": "e_0c310c90",
+      "kind": "landmark",
+      "tag": "nav",
+      "role": null,
+      "selector": "nav:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]",
+      "text": "Help & policies",
+      "accessible_name": "General navigation",
+      "aria_label": "General navigation",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1112.47,
+        "y": -113,
+        "width": 117.53,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "header",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph local SPA benchmarkBooking Scheduler",
+        "parent_text": "AccessGraph local SPA benchmarkBooking SchedulerHelp & policies",
+        "section_heading": ""
+      },
+      "raw_html": "<nav class=\"global-nav\" aria-label=\"General navigation\" data-testid=\"general-navigation\"><a href=\"/help\">Help &amp; policies</a></nav>",
+      "text_sample": "Help & policies"
+    },
+    {
+      "element_id": "e_8eb17d35",
+      "kind": "landmark",
+      "tag": "main",
+      "role": null,
+      "selector": "main:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]",
+      "text": "Select service Choose one deterministic service fixture before scheduling. Booking progress Service Current step Schedule Not available Details Not available Review Not available Confirmation Not available Choose a service Select one deterministic fixture service before scheduling. Appointment location Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Preparation information Available services Consultation 30 minutes Initial planning appointment for the benchmark fixture. Repair ass",
+      "accessible_name": "Select service Choose one deterministic service fixture before scheduling. Booking progress Service Current step Schedule Not available Details Not available Review Not available Confirmation Not available Choose a service Select one deterministic fixture service before scheduling. Appointment location Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Preparation information Available services Consultation 30 minutes Initial planning appointment for the benchmark fixture. Repair ass",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -72,
+        "width": 1180,
+        "height": 921.72
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph local SPA benchmarkBooking SchedulerHelp & policies",
+        "parent_text": "AccessGraph local SPA benchmarkBooking SchedulerHelp & policiesSelect serviceChoose one deterministic service fixture before scheduling.Booking progressServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot availableChoose a serviceSelect one deterministic fixture service before scheduling.Appointment locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgePreparation informationAvailable servicesConsultation30 minutesInitial planning appointmen",
+        "section_heading": "Select service"
+      },
+      "raw_html": "<main class=\"main-content\" data-testid=\"route-services\"><div class=\"route-heading\"><h1 tabindex=\"-1\">Select service</h1><p>Choose one deterministic service fixture before scheduling.</p></div><div class=\"route-layout route-layout-with-aside\"><section class=\"service-section\" aria-labelledby=\"service-selection-heading\" data-testid=\"service-selection-region\"><nav class=\"step-progress\" aria-label=\"Booking progress\" data-testid=\"booking-progress\"><h2>Booking progress</h2><ol><li class=\"progress-step ",
+      "text_sample": "Select service Choose one deterministic service fixture before scheduling. Booking progress Service Current step Schedule Not available Details Not available Review Not available Confirmation Not available Choose a service Select one deterministic fixture service before scheduling. Appointment location Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Preparation information Available services Consultation 30 minutes Initial planning appointment for the benchmark fixture. Repair ass"
+    },
+    {
+      "element_id": "e_a255b10b",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]",
+      "text": "Booking progress Service Current step Schedule Not available Details Not available Review Not available Confirmation Not available Choose a service Select one deterministic fixture service before scheduling. Appointment location Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Preparation information Available services Consultation 30 minutes Initial planning appointment for the benchmark fixture. Repair assessment 45 minutes Assessment appointment with a longer fixed duration. Fol",
+      "accessible_name": "Choose a service",
+      "aria_label": null,
+      "aria_labelledby": "service-selection-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 11.72,
+        "width": 842,
+        "height": 838
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_ff686868",
+          "tag": "h1",
+          "text": "Select service",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Booking summaryServiceNo service selectedDurationNot selectedDateNo date selectedTimeNo time selected",
+        "parent_text": "Booking progressServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot availableChoose a serviceSelect one deterministic fixture service before scheduling.Appointment locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgePreparation informationAvailable servicesConsultation30 minutesInitial planning appointment for the benchmark fixture.Repair assessment45 minutesAssessment appointment with a longer fixed duration.Follow-up call15 minutesShort",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<section class=\"service-section\" aria-labelledby=\"service-selection-heading\" data-testid=\"service-selection-region\"><nav class=\"step-progress\" aria-label=\"Booking progress\" data-testid=\"booking-progress\"><h2>Booking progress</h2><ol><li class=\"progress-step is-current\" aria-current=\"step\" data-state=\"current\" data-testid=\"booking-progress-services\"><span class=\"progress-label\">Service</span><span class=\"progress-state\">Current step</span></li><li class=\"progress-step is-unavailable\" data-state=\"",
+      "text_sample": "Booking progress Service Current step Schedule Not available Details Not available Review Not available Confirmation Not available Choose a service Select one deterministic fixture service before scheduling. Appointment location Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Preparation information Available services Consultation 30 minutes Initial planning appointment for the benchmark fixture. Repair assessment 45 minutes Assessment appointment with a longer fixed duration. Fol"
+    },
+    {
+      "element_id": "e_344153f9",
+      "kind": "landmark",
+      "tag": "nav",
+      "role": null,
+      "selector": "nav:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]",
+      "text": "Booking progress Service Current step Schedule Not available Details Not available Review Not available Confirmation Not available",
+      "accessible_name": "Booking progress",
+      "aria_label": "Booking progress",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 30.72,
+        "width": 804,
+        "height": 115
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_ff686868",
+          "tag": "h1",
+          "text": "Select service",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Choose a serviceSelect one deterministic fixture service before scheduling.",
+        "parent_text": "Booking progressServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot availableChoose a serviceSelect one deterministic fixture service before scheduling.Appointment locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgePreparation informationAvailable servicesConsultation30 minutesInitial planning appointment for the benchmark fixture.Repair assessment45 minutesAssessment appointment with a longer fixed duration.Follow-up call15 minutesShort",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<nav class=\"step-progress\" aria-label=\"Booking progress\" data-testid=\"booking-progress\"><h2>Booking progress</h2><ol><li class=\"progress-step is-current\" aria-current=\"step\" data-state=\"current\" data-testid=\"booking-progress-services\"><span class=\"progress-label\">Service</span><span class=\"progress-state\">Current step</span></li><li class=\"progress-step is-unavailable\" data-state=\"unavailable\" data-testid=\"booking-progress-schedule\"><span class=\"progress-label\">Schedule</span><span class=\"progre",
+      "text_sample": "Booking progress Service Current step Schedule Not available Details Not available Review Not available Confirmation Not available"
+    },
+    {
+      "element_id": "e_21b69c62",
+      "kind": "landmark",
+      "tag": "aside",
+      "role": null,
+      "selector": "aside:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/aside[1]",
+      "text": "Booking summary Service No service selected Duration Not selected Date No date selected Time No time selected",
+      "accessible_name": "Current booking summary",
+      "aria_label": "Current booking summary",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 11.72,
+        "width": 320,
+        "height": 282
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Booking progressServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot availableChoose a serviceSelect one deterministic fixture service before scheduling.Appointment locationClinicHarbor Point ClinicLocation24",
+        "parent_text": "Booking progressServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot availableChoose a serviceSelect one deterministic fixture service before scheduling.Appointment locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgePreparation informationAvailable servicesConsultation30 minutesInitial planning appointment for the benchmark fixture.Repair assessment45 minutesAssessment appointment with a longer fixed duration.Follow-up call15 minutesShort",
+        "section_heading": "Booking summary"
+      },
+      "raw_html": "<aside class=\"route-aside\" aria-label=\"Current booking summary\"><section class=\"booking-summary\" aria-labelledby=\"booking-summary-heading\" data-testid=\"booking-summary\"><h2 id=\"booking-summary-heading\">Booking summary</h2><dl><div><dt>Service</dt><dd data-testid=\"summary-service\">No service selected</dd></div><div><dt>Duration</dt><dd data-testid=\"summary-duration\">Not selected</dd></div><div><dt>Date</dt><dd data-testid=\"summary-date\">No date selected</dd></div><div><dt>Time</dt><dd data-testid",
+      "text_sample": "Booking summary Service No service selected Duration Not selected Date No date selected Time No time selected"
+    },
+    {
+      "element_id": "e_8ed5b90b",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/aside[1]/section[1]",
+      "text": "Booking summary Service No service selected Duration Not selected Date No date selected Time No time selected",
+      "accessible_name": "Booking summary",
+      "aria_label": null,
+      "aria_labelledby": "booking-summary-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 11.72,
+        "width": 320,
+        "height": 282
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "aside",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Booking summaryServiceNo service selectedDurationNot selectedDateNo date selectedTimeNo time selected",
+        "section_heading": "Booking summary"
+      },
+      "raw_html": "<section class=\"booking-summary\" aria-labelledby=\"booking-summary-heading\" data-testid=\"booking-summary\"><h2 id=\"booking-summary-heading\">Booking summary</h2><dl><div><dt>Service</dt><dd data-testid=\"summary-service\">No service selected</dd></div><div><dt>Duration</dt><dd data-testid=\"summary-duration\">Not selected</dd></div><div><dt>Date</dt><dd data-testid=\"summary-date\">No date selected</dd></div><div><dt>Time</dt><dd data-testid=\"summary-slot\">No time selected</dd></div></dl></section>",
+      "text_sample": "Booking summary Service No service selected Duration Not selected Date No date selected Time No time selected"
+    }
+  ],
+  "tables": [],
+  "language_samples": [
+    {
+      "element_id": "e_175e1237",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/p[1]",
+      "text": "AccessGraph local SPA benchmark",
+      "accessible_name": "AccessGraph local SPA benchmark",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -143,
+        "width": 205.19,
+        "height": 18
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(95, 109, 116)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "13.6px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0495570a",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "AccessGraph local SPA benchmark Booking Scheduler Help & policies",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Booking Scheduler",
+        "parent_text": "AccessGraph local SPA benchmarkBooking Scheduler",
+        "section_heading": ""
+      },
+      "raw_html": "<p class=\"eyebrow\">AccessGraph local SPA benchmark</p>",
+      "language_text": "AccessGraph local SPA benchmark",
+      "word_count": 4,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_ab7aac38",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/p[2]",
+      "text": "Booking Scheduler",
+      "accessible_name": "Booking Scheduler",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -120,
+        "width": 205.19,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0495570a",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "AccessGraph local SPA benchmark Booking Scheduler Help & policies",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph local SPA benchmark",
+        "parent_text": "AccessGraph local SPA benchmarkBooking Scheduler",
+        "section_heading": ""
+      },
+      "raw_html": "<p class=\"app-name\">Booking Scheduler</p>",
+      "language_text": "Booking Scheduler",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_ff686868",
+      "kind": "language_sample",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/h1[1]",
+      "text": "Select service",
+      "accessible_name": "Select service",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -72,
+        "width": 1180,
+        "height": 38.72
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "35.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8eb17d35",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Select service Choose one deterministic service fixture before scheduling. Booking progress Service Current step Schedule Not available Details Not available Review Not available Confirmation Not available Choose a service Select one deterministic fixture service before scheduling. Appointment location Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Preparation information Available services Consultation 30 minutes Initial planning appointment for the benchmark fixture. Repair ass",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Choose one deterministic service fixture before scheduling.",
+        "parent_text": "Select serviceChoose one deterministic service fixture before scheduling.",
+        "section_heading": "Select service"
+      },
+      "raw_html": "<h1 tabindex=\"-1\">Select service</h1>",
+      "language_text": "Select service",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_194f784f",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/p[1]",
+      "text": "Choose one deterministic service fixture before scheduling.",
+      "accessible_name": "Choose one deterministic service fixture before scheduling.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": -27.28,
+        "width": 1180,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 107, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8eb17d35",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Select service Choose one deterministic service fixture before scheduling. Booking progress Service Current step Schedule Not available Details Not available Review Not available Confirmation Not available Choose a service Select one deterministic fixture service before scheduling. Appointment location Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Preparation information Available services Consultation 30 minutes Initial planning appointment for the benchmark fixture. Repair ass",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_ff686868",
+          "tag": "h1",
+          "text": "Select service",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Select service",
+        "parent_text": "Select serviceChoose one deterministic service fixture before scheduling.",
+        "section_heading": "Select service"
+      },
+      "raw_html": "<p>Choose one deterministic service fixture before scheduling.</p>",
+      "language_text": "Choose one deterministic service fixture before scheduling.",
+      "word_count": 7,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_b49f8830",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/h2[1]",
+      "text": "Booking progress",
+      "accessible_name": "Booking progress",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 30.72,
+        "width": 804,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "nav",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_ff686868",
+          "tag": "h1",
+          "text": "Select service",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot available",
+        "parent_text": "Booking progressServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<h2>Booking progress</h2>",
+      "language_text": "Booking progress",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_1163b5fd",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[1]",
+      "text": "Service Current step",
+      "accessible_name": "Service Current step",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 61.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(233, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ScheduleNot available",
+        "parent_text": "ServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-current\" aria-current=\"step\" data-state=\"current\" data-testid=\"booking-progress-services\"><span class=\"progress-label\">Service</span><span class=\"progress-state\">Current step</span></li>",
+      "language_text": "Service Current step",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_351ab48b",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[2]",
+      "text": "Schedule Not available",
+      "accessible_name": "Schedule Not available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 231.8,
+        "y": 61.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(242, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceCurrent step DetailsNot available",
+        "parent_text": "ServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-unavailable\" data-state=\"unavailable\" data-testid=\"booking-progress-schedule\"><span class=\"progress-label\">Schedule</span><span class=\"progress-state\">Not available</span></li>",
+      "language_text": "Schedule Not available",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_b6c6b8b5",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(3)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[3]",
+      "text": "Details Not available",
+      "accessible_name": "Details Not available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 394.59,
+        "y": 61.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(242, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ScheduleNot available ReviewNot available",
+        "parent_text": "ServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-unavailable\" data-state=\"unavailable\" data-testid=\"booking-progress-details\"><span class=\"progress-label\">Details</span><span class=\"progress-state\">Not available</span></li>",
+      "language_text": "Details Not available",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_d820f428",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(4)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[4]",
+      "text": "Review Not available",
+      "accessible_name": "Review Not available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 557.39,
+        "y": 61.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(242, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "DetailsNot available ConfirmationNot available",
+        "parent_text": "ServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-unavailable\" data-state=\"unavailable\" data-testid=\"booking-progress-review\"><span class=\"progress-label\">Review</span><span class=\"progress-state\">Not available</span></li>",
+      "language_text": "Review Not available",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_36dafcb6",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(5)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[5]",
+      "text": "Confirmation Not available",
+      "accessible_name": "Confirmation Not available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 720.19,
+        "y": 61.72,
+        "width": 152.81,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(242, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ReviewNot available",
+        "parent_text": "ServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-unavailable\" data-state=\"unavailable\" data-testid=\"booking-progress-confirmation\"><span class=\"progress-label\">Confirmation</span><span class=\"progress-state\">Not available</span></li>",
+      "language_text": "Confirmation Not available",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_b76568d5",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#service-selection-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[1]/h2[1]",
+      "text": "Choose a service",
+      "accessible_name": "Choose a service",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 161.72,
+        "width": 804,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Select one deterministic fixture service before scheduling.",
+        "parent_text": "Choose a serviceSelect one deterministic fixture service before scheduling.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<h2 id=\"service-selection-heading\">Choose a service</h2>",
+      "language_text": "Choose a service",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_98ae1161",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[1]/p[1]",
+      "text": "Select one deterministic fixture service before scheduling.",
+      "accessible_name": "Select one deterministic fixture service before scheduling.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 193.72,
+        "width": 804,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 107, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b76568d5",
+          "tag": "h2",
+          "text": "Choose a service",
+          "selector": "h2#service-selection-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Choose a service",
+        "parent_text": "Choose a serviceSelect one deterministic fixture service before scheduling.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<p>Select one deterministic fixture service before scheduling.</p>",
+      "language_text": "Select one deterministic fixture service before scheduling.",
+      "word_count": 7,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_c52e614d",
+      "kind": "language_sample",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/h3[1]",
+      "text": "Appointment location",
+      "accessible_name": "Appointment location",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 243.72,
+        "width": 804,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b76568d5",
+          "tag": "h2",
+          "text": "Choose a service",
+          "selector": "h2#service-selection-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ClinicHarbor Point ClinicLocation24 Cedar Lane, Northbridge",
+        "parent_text": "Appointment locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgePreparation information",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<h3>Appointment location</h3>",
+      "language_text": "Appointment location",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_a8bded16",
+      "kind": "language_sample",
+      "tag": "legend",
+      "role": null,
+      "selector": "legend:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/legend[1]",
+      "text": "Available services",
+      "accessible_name": "Available services",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 393.72,
+        "width": 144.44,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "fieldset",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Consultation30 minutesInitial planning appointment for the benchmark fixture.Repair assessment45 minutesAssessment appointment with a longer fixed duration.Follow-up call15 minutesShort follow-up appointment for contrast in the service list.",
+        "parent_text": "Available servicesConsultation30 minutesInitial planning appointment for the benchmark fixture.Repair assessment45 minutesAssessment appointment with a longer fixed duration.Follow-up call15 minutesShort follow-up appointment for contrast in the service list.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<legend>Available services</legend>",
+      "language_text": "Available services",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_d16e8777",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/ul[1]/li[1]",
+      "text": "Consultation 30 minutes Initial planning appointment for the benchmark fixture.",
+      "accessible_name": "Consultation 30 minutes Initial planning appointment for the benchmark fixture.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 424.72,
+        "width": 804,
+        "height": 108
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Repair assessment45 minutesAssessment appointment with a longer fixed duration.",
+        "parent_text": "Consultation30 minutesInitial planning appointment for the benchmark fixture.Repair assessment45 minutesAssessment appointment with a longer fixed duration.Follow-up call15 minutesShort follow-up appointment for contrast in the service list.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"service-card\" data-testid=\"service-option-svc-consultation\"><input id=\"service-svc-consultation\" data-testid=\"service-radio-svc-consultation\" type=\"radio\" name=\"service\"><label for=\"service-svc-consultation\"><span class=\"service-name\">Consultation</span><span class=\"service-duration\">30 minutes</span><span class=\"service-description\">Initial planning appointment for the benchmark fixture.</span></label></li>",
+      "language_text": "Consultation 30 minutes Initial planning appointment for the benchmark fixture.",
+      "word_count": 10,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_b74dd640",
+      "kind": "language_sample",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/ul[1]/li[1]/label[1]",
+      "text": "Consultation 30 minutes Initial planning appointment for the benchmark fixture.",
+      "accessible_name": "Consultation30 minutesInitial planning appointment for the benchmark fixture.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 441.72,
+        "width": 730,
+        "height": 73
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Consultation30 minutesInitial planning appointment for the benchmark fixture.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<label for=\"service-svc-consultation\"><span class=\"service-name\">Consultation</span><span class=\"service-duration\">30 minutes</span><span class=\"service-description\">Initial planning appointment for the benchmark fixture.</span></label>",
+      "language_text": "Consultation 30 minutes Initial planning appointment for the benchmark fixture.",
+      "word_count": 10,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_15854e5d",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/ul[1]/li[2]",
+      "text": "Repair assessment 45 minutes Assessment appointment with a longer fixed duration.",
+      "accessible_name": "Repair assessment 45 minutes Assessment appointment with a longer fixed duration.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 544.72,
+        "width": 804,
+        "height": 108
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Consultation30 minutesInitial planning appointment for the benchmark fixture. Follow-up call15 minutesShort follow-up appointment for contrast in the service list.",
+        "parent_text": "Consultation30 minutesInitial planning appointment for the benchmark fixture.Repair assessment45 minutesAssessment appointment with a longer fixed duration.Follow-up call15 minutesShort follow-up appointment for contrast in the service list.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"service-card\" data-testid=\"service-option-svc-repair-assessment\"><input id=\"service-svc-repair-assessment\" data-testid=\"service-radio-svc-repair-assessment\" type=\"radio\" name=\"service\"><label for=\"service-svc-repair-assessment\"><span class=\"service-name\">Repair assessment</span><span class=\"service-duration\">45 minutes</span><span class=\"service-description\">Assessment appointment with a longer fixed duration.</span></label></li>",
+      "language_text": "Repair assessment 45 minutes Assessment appointment with a longer fixed duration.",
+      "word_count": 11,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_29f36f3e",
+      "kind": "language_sample",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/ul[1]/li[2]/label[1]",
+      "text": "Repair assessment 45 minutes Assessment appointment with a longer fixed duration.",
+      "accessible_name": "Repair assessment45 minutesAssessment appointment with a longer fixed duration.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 561.72,
+        "width": 730,
+        "height": 73
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Repair assessment45 minutesAssessment appointment with a longer fixed duration.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<label for=\"service-svc-repair-assessment\"><span class=\"service-name\">Repair assessment</span><span class=\"service-duration\">45 minutes</span><span class=\"service-description\">Assessment appointment with a longer fixed duration.</span></label>",
+      "language_text": "Repair assessment 45 minutes Assessment appointment with a longer fixed duration.",
+      "word_count": 11,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_422b9844",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(3)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/ul[1]/li[3]",
+      "text": "Follow-up call 15 minutes Short follow-up appointment for contrast in the service list.",
+      "accessible_name": "Follow-up call 15 minutes Short follow-up appointment for contrast in the service list.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 664.72,
+        "width": 804,
+        "height": 108
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Repair assessment45 minutesAssessment appointment with a longer fixed duration.",
+        "parent_text": "Consultation30 minutesInitial planning appointment for the benchmark fixture.Repair assessment45 minutesAssessment appointment with a longer fixed duration.Follow-up call15 minutesShort follow-up appointment for contrast in the service list.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"service-card\" data-testid=\"service-option-svc-follow-up-call\"><input id=\"service-svc-follow-up-call\" data-testid=\"service-radio-svc-follow-up-call\" type=\"radio\" name=\"service\"><label for=\"service-svc-follow-up-call\"><span class=\"service-name\">Follow-up call</span><span class=\"service-duration\">15 minutes</span><span class=\"service-description\">Short follow-up appointment for contrast in the service list.</span></label></li>",
+      "language_text": "Follow-up call 15 minutes Short follow-up appointment for contrast in the service list.",
+      "word_count": 13,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_0c3978d1",
+      "kind": "language_sample",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/ul[1]/li[3]/label[1]",
+      "text": "Follow-up call 15 minutes Short follow-up appointment for contrast in the service list.",
+      "accessible_name": "Follow-up call15 minutesShort follow-up appointment for contrast in the service list.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 681.72,
+        "width": 730,
+        "height": 73
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Follow-up call15 minutesShort follow-up appointment for contrast in the service list.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<label for=\"service-svc-follow-up-call\"><span class=\"service-name\">Follow-up call</span><span class=\"service-duration\">15 minutes</span><span class=\"service-description\">Short follow-up appointment for contrast in the service list.</span></label>",
+      "language_text": "Follow-up call 15 minutes Short follow-up appointment for contrast in the service list.",
+      "word_count": 13,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_3424e5b8",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#booking-summary-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/aside[1]/section[1]/h2[1]",
+      "text": "Booking summary",
+      "accessible_name": "Booking summary",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 929,
+        "y": 30.72,
+        "width": 282,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8ed5b90b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Booking summary",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceNo service selectedDurationNot selectedDateNo date selectedTimeNo time selected",
+        "parent_text": "Booking summaryServiceNo service selectedDurationNot selectedDateNo date selectedTimeNo time selected",
+        "section_heading": "Booking summary"
+      },
+      "raw_html": "<h2 id=\"booking-summary-heading\">Booking summary</h2>",
+      "language_text": "Booking summary",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    }
+  ],
+  "visual_cues": [
+    {
+      "element_id": "e_1163b5fd",
+      "kind": "visual_cue",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[1]",
+      "text": "Service Current step",
+      "accessible_name": "Service Current step",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 61.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(233, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ScheduleNot available",
+        "parent_text": "ServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-current\" aria-current=\"step\" data-state=\"current\" data-testid=\"booking-progress-services\"><span class=\"progress-label\">Service</span><span class=\"progress-state\">Current step</span></li>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "step",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "current",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_351ab48b",
+      "kind": "visual_cue",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[2]",
+      "text": "Schedule Not available",
+      "accessible_name": "Schedule Not available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 231.8,
+        "y": 61.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(242, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ServiceCurrent step DetailsNot available",
+        "parent_text": "ServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-unavailable\" data-state=\"unavailable\" data-testid=\"booking-progress-schedule\"><span class=\"progress-label\">Schedule</span><span class=\"progress-state\">Not available</span></li>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "unavailable",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_b6c6b8b5",
+      "kind": "visual_cue",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(3)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[3]",
+      "text": "Details Not available",
+      "accessible_name": "Details Not available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 394.59,
+        "y": 61.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(242, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ScheduleNot available ReviewNot available",
+        "parent_text": "ServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-unavailable\" data-state=\"unavailable\" data-testid=\"booking-progress-details\"><span class=\"progress-label\">Details</span><span class=\"progress-state\">Not available</span></li>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "unavailable",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_d820f428",
+      "kind": "visual_cue",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(4)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[4]",
+      "text": "Review Not available",
+      "accessible_name": "Review Not available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 557.39,
+        "y": 61.72,
+        "width": 152.8,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(242, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "DetailsNot available ConfirmationNot available",
+        "parent_text": "ServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-unavailable\" data-state=\"unavailable\" data-testid=\"booking-progress-review\"><span class=\"progress-label\">Review</span><span class=\"progress-state\">Not available</span></li>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "unavailable",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_36dafcb6",
+      "kind": "visual_cue",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(5)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/nav[1]/ol[1]/li[5]",
+      "text": "Confirmation Not available",
+      "accessible_name": "Confirmation Not available",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 720.19,
+        "y": 61.72,
+        "width": 152.81,
+        "height": 67
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(242, 244, 243)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_344153f9",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Booking progress",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_b49f8830",
+          "tag": "h2",
+          "text": "Booking progress",
+          "selector": "h2:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ReviewNot available",
+        "parent_text": "ServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot available",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<li class=\"progress-step is-unavailable\" data-state=\"unavailable\" data-testid=\"booking-progress-confirmation\"><span class=\"progress-label\">Confirmation</span><span class=\"progress-state\">Not available</span></li>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "unavailable",
+        "data_status": ""
+      }
+    }
+  ],
+  "focusables": [
+    {
+      "element_id": "e_7dd8bb0e",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/a[1]",
+      "text": "Help & policies",
+      "accessible_name": "Help & policies",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1112.47,
+        "y": -113,
+        "width": 117.53,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "nav",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0c310c90",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "General navigation",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Help & policies",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/help\">Help &amp; policies</a>",
+      "href": "/help",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 0,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_efd0d204",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/a[1]",
+      "text": "Preparation information",
+      "accessible_name": "Preparation information",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 341.72,
+        "width": 192.73,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(23, 79, 89)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ClinicHarbor Point ClinicLocation24 Cedar Lane, Northbridge",
+        "parent_text": "Appointment locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgePreparation information",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<a class=\"context-link\" data-testid=\"preparation-link\" href=\"/help#preparation\">Preparation information</a>",
+      "href": "/help#preparation",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 1,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_f6bb4a48",
+      "kind": "focusable",
+      "tag": "input",
+      "role": null,
+      "selector": "input#service-svc-consultation",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/ul[1]/li[1]/input[1]",
+      "text": "",
+      "accessible_name": "Consultation30 minutesInitial planning appointment for the benchmark fixture.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 91,
+        "y": 445.72,
+        "width": 20,
+        "height": 20
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Consultation30 minutesInitial planning appointment for the benchmark fixture.",
+        "parent_text": "Consultation30 minutesInitial planning appointment for the benchmark fixture.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<input id=\"service-svc-consultation\" data-testid=\"service-radio-svc-consultation\" type=\"radio\" name=\"service\">",
+      "href": "",
+      "type": "radio",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 2,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_5f2b33d6",
+      "kind": "focusable",
+      "tag": "input",
+      "role": null,
+      "selector": "input#service-svc-repair-assessment",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/ul[1]/li[2]/input[1]",
+      "text": "",
+      "accessible_name": "Repair assessment45 minutesAssessment appointment with a longer fixed duration.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 91,
+        "y": 565.72,
+        "width": 20,
+        "height": 20
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Repair assessment45 minutesAssessment appointment with a longer fixed duration.",
+        "parent_text": "Repair assessment45 minutesAssessment appointment with a longer fixed duration.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<input id=\"service-svc-repair-assessment\" data-testid=\"service-radio-svc-repair-assessment\" type=\"radio\" name=\"service\">",
+      "href": "",
+      "type": "radio",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 3,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_359cafc1",
+      "kind": "focusable",
+      "tag": "input",
+      "role": null,
+      "selector": "input#service-svc-follow-up-call",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/ul[1]/li[3]/input[1]",
+      "text": "",
+      "accessible_name": "Follow-up call15 minutesShort follow-up appointment for contrast in the service list.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 91,
+        "y": 685.72,
+        "width": 20,
+        "height": 20
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Follow-up call15 minutesShort follow-up appointment for contrast in the service list.",
+        "parent_text": "Follow-up call15 minutesShort follow-up appointment for contrast in the service list.",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<input id=\"service-svc-follow-up-call\" data-testid=\"service-radio-svc-follow-up-call\" type=\"radio\" name=\"service\">",
+      "href": "",
+      "type": "radio",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 4,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_9b8a45bc",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/button[1]",
+      "text": "Continue to schedule",
+      "accessible_name": "Continue to schedule",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 788.72,
+        "width": 203.2,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(101, 113, 116)",
+        "background_color": "rgb(233, 238, 236)",
+        "font_size": "16px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a255b10b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Choose a service",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c52e614d",
+          "tag": "h3",
+          "text": "Appointment location",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Available servicesConsultation30 minutesInitial planning appointment for the benchmark fixture.Repair assessment45 minutesAssessment appointment with a longer fixed duration.Follow-up call15 minutesShort follow-up appointment for contrast in the serv",
+        "parent_text": "Booking progressServiceCurrent stepScheduleNot availableDetailsNot availableReviewNot availableConfirmationNot availableChoose a serviceSelect one deterministic fixture service before scheduling.Appointment locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgePreparation informationAvailable servicesConsultation30 minutesInitial planning appointment for the benchmark fixture.Repair assessment45 minutesAssessment appointment with a longer fixed duration.Follow-up call15 minutesShort",
+        "section_heading": "Booking progress"
+      },
+      "raw_html": "<button type=\"button\" class=\"primary-action\" disabled=\"\" data-testid=\"continue-to-schedule\">Continue to schedule</button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": true,
+      "dom_order_index": 5,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "focus_order": [
+    {
+      "order": 1,
+      "element_id": "e_7dd8bb0e"
+    },
+    {
+      "order": 2,
+      "element_id": "e_efd0d204"
+    },
+    {
+      "order": 3,
+      "element_id": "e_f6bb4a48"
+    },
+    {
+      "order": 4,
+      "element_id": "e_5f2b33d6"
+    },
+    {
+      "order": 5,
+      "element_id": "e_359cafc1"
+    },
+    {
+      "order": 6,
+      "element_id": "e_9b8a45bc"
+    }
+  ],
+  "focus_traversal": [
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Help & policies",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 0,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1112.47,
+        "y": 58,
+        "width": 117.53,
+        "height": 21
+      },
+      "order": 1
+    },
+    {
+      "selector": "a.context-link",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/div[2]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Preparation information",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 1,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 69,
+        "y": 512.72,
+        "width": 192.73,
+        "height": 21
+      },
+      "order": 2
+    },
+    {
+      "selector": "input#service-svc-consultation",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/fieldset[1]/ul[1]/li[1]/input[1]",
+      "tag": "input",
+      "role": null,
+      "type": "radio",
+      "text": "",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 2,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 91,
+        "y": 616.72,
+        "width": 20,
+        "height": 20
+      },
+      "order": 3
+    }
+  ],
+  "relationships": [
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0c310c90",
+      "to_element_id": "e_7dd8bb0e",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_efd0d204",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_efd0d204",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_9b8a45bc",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_9b8a45bc",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_b74dd640",
+      "to_element_id": "e_f6bb4a48",
+      "method": "for"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_f6bb4a48",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_f6bb4a48",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_29f36f3e",
+      "to_element_id": "e_5f2b33d6",
+      "method": "for"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_5f2b33d6",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_5f2b33d6",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_0c3978d1",
+      "to_element_id": "e_359cafc1",
+      "method": "for"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_359cafc1",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_359cafc1",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_95e8351f",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_95e8351f",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_a8bded16",
+      "to_element_id": "e_95e8351f",
+      "method": "legend"
+    },
+    {
+      "type": "form_group_contains",
+      "from_element_id": "e_95e8351f",
+      "to_element_id": "e_f6bb4a48",
+      "method": "descendant"
+    },
+    {
+      "type": "form_group_contains",
+      "from_element_id": "e_95e8351f",
+      "to_element_id": "e_5f2b33d6",
+      "method": "descendant"
+    },
+    {
+      "type": "form_group_contains",
+      "from_element_id": "e_95e8351f",
+      "to_element_id": "e_359cafc1",
+      "method": "descendant"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_b76568d5",
+      "to_element_id": "e_a255b10b",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_3424e5b8",
+      "to_element_id": "e_8ed5b90b",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0495570a",
+      "to_element_id": "e_5351df3c",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0495570a",
+      "to_element_id": "e_175e1237",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0495570a",
+      "to_element_id": "e_ab7aac38",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8eb17d35",
+      "to_element_id": "e_b6d0f85d",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8eb17d35",
+      "to_element_id": "e_ff686868",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8eb17d35",
+      "to_element_id": "e_194f784f",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_ff686868",
+      "to_element_id": "e_194f784f",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8eb17d35",
+      "to_element_id": "e_2fbfc447",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_ff686868",
+      "to_element_id": "e_2fbfc447",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_b49f8830",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_ff686868",
+      "to_element_id": "e_b49f8830",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_1163b5fd",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_1163b5fd",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_20cbbfb1",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_20cbbfb1",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_dc029e9e",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_dc029e9e",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_351ab48b",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_351ab48b",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_16148102",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_16148102",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_e8c381a8",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_e8c381a8",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_b6c6b8b5",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_b6c6b8b5",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_7fdf9526",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_7fdf9526",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_9cca597d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_9cca597d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_d820f428",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_d820f428",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_a7dfab1d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_a7dfab1d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_b9cd4bfe",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_b9cd4bfe",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_36dafcb6",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_36dafcb6",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_583a8e27",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_583a8e27",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_344153f9",
+      "to_element_id": "e_fd157da3",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_fd157da3",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_52139015",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_52139015",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_b76568d5",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b49f8830",
+      "to_element_id": "e_b76568d5",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_98ae1161",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b76568d5",
+      "to_element_id": "e_98ae1161",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_cb39648f",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b76568d5",
+      "to_element_id": "e_cb39648f",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_c52e614d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_b76568d5",
+      "to_element_id": "e_c52e614d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_d8fba485",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_d8fba485",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_2b5f66ca",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_2b5f66ca",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_a8bded16",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_a8bded16",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_d16e8777",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_d16e8777",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_b74dd640",
+      "to_element_id": "e_b74dd640",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_b74dd640",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_b74dd640",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_b74dd640",
+      "to_element_id": "e_3de95a1c",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_3de95a1c",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_3de95a1c",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_b74dd640",
+      "to_element_id": "e_c90b204b",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_c90b204b",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_c90b204b",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_b74dd640",
+      "to_element_id": "e_dc5d22da",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_dc5d22da",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_dc5d22da",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_15854e5d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_15854e5d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_29f36f3e",
+      "to_element_id": "e_29f36f3e",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_29f36f3e",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_29f36f3e",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_29f36f3e",
+      "to_element_id": "e_d28a1a30",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_d28a1a30",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_d28a1a30",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_29f36f3e",
+      "to_element_id": "e_eb4bb12b",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_eb4bb12b",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_eb4bb12b",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_29f36f3e",
+      "to_element_id": "e_6e090e22",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_6e090e22",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_6e090e22",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_422b9844",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_422b9844",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_0c3978d1",
+      "to_element_id": "e_0c3978d1",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_0c3978d1",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_0c3978d1",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_0c3978d1",
+      "to_element_id": "e_bc0e90dd",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_bc0e90dd",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_bc0e90dd",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_0c3978d1",
+      "to_element_id": "e_e8be229a",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_e8be229a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_e8be229a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_0c3978d1",
+      "to_element_id": "e_d73a0ca7",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a255b10b",
+      "to_element_id": "e_d73a0ca7",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_d73a0ca7",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8ed5b90b",
+      "to_element_id": "e_3424e5b8",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c52e614d",
+      "to_element_id": "e_3424e5b8",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8ed5b90b",
+      "to_element_id": "e_53218d7d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_3424e5b8",
+      "to_element_id": "e_53218d7d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8ed5b90b",
+      "to_element_id": "e_b600cab8",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_3424e5b8",
+      "to_element_id": "e_b600cab8",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8ed5b90b",
+      "to_element_id": "e_c3578123",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_3424e5b8",
+      "to_element_id": "e_c3578123",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8ed5b90b",
+      "to_element_id": "e_eb6a62ae",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_3424e5b8",
+      "to_element_id": "e_eb6a62ae",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_3424e5b8",
+      "to_element_id": "e_0bdfc481",
+      "method": "nearest_preceding"
+    }
+  ],
+  "extraction_metadata": {
+    "status": "success",
+    "screenshot_path": "screenshot.png",
+    "truncated": false,
+    "truncation": {},
+    "limits": {
+      "max_text_length": 500,
+      "max_referenced_elements_per_state": 200,
+      "max_images_per_state": 100,
+      "max_videos_per_state": 50,
+      "max_media_cues_per_track": 500,
+      "max_media_track_wait_ms": 1500,
+      "max_links_per_state": 150,
+      "max_buttons_per_state": 100,
+      "max_forms_per_state": 50,
+      "max_form_groups_per_state": 50,
+      "max_form_group_members_per_group": 50,
+      "max_form_controls_per_state": 200,
+      "max_headings_per_state": 100,
+      "max_landmarks_per_state": 50,
+      "max_tables_per_state": 50,
+      "max_language_samples_per_state": 120,
+      "max_visual_cues_per_state": 120,
+      "max_focusables_per_state": 250,
+      "max_focus_traversal_steps": 40,
+      "max_relationships_per_state": 500
+    }
+  },
+  "focus_traversal_metadata": {
+    "start_strategy": "focus_body_scroll_to_top_then_tab",
+    "max_steps": 40,
+    "captured_steps": 3,
+    "traversal_complete": true,
+    "partial": false,
+    "cycle_detected": false,
+    "stop_reason": "no_focusable_element",
+    "initial_focus_selector": "h1:nth-of-type(1)",
+    "focus_reset_target": "document.body"
+  }
+}

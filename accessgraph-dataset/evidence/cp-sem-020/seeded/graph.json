@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:49932/course/statistics",
+      "route": "/course/statistics",
+      "title": "Statistics for Research | Halden Academy",
+      "html_hash": "c4b8b50938f052a27a7560d660013c4cce8c2a9f2215bb66d69fd8ed5f24095f",
+      "dom_identity_hash": "92768c86723c9e117aaeb5d75ffd1ba5f1b7ab68d4762e0fbb78df96cd822f80",
+      "stable_state_key": "801fa3c47e536c01df43743ca4a82e4dac2553a6661e04f939e92455db220c42",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S006",
+      "focused_state_name": "statistics"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "course-portal-seeded",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}

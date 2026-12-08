@@ -1,0 +1,28 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "enter Draft benchmark note and activate Save",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"create-task-dialog-save\"]",
+        "data_testid": "create-task-dialog-save",
+        "dom_path": "div#root>div>dialog>form>div:nth-of-type(2)>button:nth-of-type(2)",
+        "text": "Save",
+        "accessible_name": "Save",
+        "button_type": "submit",
+        "tag_name": "button"
+      },
+      "preceding_operations": [
+        {
+          "type": "fill",
+          "selector": "[data-testid=\"create-task-dialog-title-field\"]",
+          "data_testid": "create-task-dialog-title-field",
+          "input_type": "text"
+        }
+      ]
+    }
+  }
+]

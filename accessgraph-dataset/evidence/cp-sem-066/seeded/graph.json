@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:65452/enroll",
+      "route": "/enroll",
+      "title": "Enroll | Halden Academy",
+      "html_hash": "ea891c9c6d114098809705e8f947f5fa7285c75d7e98af78e10ef5db85428dc7",
+      "dom_identity_hash": "8304dcc2b65f8c2d66751595188d623fa26f4579c6b9cf6793ec5471145da214",
+      "stable_state_key": "1def8f25a1c994d4850c5655ce540526dd678ebfd6aed8773b9436478b63233b",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S010",
+      "focused_state_name": "source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:65452/enroll",
+      "route": "/enroll",
+      "title": "Enroll | Halden Academy",
+      "html_hash": "d91b0472dd1aaebf6bd467b34d988faee73e989bdc71a5af900009d3563cf6d4",
+      "dom_identity_hash": "3161389ceb1ee6ab56b9241d94b7eb8c326d98ba703f233a48ed4db02fd6ff1d",
+      "stable_state_key": "557897bda7ab35669965fd9ee6c4bbf76b14c08cbf53ba3a8032affcf73f77c4",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Save and continue",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"enroll-submit\"]",
+          "data_testid": "enroll-submit",
+          "dom_path": "main#main-content>div>form>button",
+          "text": "Save and continue",
+          "accessible_name": "Save and continue",
+          "button_type": "submit",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S010",
+      "focused_state_name": "result"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Save and continue",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"enroll-submit\"]",
+          "data_testid": "enroll-submit",
+          "dom_path": "main#main-content>div>form>button",
+          "text": "Save and continue",
+          "accessible_name": "Save and continue",
+          "button_type": "submit",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "course-portal-seeded",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

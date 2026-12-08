@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:60889/transfer",
+      "route": "/transfer",
+      "title": "Send a transfer | Fennick Bank",
+      "html_hash": "e3e3a7f175c6f3bf05c1a80c2147899c8cd4ae523fcf95aa96d885fbd3a7fad9",
+      "dom_identity_hash": "5896bcc211615a2b15948968c0d3aa5c4b51cc929b724f77fb463a67ced0f49a",
+      "stable_state_key": "2cc644ed501ed2d13fd47d435056e6bf5ff9b4ce05c314c2c7d0b4029190f8cb",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S003",
+      "focused_state_name": "transfer-amount-50"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:60889/transfer",
+      "route": "/transfer",
+      "title": "Send a transfer | Fennick Bank",
+      "html_hash": "9204f6fcd4b09e0909cb04c3764b827cfba8845815566971d9bf6d3c8e1a19f4",
+      "dom_identity_hash": "fa622c60c8a558d564cf282ab9bbcba560afe111e16c193b04a50196172b2821",
+      "stable_state_key": "91a3e9eb33956b2848d51058d80b8521daac97ea2d495ee797eb192a84a39176",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Increase amount by 10 euros",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"increase-amount\"]",
+          "data_testid": "increase-amount",
+          "dom_path": "main#main-content>div>div>form>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(2)",
+          "text": "Increase amount by 10 euros",
+          "accessible_name": "Increase amount by 10 euros",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S003",
+      "focused_state_name": "transfer-amount-50-destination"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Increase amount by 10 euros",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"increase-amount\"]",
+          "data_testid": "increase-amount",
+          "dom_path": "main#main-content>div>div>form>div:nth-of-type(4)>div:nth-of-type(2)>button:nth-of-type(2)",
+          "text": "Increase amount by 10 euros",
+          "accessible_name": "Increase amount by 10 euros",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "finance-portal",
+    "benchmark_name": "finance-portal-transfer-amount-50-finance-portal-fp-sem-030",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

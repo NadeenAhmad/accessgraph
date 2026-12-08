@@ -1,0 +1,51 @@
+{
+  "schema_version": "1",
+  "source_repository": "D:/Thesis/master-thesis-andre-khoi-nguyen-do",
+  "source_remote": "https://github.tik.uni-stuttgart.de/KI/master-thesis-andre-khoi-nguyen-do",
+  "source_branch": "feature/expanded-benchmark-production-setup",
+  "source_revision": "fe901cc26586563bbd33ccbb2a7891144cb14675",
+  "source_subtree": "8b343c6e6efd0c7088372784598061ef840225f8",
+  "source_path": "benchmarks/local-spas/task-manager",
+  "imported_path": "extension/apps/task-manager",
+  "imported_file_count": 20,
+  "historical_profile_global": "__ACCESSGRAPH_SEMANTIC_PROFILE__",
+  "historical_supported_profiles": [
+    "task-manager-semantic-eval-v1",
+    "task-manager-semantic-eval-v2",
+    "task-manager-semantic-eval-v3",
+    "task-manager-semantic-eval-v4",
+    "task-manager-button-label-purpose-v1",
+    "task-manager-lang-mismatch-reverse-v1",
+    "task-manager-evaluation-v1",
+    "task-manager-evaluation-controls-v1",
+    "task-manager-tm010-evaluation-v1"
+  ],
+  "phase_a_clean_contract": {
+    "profile_value": null,
+    "injected_before_application_initialization": true,
+    "profile_property_locked": true,
+    "active_seed_ids": []
+  },
+  "files": [
+    {"path": "index.html", "sha256": "79f310dfef98b53334c0123e2c8f4539acb81469af2f65d0ff06e8111b4b0c4e"},
+    {"path": "package.json", "sha256": "72b93928258b07cf6098617401d06d1e9fe9bb1d80d830c2200c2bfa9fb70a16"},
+    {"path": "package-lock.json", "sha256": "77528d662f6f77a4b05efce74afc4f4a94adbc2f860df8de8239da7d4022349e"},
+    {"path": "README.md", "sha256": "10c51a226e2ff0596ee6979803b4600200eb980bfee2ea002c23cd31c575a5e6"},
+    {"path": "src/App.jsx", "sha256": "2614988794e94b843ac5adcdaf0b06d716a19bae3b3e6982dceba23b7506005e"},
+    {"path": "src/components/DeleteDialog.jsx", "sha256": "3769fd6b7452ae69529705bc94269e86384b3cad8af70ce6929169dd826dab3f"},
+    {"path": "src/components/EmptyState.jsx", "sha256": "2908e31b5539fa4b8323b24f7c68e7c75fe7457913d31421fb114e4ac4899163"},
+    {"path": "src/components/FilterNav.jsx", "sha256": "104377703f124c27a4a649524dcc45cb84fc702cbadcac166e36c04873b34b05"},
+    {"path": "src/components/StatusRegion.jsx", "sha256": "8aa14960a47c8380adcc756ce92083ef6d4a369adbd09f1330c8150f53bec4f1"},
+    {"path": "src/components/TaskDialog.jsx", "sha256": "6dbda516d63ca3d2f3cca226a03b9c8e67b04d42fd70a40f38c976bfc13c155e"},
+    {"path": "src/components/TaskItem.jsx", "sha256": "ffadd641e80d27358be5a60efe5dbc6b99a155313a6e15e197c3ec856c5f0099"},
+    {"path": "src/components/TaskList.jsx", "sha256": "32873e6faea65a857cc5d26c76404808d5dc2f20f6c3f568d597d547459f622e"},
+    {"path": "src/data/fixtures.js", "sha256": "c7bdbd10adcd13ed90390f6495367cbf1f8f8ee73d9a0ffe17a5cb677855743a"},
+    {"path": "src/main.jsx", "sha256": "fac51ea42e088767913037042ddb12cd46ed11023567462235c812ebee505640"},
+    {"path": "src/state/taskStore.js", "sha256": "b8802e0b4a2acf5bfcf5afc46404ad2f29afb9de6b3a9c9b53c18bc0d0312ca3"},
+    {"path": "src/styles.css", "sha256": "5b103643e38642916257dfa001ea01b34de456337c2d81e59101b2847ff4b774"},
+    {"path": "src/utils/dialogFocus.js", "sha256": "f11c277036bd3a73e829858cf720b35f11b654c16e148de28251ef70902466d1"},
+    {"path": "src/utils/routes.js", "sha256": "a040c0877d2a65df4302542ba0016598c49d09b37673aa7da4323a58af556d45"},
+    {"path": "src/utils/semanticVariants.js", "sha256": "5a12d547fbe8728ea6fa4335b6229c5a19907a4d3e66580ebbc87918e73d5355"},
+    {"path": "vite.config.js", "sha256": "eaf87f9cbdfd36291183c51bc1861395cd5fa03971c4347ed813475a36795159"}
+  ]
+}

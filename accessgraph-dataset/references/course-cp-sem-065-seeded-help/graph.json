@@ -1,0 +1,77 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:62161/course/data-analysis",
+      "route": "/course/data-analysis",
+      "title": "Data Analysis Basics | Halden Academy",
+      "html_hash": "eab852ae7c7dd03b8f93e2349bfd258c85e557f34bc0dbc8b70b6f9fd64063ac",
+      "dom_identity_hash": "148eb75e4349fcd230a0ea67ccc3f1993f260db5e8a72f6e4ebe5bf8889c800a",
+      "stable_state_key": "5b3a179a7f21933a0e962cb9a315473cdad98ad7dbeaeddb7e68bf6039cf92c1",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S003",
+      "focused_state_name": "course-reference-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:62161/help",
+      "route": "/help",
+      "title": "Help | Halden Academy",
+      "html_hash": "40e54e772279de16064f0387033b076b01c6b29c929755f6f8ab76ea96fe9068",
+      "dom_identity_hash": "129a9bd646eafadd48208b132130b9ac5787bb1a8b13607dafb59bfabec2acf8",
+      "stable_state_key": "d736b8c9d4db28f85bcf3321190acc986c6c4df61e397b6f20ecef402a47099a",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "open Help",
+        "primary_trigger": {
+          "type": "click",
+          "selector": ".main-nav a[href=\"/help\"]",
+          "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(5)>a",
+          "href": "/help",
+          "text": "Help",
+          "accessible_name": "Help",
+          "tag_name": "a"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S011",
+      "focused_state_name": "help-reference"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "open Help",
+        "primary_trigger": {
+          "type": "click",
+          "selector": ".main-nav a[href=\"/help\"]",
+          "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(5)>a",
+          "href": "/help",
+          "text": "Help",
+          "accessible_name": "Help",
+          "tag_name": "a"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "clean-reference-course-cp-sem-065-seeded-help",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

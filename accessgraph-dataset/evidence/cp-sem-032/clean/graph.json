@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:61365/course/spanish",
+      "route": "/course/spanish",
+      "title": "Conversational Spanish | Halden Academy",
+      "html_hash": "7e6e99bd5a73c4daa37ea6e7d936e7eec364ac9a54712cb10a3105ff91aca441",
+      "dom_identity_hash": "806daaa177acbdf2c3d0f3033ea6563261273ebe929c997bfbc9e05c572bd075",
+      "stable_state_key": "1da243cc9d90a65775bd1e22e6e30d2adced8278ce516986cb0e6a6910bbcd43",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S007",
+      "focused_state_name": "spanish"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "course-portal-clean",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}

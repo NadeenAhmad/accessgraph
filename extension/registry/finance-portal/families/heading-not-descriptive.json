@@ -1,0 +1,358 @@
+{
+  "candidate_type": "heading-not-descriptive",
+  "variants": [
+    {
+      "variant_id": "fp-sem-032",
+      "candidate_type": "heading-not-descriptive",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-032",
+      "workflow_state": "FP-S001 /accounts Accounts overview",
+      "baseline_behavior": "On Accounts, the section headings Spending by category and Income by month sit above their own charts.",
+      "seeded_behavior": "Keep both charts, captions and legends unchanged, but swap the two heading texts.",
+      "expected_candidate": {
+        "candidate_type": "heading-not-descriptive",
+        "type": "heading-not-descriptive"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S001"
+        ],
+        "routes": [
+          "/accounts"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.accounts.spendingHeading",
+          "mutation_property": "text"
+        },
+        {
+          "subject": "finance.accounts.incomeHeading",
+          "mutation_property": "text"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "headings",
+        "primary_evidence_key": "heading",
+        "all_of": [
+          {
+            "bucket": "headings",
+            "primary_evidence_key": "heading",
+            "selector_hint": "[data-testid=\"spending-heading\"]",
+            "attributes": {
+              "tag": "h2",
+              "text": "Income by month",
+              "level": 2
+            },
+            "candidate_evidence": {
+              "primary": {
+                "heading": {
+                  "selector": "h2#spending-heading",
+                  "text": "Income by month",
+                  "level": 2
+                }
+              },
+              "supporting": {
+                "heading_scope": {
+                  "text_excerpt": "Monthly Yearly This month Groceries: 40 percent Transport: 20 percent Eating out: 15 percent Utilities: 15 percent Travel: 10 percent"
+                }
+              }
+            }
+          },
+          {
+            "bucket": "headings",
+            "primary_evidence_key": "heading",
+            "selector_hint": "[data-testid=\"income-heading\"]",
+            "attributes": {
+              "tag": "h2",
+              "text": "Spending by category",
+              "level": 2
+            },
+            "candidate_evidence": {
+              "primary": {
+                "heading": {
+                  "selector": "h2#income-heading",
+                  "text": "Spending by category",
+                  "level": 2
+                }
+              },
+              "supporting": {
+                "heading_scope": {
+                  "text_excerpt": "January to March 2026"
+                }
+              }
+            }
+          }
+        ],
+        "context": {
+          "route": "/accounts",
+          "purpose_evidence": "Each heading describes the neighbouring chart: the spending pie chart and legend sit under Income by month."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Reach /accounts (FP-S001) for clean and finance-portal-fp-sem-032, build heading candidates and require the seeded heading text over its unchanged scoped content."
+    },
+    {
+      "variant_id": "fp-sem-033",
+      "candidate_type": "heading-not-descriptive",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-033",
+      "workflow_state": "FP-S002 /transactions Everyday account transactions",
+      "baseline_behavior": "The Completed transactions heading names a section whose table caption and row statuses identify completed transaction records.",
+      "seeded_behavior": "Keep the completed transaction table and statuses unchanged, but change its heading and derived region name to Scheduled transactions.",
+      "expected_candidate": {
+        "candidate_type": "heading-not-descriptive",
+        "type": "heading-not-descriptive"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S002"
+        ],
+        "routes": [
+          "/transactions"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.transactions.completedHeading",
+          "mutation_property": "text"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "headings",
+        "primary_evidence_key": "heading",
+        "selector_hint": "[data-testid=\"completed-heading\"]",
+        "attributes": {
+          "tag": "h2",
+          "text": "Scheduled transactions",
+          "level": 2
+        },
+        "candidate_evidence": {
+          "primary": {
+            "heading": {
+              "selector": "h2#completed-heading",
+              "text": "Scheduled transactions",
+              "level": 2,
+              "accessible_name": "Scheduled transactions"
+            }
+          },
+          "supporting": {
+            "context": {
+              "section_heading": "Scheduled transactions"
+            },
+            "structure": {
+              "parent_tag": "section",
+              "nearest_landmark": {
+                "tag": "section",
+                "accessible_name": "Scheduled transactions"
+              }
+            },
+            "heading_scoped_content": {
+              "schema_version": "heading_scoped_content_v1",
+              "source": "labelledby_landmark_text_sample",
+              "source_element_ref": {
+                "bucket": "landmarks",
+                "selector": "section:nth-of-type(4)",
+                "tag": "section"
+              },
+              "text_excerpt": "Scheduled transactions Everyday account, completed transactions 1 to 10 of 30 Date \u25bc Description Category Amount Status 30 March 2026 Coffee at Bean There Eating out -3.80 Completed 29 March 2026 Supermarket Krone Groceries -54.20 Completed 28 March 2026 Salary Halvorsen GmbH Income +2,650.00 Completed 27 March 2026 City Transit monthly pass Transport -49.00 Completed 26 March 2026 Coffee at Bean There Eating out -4.10 Completed 25 March 2026 Electricity Stadtwerke Utilities -72.40 Completed 24",
+              "truncated": false
+            },
+            "heading_outline": {
+              "schema_version": "heading_outline_v1",
+              "normalized_text_duplicate_count": 1,
+              "window": [
+                {
+                  "position": "previous",
+                  "level": 2,
+                  "tag": "h2",
+                  "text": "Regular payments"
+                },
+                {
+                  "position": "current",
+                  "level": 2,
+                  "tag": "h2",
+                  "text": "Scheduled transactions",
+                  "accessible_name": "Scheduled transactions"
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/transactions",
+          "purpose_evidence": "The target heading labels the completed-transactions section; its unchanged table caption and row-status column repeatedly identify completed records, while Pending transactions remains a separate sibling section."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Reach /transactions (FP-S002) for clean and finance-portal-fp-sem-033, build heading candidates, and require the exact completed-section heading identity plus unchanged completed-row evidence inside its aria-labelledby region."
+    },
+    {
+      "variant_id": "fp-sem-034",
+      "candidate_type": "heading-not-descriptive",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-034",
+      "workflow_state": "FP-S002 /transactions Everyday account transactions",
+      "baseline_behavior": "Searching transactions for coffee shows the heading 3 transactions found above three matching rows.",
+      "seeded_behavior": "Keep the three matching rows unchanged, but the results heading reads No transactions found.",
+      "expected_candidate": {
+        "candidate_type": "heading-not-descriptive",
+        "type": "heading-not-descriptive"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S002"
+        ],
+        "routes": [
+          "/transactions"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.transactions.searchResultsHeading",
+          "mutation_property": "text"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "headings",
+        "primary_evidence_key": "heading",
+        "selector_hint": "[data-testid=\"search-results-heading\"]",
+        "attributes": {
+          "tag": "h2",
+          "text": "No transactions found",
+          "level": 2
+        },
+        "candidate_evidence": {
+          "primary": {
+            "heading": {
+              "selector": "h2#search-results-heading",
+              "text": "No transactions found",
+              "level": 2
+            }
+          },
+          "supporting": {
+            "heading_scoped_content": {
+              "text_excerpt": "No transactions found Transactions matching coffee Date Description Amount 30 March 2026 Coffee at Bean There -3.80 26 March 2026 Coffee at Bean There -4.10 16 March 2026 Coffee at Bean There -3.60"
+            }
+          }
+        },
+        "context": {
+          "route": "/transactions",
+          "interaction": "search transactions for coffee",
+          "purpose_evidence": "Three matching coffee transactions are listed directly under the heading."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Reach /transactions (FP-S002) for clean and finance-portal-fp-sem-034, build heading candidates and require the seeded heading text over its unchanged scoped content."
+    },
+    {
+      "variant_id": "fp-sem-065",
+      "candidate_type": "heading-not-descriptive",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-065",
+      "workflow_state": "FP-S002 /transactions Everyday account transactions after searching rent",
+      "baseline_behavior": "After changing a coffee search to rent, the single matching transaction is headed 1 transaction found.",
+      "seeded_behavior": "Keep the rent query and its one result unchanged, but retain the stale heading 3 transactions found.",
+      "expected_candidate": {
+        "candidate_type": "heading-not-descriptive",
+        "type": "heading-not-descriptive"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S002"
+        ],
+        "routes": [
+          "/transactions"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.transactions.searchResultsHeading",
+          "mutation_property": "text"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "headings",
+        "primary_evidence_key": "heading",
+        "selector_hint": "[data-testid=\"search-results-heading\"]",
+        "attributes": {
+          "tag": "h2",
+          "text": "3 transactions found",
+          "level": 2
+        },
+        "candidate_evidence": {
+          "primary": {
+            "heading": {
+              "selector": "h2#search-results-heading",
+              "text": "3 transactions found",
+              "level": 2,
+              "accessible_name": "3 transactions found"
+            }
+          },
+          "supporting": {
+            "context": {
+              "section_heading": "3 transactions found"
+            },
+            "structure": {
+              "parent_tag": "section",
+              "nearest_landmark": {
+                "tag": "section",
+                "accessible_name": "3 transactions found"
+              }
+            },
+            "heading_scoped_content": {
+              "schema_version": "heading_scoped_content_v1",
+              "source": "labelledby_landmark_text_sample",
+              "source_element_ref": {
+                "bucket": "landmarks",
+                "selector": "section:nth-of-type(1)",
+                "tag": "section"
+              },
+              "text_excerpt": "3 transactions found Transactions matching rent Date Description Amount 22 March 2026 Rent Lindenhof -820.00",
+              "truncated": false
+            }
+          }
+        },
+        "context": {
+          "route": "/transactions",
+          "interaction": "search coffee, then replace the query with rent",
+          "purpose_evidence": "The exact result region contains one rent row and a caption naming the rent query, while its heading incorrectly reports three results. The final-state contradiction is sufficient; the previous coffee search is not a production graph requirement."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Reach /transactions (FP-S002), search coffee and then rent, and require the exact search-results H2 plus scoped caption and single Rent Lindenhof row that contradict the stale count."
+    }
+  ]
+}

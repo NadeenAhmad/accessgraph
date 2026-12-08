@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:59947/course/data-analysis",
+      "route": "/course/data-analysis",
+      "title": "Data Analysis Basics | Halden Academy",
+      "html_hash": "c0388801f9e6271bfd6706c194eef215d220e2d851173e39c62a7db087ea8194",
+      "dom_identity_hash": "6f7fe866cf33a3278220de9b87b5cdf1b7d42010262281c188a11d59c5be1a16",
+      "stable_state_key": "2b5d4bdbf42f58e856b031c681eba2c9da9ef5a010c6e5e7065c7753104be18e",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S003",
+      "focused_state_name": "course-share-email-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:59947/course/data-analysis",
+      "route": "/course/data-analysis",
+      "title": "Data Analysis Basics | Halden Academy",
+      "html_hash": "a6e0662392750d060353547428f2d6b8f1e39e1219bd3108529c6e35a52a491f",
+      "dom_identity_hash": "34d5b7a8a1bed387758ad2cd356cb5a1c929cdae867cc759c6c874bea5f463f5",
+      "stable_state_key": "f7c6bba8a290ce82b3c69a86f040ba4f9a1a34f16c5eb8383682ae19dd787412",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Email link",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"share-email-link\"]",
+          "data_testid": "share-email-link",
+          "dom_path": "ul#share-menu>li:nth-of-type(2)",
+          "text": "Email link",
+          "accessible_name": "Email link",
+          "role": "menuitem",
+          "tag_name": "li"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S003",
+      "focused_state_name": "result"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Email link",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"share-email-link\"]",
+          "data_testid": "share-email-link",
+          "dom_path": "ul#share-menu>li:nth-of-type(2)",
+          "text": "Email link",
+          "accessible_name": "Email link",
+          "role": "menuitem",
+          "tag_name": "li"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "clean-reference-course-cp-sem-072-seeded-email",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

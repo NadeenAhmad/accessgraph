@@ -1,0 +1,561 @@
+{
+ "candidate_type": "widget-label-purpose-mismatch",
+ "variants": [
+  {
+   "variant_id": "cp-sem-013",
+   "candidate_type": "widget-label-purpose-mismatch",
+   "seeded_behavior": "The Module 2: Mean and median accordion header is wired to the Module 3 panel, so activating it expands Module 3: Building charts; the header text is unchanged.",
+   "expected_candidate": {
+    "candidate_type": "widget-label-purpose-mismatch",
+    "type": "widget-label-purpose-mismatch",
+    "selection_reason": "interactive_widget_with_label_role_or_state_evidence"
+   },
+   "baseline_behavior": "The syllabus accordion header Module 2: Mean and median expands the Module 2 panel.",
+   "why_semantic": "The header label and the revealed panel content describe different modules.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-013",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis/lesson-1"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.lesson.syllabus.module2",
+     "mutation_property": "controls_panel"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "buttons",
+    "primary_evidence_key": "widget",
+    "selector_hint": "[data-testid=\"syllabus-header-2\"]",
+    "attributes": {
+     "tag": "button",
+     "text": "Module 2: Mean and median",
+     "accessible_name": "Module 2: Mean and median",
+     "aria_controls": "syllabus-panel-3",
+     "aria_expanded": "true"
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "widget_label_purpose_context_v1": {
+       "controlled_or_revealed_content": [
+        {
+         "relationship_type": "controls",
+         "selector": "div#syllabus-panel-3",
+         "visible": true,
+         "text_excerpt": "Choosing a chart type and building bar and line charts from a table. Includes Lessons 3 and 4."
+        }
+       ]
+      }
+     }
+    },
+    "context": {
+     "route": "/course/data-analysis/lesson-1",
+     "interaction": "activate Module 2: Mean and median",
+     "purpose_evidence": "The expanded panel describes Module 3: Building charts."
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis/lesson-1 Lesson 1 page after activating the Module 2 syllabus header",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+     "criterion": "4.1.2 Name, Role, Value"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name",
+     "criterion": "2.5.3 Label in Name"
+    }
+   ],
+   "validation_approach": "Acquire the Lesson 1 page after activating the Module 2 syllabus header through real UI actions with the clean and cp-sem-013 profiles, compare the artifacts, build the widget-label-purpose-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-014",
+   "candidate_type": "widget-label-purpose-mismatch",
+   "seeded_behavior": "Activating the Sort menu item Newest first orders the course cards by rating; the item label is unchanged.",
+   "expected_candidate": {
+    "candidate_type": "widget-label-purpose-mismatch",
+    "type": "widget-label-purpose-mismatch",
+    "selection_reason": "interactive_widget_with_label_role_or_state_evidence",
+    "destination_route": "/catalog",
+    "destination_heading": "Statistics for Research"
+   },
+   "baseline_behavior": "The catalogue Sort menu item Newest first orders the course cards by start date, newest first.",
+   "why_semantic": "After Newest first the first card is Statistics for Research, the course with the oldest start date (17 August 2026) and the highest rating.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-014",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "required",
+   "expected_state": {
+    "routes": [
+     "/catalog"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.catalog.sortNewest",
+     "mutation_property": "sort_key"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "visual_cues",
+    "primary_evidence_key": "widget",
+    "selector_hint": "[data-testid=\"sort-option-newest\"]",
+    "attributes": {
+     "tag": "li",
+     "role": "menuitem",
+     "text": "Newest first",
+     "accessible_name": "Newest first"
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "destination_state_context_v1": {
+       "match_basis": [
+        "data_testid"
+       ],
+       "destinations": [
+        {
+         "target_route": "/catalog",
+         "trigger": {
+          "data_testid": "sort-option-newest",
+          "text": "Newest first"
+         },
+         "target_primary_headings": [
+          {
+           "level": 3,
+           "text": "Statistics for Research"
+          }
+         ]
+        }
+       ]
+      }
+     }
+    },
+    "context": {
+     "route": "/catalog",
+     "interaction": "open Sort courses, activate Newest first",
+     "purpose_evidence": "The first course card after sorting is Statistics for Research (starts 17 August 2026), not the newest course."
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/catalog Catalogue with the Sort menu open, then Newest first activated",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+     "criterion": "4.1.2 Name, Role, Value"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name",
+     "criterion": "2.5.3 Label in Name"
+    }
+   ],
+   "validation_approach": "Acquire the Catalogue with the Sort menu open, then Newest first activated through real UI actions with the clean and cp-sem-014 profiles, compare the artifacts, build the widget-label-purpose-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-015",
+   "candidate_type": "widget-label-purpose-mismatch",
+   "seeded_behavior": "The Spanish option keeps the visible text Spanish but its accessible name is Portuguese.",
+   "expected_candidate": {
+    "candidate_type": "widget-label-purpose-mismatch",
+    "type": "widget-label-purpose-mismatch",
+    "selection_reason": "interactive_widget_with_label_role_or_state_evidence"
+   },
+   "baseline_behavior": "The Preferred course language options English, Spanish and German have matching accessible names.",
+   "why_semantic": "Portuguese is not offered; selecting the option sets Spanish.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-015",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/enroll"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.enroll.language.spanish",
+     "mutation_property": "accessible_name"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "visual_cues",
+    "primary_evidence_key": "widget",
+    "selector_hint": "[data-testid=\"language-option-es\"]",
+    "attributes": {
+     "tag": "li",
+     "role": "option",
+     "text": "Spanish",
+     "accessible_name": "Portuguese",
+     "aria_label": "Portuguese"
+    },
+    "context": {
+     "route": "/enroll",
+     "interaction": "open Preferred course language",
+     "purpose_evidence": "The option shows Spanish and sets Spanish but is announced as Portuguese."
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/enroll Enroll page with the Preferred course language listbox open",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+     "criterion": "4.1.2 Name, Role, Value"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name",
+     "criterion": "2.5.3 Label in Name"
+    }
+   ],
+   "validation_approach": "Acquire the Enroll page with the Preferred course language listbox open through real UI actions with the clean and cp-sem-015 profiles, compare the artifacts, build the widget-label-purpose-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-016",
+   "candidate_type": "widget-label-purpose-mismatch",
+   "seeded_behavior": "The Lesson 2 course outline tree item keeps its visible text but its accessible name becomes Lesson 4: Correlation.",
+   "expected_candidate": {
+    "candidate_type": "widget-label-purpose-mismatch",
+    "type": "widget-label-purpose-mismatch",
+    "selection_reason": "interactive_widget_with_label_role_or_state_evidence"
+   },
+   "baseline_behavior": "The course outline tree item Lesson 2: Mean and median has a matching accessible name.",
+   "why_semantic": "The item is the second lesson in the tree and opens Lesson 2; Lesson 4 has its own item.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-016",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis/lesson-1"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.lesson.outline.lesson2",
+     "mutation_property": "accessible_name"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "visual_cues",
+    "primary_evidence_key": "widget",
+    "selector_hint": "[data-testid=\"outline-item-2\"]",
+    "attributes": {
+     "tag": "li",
+     "role": "treeitem",
+     "text": "Lesson 2: Mean and median",
+     "accessible_name": "Lesson 4: Correlation",
+     "aria_label": "Lesson 4: Correlation"
+    },
+    "context": {
+     "route": "/course/data-analysis/lesson-1",
+     "purpose_evidence": "Visible Lesson 2 item is announced as Lesson 4: Correlation."
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis/lesson-1 Lesson 1 page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+     "criterion": "4.1.2 Name, Role, Value"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name",
+     "criterion": "2.5.3 Label in Name"
+    }
+   ],
+   "validation_approach": "Acquire the Lesson 1 page (initial state) through real UI actions with the clean and cp-sem-016 profiles, compare the artifacts, build the widget-label-purpose-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-017",
+   "candidate_type": "widget-label-purpose-mismatch",
+   "seeded_behavior": "The featured-courses pager tab for slide 2 is named Slide 2 of 3: Statistics for Research while it still controls the Visual Design Foundations slide.",
+   "expected_candidate": {
+    "candidate_type": "widget-label-purpose-mismatch",
+    "type": "widget-label-purpose-mismatch",
+    "selection_reason": "interactive_widget_with_label_role_or_state_evidence"
+   },
+   "baseline_behavior": "The pager tab Slide 2 of 3: Visual Design Foundations shows that slide.",
+   "why_semantic": "Statistics for Research is slide 3; the controlled slide 2 is Visual Design Foundations.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-017",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/catalog"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.catalog.carouselTab2",
+     "mutation_property": "accessible_name"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "buttons",
+    "primary_evidence_key": "widget",
+    "selector_hint": "[data-testid=\"carousel-tab-2\"]",
+    "attributes": {
+     "tag": "button",
+     "role": "tab",
+     "text": "2",
+     "accessible_name": "Slide 2 of 3: Statistics for Research",
+     "aria_controls": "featured-slide-2",
+     "aria_selected": "false"
+    },
+    "context": {
+     "route": "/catalog",
+     "purpose_evidence": "Tab 2 controls featured-slide-2 (Visual Design Foundations) but names Statistics for Research, which is slide 3."
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/catalog Catalogue page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+     "criterion": "4.1.2 Name, Role, Value"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name",
+     "criterion": "2.5.3 Label in Name"
+    }
+   ],
+   "validation_approach": "Acquire the Catalogue page (initial state) through real UI actions with the clean and cp-sem-017 profiles, compare the artifacts, build the widget-label-purpose-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-070",
+   "candidate_type": "widget-label-purpose-mismatch",
+   "seeded_behavior": "Activating the course outline item Lesson 4: Correlation opens the Lesson 2 page; the item name is unchanged.",
+   "expected_candidate": {
+    "candidate_type": "widget-label-purpose-mismatch",
+    "type": "widget-label-purpose-mismatch",
+    "selection_reason": "interactive_widget_with_label_role_or_state_evidence",
+    "destination_route": "/course/data-analysis/lesson-2",
+    "destination_heading": "Lesson 2: Mean and median"
+   },
+   "baseline_behavior": "Activating the course outline item Lesson 4 opens the Lesson 4 page.",
+   "why_semantic": "The activated item names Lesson 4; the result is Lesson 2.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-070",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis/lesson-1"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.lesson.outline.lesson4",
+     "mutation_property": "activation_target"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "visual_cues",
+    "primary_evidence_key": "widget",
+    "selector_hint": "[data-testid=\"outline-item-4\"]",
+    "attributes": {
+     "tag": "li",
+     "role": "treeitem",
+     "text": "Lesson 4: Correlation"
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "destination_state_context_v1": {
+       "match_basis": [
+        "data_testid"
+       ],
+       "destinations": [
+        {
+         "target_route": "/course/data-analysis/lesson-2",
+         "trigger": {
+          "data_testid": "outline-item-4"
+         }
+        }
+       ]
+      }
+     }
+    },
+    "context": {
+     "route": "/course/data-analysis/lesson-1",
+     "interaction": "activate outline item Lesson 4"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis/lesson-1 Lesson 1, then the outline item Lesson 4 activated",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+     "criterion": "4.1.2 Name, Role, Value"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name",
+     "criterion": "2.5.3 Label in Name"
+    }
+   ],
+   "validation_approach": "Acquire the Lesson 1, then the outline item Lesson 4 activated through real UI actions with the clean and cp-sem-070 profiles, compare the artifacts, build the widget-label-purpose-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-071",
+   "candidate_type": "widget-label-purpose-mismatch",
+   "seeded_behavior": "Choosing German in Preferred course language sets the listbox button to Spanish; option names are unchanged.",
+   "expected_candidate": {
+    "candidate_type": "widget-label-purpose-mismatch",
+    "type": "widget-label-purpose-mismatch",
+    "selection_reason": "interactive_widget_with_label_role_or_state_evidence",
+    "destination_route": "/enroll",
+    "destination_elements": [
+     {
+      "bucket": "buttons",
+      "text": "Spanish"
+     }
+    ]
+   },
+   "baseline_behavior": "Choosing German sets the Preferred course language button to German.",
+   "why_semantic": "The chosen option was German; the resulting value is Spanish.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-071",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "required",
+   "expected_state": {
+    "routes": [
+     "/enroll"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.enroll.language.german",
+     "mutation_property": "applied_value"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "visual_cues",
+    "primary_evidence_key": "widget",
+    "selector_hint": "[data-testid=\"language-option-de\"]",
+    "attributes": {
+     "tag": "li",
+     "role": "option",
+     "text": "German",
+     "accessible_name": "German"
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "destination_state_context_v1": {
+       "match_basis": [
+        "data_testid"
+       ],
+       "destinations": [
+        {
+         "target_route": "/enroll",
+         "trigger": {
+          "data_testid": "language-option-de"
+         },
+         "target_elements": [
+          {
+           "bucket": "buttons",
+           "text": "Spanish"
+          }
+         ]
+        }
+       ]
+      }
+     }
+    },
+    "context": {
+     "route": "/enroll",
+     "interaction": "choose German"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/enroll Enroll page with Preferred course language open, then German chosen",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+     "criterion": "4.1.2 Name, Role, Value"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name",
+     "criterion": "2.5.3 Label in Name"
+    }
+   ],
+   "validation_approach": "Acquire the Enroll page with Preferred course language open, then German chosen through real UI actions with the clean and cp-sem-071 profiles, compare the artifacts, build the widget-label-purpose-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-072",
+   "candidate_type": "widget-label-purpose-mismatch",
+   "seeded_behavior": "Activating the Share menu item Copy link reports Link emailed to you; the item name is unchanged.",
+   "expected_candidate": {
+    "candidate_type": "widget-label-purpose-mismatch",
+    "type": "widget-label-purpose-mismatch",
+    "selection_reason": "interactive_widget_with_label_role_or_state_evidence",
+    "destination_route": "/course/data-analysis"
+   },
+   "baseline_behavior": "The Share menu item Copy link reports: Link copied.",
+   "why_semantic": "The result is a different action (emailing) than the item names (copying).",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-072",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.dataAnalysis.share.copyLink",
+     "mutation_property": "result_action"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "visual_cues",
+    "primary_evidence_key": "widget",
+    "selector_hint": "[data-testid=\"share-copy-link\"]",
+    "attributes": {
+     "tag": "li",
+     "role": "menuitem",
+     "text": "Copy link"
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "destination_state_context_v1": {
+       "match_basis": [
+        "data_testid"
+       ],
+       "destinations": [
+        {
+         "target_route": "/course/data-analysis",
+         "trigger": {
+          "data_testid": "share-copy-link"
+         },
+         "target_status_texts": [
+          "Link emailed to you."
+         ]
+        }
+       ]
+      }
+     }
+    },
+    "context": {
+     "route": "/course/data-analysis",
+     "interaction": "activate Copy link"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis Data Analysis Basics course page with the Share menu open, then Copy link activated",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+     "criterion": "4.1.2 Name, Role, Value"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name",
+     "criterion": "2.5.3 Label in Name"
+    }
+   ],
+   "validation_approach": "Acquire the Data Analysis Basics course page with the Share menu open, then Copy link activated through real UI actions with the clean and cp-sem-072 profiles, compare the artifacts, build the widget-label-purpose-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  }
+ ]
+}

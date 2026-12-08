@@ -1,0 +1,412 @@
+:root {
+  color: #1d2329;
+  background: #f5f6f4;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 980px;
+  background: #f5f6f4;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+a {
+  color: #1c4fb8;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid #1c4fb8;
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 12px;
+  top: -48px;
+  background: #ffffff;
+  padding: 8px 12px;
+  z-index: 10;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+.app-shell {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px 32px 32px;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid #d4d8d2;
+  padding-bottom: 12px;
+}
+
+.site-name {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.site-name a {
+  color: #1d2329;
+  text-decoration: none;
+}
+
+.main-nav ul,
+.breadcrumb ol,
+.toc ul,
+.course-list,
+.contact-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 20px;
+}
+
+.main-nav a[aria-current="page"] {
+  font-weight: 700;
+}
+
+.site-main {
+  padding: 16px 0;
+}
+
+.site-main:focus {
+  outline: none;
+}
+
+.lead {
+  font-size: 1.1rem;
+}
+
+.breadcrumb ol {
+  display: flex;
+  gap: 8px;
+}
+
+.breadcrumb li + li::before {
+  content: "/";
+  margin-right: 8px;
+}
+
+.course-search {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin: 16px 0;
+}
+
+.carousel {
+  background: #ffffff;
+  border: 1px solid #d4d8d2;
+  padding: 16px;
+  margin: 16px 0;
+}
+
+.carousel-controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.carousel-tabs {
+  display: flex;
+  gap: 6px;
+}
+
+.carousel-tabs [role="tab"][aria-selected="true"] {
+  background: #1d2329;
+  color: #ffffff;
+}
+
+.icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+}
+
+.sort-menu {
+  position: relative;
+  margin-bottom: 12px;
+}
+
+.sort-menu [role="menu"] {
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 4px 0;
+  background: #ffffff;
+  border: 1px solid #8a9188;
+  width: 200px;
+}
+
+.sort-menu [role="menuitem"] {
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.sort-menu [role="menuitem"]:focus {
+  background: #e3ebfa;
+}
+
+.category-filters ul {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+}
+
+.course-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.course-card {
+  background: #ffffff;
+  border: 1px solid #d4d8d2;
+  padding: 16px;
+}
+
+.course-card h3 {
+  margin-top: 0;
+}
+
+.course-facts div {
+  display: flex;
+  gap: 8px;
+}
+
+.course-facts dt {
+  font-weight: 700;
+}
+
+.course-facts dd {
+  margin: 0;
+}
+
+.instructor img,
+.banner {
+  display: block;
+}
+
+.banner {
+  width: 100%;
+  height: auto;
+}
+
+.tri-checkbox {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  cursor: pointer;
+}
+
+.tri-box {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #1d2329;
+  position: relative;
+}
+
+.tri-mixed .tri-box::after {
+  content: "";
+  position: absolute;
+  left: 3px;
+  right: 3px;
+  top: 6px;
+  height: 2px;
+  background: #1d2329;
+}
+
+.tri-true .tri-box {
+  background: #1d2329;
+}
+
+.download-list {
+  list-style: none;
+  padding-left: 24px;
+}
+
+.dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dialog {
+  background: #ffffff;
+  padding: 24px;
+  max-width: 420px;
+}
+
+.dialog-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.video-region {
+  background: #ffffff;
+  border: 1px solid #d4d8d2;
+  padding: 12px;
+  margin: 16px 0;
+}
+
+.video-region video {
+  display: block;
+  background: #000000;
+}
+
+.video-controls {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.accordion-item h3 {
+  margin: 4px 0;
+}
+
+.outline [role="treeitem"] {
+  cursor: pointer;
+  padding: 2px 4px;
+}
+
+.outline .current-lesson {
+  font-weight: 700;
+}
+
+.lesson-nav {
+  display: flex;
+  justify-content: space-between;
+  margin: 16px 0;
+}
+
+.pager-end {
+  color: #4f5650;
+}
+
+.data-table {
+  border-collapse: collapse;
+  margin: 12px 0 24px;
+  background: #ffffff;
+}
+
+.data-table caption {
+  text-align: left;
+  font-weight: 700;
+  padding-bottom: 6px;
+}
+
+.data-table th,
+.data-table td {
+  border: 1px solid #b9beb7;
+  padding: 6px 10px;
+  text-align: left;
+}
+
+.term-tabs {
+  display: flex;
+  gap: 6px;
+}
+
+.term-tabs [role="tab"][aria-selected="true"] {
+  background: #1d2329;
+  color: #ffffff;
+}
+
+.enroll-form .field {
+  margin-bottom: 16px;
+}
+
+.enroll-form label,
+.enroll-form .label {
+  display: block;
+  font-weight: 600;
+}
+
+.enroll-form .checkbox-field label {
+  display: inline;
+}
+
+.hint {
+  margin: 0 0 4px;
+  color: #4f5650;
+}
+
+.field-error {
+  margin: 4px 0 0;
+  color: #a1161b;
+  font-weight: 600;
+}
+
+.date-parts {
+  display: flex;
+  gap: 12px;
+}
+
+.listbox-field [role="listbox"] {
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 4px 0;
+  background: #ffffff;
+  border: 1px solid #8a9188;
+  width: 200px;
+}
+
+.listbox-field [role="option"] {
+  padding: 4px 12px;
+  cursor: pointer;
+}
+
+.listbox-field .active-option {
+  background: #e3ebfa;
+}
+
+.listbox-field .chosen-option {
+  font-weight: 700;
+}
+
+.listbox-field .chosen-option::after {
+  content: " \2713";
+}
+
+.inline-status:empty,
+.status-region:empty {
+  display: none;
+}
+
+.site-footer {
+  border-top: 2px solid #d4d8d2;
+  padding-top: 12px;
+  color: #4f5650;
+}

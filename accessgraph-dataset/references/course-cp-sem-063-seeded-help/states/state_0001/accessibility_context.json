@@ -1,0 +1,4056 @@
+{
+  "schema_version": "1",
+  "state_id": "state_0001",
+  "state_context": {
+    "depth": 1,
+    "parent_state": "state_0000",
+    "action_from_parent": {
+      "type": "focused_script_step",
+      "text": "activate Help"
+    }
+  },
+  "page": {
+    "url": "http://127.0.0.1:64254/help",
+    "title": "Help | Halden Academy",
+    "document_lang": "en",
+    "html_lang": "en",
+    "body_lang": null,
+    "page_lang": "en",
+    "body_text_sample": "Skip to main content Halden Academy Catalogue My courses Grades Enroll Help Help Answers to common questions about courses, enrollment and support. Frequently asked questions When is the enrollment deadline? Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team. Can I download lessons? Yes. On a course page, select the lessons you want to download for offline use. How to enroll Open the Enroll page, fill in your full name",
+    "body_text_length": 851
+  },
+  "referenced_elements": [
+    {
+      "element_id": "e_76919504",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#faq-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]/h2[1]",
+      "text": "Frequently asked questions",
+      "accessible_name": "Frequently asked questions",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 216.78,
+        "width": 1036,
+        "height": 36
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "24px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_9f0ddb9f",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Frequently asked questions",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_77752eb0",
+          "tag": "h1",
+          "text": "Help",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "When is the enrollment deadline?",
+        "parent_text": "Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.Can I download lessons?Yes. On a course page, select the lessons you want to download for offline use.",
+        "section_heading": "Frequently asked questions"
+      },
+      "raw_html": "<h2 id=\"faq-heading\">Frequently asked questions</h2>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_86515c0a",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#how-to-enroll-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[2]/h2[1]",
+      "text": "How to enroll",
+      "accessible_name": "How to enroll",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 452.91,
+        "width": 1036,
+        "height": 36
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "24px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_1e64c035",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "How to enroll",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_623b8e8c",
+          "tag": "h3",
+          "text": "Can I download lessons?",
+          "selector": "h3:nth-of-type(2)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Open the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the code of conduct.",
+        "parent_text": "How to enrollOpen the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the code of conduct.",
+        "section_heading": "How to enroll"
+      },
+      "raw_html": "<h2 id=\"how-to-enroll-heading\">How to enroll</h2>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_42acf7f4",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#code-of-conduct",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[3]/h2[1]",
+      "text": "Code of conduct",
+      "accessible_name": "Code of conduct",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 934.72,
+        "width": 1036,
+        "height": 36
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "24px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_aecc7975",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Code of conduct",
+          "selector": "section:nth-of-type(3)"
+        },
+        "nearest_heading": {
+          "element_id": "e_86515c0a",
+          "tag": "h2",
+          "text": "How to enroll",
+          "selector": "h2#how-to-enroll-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Treat other learners and staff with respect, submit your own work and keep shared materials private.",
+        "parent_text": "Code of conductTreat other learners and staff with respect, submit your own work and keep shared materials private.",
+        "section_heading": "Code of conduct"
+      },
+      "raw_html": "<h2 id=\"code-of-conduct\" tabindex=\"-1\">Code of conduct</h2>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_f0eae312",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#contact-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[4]/h2[1]",
+      "text": "Contact support",
+      "accessible_name": "Contact support",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 1034.53,
+        "width": 1036,
+        "height": 36
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "24px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_efb33919",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Contact support",
+          "selector": "section:nth-of-type(4)"
+        },
+        "nearest_heading": {
+          "element_id": "e_42acf7f4",
+          "tag": "h2",
+          "text": "Code of conduct",
+          "selector": "h2#code-of-conduct"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Email supportCall support: +49 711 555 0100",
+        "parent_text": "Contact supportEmail supportCall support: +49 711 555 0100",
+        "section_heading": "Contact support"
+      },
+      "raw_html": "<h2 id=\"contact-heading\">Contact support</h2>",
+      "reference_type": "aria-labelledby"
+    }
+  ],
+  "images": [
+    {
+      "element_id": "e_750db203",
+      "kind": "image",
+      "tag": "img",
+      "role": null,
+      "selector": "img:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[2]/figure[1]/img[1]",
+      "text": "Screenshot of the enrollment form",
+      "accessible_name": "Screenshot of the enrollment form",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 162,
+        "y": 548.81,
+        "width": 480,
+        "height": 360
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "figure",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_1e64c035",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "How to enroll",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_86515c0a",
+          "tag": "h2",
+          "text": "How to enroll",
+          "selector": "h2#how-to-enroll-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "",
+        "section_heading": "How to enroll"
+      },
+      "raw_html": "<img alt=\"Screenshot of the enrollment form\" width=\"480\" height=\"360\" data-testid=\"enroll-screenshot\" src=\"/images/enrollment-form-screenshot.svg\">",
+      "src": "http://127.0.0.1:64254/images/enrollment-form-screenshot.svg",
+      "alt": "Screenshot of the enrollment form"
+    }
+  ],
+  "videos": [],
+  "links": [
+    {
+      "element_id": "e_3b4ee8bb",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/a[1]",
+      "text": "Skip to main content",
+      "accessible_name": "Skip to main content",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 12,
+        "y": -48,
+        "width": 170.63,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Halden AcademyCatalogueMy coursesGradesEnrollHelp",
+        "parent_text": "Skip to main contentHalden AcademyCatalogueMy coursesGradesEnrollHelpHelpAnswers to common questions about courses, enrollment and support.Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.Can I download lessons?Yes. On a course page, select the lessons you want to download for offline use.How to enrollOpen the Enroll page, fill in your full name, email, studen",
+        "section_heading": ""
+      },
+      "raw_html": "<a class=\"skip-link\" href=\"#main-content\" data-testid=\"skip-link\">Skip to main content</a>",
+      "href": "#main-content",
+      "target": null
+    },
+    {
+      "element_id": "e_3ea8e90d",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/p[1]/a[1]",
+      "text": "Halden Academy",
+      "accessible_name": "Halden Academy home",
+      "aria_label": "Halden Academy home",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 17,
+        "width": 178.42,
+        "height": 30
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "22.4px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "p",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0ad225ef",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "Halden Academy Catalogue My courses Grades Enroll Help",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Halden Academy",
+        "section_heading": ""
+      },
+      "raw_html": "<a aria-label=\"Halden Academy home\" data-testid=\"home-link\" href=\"/catalog\">Halden Academy</a>",
+      "href": "/catalog",
+      "target": null
+    },
+    {
+      "element_id": "e_8b573adc",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "text": "Catalogue",
+      "accessible_name": "Catalogue",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 801.97,
+        "y": 21.8,
+        "width": 71.7,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Catalogue",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/catalog\">Catalogue</a>",
+      "href": "/catalog",
+      "target": null
+    },
+    {
+      "element_id": "e_d65069ea",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "text": "My courses",
+      "accessible_name": "My courses",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 893.67,
+        "y": 21.8,
+        "width": 79.83,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "My courses",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/my-courses\">My courses</a>",
+      "href": "/my-courses",
+      "target": null
+    },
+    {
+      "element_id": "e_7927a9cd",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[3]/a[1]",
+      "text": "Grades",
+      "accessible_name": "Grades",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 993.5,
+        "y": 21.8,
+        "width": 49.27,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Grades",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/grades\">Grades</a>",
+      "href": "/grades",
+      "target": null
+    },
+    {
+      "element_id": "e_4158c724",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[4]/a[1]",
+      "text": "Enroll",
+      "accessible_name": "Enroll",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1062.77,
+        "y": 21.8,
+        "width": 39.84,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Enroll",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/enroll\">Enroll</a>",
+      "href": "/enroll",
+      "target": null
+    },
+    {
+      "element_id": "e_84e62074",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[5]/a[1]",
+      "text": "Help",
+      "accessible_name": "Help",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1122.61,
+        "y": 21.8,
+        "width": 35.39,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Help",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/help\" aria-current=\"page\">Help</a>",
+      "href": "/help",
+      "target": null
+    },
+    {
+      "element_id": "e_53489690",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[4]/ul[1]/li[1]/a[1]",
+      "text": "Email support",
+      "accessible_name": "Email support",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 1091.44,
+        "width": 97.17,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_efb33919",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Contact support",
+          "selector": "section:nth-of-type(4)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f0eae312",
+          "tag": "h2",
+          "text": "Contact support",
+          "selector": "h2#contact-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Email support",
+        "section_heading": "Contact support"
+      },
+      "raw_html": "<a href=\"mailto:support@halden.example\" data-testid=\"email-support\">Email support</a>",
+      "href": "mailto:support@halden.example",
+      "target": null
+    },
+    {
+      "element_id": "e_456916da",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[4]/ul[1]/li[2]/a[1]",
+      "text": "Call support: +49 711 555 0100",
+      "accessible_name": "Call support: +49 711 555 0100",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 1115.44,
+        "width": 220.64,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_efb33919",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Contact support",
+          "selector": "section:nth-of-type(4)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f0eae312",
+          "tag": "h2",
+          "text": "Contact support",
+          "selector": "h2#contact-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Call support: +49 711 555 0100",
+        "section_heading": "Contact support"
+      },
+      "raw_html": "<a href=\"tel:+497115550100\" data-testid=\"phone-support\">Call support: +49 711 555 0100</a>",
+      "href": "tel:+497115550100",
+      "target": null
+    }
+  ],
+  "buttons": [],
+  "forms": [],
+  "form_controls": [],
+  "headings": [
+    {
+      "element_id": "e_77752eb0",
+      "kind": "heading",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/h1[1]",
+      "text": "Help",
+      "accessible_name": "Help",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 101.05,
+        "width": 1036,
+        "height": 48
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "32px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d75d1dbd",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Help Answers to common questions about courses, enrollment and support. Frequently asked questions When is the enrollment deadline? Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team. Can I download lessons? Yes. On a course page, select the lessons you want to download for offline use. How to enroll Open the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to",
+          "selector": "main#main-content"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Answers to common questions about courses, enrollment and support.",
+        "parent_text": "HelpAnswers to common questions about courses, enrollment and support.Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.Can I download lessons?Yes. On a course page, select the lessons you want to download for offline use.How to enrollOpen the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the cod",
+        "section_heading": "Help"
+      },
+      "raw_html": "<h1 tabindex=\"-1\">Help</h1>",
+      "level": 1,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Answers to common questions about courses, enrollment and support. Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team. Yes. On a course page, select the lessons you want to download for offline use. Open the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the code of conduct. Treat other learners and staff with respect, submit your own work and keep shared",
+        "truncated": true,
+        "content_counts": {
+          "paragraphs": 5,
+          "list_items": 2,
+          "buttons": 0,
+          "links": 2,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 8,
+          "omitted_items": 1
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_d0a3b4f8",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Answers to common questions about courses, enrollment and support."
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_fd9437f1",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team."
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_f6dbf189",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(2)",
+            "text": "Yes. On a course page, select the lessons you want to download for offline use."
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_d439c7d5",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Open the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the code of conduct."
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_133165bd",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Treat other learners and staff with respect, submit your own work and keep shared materials private."
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_4dac9ef5",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Email support"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_53489690",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Email support"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_8b42b405",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "Call support: +49 711 555 0100"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_76919504",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#faq-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]/h2[1]",
+      "text": "Frequently asked questions",
+      "accessible_name": "Frequently asked questions",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 216.78,
+        "width": 1036,
+        "height": 36
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "24px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_9f0ddb9f",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Frequently asked questions",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_77752eb0",
+          "tag": "h1",
+          "text": "Help",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "When is the enrollment deadline?",
+        "parent_text": "Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.Can I download lessons?Yes. On a course page, select the lessons you want to download for offline use.",
+        "section_heading": "Frequently asked questions"
+      },
+      "raw_html": "<h2 id=\"faq-heading\">Frequently asked questions</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team. Yes. On a course page, select the lessons you want to download for offline use.",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 2,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 2,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_fd9437f1",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team."
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_f6dbf189",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(2)",
+            "text": "Yes. On a course page, select the lessons you want to download for offline use."
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_48c18ba0",
+      "kind": "heading",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]/h3[1]",
+      "text": "When is the enrollment deadline?",
+      "accessible_name": "When is the enrollment deadline?",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 272.69,
+        "width": 1036,
+        "height": 28.08
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "18.72px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_9f0ddb9f",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Frequently asked questions",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_76919504",
+          "tag": "h2",
+          "text": "Frequently asked questions",
+          "selector": "h2#faq-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Frequently asked questions Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.",
+        "parent_text": "Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.Can I download lessons?Yes. On a course page, select the lessons you want to download for offline use.",
+        "section_heading": "Frequently asked questions"
+      },
+      "raw_html": "<h3 data-testid=\"faq-deadline-heading\">When is the enrollment deadline?</h3>",
+      "level": 3,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 1,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_fd9437f1",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team."
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_623b8e8c",
+      "kind": "heading",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]/h3[2]",
+      "text": "Can I download lessons?",
+      "accessible_name": "Can I download lessons?",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 362.2,
+        "width": 1036,
+        "height": 28.08
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "18.72px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_9f0ddb9f",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Frequently asked questions",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_48c18ba0",
+          "tag": "h3",
+          "text": "When is the enrollment deadline?",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team. Yes. On a course page, select the lessons you want to download for offline use.",
+        "parent_text": "Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.Can I download lessons?Yes. On a course page, select the lessons you want to download for offline use.",
+        "section_heading": "Frequently asked questions"
+      },
+      "raw_html": "<h3>Can I download lessons?</h3>",
+      "level": 3,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Yes. On a course page, select the lessons you want to download for offline use.",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 1,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_f6dbf189",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(2)",
+            "text": "Yes. On a course page, select the lessons you want to download for offline use."
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_86515c0a",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#how-to-enroll-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[2]/h2[1]",
+      "text": "How to enroll",
+      "accessible_name": "How to enroll",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 452.91,
+        "width": 1036,
+        "height": 36
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "24px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_1e64c035",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "How to enroll",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_623b8e8c",
+          "tag": "h3",
+          "text": "Can I download lessons?",
+          "selector": "h3:nth-of-type(2)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Open the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the code of conduct.",
+        "parent_text": "How to enrollOpen the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the code of conduct.",
+        "section_heading": "How to enroll"
+      },
+      "raw_html": "<h2 id=\"how-to-enroll-heading\">How to enroll</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Open the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the code of conduct.",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 1,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_d439c7d5",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Open the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the code of conduct."
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_42acf7f4",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#code-of-conduct",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[3]/h2[1]",
+      "text": "Code of conduct",
+      "accessible_name": "Code of conduct",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 934.72,
+        "width": 1036,
+        "height": 36
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "24px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_aecc7975",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Code of conduct",
+          "selector": "section:nth-of-type(3)"
+        },
+        "nearest_heading": {
+          "element_id": "e_86515c0a",
+          "tag": "h2",
+          "text": "How to enroll",
+          "selector": "h2#how-to-enroll-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Treat other learners and staff with respect, submit your own work and keep shared materials private.",
+        "parent_text": "Code of conductTreat other learners and staff with respect, submit your own work and keep shared materials private.",
+        "section_heading": "Code of conduct"
+      },
+      "raw_html": "<h2 id=\"code-of-conduct\" tabindex=\"-1\">Code of conduct</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Treat other learners and staff with respect, submit your own work and keep shared materials private.",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 1,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_133165bd",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Treat other learners and staff with respect, submit your own work and keep shared materials private."
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_f0eae312",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#contact-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[4]/h2[1]",
+      "text": "Contact support",
+      "accessible_name": "Contact support",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 1034.53,
+        "width": 1036,
+        "height": 36
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "24px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_efb33919",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Contact support",
+          "selector": "section:nth-of-type(4)"
+        },
+        "nearest_heading": {
+          "element_id": "e_42acf7f4",
+          "tag": "h2",
+          "text": "Code of conduct",
+          "selector": "h2#code-of-conduct"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Email supportCall support: +49 711 555 0100",
+        "parent_text": "Contact supportEmail supportCall support: +49 711 555 0100",
+        "section_heading": "Contact support"
+      },
+      "raw_html": "<h2 id=\"contact-heading\">Contact support</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Email support Email support Call support: +49 711 555 0100 Call support: +49 711 555 0100",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 2,
+          "buttons": 0,
+          "links": 2,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 4,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "list_item",
+            "element_id": "e_4dac9ef5",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Email support"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_53489690",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Email support"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_8b42b405",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "Call support: +49 711 555 0100"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_456916da",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Call support: +49 711 555 0100"
+          }
+        ]
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "element_id": "e_0ad225ef",
+      "kind": "landmark",
+      "tag": "header",
+      "role": null,
+      "selector": "header:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]",
+      "text": "Halden Academy Catalogue My courses Grades Enroll Help",
+      "accessible_name": "Halden Academy Catalogue My courses Grades Enroll Help",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 16,
+        "width": 1036,
+        "height": 47.61
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Skip to main content HelpAnswers to common questions about courses, enrollment and support.Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the cours",
+        "parent_text": "Skip to main contentHalden AcademyCatalogueMy coursesGradesEnrollHelpHelpAnswers to common questions about courses, enrollment and support.Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.Can I download lessons?Yes. On a course page, select the lessons you want to download for offline use.How to enrollOpen the Enroll page, fill in your full name, email, studen",
+        "section_heading": ""
+      },
+      "raw_html": "<header class=\"site-header\"><p class=\"site-name\"><a aria-label=\"Halden Academy home\" data-testid=\"home-link\" href=\"/catalog\">Halden Academy</a></p><nav aria-label=\"Main\" class=\"main-nav\"><ul><li><a href=\"/catalog\">Catalogue</a></li><li><a href=\"/my-courses\">My courses</a></li><li><a href=\"/grades\">Grades</a></li><li><a href=\"/enroll\">Enroll</a></li><li><a href=\"/help\" aria-current=\"page\">Help</a></li></ul></nav></header>",
+      "text_sample": "Halden Academy Catalogue My courses Grades Enroll Help"
+    },
+    {
+      "element_id": "e_d29d395f",
+      "kind": "landmark",
+      "tag": "nav",
+      "role": null,
+      "selector": "nav:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]",
+      "text": "Catalogue My courses Grades Enroll Help",
+      "accessible_name": "Main",
+      "aria_label": "Main",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 801.97,
+        "y": 20.8,
+        "width": 356.03,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "header",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Halden Academy",
+        "parent_text": "Halden AcademyCatalogueMy coursesGradesEnrollHelp",
+        "section_heading": ""
+      },
+      "raw_html": "<nav aria-label=\"Main\" class=\"main-nav\"><ul><li><a href=\"/catalog\">Catalogue</a></li><li><a href=\"/my-courses\">My courses</a></li><li><a href=\"/grades\">Grades</a></li><li><a href=\"/enroll\">Enroll</a></li><li><a href=\"/help\" aria-current=\"page\">Help</a></li></ul></nav>",
+      "text_sample": "Catalogue My courses Grades Enroll Help"
+    },
+    {
+      "element_id": "e_d75d1dbd",
+      "kind": "landmark",
+      "tag": "main",
+      "role": null,
+      "selector": "main#main-content",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]",
+      "text": "Help Answers to common questions about courses, enrollment and support. Frequently asked questions When is the enrollment deadline? Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team. Can I download lessons? Yes. On a course page, select the lessons you want to download for offline use. How to enroll Open the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to",
+      "accessible_name": "Help Answers to common questions about courses, enrollment and support. Frequently asked questions When is the enrollment deadline? Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team. Can I download lessons? Yes. On a course page, select the lessons you want to download for offline use. How to enroll Open the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 63.61,
+        "width": 1036,
+        "height": 1090.83
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Halden AcademyCatalogueMy coursesGradesEnrollHelp",
+        "parent_text": "Skip to main contentHalden AcademyCatalogueMy coursesGradesEnrollHelpHelpAnswers to common questions about courses, enrollment and support.Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.Can I download lessons?Yes. On a course page, select the lessons you want to download for offline use.How to enrollOpen the Enroll page, fill in your full name, email, studen",
+        "section_heading": "Help"
+      },
+      "raw_html": "<main id=\"main-content\" tabindex=\"-1\" class=\"site-main\"><div data-testid=\"route-help\" class=\"route route-help\"><h1 tabindex=\"-1\">Help</h1><p class=\"lead\">Answers to common questions about courses, enrollment and support.</p><section aria-labelledby=\"faq-heading\"><h2 id=\"faq-heading\">Frequently asked questions</h2><h3 data-testid=\"faq-deadline-heading\">When is the enrollment deadline?</h3><p data-testid=\"faq-deadline-answer\">Enrollment for the autumn term closes on 31 August 2026. Requests that a",
+      "text_sample": "Help Answers to common questions about courses, enrollment and support. Frequently asked questions When is the enrollment deadline? Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team. Can I download lessons? Yes. On a course page, select the lessons you want to download for offline use. How to enroll Open the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to"
+    },
+    {
+      "element_id": "e_9f0ddb9f",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]",
+      "text": "Frequently asked questions When is the enrollment deadline? Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team. Can I download lessons? Yes. On a course page, select the lessons you want to download for offline use.",
+      "accessible_name": "Frequently asked questions",
+      "aria_label": null,
+      "aria_labelledby": "faq-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 216.78,
+        "width": 1036,
+        "height": 216.22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_77752eb0",
+          "tag": "h1",
+          "text": "Help",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Answers to common questions about courses, enrollment and support. How to enrollOpen the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the code of conduct.",
+        "parent_text": "HelpAnswers to common questions about courses, enrollment and support.Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.Can I download lessons?Yes. On a course page, select the lessons you want to download for offline use.How to enrollOpen the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the cod",
+        "section_heading": "Frequently asked questions"
+      },
+      "raw_html": "<section aria-labelledby=\"faq-heading\"><h2 id=\"faq-heading\">Frequently asked questions</h2><h3 data-testid=\"faq-deadline-heading\">When is the enrollment deadline?</h3><p data-testid=\"faq-deadline-answer\">Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.</p><h3>Can I download lessons?</h3><p>Yes. On a course page, select the lessons you want to download for offline use.</p></section>",
+      "text_sample": "Frequently asked questions When is the enrollment deadline? Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team. Can I download lessons? Yes. On a course page, select the lessons you want to download for offline use."
+    },
+    {
+      "element_id": "e_1e64c035",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[2]",
+      "text": "How to enroll Open the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the code of conduct.",
+      "accessible_name": "How to enroll",
+      "aria_label": null,
+      "aria_labelledby": "how-to-enroll-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 452.91,
+        "width": 1036,
+        "height": 461.91
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_623b8e8c",
+          "tag": "h3",
+          "text": "Can I download lessons?",
+          "selector": "h3:nth-of-type(2)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.Can I download lessons?Yes. On a course page, select the lesson Code of conductTreat other learners and staff with respect, submit your own work and keep shared materials private.",
+        "parent_text": "HelpAnswers to common questions about courses, enrollment and support.Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.Can I download lessons?Yes. On a course page, select the lessons you want to download for offline use.How to enrollOpen the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the cod",
+        "section_heading": "How to enroll"
+      },
+      "raw_html": "<section aria-labelledby=\"how-to-enroll-heading\"><h2 id=\"how-to-enroll-heading\">How to enroll</h2><p>Open the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the code of conduct.</p><figure><img alt=\"Screenshot of the enrollment form\" width=\"480\" height=\"360\" data-testid=\"enroll-screenshot\" src=\"/images/enrollment-form-screenshot.svg\"></figure></section>",
+      "text_sample": "How to enroll Open the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the code of conduct."
+    },
+    {
+      "element_id": "e_aecc7975",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(3)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[3]",
+      "text": "Code of conduct Treat other learners and staff with respect, submit your own work and keep shared materials private.",
+      "accessible_name": "Code of conduct",
+      "aria_label": null,
+      "aria_labelledby": "code-of-conduct",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 934.72,
+        "width": 1036,
+        "height": 79.91
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_86515c0a",
+          "tag": "h2",
+          "text": "How to enroll",
+          "selector": "h2#how-to-enroll-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "How to enrollOpen the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the code of conduct. Contact supportEmail supportCall support: +49 711 555 0100",
+        "parent_text": "HelpAnswers to common questions about courses, enrollment and support.Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.Can I download lessons?Yes. On a course page, select the lessons you want to download for offline use.How to enrollOpen the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the cod",
+        "section_heading": "Code of conduct"
+      },
+      "raw_html": "<section aria-labelledby=\"code-of-conduct\" class=\"conduct\"><h2 id=\"code-of-conduct\" tabindex=\"-1\">Code of conduct</h2><p>Treat other learners and staff with respect, submit your own work and keep shared materials private.</p></section>",
+      "text_sample": "Code of conduct Treat other learners and staff with respect, submit your own work and keep shared materials private."
+    },
+    {
+      "element_id": "e_efb33919",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(4)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[4]",
+      "text": "Contact support Email support Call support: +49 711 555 0100",
+      "accessible_name": "Contact support",
+      "aria_label": null,
+      "aria_labelledby": "contact-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 1034.53,
+        "width": 1036,
+        "height": 103.91
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_42acf7f4",
+          "tag": "h2",
+          "text": "Code of conduct",
+          "selector": "h2#code-of-conduct"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Code of conductTreat other learners and staff with respect, submit your own work and keep shared materials private.",
+        "parent_text": "HelpAnswers to common questions about courses, enrollment and support.Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.Can I download lessons?Yes. On a course page, select the lessons you want to download for offline use.How to enrollOpen the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the cod",
+        "section_heading": "Contact support"
+      },
+      "raw_html": "<section aria-labelledby=\"contact-heading\"><h2 id=\"contact-heading\">Contact support</h2><ul class=\"contact-links\"><li><a href=\"mailto:support@halden.example\" data-testid=\"email-support\">Email support</a></li><li><a href=\"tel:+497115550100\" data-testid=\"phone-support\">Call support: +49 711 555 0100</a></li></ul></section>",
+      "text_sample": "Contact support Email support Call support: +49 711 555 0100"
+    },
+    {
+      "element_id": "e_8f3067c1",
+      "kind": "landmark",
+      "tag": "footer",
+      "role": null,
+      "selector": "footer#site-footer",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/footer[1]",
+      "text": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+      "accessible_name": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 1154.44,
+        "width": 1036,
+        "height": 54
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(79, 86, 80)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_f0eae312",
+          "tag": "h2",
+          "text": "Contact support",
+          "selector": "h2#contact-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Skip to main contentHalden AcademyCatalogueMy coursesGradesEnrollHelpHelpAnswers to common questions about courses, enrollment and support.Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.Can I download lessons?Yes. On a course page, select the lessons you want to download for offline use.How to enrollOpen the Enroll page, fill in your full name, email, studen",
+        "section_heading": "Contact support"
+      },
+      "raw_html": "<footer id=\"site-footer\" data-testid=\"site-footer\" class=\"site-footer\"><p>© 2026 Halden Academy. Courses, people and data on this site are fictional.</p></footer>",
+      "text_sample": "© 2026 Halden Academy. Courses, people and data on this site are fictional."
+    }
+  ],
+  "tables": [],
+  "language_samples": [
+    {
+      "element_id": "e_044da53e",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/p[1]",
+      "text": "Halden Academy",
+      "accessible_name": "Halden Academy",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 16,
+        "width": 178.42,
+        "height": 33.61
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "22.4px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "header",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0ad225ef",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "Halden Academy Catalogue My courses Grades Enroll Help",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CatalogueMy coursesGradesEnrollHelp",
+        "parent_text": "Halden AcademyCatalogueMy coursesGradesEnrollHelp",
+        "section_heading": ""
+      },
+      "raw_html": "<p class=\"site-name\"><a aria-label=\"Halden Academy home\" data-testid=\"home-link\" href=\"/catalog\">Halden Academy</a></p>",
+      "language_text": "Halden Academy",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_d5189345",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]",
+      "text": "My courses",
+      "accessible_name": "My courses",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 893.67,
+        "y": 20.8,
+        "width": 79.83,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Catalogue Grades",
+        "parent_text": "CatalogueMy coursesGradesEnrollHelp",
+        "section_heading": ""
+      },
+      "raw_html": "<li><a href=\"/my-courses\">My courses</a></li>",
+      "language_text": "My courses",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_d0a3b4f8",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/p[1]",
+      "text": "Answers to common questions about courses, enrollment and support.",
+      "accessible_name": "Answers to common questions about courses, enrollment and support.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 170.48,
+        "width": 1036,
+        "height": 26.39
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "17.6px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d75d1dbd",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Help Answers to common questions about courses, enrollment and support. Frequently asked questions When is the enrollment deadline? Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team. Can I download lessons? Yes. On a course page, select the lessons you want to download for offline use. How to enroll Open the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to",
+          "selector": "main#main-content"
+        },
+        "nearest_heading": {
+          "element_id": "e_77752eb0",
+          "tag": "h1",
+          "text": "Help",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Help Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.Can I download lessons?Yes. On a course page, select the lesson",
+        "parent_text": "HelpAnswers to common questions about courses, enrollment and support.Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.Can I download lessons?Yes. On a course page, select the lessons you want to download for offline use.How to enrollOpen the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the cod",
+        "section_heading": "Help"
+      },
+      "raw_html": "<p class=\"lead\">Answers to common questions about courses, enrollment and support.</p>",
+      "language_text": "Answers to common questions about courses, enrollment and support.",
+      "word_count": 9,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_76919504",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#faq-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]/h2[1]",
+      "text": "Frequently asked questions",
+      "accessible_name": "Frequently asked questions",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 216.78,
+        "width": 1036,
+        "height": 36
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "24px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_9f0ddb9f",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Frequently asked questions",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_77752eb0",
+          "tag": "h1",
+          "text": "Help",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "When is the enrollment deadline?",
+        "parent_text": "Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.Can I download lessons?Yes. On a course page, select the lessons you want to download for offline use.",
+        "section_heading": "Frequently asked questions"
+      },
+      "raw_html": "<h2 id=\"faq-heading\">Frequently asked questions</h2>",
+      "language_text": "Frequently asked questions",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_48c18ba0",
+      "kind": "language_sample",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]/h3[1]",
+      "text": "When is the enrollment deadline?",
+      "accessible_name": "When is the enrollment deadline?",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 272.69,
+        "width": 1036,
+        "height": 28.08
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "18.72px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_9f0ddb9f",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Frequently asked questions",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_76919504",
+          "tag": "h2",
+          "text": "Frequently asked questions",
+          "selector": "h2#faq-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Frequently asked questions Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.",
+        "parent_text": "Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.Can I download lessons?Yes. On a course page, select the lessons you want to download for offline use.",
+        "section_heading": "Frequently asked questions"
+      },
+      "raw_html": "<h3 data-testid=\"faq-deadline-heading\">When is the enrollment deadline?</h3>",
+      "language_text": "When is the enrollment deadline?",
+      "word_count": 5,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_fd9437f1",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]/p[1]",
+      "text": "Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.",
+      "accessible_name": "Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 319.48,
+        "width": 1036,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_9f0ddb9f",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Frequently asked questions",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_48c18ba0",
+          "tag": "h3",
+          "text": "When is the enrollment deadline?",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "When is the enrollment deadline? Can I download lessons?",
+        "parent_text": "Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.Can I download lessons?Yes. On a course page, select the lessons you want to download for offline use.",
+        "section_heading": "Frequently asked questions"
+      },
+      "raw_html": "<p data-testid=\"faq-deadline-answer\">Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.</p>",
+      "language_text": "Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.",
+      "word_count": 22,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_623b8e8c",
+      "kind": "language_sample",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]/h3[2]",
+      "text": "Can I download lessons?",
+      "accessible_name": "Can I download lessons?",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 362.2,
+        "width": 1036,
+        "height": 28.08
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "18.72px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_9f0ddb9f",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Frequently asked questions",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_48c18ba0",
+          "tag": "h3",
+          "text": "When is the enrollment deadline?",
+          "selector": "h3:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team. Yes. On a course page, select the lessons you want to download for offline use.",
+        "parent_text": "Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.Can I download lessons?Yes. On a course page, select the lessons you want to download for offline use.",
+        "section_heading": "Frequently asked questions"
+      },
+      "raw_html": "<h3>Can I download lessons?</h3>",
+      "language_text": "Can I download lessons?",
+      "word_count": 4,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_f6dbf189",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[1]/p[2]",
+      "text": "Yes. On a course page, select the lessons you want to download for offline use.",
+      "accessible_name": "Yes. On a course page, select the lessons you want to download for offline use.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 409,
+        "width": 1036,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_9f0ddb9f",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Frequently asked questions",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_623b8e8c",
+          "tag": "h3",
+          "text": "Can I download lessons?",
+          "selector": "h3:nth-of-type(2)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Can I download lessons?",
+        "parent_text": "Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.Can I download lessons?Yes. On a course page, select the lessons you want to download for offline use.",
+        "section_heading": "Frequently asked questions"
+      },
+      "raw_html": "<p>Yes. On a course page, select the lessons you want to download for offline use.</p>",
+      "language_text": "Yes. On a course page, select the lessons you want to download for offline use.",
+      "word_count": 15,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_86515c0a",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#how-to-enroll-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[2]/h2[1]",
+      "text": "How to enroll",
+      "accessible_name": "How to enroll",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 452.91,
+        "width": 1036,
+        "height": 36
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "24px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_1e64c035",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "How to enroll",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_623b8e8c",
+          "tag": "h3",
+          "text": "Can I download lessons?",
+          "selector": "h3:nth-of-type(2)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Open the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the code of conduct.",
+        "parent_text": "How to enrollOpen the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the code of conduct.",
+        "section_heading": "How to enroll"
+      },
+      "raw_html": "<h2 id=\"how-to-enroll-heading\">How to enroll</h2>",
+      "language_text": "How to enroll",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_d439c7d5",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[2]/p[1]",
+      "text": "Open the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the code of conduct.",
+      "accessible_name": "Open the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the code of conduct.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 508.81,
+        "width": 1036,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_1e64c035",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "How to enroll",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_86515c0a",
+          "tag": "h2",
+          "text": "How to enroll",
+          "selector": "h2#how-to-enroll-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "How to enroll",
+        "parent_text": "How to enrollOpen the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the code of conduct.",
+        "section_heading": "How to enroll"
+      },
+      "raw_html": "<p>Open the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the code of conduct.</p>",
+      "language_text": "Open the Enroll page, fill in your full name, email, student ID and date of birth, choose a course language and agree to the code of conduct.",
+      "word_count": 27,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_42acf7f4",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#code-of-conduct",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[3]/h2[1]",
+      "text": "Code of conduct",
+      "accessible_name": "Code of conduct",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 934.72,
+        "width": 1036,
+        "height": 36
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "24px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_aecc7975",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Code of conduct",
+          "selector": "section:nth-of-type(3)"
+        },
+        "nearest_heading": {
+          "element_id": "e_86515c0a",
+          "tag": "h2",
+          "text": "How to enroll",
+          "selector": "h2#how-to-enroll-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Treat other learners and staff with respect, submit your own work and keep shared materials private.",
+        "parent_text": "Code of conductTreat other learners and staff with respect, submit your own work and keep shared materials private.",
+        "section_heading": "Code of conduct"
+      },
+      "raw_html": "<h2 id=\"code-of-conduct\" tabindex=\"-1\">Code of conduct</h2>",
+      "language_text": "Code of conduct",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_133165bd",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[3]/p[1]",
+      "text": "Treat other learners and staff with respect, submit your own work and keep shared materials private.",
+      "accessible_name": "Treat other learners and staff with respect, submit your own work and keep shared materials private.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 990.63,
+        "width": 1036,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_aecc7975",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Code of conduct",
+          "selector": "section:nth-of-type(3)"
+        },
+        "nearest_heading": {
+          "element_id": "e_42acf7f4",
+          "tag": "h2",
+          "text": "Code of conduct",
+          "selector": "h2#code-of-conduct"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Code of conduct",
+        "parent_text": "Code of conductTreat other learners and staff with respect, submit your own work and keep shared materials private.",
+        "section_heading": "Code of conduct"
+      },
+      "raw_html": "<p>Treat other learners and staff with respect, submit your own work and keep shared materials private.</p>",
+      "language_text": "Treat other learners and staff with respect, submit your own work and keep shared materials private.",
+      "word_count": 16,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_f0eae312",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#contact-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[4]/h2[1]",
+      "text": "Contact support",
+      "accessible_name": "Contact support",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 1034.53,
+        "width": 1036,
+        "height": 36
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "24px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_efb33919",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Contact support",
+          "selector": "section:nth-of-type(4)"
+        },
+        "nearest_heading": {
+          "element_id": "e_42acf7f4",
+          "tag": "h2",
+          "text": "Code of conduct",
+          "selector": "h2#code-of-conduct"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Email supportCall support: +49 711 555 0100",
+        "parent_text": "Contact supportEmail supportCall support: +49 711 555 0100",
+        "section_heading": "Contact support"
+      },
+      "raw_html": "<h2 id=\"contact-heading\">Contact support</h2>",
+      "language_text": "Contact support",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_4dac9ef5",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[4]/ul[1]/li[1]",
+      "text": "Email support",
+      "accessible_name": "Email support",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 1090.44,
+        "width": 1036,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_efb33919",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Contact support",
+          "selector": "section:nth-of-type(4)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f0eae312",
+          "tag": "h2",
+          "text": "Contact support",
+          "selector": "h2#contact-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Call support: +49 711 555 0100",
+        "parent_text": "Email supportCall support: +49 711 555 0100",
+        "section_heading": "Contact support"
+      },
+      "raw_html": "<li><a href=\"mailto:support@halden.example\" data-testid=\"email-support\">Email support</a></li>",
+      "language_text": "Email support",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_8b42b405",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[4]/ul[1]/li[2]",
+      "text": "Call support: +49 711 555 0100",
+      "accessible_name": "Call support: +49 711 555 0100",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 1114.44,
+        "width": 1036,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_efb33919",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Contact support",
+          "selector": "section:nth-of-type(4)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f0eae312",
+          "tag": "h2",
+          "text": "Contact support",
+          "selector": "h2#contact-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Email support",
+        "parent_text": "Email supportCall support: +49 711 555 0100",
+        "section_heading": "Contact support"
+      },
+      "raw_html": "<li><a href=\"tel:+497115550100\" data-testid=\"phone-support\">Call support: +49 711 555 0100</a></li>",
+      "language_text": "Call support: +49 711 555 0100",
+      "word_count": 6,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_f1353d0e",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/footer[1]/p[1]",
+      "text": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+      "accessible_name": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 1184.44,
+        "width": 1036,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(79, 86, 80)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "footer",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8f3067c1",
+          "tag": "footer",
+          "role": "",
+          "accessible_name": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+          "selector": "footer#site-footer"
+        },
+        "nearest_heading": {
+          "element_id": "e_f0eae312",
+          "tag": "h2",
+          "text": "Contact support",
+          "selector": "h2#contact-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+        "section_heading": "Contact support"
+      },
+      "raw_html": "<p>© 2026 Halden Academy. Courses, people and data on this site are fictional.</p>",
+      "language_text": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+      "word_count": 13,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    }
+  ],
+  "visual_cues": [
+    {
+      "element_id": "e_84e62074",
+      "kind": "visual_cue",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[5]/a[1]",
+      "text": "Help",
+      "accessible_name": "Help",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1122.61,
+        "y": 21.8,
+        "width": 35.39,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Help",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/help\" aria-current=\"page\">Help</a>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "page",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    }
+  ],
+  "focusables": [
+    {
+      "element_id": "e_3b4ee8bb",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/a[1]",
+      "text": "Skip to main content",
+      "accessible_name": "Skip to main content",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 12,
+        "y": -48,
+        "width": 170.63,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Halden AcademyCatalogueMy coursesGradesEnrollHelp",
+        "parent_text": "Skip to main contentHalden AcademyCatalogueMy coursesGradesEnrollHelpHelpAnswers to common questions about courses, enrollment and support.Frequently asked questionsWhen is the enrollment deadline?Enrollment for the autumn term closes on 31 August 2026. Requests that arrive after the deadline are reviewed by the course team.Can I download lessons?Yes. On a course page, select the lessons you want to download for offline use.How to enrollOpen the Enroll page, fill in your full name, email, studen",
+        "section_heading": ""
+      },
+      "raw_html": "<a class=\"skip-link\" href=\"#main-content\" data-testid=\"skip-link\">Skip to main content</a>",
+      "href": "#main-content",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 0,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_3ea8e90d",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/p[1]/a[1]",
+      "text": "Halden Academy",
+      "accessible_name": "Halden Academy home",
+      "aria_label": "Halden Academy home",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 17,
+        "width": 178.42,
+        "height": 30
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "22.4px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "p",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0ad225ef",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "Halden Academy Catalogue My courses Grades Enroll Help",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Halden Academy",
+        "section_heading": ""
+      },
+      "raw_html": "<a aria-label=\"Halden Academy home\" data-testid=\"home-link\" href=\"/catalog\">Halden Academy</a>",
+      "href": "/catalog",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 1,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_8b573adc",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "text": "Catalogue",
+      "accessible_name": "Catalogue",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 801.97,
+        "y": 21.8,
+        "width": 71.7,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Catalogue",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/catalog\">Catalogue</a>",
+      "href": "/catalog",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 2,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_d65069ea",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "text": "My courses",
+      "accessible_name": "My courses",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 893.67,
+        "y": 21.8,
+        "width": 79.83,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "My courses",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/my-courses\">My courses</a>",
+      "href": "/my-courses",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 3,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_7927a9cd",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[3]/a[1]",
+      "text": "Grades",
+      "accessible_name": "Grades",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 993.5,
+        "y": 21.8,
+        "width": 49.27,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Grades",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/grades\">Grades</a>",
+      "href": "/grades",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 4,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_4158c724",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[4]/a[1]",
+      "text": "Enroll",
+      "accessible_name": "Enroll",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1062.77,
+        "y": 21.8,
+        "width": 39.84,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Enroll",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/enroll\">Enroll</a>",
+      "href": "/enroll",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 5,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_84e62074",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[5]/a[1]",
+      "text": "Help",
+      "accessible_name": "Help",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1122.61,
+        "y": 21.8,
+        "width": 35.39,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Help",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/help\" aria-current=\"page\">Help</a>",
+      "href": "/help",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 6,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_53489690",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[4]/ul[1]/li[1]/a[1]",
+      "text": "Email support",
+      "accessible_name": "Email support",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 1091.44,
+        "width": 97.17,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_efb33919",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Contact support",
+          "selector": "section:nth-of-type(4)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f0eae312",
+          "tag": "h2",
+          "text": "Contact support",
+          "selector": "h2#contact-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Email support",
+        "section_heading": "Contact support"
+      },
+      "raw_html": "<a href=\"mailto:support@halden.example\" data-testid=\"email-support\">Email support</a>",
+      "href": "mailto:support@halden.example",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 7,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_456916da",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[4]/ul[1]/li[2]/a[1]",
+      "text": "Call support: +49 711 555 0100",
+      "accessible_name": "Call support: +49 711 555 0100",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 1115.44,
+        "width": 220.64,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_efb33919",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Contact support",
+          "selector": "section:nth-of-type(4)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f0eae312",
+          "tag": "h2",
+          "text": "Contact support",
+          "selector": "h2#contact-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Call support: +49 711 555 0100",
+        "section_heading": "Contact support"
+      },
+      "raw_html": "<a href=\"tel:+497115550100\" data-testid=\"phone-support\">Call support: +49 711 555 0100</a>",
+      "href": "tel:+497115550100",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 8,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "focus_order": [
+    {
+      "order": 1,
+      "element_id": "e_3b4ee8bb"
+    },
+    {
+      "order": 2,
+      "element_id": "e_3ea8e90d"
+    },
+    {
+      "order": 3,
+      "element_id": "e_8b573adc"
+    },
+    {
+      "order": 4,
+      "element_id": "e_d65069ea"
+    },
+    {
+      "order": 5,
+      "element_id": "e_7927a9cd"
+    },
+    {
+      "order": 6,
+      "element_id": "e_4158c724"
+    },
+    {
+      "order": 7,
+      "element_id": "e_84e62074"
+    },
+    {
+      "order": 8,
+      "element_id": "e_53489690"
+    },
+    {
+      "order": 9,
+      "element_id": "e_456916da"
+    }
+  ],
+  "focus_traversal": [
+    {
+      "selector": "a.skip-link",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Skip to main content",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 0,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 12,
+        "y": 12,
+        "width": 170.63,
+        "height": 40
+      },
+      "order": 1
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/p[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Halden Academy",
+      "accessible_name_hint": "Halden Academy home",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 1,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 122,
+        "y": 17,
+        "width": 178.42,
+        "height": 30
+      },
+      "order": 2
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Catalogue",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 2,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 801.97,
+        "y": 21.8,
+        "width": 71.7,
+        "height": 21
+      },
+      "order": 3
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "My courses",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 3,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 893.67,
+        "y": 21.8,
+        "width": 79.83,
+        "height": 21
+      },
+      "order": 4
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[3]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Grades",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 4,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 993.5,
+        "y": 21.8,
+        "width": 49.27,
+        "height": 21
+      },
+      "order": 5
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[4]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Enroll",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 5,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1062.77,
+        "y": 21.8,
+        "width": 39.84,
+        "height": 21
+      },
+      "order": 6
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[5]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Help",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 6,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1122.61,
+        "y": 21.8,
+        "width": 35.39,
+        "height": 21
+      },
+      "order": 7
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[4]/ul[1]/li[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Email support",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 7,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 122,
+        "y": 735.44,
+        "width": 97.17,
+        "height": 21
+      },
+      "order": 8
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/section[4]/ul[1]/li[2]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Call support: +49 711 555 0100",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 8,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 122,
+        "y": 759.44,
+        "width": 220.64,
+        "height": 21
+      },
+      "order": 9
+    }
+  ],
+  "relationships": [
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_1e64c035",
+      "to_element_id": "e_750db203",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_86515c0a",
+      "to_element_id": "e_750db203",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0ad225ef",
+      "to_element_id": "e_3ea8e90d",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_8b573adc",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_d65069ea",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_7927a9cd",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_4158c724",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_84e62074",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_efb33919",
+      "to_element_id": "e_53489690",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f0eae312",
+      "to_element_id": "e_53489690",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_efb33919",
+      "to_element_id": "e_456916da",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f0eae312",
+      "to_element_id": "e_456916da",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_76919504",
+      "to_element_id": "e_9f0ddb9f",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_86515c0a",
+      "to_element_id": "e_1e64c035",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_42acf7f4",
+      "to_element_id": "e_aecc7975",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_f0eae312",
+      "to_element_id": "e_efb33919",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0ad225ef",
+      "to_element_id": "e_044da53e",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_6cd1e2d5",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_d5189345",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_cc20ebce",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_ca9bf8eb",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_415100db",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d75d1dbd",
+      "to_element_id": "e_a8beb074",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d75d1dbd",
+      "to_element_id": "e_77752eb0",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d75d1dbd",
+      "to_element_id": "e_d0a3b4f8",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_77752eb0",
+      "to_element_id": "e_d0a3b4f8",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_9f0ddb9f",
+      "to_element_id": "e_76919504",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_77752eb0",
+      "to_element_id": "e_76919504",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_9f0ddb9f",
+      "to_element_id": "e_48c18ba0",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_76919504",
+      "to_element_id": "e_48c18ba0",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_9f0ddb9f",
+      "to_element_id": "e_fd9437f1",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_48c18ba0",
+      "to_element_id": "e_fd9437f1",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_9f0ddb9f",
+      "to_element_id": "e_623b8e8c",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_48c18ba0",
+      "to_element_id": "e_623b8e8c",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_9f0ddb9f",
+      "to_element_id": "e_f6dbf189",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_623b8e8c",
+      "to_element_id": "e_f6dbf189",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_1e64c035",
+      "to_element_id": "e_86515c0a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_623b8e8c",
+      "to_element_id": "e_86515c0a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_1e64c035",
+      "to_element_id": "e_d439c7d5",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_86515c0a",
+      "to_element_id": "e_d439c7d5",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_aecc7975",
+      "to_element_id": "e_42acf7f4",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_86515c0a",
+      "to_element_id": "e_42acf7f4",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_aecc7975",
+      "to_element_id": "e_133165bd",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_42acf7f4",
+      "to_element_id": "e_133165bd",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_efb33919",
+      "to_element_id": "e_f0eae312",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_42acf7f4",
+      "to_element_id": "e_f0eae312",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_efb33919",
+      "to_element_id": "e_4dac9ef5",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f0eae312",
+      "to_element_id": "e_4dac9ef5",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_efb33919",
+      "to_element_id": "e_8b42b405",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f0eae312",
+      "to_element_id": "e_8b42b405",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8f3067c1",
+      "to_element_id": "e_f1353d0e",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f0eae312",
+      "to_element_id": "e_f1353d0e",
+      "method": "nearest_preceding"
+    }
+  ],
+  "extraction_metadata": {
+    "status": "success",
+    "screenshot_path": "screenshot.png",
+    "truncated": false,
+    "truncation": {},
+    "limits": {
+      "max_text_length": 500,
+      "max_referenced_elements_per_state": 200,
+      "max_images_per_state": 100,
+      "max_videos_per_state": 50,
+      "max_media_cues_per_track": 500,
+      "max_media_track_wait_ms": 1500,
+      "max_links_per_state": 150,
+      "max_buttons_per_state": 100,
+      "max_forms_per_state": 50,
+      "max_form_controls_per_state": 200,
+      "max_headings_per_state": 100,
+      "max_landmarks_per_state": 50,
+      "max_tables_per_state": 50,
+      "max_language_samples_per_state": 120,
+      "max_visual_cues_per_state": 120,
+      "max_focusables_per_state": 250,
+      "max_focus_traversal_steps": 40,
+      "max_relationships_per_state": 500
+    }
+  },
+  "focus_traversal_metadata": {
+    "start_strategy": "focus_body_scroll_to_top_then_tab",
+    "max_steps": 40,
+    "captured_steps": 9,
+    "traversal_complete": true,
+    "partial": false,
+    "cycle_detected": false,
+    "stop_reason": "no_focusable_element",
+    "initial_focus_selector": "h1:nth-of-type(1)",
+    "focus_reset_target": "document.body"
+  }
+}

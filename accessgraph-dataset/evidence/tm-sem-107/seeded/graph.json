@@ -1,0 +1,95 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:61859/tasks",
+      "route": "/tasks",
+      "title": "All tasks | Task Manager Benchmark",
+      "html_hash": "c7b46f914988aea69afcd6aa578a57828269f38cd8a183a274674d5595085c70",
+      "dom_identity_hash": "c3828c918c5ae6d1dd2853879d0361173c79b175e742c556df02a5792d95fbbe",
+      "stable_state_key": "432877abeab83d039b8def0f2bfb0e1b0215183b97655df62053c720c6813bd4",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "TM-S4",
+      "focused_state_name": "tm_s4_create_validation"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:61859/tasks",
+      "route": "/tasks",
+      "title": "All tasks | Task Manager Benchmark",
+      "html_hash": "81a36f4f2c04c35f2f9c14811edb65ee99bba1d8f34c8643b91d976bbd63c8f7",
+      "dom_identity_hash": "a62554fb363bf41cf36907abccafb006701ee3847d47d2c3e5b7b3e1615e73b7",
+      "stable_state_key": "72a1e86d9b26c28b1743709c2cd00deac0ba1c6d7e1e1a79f834facb82a8d9b3",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "enter Draft benchmark note and activate Save",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"create-task-dialog-save\"]",
+          "data_testid": "create-task-dialog-save",
+          "dom_path": "div#root>div>dialog>form>div:nth-of-type(2)>button:nth-of-type(2)",
+          "text": "Save",
+          "accessible_name": "Save",
+          "button_type": "submit",
+          "tag_name": "button"
+        },
+        "preceding_operations": [
+          {
+            "type": "fill",
+            "selector": "[data-testid=\"create-task-dialog-title-field\"]",
+            "data_testid": "create-task-dialog-title-field",
+            "input_type": "text"
+          }
+        ]
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "TM-S6",
+      "focused_state_name": "tm_s6_create_success"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "enter Draft benchmark note and activate Save",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"create-task-dialog-save\"]",
+          "data_testid": "create-task-dialog-save",
+          "dom_path": "div#root>div>dialog>form>div:nth-of-type(2)>button:nth-of-type(2)",
+          "text": "Save",
+          "accessible_name": "Save",
+          "button_type": "submit",
+          "tag_name": "button"
+        },
+        "preceding_operations": [
+          {
+            "type": "fill",
+            "selector": "[data-testid=\"create-task-dialog-title-field\"]",
+            "data_testid": "create-task-dialog-title-field",
+            "input_type": "text"
+          }
+        ]
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "task-manager",
+    "benchmark_name": "Task Manager focused acquisition",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

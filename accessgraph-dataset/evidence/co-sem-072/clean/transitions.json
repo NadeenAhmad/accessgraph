@@ -1,0 +1,38 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "Open cart",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"nav-cart\"]",
+        "data_testid": "nav-cart",
+        "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(2)>a",
+        "href": "/cart",
+        "text": "Cart",
+        "accessible_name": "Cart",
+        "tag_name": "a"
+      }
+    }
+  },
+  {
+    "from": "state_0001",
+    "to": "state_0002",
+    "action": {
+      "type": "focused_script_step",
+      "text": "Activate Save cart",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"save-cart-toggle\"]",
+        "data_testid": "save-cart-toggle",
+        "dom_path": "div>main>div:nth-of-type(2)>div>aside>div:nth-of-type(1)>div:nth-of-type(2)>button",
+        "text": "Save cart",
+        "accessible_name": "Save cart",
+        "button_type": "button",
+        "tag_name": "button"
+      }
+    }
+  }
+]

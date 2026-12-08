@@ -1,0 +1,593 @@
+{
+ "candidate_type": "video-captions-inaccurate",
+ "variants": [
+  {
+   "variant_id": "cp-sem-001",
+   "candidate_type": "video-captions-inaccurate",
+   "seeded_behavior": "Serve a Lesson 1 English caption file in which only the second cue says the chart compares sales across three regions; timings, cue ids, track metadata and other cues stay unchanged.",
+   "expected_candidate": {
+    "candidate_type": "video-captions-inaccurate",
+    "selection_reason": "visible_video_with_loaded_caption_track_and_cue_text",
+    "type": "video-captions-inaccurate"
+   },
+   "baseline_behavior": "The Lesson 1 English caption cue matches the narration: This chart compares sales across four regions.",
+   "why_semantic": "The caption states three regions while the authoritative narration (and the lesson notes) state four regions.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-001",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis/lesson-1"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.lesson1.captionTrack",
+     "mutation_property": "track_src"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "videos",
+    "primary_evidence_key": "video",
+    "selector_hint": "[data-testid=\"lesson-video\"]",
+    "attributes": {
+     "tag": "video",
+     "accessible_name": "Lesson 1 video: Reading bar charts",
+     "source_src": "/media/lesson-1.mp4"
+    },
+    "candidate_evidence": {
+     "primary": {
+      "caption_track": {
+       "kind": "captions",
+       "srclang": "en",
+       "label": "English",
+       "default": true,
+       "src": "/media/captions/lesson-1.en.r1.vtt",
+       "cue_count": 6,
+       "cues_truncated": false,
+       "cues": [
+        {
+         "index": 1,
+         "start_time": 3.411,
+         "end_time": 6.557,
+         "text": "This chart compares sales across three regions."
+        }
+       ]
+      }
+     },
+     "supporting": {
+      "reference_evidence": {
+       "available": true,
+       "media_src": "/media/lesson-1.mp4",
+       "reference_kind": "narration_transcript",
+       "language": "en",
+       "reference_transcript": "Welcome to lesson one, reading bar charts. This chart compares sales across four regions. The tallest bar shows the North region. Do not start the vertical axis above zero. Starting above zero exaggerates the differences between bars. Submit the chart exercise by Friday."
+      }
+     }
+    },
+    "context": {
+     "route": "/course/data-analysis/lesson-1",
+     "document_title": "Lesson 1: Reading bar charts | Halden Academy",
+     "video": "Lesson 1 video: Reading bar charts",
+     "track": "English captions",
+     "seeded_cue": "This chart compares sales across three regions.",
+     "authoritative_reference": "This chart compares sales across four regions."
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis/lesson-1 initial Lesson page",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded",
+     "criterion": "1.2.2 Captions (Prerecorded)"
+    }
+   ],
+   "validation_approach": "Acquire the initial Lesson page with the clean and cp-sem-001 profiles, verify the English captions track differs only in the planted cue, build the video-captions-inaccurate candidate, and recover it through structured video, track, cue and narration-reference evidence."
+  },
+  {
+   "variant_id": "cp-sem-002",
+   "candidate_type": "video-captions-inaccurate",
+   "seeded_behavior": "Serve a Lesson 1 English caption file in which only the fourth cue drops the negation and says: Start the vertical axis above zero.",
+   "expected_candidate": {
+    "candidate_type": "video-captions-inaccurate",
+    "selection_reason": "visible_video_with_loaded_caption_track_and_cue_text",
+    "type": "video-captions-inaccurate"
+   },
+   "baseline_behavior": "The Lesson 1 caption cue matches the narration: Do not start the vertical axis above zero.",
+   "why_semantic": "The caption gives the opposite instruction to the spoken narration.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-002",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis/lesson-1"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.lesson1.captionTrack",
+     "mutation_property": "track_src"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "videos",
+    "primary_evidence_key": "video",
+    "selector_hint": "[data-testid=\"lesson-video\"]",
+    "attributes": {
+     "tag": "video",
+     "accessible_name": "Lesson 1 video: Reading bar charts",
+     "source_src": "/media/lesson-1.mp4"
+    },
+    "candidate_evidence": {
+     "primary": {
+      "caption_track": {
+       "kind": "captions",
+       "srclang": "en",
+       "label": "English",
+       "default": true,
+       "src": "/media/captions/lesson-1.en.r2.vtt",
+       "cue_count": 6,
+       "cues_truncated": false,
+       "cues": [
+        {
+         "index": 3,
+         "start_time": 9.698,
+         "end_time": 12.693,
+         "text": "Start the vertical axis above zero."
+        }
+       ]
+      }
+     },
+     "supporting": {
+      "reference_evidence": {
+       "available": true,
+       "media_src": "/media/lesson-1.mp4",
+       "reference_kind": "narration_transcript",
+       "language": "en",
+       "reference_transcript": "Welcome to lesson one, reading bar charts. This chart compares sales across four regions. The tallest bar shows the North region. Do not start the vertical axis above zero. Starting above zero exaggerates the differences between bars. Submit the chart exercise by Friday."
+      }
+     }
+    },
+    "context": {
+     "route": "/course/data-analysis/lesson-1",
+     "document_title": "Lesson 1: Reading bar charts | Halden Academy",
+     "video": "Lesson 1 video: Reading bar charts",
+     "track": "English captions",
+     "seeded_cue": "Start the vertical axis above zero.",
+     "authoritative_reference": "Do not start the vertical axis above zero."
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis/lesson-1 initial Lesson page",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded",
+     "criterion": "1.2.2 Captions (Prerecorded)"
+    }
+   ],
+   "validation_approach": "Acquire the initial Lesson page with the clean and cp-sem-002 profiles, verify the English captions track differs only in the planted cue, build the video-captions-inaccurate candidate, and recover it through structured video, track, cue and narration-reference evidence."
+  },
+  {
+   "variant_id": "cp-sem-003",
+   "candidate_type": "video-captions-inaccurate",
+   "seeded_behavior": "Serve a Lesson 1 English caption file in which only the sixth cue gives Monday as the exercise deadline.",
+   "expected_candidate": {
+    "candidate_type": "video-captions-inaccurate",
+    "selection_reason": "visible_video_with_loaded_caption_track_and_cue_text",
+    "type": "video-captions-inaccurate"
+   },
+   "baseline_behavior": "The Lesson 1 caption cue matches the narration: Submit the chart exercise by Friday.",
+   "why_semantic": "Narration and the course page deadline both say Friday; the caption says Monday.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-003",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis/lesson-1"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.lesson1.captionTrack",
+     "mutation_property": "track_src"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "videos",
+    "primary_evidence_key": "video",
+    "selector_hint": "[data-testid=\"lesson-video\"]",
+    "attributes": {
+     "tag": "video",
+     "accessible_name": "Lesson 1 video: Reading bar charts",
+     "source_src": "/media/lesson-1.mp4"
+    },
+    "candidate_evidence": {
+     "primary": {
+      "caption_track": {
+       "kind": "captions",
+       "srclang": "en",
+       "label": "English",
+       "default": true,
+       "src": "/media/captions/lesson-1.en.r3.vtt",
+       "cue_count": 6,
+       "cues_truncated": false,
+       "cues": [
+        {
+         "index": 5,
+         "start_time": 17.854,
+         "end_time": 20.396,
+         "text": "Submit the chart exercise by Monday."
+        }
+       ]
+      }
+     },
+     "supporting": {
+      "reference_evidence": {
+       "available": true,
+       "media_src": "/media/lesson-1.mp4",
+       "reference_kind": "narration_transcript",
+       "language": "en",
+       "reference_transcript": "Welcome to lesson one, reading bar charts. This chart compares sales across four regions. The tallest bar shows the North region. Do not start the vertical axis above zero. Starting above zero exaggerates the differences between bars. Submit the chart exercise by Friday."
+      }
+     }
+    },
+    "context": {
+     "route": "/course/data-analysis/lesson-1",
+     "document_title": "Lesson 1: Reading bar charts | Halden Academy",
+     "video": "Lesson 1 video: Reading bar charts",
+     "track": "English captions",
+     "seeded_cue": "Submit the chart exercise by Monday.",
+     "authoritative_reference": "Submit the chart exercise by Friday."
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis/lesson-1 initial Lesson page",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded",
+     "criterion": "1.2.2 Captions (Prerecorded)"
+    }
+   ],
+   "validation_approach": "Acquire the initial Lesson page with the clean and cp-sem-003 profiles, verify the English captions track differs only in the planted cue, build the video-captions-inaccurate candidate, and recover it through structured video, track, cue and narration-reference evidence."
+  },
+  {
+   "variant_id": "cp-sem-004",
+   "candidate_type": "video-captions-inaccurate",
+   "seeded_behavior": "Serve a Lesson 1 English caption file in which only the third cue names South as the region of the tallest bar.",
+   "expected_candidate": {
+    "candidate_type": "video-captions-inaccurate",
+    "selection_reason": "visible_video_with_loaded_caption_track_and_cue_text",
+    "type": "video-captions-inaccurate"
+   },
+   "baseline_behavior": "The Lesson 1 caption cue matches the narration: The tallest bar shows the North region.",
+   "why_semantic": "The narration names North; South is a different category in the same chart.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-004",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis/lesson-1"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.lesson1.captionTrack",
+     "mutation_property": "track_src"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "videos",
+    "primary_evidence_key": "video",
+    "selector_hint": "[data-testid=\"lesson-video\"]",
+    "attributes": {
+     "tag": "video",
+     "accessible_name": "Lesson 1 video: Reading bar charts",
+     "source_src": "/media/lesson-1.mp4"
+    },
+    "candidate_evidence": {
+     "primary": {
+      "caption_track": {
+       "kind": "captions",
+       "srclang": "en",
+       "label": "English",
+       "default": true,
+       "src": "/media/captions/lesson-1.en.r4.vtt",
+       "cue_count": 6,
+       "cues_truncated": false,
+       "cues": [
+        {
+         "index": 2,
+         "start_time": 7.007,
+         "end_time": 9.248,
+         "text": "The tallest bar shows the South region."
+        }
+       ]
+      }
+     },
+     "supporting": {
+      "reference_evidence": {
+       "available": true,
+       "media_src": "/media/lesson-1.mp4",
+       "reference_kind": "narration_transcript",
+       "language": "en",
+       "reference_transcript": "Welcome to lesson one, reading bar charts. This chart compares sales across four regions. The tallest bar shows the North region. Do not start the vertical axis above zero. Starting above zero exaggerates the differences between bars. Submit the chart exercise by Friday."
+      }
+     }
+    },
+    "context": {
+     "route": "/course/data-analysis/lesson-1",
+     "document_title": "Lesson 1: Reading bar charts | Halden Academy",
+     "video": "Lesson 1 video: Reading bar charts",
+     "track": "English captions",
+     "seeded_cue": "The tallest bar shows the South region.",
+     "authoritative_reference": "The tallest bar shows the North region."
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis/lesson-1 initial Lesson page",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded",
+     "criterion": "1.2.2 Captions (Prerecorded)"
+    }
+   ],
+   "validation_approach": "Acquire the initial Lesson page with the clean and cp-sem-004 profiles, verify the English captions track differs only in the planted cue, build the video-captions-inaccurate candidate, and recover it through structured video, track, cue and narration-reference evidence."
+  },
+  {
+   "variant_id": "cp-sem-005",
+   "candidate_type": "video-captions-inaccurate",
+   "seeded_behavior": "Serve a Lesson 2 English caption file in which only the second cue attaches the median definition to the mean.",
+   "expected_candidate": {
+    "candidate_type": "video-captions-inaccurate",
+    "selection_reason": "visible_video_with_loaded_caption_track_and_cue_text",
+    "type": "video-captions-inaccurate"
+   },
+   "baseline_behavior": "The Lesson 2 caption cue matches the narration: The median is the middle value when the data are sorted.",
+   "why_semantic": "The narration defines the median; the caption attaches the definition to a different statistic.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-005",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis/lesson-2"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.lesson2.captionTrack",
+     "mutation_property": "track_src"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "videos",
+    "primary_evidence_key": "video",
+    "selector_hint": "[data-testid=\"lesson-video\"]",
+    "attributes": {
+     "tag": "video",
+     "accessible_name": "Lesson 2 video: Mean and median",
+     "source_src": "/media/lesson-2.mp4"
+    },
+    "candidate_evidence": {
+     "primary": {
+      "caption_track": {
+       "kind": "captions",
+       "srclang": "en",
+       "label": "English",
+       "default": true,
+       "src": "/media/captions/lesson-2.en.r1.vtt",
+       "cue_count": 4,
+       "cues_truncated": false,
+       "cues": [
+        {
+         "index": 1,
+         "start_time": 3.782,
+         "end_time": 6.754,
+         "text": "The mean is the middle value when the data are sorted."
+        }
+       ]
+      }
+     },
+     "supporting": {
+      "reference_evidence": {
+       "available": true,
+       "media_src": "/media/lesson-2.mp4",
+       "reference_kind": "narration_transcript",
+       "language": "en",
+       "reference_transcript": "In this lesson, we compare the mean and the median. The median is the middle value when the data are sorted. Use the median when the data contain extreme outliers. Each quiz in this module takes about ten minutes."
+      }
+     }
+    },
+    "context": {
+     "route": "/course/data-analysis/lesson-2",
+     "document_title": "Lesson 2: Mean and median | Halden Academy",
+     "video": "Lesson 2 video: Mean and median",
+     "track": "English captions",
+     "seeded_cue": "The mean is the middle value when the data are sorted.",
+     "authoritative_reference": "The median is the middle value when the data are sorted."
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis/lesson-2 initial Lesson page",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded",
+     "criterion": "1.2.2 Captions (Prerecorded)"
+    }
+   ],
+   "validation_approach": "Acquire the initial Lesson page with the clean and cp-sem-005 profiles, verify the English captions track differs only in the planted cue, build the video-captions-inaccurate candidate, and recover it through structured video, track, cue and narration-reference evidence."
+  },
+  {
+   "variant_id": "cp-sem-006",
+   "candidate_type": "video-captions-inaccurate",
+   "seeded_behavior": "Serve a Lesson 2 English caption file in which only the third cue drops the spoken condition and says: Use the median.",
+   "expected_candidate": {
+    "candidate_type": "video-captions-inaccurate",
+    "selection_reason": "visible_video_with_loaded_caption_track_and_cue_text",
+    "type": "video-captions-inaccurate"
+   },
+   "baseline_behavior": "The Lesson 2 caption cue matches the narration: Use the median when the data contain extreme outliers.",
+   "why_semantic": "The caption drops the spoken condition and turns a conditional rule into a general one.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-006",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis/lesson-2"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.lesson2.captionTrack",
+     "mutation_property": "track_src"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "videos",
+    "primary_evidence_key": "video",
+    "selector_hint": "[data-testid=\"lesson-video\"]",
+    "attributes": {
+     "tag": "video",
+     "accessible_name": "Lesson 2 video: Mean and median",
+     "source_src": "/media/lesson-2.mp4"
+    },
+    "candidate_evidence": {
+     "primary": {
+      "caption_track": {
+       "kind": "captions",
+       "srclang": "en",
+       "label": "English",
+       "default": true,
+       "src": "/media/captions/lesson-2.en.r2.vtt",
+       "cue_count": 4,
+       "cues_truncated": false,
+       "cues": [
+        {
+         "index": 2,
+         "start_time": 7.204,
+         "end_time": 11.128,
+         "text": "Use the median."
+        }
+       ]
+      }
+     },
+     "supporting": {
+      "reference_evidence": {
+       "available": true,
+       "media_src": "/media/lesson-2.mp4",
+       "reference_kind": "narration_transcript",
+       "language": "en",
+       "reference_transcript": "In this lesson, we compare the mean and the median. The median is the middle value when the data are sorted. Use the median when the data contain extreme outliers. Each quiz in this module takes about ten minutes."
+      }
+     }
+    },
+    "context": {
+     "route": "/course/data-analysis/lesson-2",
+     "document_title": "Lesson 2: Mean and median | Halden Academy",
+     "video": "Lesson 2 video: Mean and median",
+     "track": "English captions",
+     "seeded_cue": "Use the median.",
+     "authoritative_reference": "Use the median when the data contain extreme outliers."
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis/lesson-2 initial Lesson page",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded",
+     "criterion": "1.2.2 Captions (Prerecorded)"
+    }
+   ],
+   "validation_approach": "Acquire the initial Lesson page with the clean and cp-sem-006 profiles, verify the English captions track differs only in the planted cue, build the video-captions-inaccurate candidate, and recover it through structured video, track, cue and narration-reference evidence."
+  },
+  {
+   "variant_id": "cp-sem-007",
+   "candidate_type": "video-captions-inaccurate",
+   "seeded_behavior": "After activating Next lesson on Lesson 1, the player loads the Lesson 2 video but keeps the Lesson 1 English caption track element and file.",
+   "expected_candidate": {
+    "candidate_type": "video-captions-inaccurate",
+    "selection_reason": "visible_video_with_loaded_caption_track_and_cue_text",
+    "type": "video-captions-inaccurate"
+   },
+   "baseline_behavior": "Activating Next lesson loads the Lesson 2 video together with the Lesson 2 English caption track.",
+   "why_semantic": "The Lesson 2 narration is about mean and median while the loaded captions describe bar charts and regions.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-007",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis/lesson-2"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.lesson.player",
+     "mutation_property": "captions_follow_lesson"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "videos",
+    "primary_evidence_key": "video",
+    "selector_hint": "[data-testid=\"lesson-video\"]",
+    "attributes": {
+     "tag": "video",
+     "accessible_name": "Lesson 2 video: Mean and median",
+     "source_src": "/media/lesson-2.mp4"
+    },
+    "candidate_evidence": {
+     "primary": {
+      "caption_track": {
+       "kind": "captions",
+       "srclang": "en",
+       "label": "English",
+       "default": true,
+       "src": "/media/lesson-1.en.vtt",
+       "cue_count": 6,
+       "cues_truncated": false,
+       "cues": [
+        {
+         "index": 1,
+         "start_time": 3.411,
+         "end_time": 6.557,
+         "text": "This chart compares sales across four regions."
+        }
+       ]
+      }
+     },
+     "supporting": {
+      "reference_evidence": {
+       "available": true,
+       "media_src": "/media/lesson-2.mp4",
+       "reference_kind": "narration_transcript",
+       "language": "en",
+       "reference_transcript": "In this lesson, we compare the mean and the median. The median is the middle value when the data are sorted. Use the median when the data contain extreme outliers. Each quiz in this module takes about ten minutes."
+      }
+     }
+    },
+    "context": {
+     "route": "/course/data-analysis/lesson-2",
+     "document_title": "Lesson 2: Mean and median | Halden Academy",
+     "video": "Lesson 2 video: Mean and median",
+     "track": "English captions",
+     "seeded_cue": "This chart compares sales across four regions.",
+     "authoritative_reference": "The median is the middle value when the data are sorted."
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis/lesson-2 Lesson 2 reached from Lesson 1 through Next lesson",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded",
+     "criterion": "1.2.2 Captions (Prerecorded)"
+    }
+   ],
+   "validation_approach": "Acquire the Lesson 2 reached from Lesson 1 through Next lesson with the clean and cp-sem-007 profiles, verify the English captions track differs only in the planted cue, build the video-captions-inaccurate candidate, and recover it through structured video, track, cue and narration-reference evidence."
+  }
+ ]
+}

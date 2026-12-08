@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:49231/catalog",
+      "route": "/catalog",
+      "title": "Course catalogue | Halden Academy",
+      "html_hash": "bed9698022c5019a5663396d72adc9701a3e7ac28308f060e249533065f437a3",
+      "dom_identity_hash": "2bf42b50b2172c0c301a48b8221674e374d291c1a2a72d814e9b2cbe5f0ff247",
+      "stable_state_key": "8710f51b2679be925a056320e259a9fe1c228b0223e71dd7da68c535dea13234",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S001",
+      "focused_state_name": "catalog-sort-open"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:49231/catalog",
+      "route": "/catalog",
+      "title": "Course catalogue | Halden Academy",
+      "html_hash": "7d62e7835f16e937669b149bf9233855d6fea1969af3a96cfc45dfbb4ab9b980",
+      "dom_identity_hash": "82234d395236bb2fa748434e99f4832af65388ceea6f4efc563972349be10bce",
+      "stable_state_key": "e05252882d61f6b6c63f85f1dad234c3f1cec78691bc0baa70a5a6295c0cd28c",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Highest rated",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"sort-option-rating\"]",
+          "data_testid": "sort-option-rating",
+          "dom_path": "ul#sort-menu>li:nth-of-type(2)",
+          "text": "Highest rated",
+          "accessible_name": "Highest rated",
+          "role": "menuitem",
+          "tag_name": "li"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S001",
+      "focused_state_name": "catalog-sorted"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Highest rated",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"sort-option-rating\"]",
+          "data_testid": "sort-option-rating",
+          "dom_path": "ul#sort-menu>li:nth-of-type(2)",
+          "text": "Highest rated",
+          "accessible_name": "Highest rated",
+          "role": "menuitem",
+          "tag_name": "li"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "clean-reference-proposal-cp-sem-014-highest-rated",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

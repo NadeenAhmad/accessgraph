@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:63528/confirmation",
+      "route": "/confirmation",
+      "title": "Booking confirmed | Booking Scheduler Benchmark",
+      "html_hash": "5bef786e6fd9b1bef10f9d3738ef80ea6bfd4a18d94bed9096ff1481b9c49be8",
+      "dom_identity_hash": "56dc2045dded47b0abdbd399449396795d3434acbb82590e25274bbbb47e3dde",
+      "stable_state_key": "4d7c3dec5472d1d192c37f307b7fe906f3067b22d874a0db76411193a4841d11",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "",
+      "focused_state_name": "confirmation-book-another"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:63528/services",
+      "route": "/services",
+      "title": "Select service | Booking Scheduler Benchmark",
+      "html_hash": "c034bcf0880791014b555e44200e68cf4b4166b54d7efa5a919fb4a5a35783d1",
+      "dom_identity_hash": "b0d736db4ea12491491e0b8fabbd112f61e7599b926d0baaa6ecc24cbe0b1709",
+      "stable_state_key": "515d93535fb50da4ca357ac88518b5b0c0f65e7ea53021672d76d3d369cce8f1",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate View appointment",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"book-another-appointment\"]",
+          "data_testid": "book-another-appointment",
+          "dom_path": "div#root>div>main>div:nth-of-type(2)>section>button",
+          "text": "View appointment",
+          "accessible_name": "View appointment",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "BS-S001",
+      "focused_state_name": "destination-seeded"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate View appointment",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"book-another-appointment\"]",
+          "data_testid": "book-another-appointment",
+          "dom_path": "div#root>div>main>div:nth-of-type(2)>section>button",
+          "text": "View appointment",
+          "accessible_name": "View appointment",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "booking-scheduler",
+    "benchmark_name": "booking-bs-sem-125-seeded",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

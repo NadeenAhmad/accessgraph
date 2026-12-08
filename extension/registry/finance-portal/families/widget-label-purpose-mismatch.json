@@ -1,0 +1,486 @@
+{
+  "candidate_type": "widget-label-purpose-mismatch",
+  "variants": [
+    {
+      "variant_id": "fp-sem-010",
+      "candidate_type": "widget-label-purpose-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-010",
+      "workflow_state": "FP-S002 /transactions Everyday account transactions",
+      "baseline_behavior": "Activating Show filters expands it and reveals the filters panel (date range and category).",
+      "seeded_behavior": "Keep the Show filters label and expanded state, but activating it reveals the Export options panel (CSV, PDF) instead of the filters.",
+      "expected_candidate": {
+        "candidate_type": "widget-label-purpose-mismatch",
+        "selection_reason": "interactive_widget_with_label_role_or_state_evidence",
+        "type": "widget-label-purpose-mismatch",
+        "selector_hint": "[data-testid=\"show-filters\"]",
+        "accessible_name": "Show filters"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S002"
+        ],
+        "routes": [
+          "/transactions"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.transactions.showFilters",
+          "mutation_property": "controlled_panel"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "buttons",
+        "primary_evidence_key": "widget",
+        "selector_hint": "[data-testid=\"show-filters\"]",
+        "attributes": {
+          "accessible_name": "Show filters"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "widget": {
+              "accessible_name": "Show filters",
+              "aria_controls": "export-panel",
+              "aria_expanded": "true"
+            }
+          },
+          "supporting": {
+            "widget_label_purpose_context_v1": {
+              "controlled_or_revealed_content": [
+                {
+                  "relationship_type": "controls",
+                  "selector": "div#export-panel",
+                  "text_excerpt": "Export options Export the completed transactions of the everyday account. Export as CSVExport as PDF",
+                  "visible": true
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/transactions",
+          "interaction": "activate Show filters",
+          "purpose_evidence": "The disclosure labelled Show filters controls and reveals export actions, not filters."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions",
+          "criterion": "3.3.2 Labels or Instructions"
+        }
+      ],
+      "validation_approach": "Reach /transactions (activate Show filters) for clean and finance-portal-fp-sem-010, build widget-label-purpose candidates, and require the Show filters widget whose controlled content is the seeded result."
+    },
+    {
+      "variant_id": "fp-sem-011",
+      "candidate_type": "widget-label-purpose-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-011",
+      "workflow_state": "FP-S006 /statements Statements",
+      "baseline_behavior": "Opening the Download statement menu button shows the menu items PDF and CSV for the April 2026 statement.",
+      "seeded_behavior": "Keep the Download statement label, popup semantics and expanded state, but the opened menu offers Freeze card, Report card lost and Order new card.",
+      "expected_candidate": {
+        "candidate_type": "widget-label-purpose-mismatch",
+        "selection_reason": "interactive_widget_with_label_role_or_state_evidence",
+        "type": "widget-label-purpose-mismatch",
+        "selector_hint": "[data-testid=\"download-statement-menu-button\"]",
+        "accessible_name": "Download statement"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S006"
+        ],
+        "routes": [
+          "/statements"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.statements.downloadMenu",
+          "mutation_property": "menu_items"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "buttons",
+        "primary_evidence_key": "widget",
+        "selector_hint": "[data-testid=\"download-statement-menu-button\"]",
+        "attributes": {
+          "accessible_name": "Download statement"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "widget": {
+              "accessible_name": "Download statement",
+              "aria_controls": "download-statement-menu",
+              "aria_expanded": "true"
+            }
+          },
+          "supporting": {
+            "widget_label_purpose_context_v1": {
+              "controlled_or_revealed_content": [
+                {
+                  "relationship_type": "controls",
+                  "role": "menu",
+                  "selector": "ul#download-statement-menu",
+                  "text_excerpt": "Freeze card Report card lost Order new card",
+                  "visible": true
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/statements",
+          "interaction": "open the Download statement menu",
+          "purpose_evidence": "The menu button labelled Download statement opens card-management actions, not statement downloads."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions",
+          "criterion": "3.3.2 Labels or Instructions"
+        }
+      ],
+      "validation_approach": "Reach /statements (open the Download statement menu) for clean and finance-portal-fp-sem-011, build widget-label-purpose candidates, and require the Download statement widget whose controlled content is the seeded result."
+    },
+    {
+      "variant_id": "fp-sem-012",
+      "candidate_type": "widget-label-purpose-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-012",
+      "workflow_state": "FP-S001 /accounts Accounts overview",
+      "baseline_behavior": "Selecting Yearly in the View segmented control (Monthly | Yearly) shows the yearly spending chart captioned This year.",
+      "seeded_behavior": "Keep the View options, their checked states and the chart markup unchanged, but selecting Yearly keeps showing the monthly chart captioned This month.",
+      "expected_candidate": {
+        "candidate_type": "widget-label-purpose-mismatch",
+        "selection_reason": "interactive_widget_with_label_role_or_state_evidence",
+        "type": "widget-label-purpose-mismatch",
+        "selector_hint": "[data-testid=\"view-yearly\"]",
+        "accessible_name": "Yearly"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S001"
+        ],
+        "routes": [
+          "/accounts"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.accounts.viewYearly",
+          "mutation_property": "result_view"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "buttons",
+        "primary_evidence_key": "widget",
+        "selector_hint": "[data-testid=\"view-yearly\"]",
+        "attributes": {
+          "accessible_name": "Yearly"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "widget": {
+              "accessible_name": "Yearly",
+              "role": "radio",
+              "aria_checked": "true",
+              "aria_controls": "spending-chart"
+            }
+          },
+          "supporting": {
+            "widget_label_purpose_context_v1": {
+              "controlled_or_revealed_content": [
+                {
+                  "relationship_type": "controls",
+                  "selector": "figure#spending-chart",
+                  "text_excerpt": "This month Groceries: 40 percent Transport: 20 percent Eating out: 15 percent Utilities: 15 percent Travel: 10 percent",
+                  "visible": true
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/accounts",
+          "interaction": "select Yearly in the View segmented control",
+          "purpose_evidence": "The checked option says Yearly while the chart it controls shows the This month data."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions",
+          "criterion": "3.3.2 Labels or Instructions"
+        }
+      ],
+      "validation_approach": "Reach /accounts (select Yearly in the View segmented control) for clean and finance-portal-fp-sem-012, build widget-label-purpose candidates, and require the Yearly widget whose controlled content is the seeded result."
+    },
+    {
+      "variant_id": "fp-sem-053",
+      "candidate_type": "widget-label-purpose-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-053",
+      "workflow_state": "FP-S006 /statements Statements",
+      "baseline_behavior": "The open Download statement menu offers PDF and CSV items whose accessible names are Download as PDF and Download as CSV.",
+      "seeded_behavior": "Keep the visible text PDF and the download behaviour unchanged, but the PDF item's accessible name becomes Print statement.",
+      "expected_candidate": {
+        "candidate_type": "widget-label-purpose-mismatch",
+        "type": "widget-label-purpose-mismatch",
+        "selection_reason": "interactive_widget_with_label_role_or_state_evidence",
+        "selector_hint": "[data-testid=\"download-menu-pdf\"]"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S006"
+        ],
+        "routes": [
+          "/statements"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.statements.pdfMenuItem",
+          "mutation_property": "accessible_name"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "visual_cues",
+        "primary_evidence_key": "widget",
+        "selector_hint": "[data-testid=\"download-menu-pdf\"]",
+        "attributes": {
+          "tag": "li",
+          "role": "menuitem",
+          "text": "PDF",
+          "accessible_name": "Print statement"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "widget": {
+              "role": "menuitem",
+              "text": "PDF",
+              "accessible_name": "Print statement",
+              "aria_label": "Print statement"
+            }
+          },
+          "supporting": {
+            "context": {
+              "section_heading": "Latest statement: April 2026"
+            },
+            "widget_label_purpose_context_v1": {
+              "labeling": {
+                "visible_text": "PDF",
+                "computed_accessible_name": "Print statement"
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/statements",
+          "purpose_evidence": "The item sits in the Download statement menu next to Download as CSV and downloads the PDF; the menu offers no printing."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name",
+          "criterion": "2.5.3 Label in Name"
+        }
+      ],
+      "validation_approach": "Reach /statements (open the Download statement menu) for clean and finance-portal-fp-sem-053, build widget-label-purpose-mismatch candidates and require the target with the seeded evidence."
+    },
+    {
+      "variant_id": "fp-sem-062",
+      "candidate_type": "widget-label-purpose-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-062",
+      "workflow_state": "FP-S001 /accounts Accounts overview",
+      "baseline_behavior": "On Accounts, the More actions menu item Rename account opens the Rename account dialog (Account name field, Save name).",
+      "seeded_behavior": "Keep the menu and the item name unchanged, but activating Rename account opens the Close account? dialog.",
+      "expected_candidate": {
+        "candidate_type": "widget-label-purpose-mismatch",
+        "type": "widget-label-purpose-mismatch",
+        "selector_hint": "[data-testid=\"action-rename\"]",
+        "destination_route": "/accounts",
+        "destination_elements": [
+          {
+            "bucket": "buttons",
+            "text": "Close account"
+          }
+        ]
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S001"
+        ],
+        "routes": [
+          "/accounts"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.accounts.renameAction",
+          "mutation_property": "activation_result"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "visual_cues",
+        "primary_evidence_key": "widget",
+        "selector_hint": "[data-testid=\"action-rename\"]",
+        "attributes": {
+          "tag": "li",
+          "role": "menuitem",
+          "text": "Rename account"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "widget": {
+              "role": "menuitem",
+              "text": "Rename account",
+              "accessible_name": "Rename account"
+            }
+          },
+          "supporting": {
+            "destination_state_context_v1": {
+              "match_basis": [
+                "data_testid"
+              ],
+              "destinations": [
+                {
+                  "target_route": "/accounts",
+                  "trigger": {
+                    "data_testid": "action-rename",
+                    "text": "Rename account",
+                    "role": "menuitem"
+                  },
+                  "target_elements": [
+                    {
+                      "bucket": "buttons",
+                      "text": "Close account"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/accounts",
+          "purpose_evidence": "Only the observed result shows a Close account? dialog instead of renaming."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        }
+      ],
+      "validation_approach": "Capture the /accounts source state for clean and finance-portal-fp-sem-062, open More actions and activate Rename account, capture the observed result as a transition, build candidates and require the source element together with the observed result; a source-only run must not match."
+    },
+    {
+      "variant_id": "fp-sem-063",
+      "candidate_type": "widget-label-purpose-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-063",
+      "workflow_state": "FP-S007 /profile Profile and settings",
+      "baseline_behavior": "The switch Paperless statements turns paperless statements on (status: Paperless statements on).",
+      "seeded_behavior": "Keep the switch name and its unchecked state unchanged, but activating it shows Marketing emails on.",
+      "expected_candidate": {
+        "candidate_type": "widget-label-purpose-mismatch",
+        "type": "widget-label-purpose-mismatch",
+        "selector_hint": "[data-testid=\"paperless-switch\"]",
+        "destination_route": "/profile"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S007"
+        ],
+        "routes": [
+          "/profile"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.profile.paperlessSwitch",
+          "mutation_property": "activation_result"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "buttons",
+        "primary_evidence_key": "widget",
+        "selector_hint": "[data-testid=\"paperless-switch\"]",
+        "attributes": {
+          "accessible_name": "Paperless statements"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "widget": {
+              "role": "switch",
+              "accessible_name": "Paperless statements",
+              "aria_checked": "false"
+            }
+          },
+          "supporting": {
+            "destination_state_context_v1": {
+              "match_basis": [
+                "data_testid"
+              ],
+              "destinations": [
+                {
+                  "target_route": "/profile",
+                  "target_status_texts": [
+                    "Marketing emails on"
+                  ],
+                  "trigger": {
+                    "data_testid": "paperless-switch",
+                    "role": "switch"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/profile",
+          "purpose_evidence": "Only the observed result shows that the switch changed marketing emails, not paperless statements."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        }
+      ],
+      "validation_approach": "Capture the /profile source state for clean and finance-portal-fp-sem-063, toggle the Paperless statements switch, capture the observed result as a transition, build candidates and require the source element together with the observed result; a source-only run must not match."
+    }
+  ]
+}

@@ -1,0 +1,5176 @@
+{
+  "schema_version": "1",
+  "state_id": "state_0000",
+  "state_context": {
+    "depth": 0,
+    "parent_state": null,
+    "action_from_parent": null
+  },
+  "page": {
+    "url": "http://127.0.0.1:61859/tasks",
+    "title": "All tasks | Task Manager Benchmark",
+    "document_lang": "en",
+    "html_lang": "en",
+    "body_lang": null,
+    "page_lang": "en",
+    "body_text_sample": "AccessGraph local SPA benchmark Task Manager Total 3 Active 2 Completed 1 All Active Completed All tasks 3 total tasks visible Create task Prepare slide outline Active Priority: High Due: 2026-06-03 Edit Delete Review consent wording Active Priority: Medium Due: 2026-06-05 Edit Delete Archive crawl notes Completed Priority: Low Due: 2026-06-07 Edit Delete",
+    "body_text_length": 357
+  },
+  "referenced_elements": [
+    {
+      "element_id": "e_0be06ddb",
+      "kind": "referenced",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[1]/label[1]",
+      "text": "",
+      "accessible_name": null,
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 90,
+        "y": 306,
+        "width": 22,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_dfc5f6c9",
+          "tag": "h2",
+          "text": "All tasks",
+          "selector": "h2#task-view-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Prepare slide outlineActivePriority: HighDue: 2026-06-03",
+        "parent_text": "Prepare slide outlineActivePriority: HighDue: 2026-06-03",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<label class=\"completion-control\"><input aria-label=\"Delete Prepare slide outline\" data-testid=\"task-complete-task-outline-slides\" type=\"checkbox\"><span aria-hidden=\"true\"></span></label>",
+      "reference_type": "label-wrapper"
+    },
+    {
+      "element_id": "e_13bf9ba0",
+      "kind": "referenced",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[2]/div[1]/label[1]",
+      "text": "",
+      "accessible_name": null,
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 90,
+        "y": 406,
+        "width": 22,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_eea5a79a",
+          "tag": "h3",
+          "text": "Prepare slide outline",
+          "selector": "h3#task-title-task-outline-slides"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Review consent wordingActivePriority: MediumDue: 2026-06-05",
+        "parent_text": "Review consent wordingActivePriority: MediumDue: 2026-06-05",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<label class=\"completion-control\"><input aria-label=\"Mark Review consent wording complete\" data-testid=\"task-complete-task-review-copy\" type=\"checkbox\"><span aria-hidden=\"true\"></span></label>",
+      "reference_type": "label-wrapper"
+    },
+    {
+      "element_id": "e_c36a5f25",
+      "kind": "referenced",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[3]/div[1]/label[1]",
+      "text": "",
+      "accessible_name": null,
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 90,
+        "y": 506,
+        "width": 22,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c6a53ec5",
+          "tag": "h3",
+          "text": "Review consent wording",
+          "selector": "h3#task-title-task-review-copy"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Archive crawl notesCompletedPriority: LowDue: 2026-06-07",
+        "parent_text": "Archive crawl notesCompletedPriority: LowDue: 2026-06-07",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<label class=\"completion-control\"><input aria-label=\"Mark Archive crawl notes active\" data-testid=\"task-complete-task-archive-notes\" type=\"checkbox\" checked=\"\"><span aria-hidden=\"true\"></span></label>",
+      "reference_type": "label-wrapper"
+    },
+    {
+      "element_id": "e_dfc5f6c9",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#task-view-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/div[1]/div[1]/h2[1]",
+      "text": "All tasks",
+      "accessible_name": "All tasks",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 73,
+        "y": 199,
+        "width": 132.95,
+        "height": 31
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "23.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "3 total tasks visible",
+        "parent_text": "All tasks3 total tasks visible",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<h2 id=\"task-view-heading\">All tasks</h2>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_eea5a79a",
+      "kind": "referenced",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#task-title-task-outline-slides",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[1]/div[1]/h3[1]",
+      "text": "Prepare slide outline",
+      "accessible_name": "Prepare slide outline",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 292,
+        "width": 273.13,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_dfc5f6c9",
+          "tag": "h2",
+          "text": "All tasks",
+          "selector": "h2#task-view-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ActivePriority: HighDue: 2026-06-03",
+        "parent_text": "Prepare slide outlineActivePriority: HighDue: 2026-06-03",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<h3 id=\"task-title-task-outline-slides\" data-testid=\"task-title-task-outline-slides\">Prepare slide outline</h3>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_c6a53ec5",
+      "kind": "referenced",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#task-title-task-review-copy",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[2]/div[1]/div[1]/h3[1]",
+      "text": "Review consent wording",
+      "accessible_name": "Review consent wording",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 392,
+        "width": 298.28,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_eea5a79a",
+          "tag": "h3",
+          "text": "Prepare slide outline",
+          "selector": "h3#task-title-task-outline-slides"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ActivePriority: MediumDue: 2026-06-05",
+        "parent_text": "Review consent wordingActivePriority: MediumDue: 2026-06-05",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<h3 id=\"task-title-task-review-copy\" data-testid=\"task-title-task-review-copy\">Review consent wording</h3>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_eecae6f0",
+      "kind": "referenced",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#task-title-task-archive-notes",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[3]/div[1]/div[1]/h3[1]",
+      "text": "Archive crawl notes",
+      "accessible_name": "Archive crawl notes",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 492,
+        "width": 303.28,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c6a53ec5",
+          "tag": "h3",
+          "text": "Review consent wording",
+          "selector": "h3#task-title-task-review-copy"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CompletedPriority: LowDue: 2026-06-07",
+        "parent_text": "Archive crawl notesCompletedPriority: LowDue: 2026-06-07",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<h3 id=\"task-title-task-archive-notes\" data-testid=\"task-title-task-archive-notes\">Archive crawl notes</h3>",
+      "reference_type": "aria-labelledby"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "links": [
+    {
+      "element_id": "e_29eb3cd8",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "text": "All",
+      "accessible_name": "All",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 116,
+        "width": 52.08,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(36, 72, 59)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2bf300ce",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Task filters",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "All",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<a href=\"/tasks\" aria-current=\"page\" class=\"filter-link active\" data-testid=\"filter-all\">All</a>",
+      "href": "/tasks",
+      "target": null,
+      "aria_current": "page",
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/tasks",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    },
+    {
+      "element_id": "e_e4104a82",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "text": "Active",
+      "accessible_name": "Active",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 110.08,
+        "y": 116,
+        "width": 77.05,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(33, 48, 54)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2bf300ce",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Task filters",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Active",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<a href=\"/tasks/active\" class=\"filter-link\" data-testid=\"filter-active\">Active</a>",
+      "href": "/tasks/active",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/tasks/active",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    },
+    {
+      "element_id": "e_a80c6740",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/nav[1]/ul[1]/li[3]/a[1]",
+      "text": "Completed",
+      "accessible_name": "Completed",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 195.13,
+        "y": 116,
+        "width": 111.92,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(33, 48, 54)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2bf300ce",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Task filters",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Completed",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<a href=\"/tasks/completed\" class=\"filter-link\" data-testid=\"filter-completed\">Completed</a>",
+      "href": "/tasks/completed",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/tasks/completed",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    }
+  ],
+  "buttons": [
+    {
+      "element_id": "e_09db8880",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/div[1]/button[1]",
+      "text": "Create task",
+      "accessible_name": "Create task",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1098.55,
+        "y": 199,
+        "width": 108.45,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(36, 72, 59)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_dfc5f6c9",
+          "tag": "h2",
+          "text": "All tasks",
+          "selector": "h2#task-view-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "All tasks3 total tasks visible",
+        "parent_text": "All tasks3 total tasks visibleCreate task",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<button type=\"button\" class=\"primary-action\" data-testid=\"create-task-button\">Create task</button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_51f031c8",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[2]/button[1]",
+      "text": "Edit",
+      "accessible_name": "Edit Prepare slide outline",
+      "aria_label": "Edit Prepare slide outline",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1049.56,
+        "y": 297,
+        "width": 56.81,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 43, 48)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_eea5a79a",
+          "tag": "h3",
+          "text": "Prepare slide outline",
+          "selector": "h3#task-title-task-outline-slides"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Delete",
+        "parent_text": "EditDelete",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<button type=\"button\" aria-label=\"Edit Prepare slide outline\" data-testid=\"task-edit-task-outline-slides\">Edit</button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_b626ff6e",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[2]/button[2]",
+      "text": "Delete",
+      "accessible_name": "Delete Prepare slide outline",
+      "aria_label": "Delete Prepare slide outline",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1114.38,
+        "y": 297,
+        "width": 75.63,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 43, 48)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_eea5a79a",
+          "tag": "h3",
+          "text": "Prepare slide outline",
+          "selector": "h3#task-title-task-outline-slides"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Edit",
+        "parent_text": "EditDelete",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<button type=\"button\" aria-label=\"Delete Prepare slide outline\" data-testid=\"task-delete-task-outline-slides\">Delete</button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_a48e8ad7",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[2]/div[2]/button[1]",
+      "text": "Edit",
+      "accessible_name": "Edit Review consent wording",
+      "aria_label": "Edit Review consent wording",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1049.56,
+        "y": 397,
+        "width": 56.81,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 43, 48)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c6a53ec5",
+          "tag": "h3",
+          "text": "Review consent wording",
+          "selector": "h3#task-title-task-review-copy"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Delete",
+        "parent_text": "EditDelete",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<button type=\"button\" aria-label=\"Edit Review consent wording\" data-testid=\"task-edit-task-review-copy\">Edit</button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_f0aced21",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[2]/div[2]/button[2]",
+      "text": "Delete",
+      "accessible_name": "Delete Review consent wording",
+      "aria_label": "Delete Review consent wording",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1114.38,
+        "y": 397,
+        "width": 75.63,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 43, 48)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c6a53ec5",
+          "tag": "h3",
+          "text": "Review consent wording",
+          "selector": "h3#task-title-task-review-copy"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Edit",
+        "parent_text": "EditDelete",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<button type=\"button\" aria-label=\"Delete Review consent wording\" data-testid=\"task-delete-task-review-copy\">Delete</button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_45c0384e",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[3]/div[2]/button[1]",
+      "text": "Edit",
+      "accessible_name": "Edit Archive crawl notes",
+      "aria_label": "Edit Archive crawl notes",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1049.56,
+        "y": 497,
+        "width": 56.81,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 43, 48)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_eecae6f0",
+          "tag": "h3",
+          "text": "Archive crawl notes",
+          "selector": "h3#task-title-task-archive-notes"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Delete",
+        "parent_text": "EditDelete",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<button type=\"button\" aria-label=\"Edit Archive crawl notes\" data-testid=\"task-edit-task-archive-notes\">Edit</button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_7732f500",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[3]/div[2]/button[2]",
+      "text": "Delete",
+      "accessible_name": "Delete Archive crawl notes",
+      "aria_label": "Delete Archive crawl notes",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1114.38,
+        "y": 497,
+        "width": 75.63,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 43, 48)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_eecae6f0",
+          "tag": "h3",
+          "text": "Archive crawl notes",
+          "selector": "h3#task-title-task-archive-notes"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Edit",
+        "parent_text": "EditDelete",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<button type=\"button\" aria-label=\"Delete Archive crawl notes\" data-testid=\"task-delete-task-archive-notes\">Delete</button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "forms": [],
+  "form_groups": [],
+  "form_controls": [
+    {
+      "element_id": "e_9862a0ce",
+      "kind": "form_control",
+      "tag": "input",
+      "role": null,
+      "selector": "input:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[1]/label[1]/input[1]",
+      "text": "",
+      "accessible_name": "Delete Prepare slide outline",
+      "aria_label": "Delete Prepare slide outline",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 90,
+        "y": 306,
+        "width": 22,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "label",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_dfc5f6c9",
+          "tag": "h2",
+          "text": "All tasks",
+          "selector": "h2#task-view-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<input aria-label=\"Delete Prepare slide outline\" data-testid=\"task-complete-task-outline-slides\" type=\"checkbox\">",
+      "type": "checkbox",
+      "name": null,
+      "id": null,
+      "label": null,
+      "wrapping_label": null,
+      "placeholder": null,
+      "autocomplete": null,
+      "required": false,
+      "disabled": false,
+      "readonly": false,
+      "aria_invalid": null,
+      "invalid": false,
+      "native_validity": {
+        "valid": true,
+        "value_missing": false,
+        "type_mismatch": false,
+        "pattern_mismatch": false,
+        "too_long": false,
+        "too_short": false,
+        "range_underflow": false,
+        "range_overflow": false,
+        "step_mismatch": false,
+        "bad_input": false,
+        "custom_error": false
+      },
+      "parent_form": null,
+      "has_value": false,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_f6130514",
+      "kind": "form_control",
+      "tag": "input",
+      "role": null,
+      "selector": "input:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[2]/div[1]/label[1]/input[1]",
+      "text": "",
+      "accessible_name": "Mark Review consent wording complete",
+      "aria_label": "Mark Review consent wording complete",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 90,
+        "y": 406,
+        "width": 22,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "label",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_eea5a79a",
+          "tag": "h3",
+          "text": "Prepare slide outline",
+          "selector": "h3#task-title-task-outline-slides"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<input aria-label=\"Mark Review consent wording complete\" data-testid=\"task-complete-task-review-copy\" type=\"checkbox\">",
+      "type": "checkbox",
+      "name": null,
+      "id": null,
+      "label": null,
+      "wrapping_label": null,
+      "placeholder": null,
+      "autocomplete": null,
+      "required": false,
+      "disabled": false,
+      "readonly": false,
+      "aria_invalid": null,
+      "invalid": false,
+      "native_validity": {
+        "valid": true,
+        "value_missing": false,
+        "type_mismatch": false,
+        "pattern_mismatch": false,
+        "too_long": false,
+        "too_short": false,
+        "range_underflow": false,
+        "range_overflow": false,
+        "step_mismatch": false,
+        "bad_input": false,
+        "custom_error": false
+      },
+      "parent_form": null,
+      "has_value": false,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_9db5a208",
+      "kind": "form_control",
+      "tag": "input",
+      "role": null,
+      "selector": "input:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[3]/div[1]/label[1]/input[1]",
+      "text": "",
+      "accessible_name": "Mark Archive crawl notes active",
+      "aria_label": "Mark Archive crawl notes active",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 90,
+        "y": 506,
+        "width": 22,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "label",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c6a53ec5",
+          "tag": "h3",
+          "text": "Review consent wording",
+          "selector": "h3#task-title-task-review-copy"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<input aria-label=\"Mark Archive crawl notes active\" data-testid=\"task-complete-task-archive-notes\" type=\"checkbox\" checked=\"\">",
+      "type": "checkbox",
+      "name": null,
+      "id": null,
+      "label": null,
+      "wrapping_label": null,
+      "placeholder": null,
+      "autocomplete": null,
+      "required": false,
+      "disabled": false,
+      "readonly": false,
+      "aria_invalid": null,
+      "invalid": false,
+      "native_validity": {
+        "valid": true,
+        "value_missing": false,
+        "type_mismatch": false,
+        "pattern_mismatch": false,
+        "too_long": false,
+        "too_short": false,
+        "range_underflow": false,
+        "range_overflow": false,
+        "step_mismatch": false,
+        "bad_input": false,
+        "custom_error": false
+      },
+      "parent_form": null,
+      "has_value": true,
+      "checked": true,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "headings": [
+    {
+      "element_id": "e_c0c1d5fc",
+      "kind": "heading",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/h1[1]",
+      "text": "Task Manager",
+      "accessible_name": "Task Manager",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 58.16,
+        "width": 223.95,
+        "height": 37.84
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "34.4px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0c942001",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "AccessGraph local SPA benchmark Task Manager Total 3 Active 2 Completed 1",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph local SPA benchmark",
+        "parent_text": "AccessGraph local SPA benchmarkTask Manager",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<h1>Task Manager</h1>",
+      "level": 1,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "All All Active Active Completed Completed 3 total tasks visible Create task",
+        "truncated": true,
+        "content_counts": {
+          "paragraphs": 4,
+          "list_items": 6,
+          "buttons": 7,
+          "links": 3,
+          "form_controls": 3,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 8,
+          "omitted_items": 15
+        },
+        "sampled_items": [
+          {
+            "kind": "list_item",
+            "element_id": "e_0c9739e9",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "All"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_29eb3cd8",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "All"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_516680d1",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "Active"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_e4104a82",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Active"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_12880f31",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(3)",
+            "text": "Completed"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_a80c6740",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Completed"
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_2a456425",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "3 total tasks visible"
+          },
+          {
+            "kind": "button",
+            "element_id": "e_09db8880",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(1)",
+            "text": "Create task"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_dfc5f6c9",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#task-view-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/div[1]/div[1]/h2[1]",
+      "text": "All tasks",
+      "accessible_name": "All tasks",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 73,
+        "y": 199,
+        "width": 132.95,
+        "height": 31
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "23.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "3 total tasks visible",
+        "parent_text": "All tasks3 total tasks visible",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<h2 id=\"task-view-heading\">All tasks</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "3 total tasks visible Create task Prepare slide outline Delete Prepare slide outline checkbox Active Priority: High Due: 2026-06-03 Edit Prepare slide outline Delete Prepare slide outline Review consent wording",
+        "truncated": true,
+        "content_counts": {
+          "paragraphs": 4,
+          "list_items": 3,
+          "buttons": 7,
+          "links": 0,
+          "form_controls": 3,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 8,
+          "omitted_items": 9
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_2a456425",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "3 total tasks visible"
+          },
+          {
+            "kind": "button",
+            "element_id": "e_09db8880",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(1)",
+            "text": "Create task"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_93ae4f0d",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Prepare slide outline"
+          },
+          {
+            "kind": "form_control",
+            "element_id": "e_9862a0ce",
+            "tag": "input",
+            "role": null,
+            "selector": "input:nth-of-type(1)",
+            "text": "Delete Prepare slide outline checkbox"
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_834accd3",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Active Priority: High Due: 2026-06-03"
+          },
+          {
+            "kind": "button",
+            "element_id": "e_51f031c8",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(1)",
+            "text": "Edit Prepare slide outline"
+          },
+          {
+            "kind": "button",
+            "element_id": "e_b626ff6e",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(2)",
+            "text": "Delete Prepare slide outline"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_4c54117c",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "Review consent wording"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_eea5a79a",
+      "kind": "heading",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#task-title-task-outline-slides",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[1]/div[1]/h3[1]",
+      "text": "Prepare slide outline",
+      "accessible_name": "Prepare slide outline",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 292,
+        "width": 273.13,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_dfc5f6c9",
+          "tag": "h2",
+          "text": "All tasks",
+          "selector": "h2#task-view-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ActivePriority: HighDue: 2026-06-03",
+        "parent_text": "Prepare slide outlineActivePriority: HighDue: 2026-06-03",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<h3 id=\"task-title-task-outline-slides\" data-testid=\"task-title-task-outline-slides\">Prepare slide outline</h3>",
+      "level": 3,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Active Priority: High Due: 2026-06-03 Edit Prepare slide outline Delete Prepare slide outline",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 0,
+          "buttons": 2,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 3,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_834accd3",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Active Priority: High Due: 2026-06-03"
+          },
+          {
+            "kind": "button",
+            "element_id": "e_51f031c8",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(1)",
+            "text": "Edit Prepare slide outline"
+          },
+          {
+            "kind": "button",
+            "element_id": "e_b626ff6e",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(2)",
+            "text": "Delete Prepare slide outline"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_c6a53ec5",
+      "kind": "heading",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#task-title-task-review-copy",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[2]/div[1]/div[1]/h3[1]",
+      "text": "Review consent wording",
+      "accessible_name": "Review consent wording",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 392,
+        "width": 298.28,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_eea5a79a",
+          "tag": "h3",
+          "text": "Prepare slide outline",
+          "selector": "h3#task-title-task-outline-slides"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ActivePriority: MediumDue: 2026-06-05",
+        "parent_text": "Review consent wordingActivePriority: MediumDue: 2026-06-05",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<h3 id=\"task-title-task-review-copy\" data-testid=\"task-title-task-review-copy\">Review consent wording</h3>",
+      "level": 3,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Active Priority: Medium Due: 2026-06-05 Edit Review consent wording Delete Review consent wording",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 0,
+          "buttons": 2,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 3,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_15ecdb55",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Active Priority: Medium Due: 2026-06-05"
+          },
+          {
+            "kind": "button",
+            "element_id": "e_a48e8ad7",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(1)",
+            "text": "Edit Review consent wording"
+          },
+          {
+            "kind": "button",
+            "element_id": "e_f0aced21",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(2)",
+            "text": "Delete Review consent wording"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_eecae6f0",
+      "kind": "heading",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#task-title-task-archive-notes",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[3]/div[1]/div[1]/h3[1]",
+      "text": "Archive crawl notes",
+      "accessible_name": "Archive crawl notes",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 492,
+        "width": 303.28,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c6a53ec5",
+          "tag": "h3",
+          "text": "Review consent wording",
+          "selector": "h3#task-title-task-review-copy"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CompletedPriority: LowDue: 2026-06-07",
+        "parent_text": "Archive crawl notesCompletedPriority: LowDue: 2026-06-07",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<h3 id=\"task-title-task-archive-notes\" data-testid=\"task-title-task-archive-notes\">Archive crawl notes</h3>",
+      "level": 3,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Completed Priority: Low Due: 2026-06-07 Edit Archive crawl notes Delete Archive crawl notes",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 0,
+          "buttons": 2,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 3,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_df843070",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Completed Priority: Low Due: 2026-06-07"
+          },
+          {
+            "kind": "button",
+            "element_id": "e_45c0384e",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(1)",
+            "text": "Edit Archive crawl notes"
+          },
+          {
+            "kind": "button",
+            "element_id": "e_7732f500",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(2)",
+            "text": "Delete Archive crawl notes"
+          }
+        ]
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "element_id": "e_0c942001",
+      "kind": "landmark",
+      "tag": "header",
+      "role": null,
+      "selector": "header:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]",
+      "text": "AccessGraph local SPA benchmark Task Manager Total 3 Active 2 Completed 1",
+      "accessible_name": "AccessGraph local SPA benchmark Task Manager Total 3 Active 2 Completed 1",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 28,
+        "width": 1180,
+        "height": 68
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AllActiveCompleted",
+        "parent_text": "AccessGraph local SPA benchmarkTask ManagerTotal3Active2Completed1AllActiveCompletedAll tasks3 total tasks visibleCreate taskPrepare slide outlineActivePriority: HighDue: 2026-06-03EditDeleteReview consent wordingActivePriority: MediumDue: 2026-06-05EditDeleteArchive crawl notesCompletedPriority: LowDue: 2026-06-07EditDelete",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<header class=\"app-header\"><div><p class=\"eyebrow\">AccessGraph local SPA benchmark</p><h1>Task Manager</h1></div><dl class=\"summary-counts\" aria-label=\"Task summary\"><div><dt>Total</dt><dd data-testid=\"summary-total\">3</dd></div><div><dt>Active</dt><dd data-testid=\"summary-active\">2</dd></div><div><dt>Completed</dt><dd data-testid=\"summary-completed\">1</dd></div></dl></header>",
+      "text_sample": "AccessGraph local SPA benchmark Task Manager Total 3 Active 2 Completed 1"
+    },
+    {
+      "element_id": "e_2bf300ce",
+      "kind": "landmark",
+      "tag": "nav",
+      "role": null,
+      "selector": "nav:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/nav[1]",
+      "text": "All Active Completed",
+      "accessible_name": "Task filters",
+      "aria_label": "Task filters",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 116,
+        "width": 1180,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph local SPA benchmarkTask ManagerTotal3Active2Completed1 All tasks3 total tasks visibleCreate taskPrepare slide outlineActivePriority: HighDue: 2026-06-03EditDeleteReview consent wordingActivePriority: MediumDue: 2026-06-05EditDeleteArchive crawl notesCompletedPriority: LowDue: 2026-06-07EditDelete",
+        "parent_text": "AccessGraph local SPA benchmarkTask ManagerTotal3Active2Completed1AllActiveCompletedAll tasks3 total tasks visibleCreate taskPrepare slide outlineActivePriority: HighDue: 2026-06-03EditDeleteReview consent wordingActivePriority: MediumDue: 2026-06-05EditDeleteArchive crawl notesCompletedPriority: LowDue: 2026-06-07EditDelete",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<nav class=\"filter-nav\" aria-label=\"Task filters\" data-testid=\"filter-nav\"><ul><li><a href=\"/tasks\" aria-current=\"page\" class=\"filter-link active\" data-testid=\"filter-all\">All</a></li><li><a href=\"/tasks/active\" class=\"filter-link\" data-testid=\"filter-active\">Active</a></li><li><a href=\"/tasks/completed\" class=\"filter-link\" data-testid=\"filter-completed\">Completed</a></li></ul></nav>",
+      "text_sample": "All Active Completed"
+    },
+    {
+      "element_id": "e_1216a49f",
+      "kind": "landmark",
+      "tag": "main",
+      "role": null,
+      "selector": "main:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]",
+      "text": "All tasks 3 total tasks visible Create task Prepare slide outline Active Priority: High Due: 2026-06-03 Edit Delete Review consent wording Active Priority: Medium Due: 2026-06-05 Edit Delete Archive crawl notes Completed Priority: Low Due: 2026-06-07 Edit Delete",
+      "accessible_name": "All tasks 3 total tasks visible Create task Prepare slide outline Active Priority: High Due: 2026-06-03 Edit Delete Review consent wording Active Priority: Medium Due: 2026-06-05 Edit Delete Archive crawl notes Completed Priority: Low Due: 2026-06-07 Edit Delete",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 176,
+        "width": 1180,
+        "height": 430
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AllActiveCompleted",
+        "parent_text": "AccessGraph local SPA benchmarkTask ManagerTotal3Active2Completed1AllActiveCompletedAll tasks3 total tasks visibleCreate taskPrepare slide outlineActivePriority: HighDue: 2026-06-03EditDeleteReview consent wordingActivePriority: MediumDue: 2026-06-05EditDeleteArchive crawl notesCompletedPriority: LowDue: 2026-06-07EditDelete",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<main class=\"main-content\"><section class=\"task-panel\" aria-labelledby=\"task-view-heading\" data-testid=\"task-view-all\"><div class=\"task-panel-header\"><div><h2 id=\"task-view-heading\">All tasks</h2><p class=\"view-summary\" data-testid=\"visible-task-count\">3 total tasks visible</p></div><button type=\"button\" class=\"primary-action\" data-testid=\"create-task-button\">Create task</button></div><ul class=\"task-list\" data-testid=\"task-list\"><li class=\"task-card\" tabindex=\"-1\" aria-labelledby=\"task-title-ta",
+      "text_sample": "All tasks 3 total tasks visible Create task Prepare slide outline Active Priority: High Due: 2026-06-03 Edit Delete Review consent wording Active Priority: Medium Due: 2026-06-05 Edit Delete Archive crawl notes Completed Priority: Low Due: 2026-06-07 Edit Delete"
+    },
+    {
+      "element_id": "e_36121082",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]",
+      "text": "All tasks 3 total tasks visible Create task Prepare slide outline Active Priority: High Due: 2026-06-03 Edit Delete Review consent wording Active Priority: Medium Due: 2026-06-05 Edit Delete Archive crawl notes Completed Priority: Low Due: 2026-06-07 Edit Delete",
+      "accessible_name": "All tasks",
+      "aria_label": null,
+      "aria_labelledby": "task-view-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 176,
+        "width": 1180,
+        "height": 430
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "main",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "All tasks3 total tasks visibleCreate taskPrepare slide outlineActivePriority: HighDue: 2026-06-03EditDeleteReview consent wordingActivePriority: MediumDue: 2026-06-05EditDeleteArchive crawl notesCompletedPriority: LowDue: 2026-06-07EditDelete",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<section class=\"task-panel\" aria-labelledby=\"task-view-heading\" data-testid=\"task-view-all\"><div class=\"task-panel-header\"><div><h2 id=\"task-view-heading\">All tasks</h2><p class=\"view-summary\" data-testid=\"visible-task-count\">3 total tasks visible</p></div><button type=\"button\" class=\"primary-action\" data-testid=\"create-task-button\">Create task</button></div><ul class=\"task-list\" data-testid=\"task-list\"><li class=\"task-card\" tabindex=\"-1\" aria-labelledby=\"task-title-task-outline-slides\" data-tes",
+      "text_sample": "All tasks 3 total tasks visible Create task Prepare slide outline Active Priority: High Due: 2026-06-03 Edit Delete Review consent wording Active Priority: Medium Due: 2026-06-05 Edit Delete Archive crawl notes Completed Priority: Low Due: 2026-06-07 Edit Delete"
+    }
+  ],
+  "tables": [],
+  "language_samples": [
+    {
+      "element_id": "e_a0c3b434",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/p[1]",
+      "text": "AccessGraph local SPA benchmark",
+      "accessible_name": "AccessGraph local SPA benchmark",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 34.16,
+        "width": 223.95,
+        "height": 18
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(88, 102, 107)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "13.6px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0c942001",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "AccessGraph local SPA benchmark Task Manager Total 3 Active 2 Completed 1",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Task Manager",
+        "parent_text": "AccessGraph local SPA benchmarkTask Manager",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<p class=\"eyebrow\">AccessGraph local SPA benchmark</p>",
+      "language_text": "AccessGraph local SPA benchmark",
+      "word_count": 4,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_c0c1d5fc",
+      "kind": "language_sample",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/h1[1]",
+      "text": "Task Manager",
+      "accessible_name": "Task Manager",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 58.16,
+        "width": 223.95,
+        "height": 37.84
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "34.4px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0c942001",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "AccessGraph local SPA benchmark Task Manager Total 3 Active 2 Completed 1",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph local SPA benchmark",
+        "parent_text": "AccessGraph local SPA benchmarkTask Manager",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<h1>Task Manager</h1>",
+      "language_text": "Task Manager",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_dfc5f6c9",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#task-view-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/div[1]/div[1]/h2[1]",
+      "text": "All tasks",
+      "accessible_name": "All tasks",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 73,
+        "y": 199,
+        "width": 132.95,
+        "height": 31
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "23.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "3 total tasks visible",
+        "parent_text": "All tasks3 total tasks visible",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<h2 id=\"task-view-heading\">All tasks</h2>",
+      "language_text": "All tasks",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_2a456425",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/div[1]/div[1]/p[1]",
+      "text": "3 total tasks visible",
+      "accessible_name": "3 total tasks visible",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 73,
+        "y": 234,
+        "width": 132.95,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 106, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_dfc5f6c9",
+          "tag": "h2",
+          "text": "All tasks",
+          "selector": "h2#task-view-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "All tasks",
+        "parent_text": "All tasks3 total tasks visible",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<p class=\"view-summary\" data-testid=\"visible-task-count\">3 total tasks visible</p>",
+      "language_text": "3 total tasks visible",
+      "word_count": 4,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_93ae4f0d",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]",
+      "text": "Prepare slide outline Active Priority: High Due: 2026-06-03 Edit Delete",
+      "accessible_name": "Prepare slide outline",
+      "aria_label": null,
+      "aria_labelledby": "task-title-task-outline-slides",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 73,
+        "y": 273,
+        "width": 1134,
+        "height": 88
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgb(251, 252, 252)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_dfc5f6c9",
+          "tag": "h2",
+          "text": "All tasks",
+          "selector": "h2#task-view-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Review consent wordingActivePriority: MediumDue: 2026-06-05EditDelete",
+        "parent_text": "Prepare slide outlineActivePriority: HighDue: 2026-06-03EditDeleteReview consent wordingActivePriority: MediumDue: 2026-06-05EditDeleteArchive crawl notesCompletedPriority: LowDue: 2026-06-07EditDelete",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<li class=\"task-card\" tabindex=\"-1\" aria-labelledby=\"task-title-task-outline-slides\" data-testid=\"task-task-outline-slides\"><div class=\"task-main\"><label class=\"completion-control\"><input aria-label=\"Delete Prepare slide outline\" data-testid=\"task-complete-task-outline-slides\" type=\"checkbox\"><span aria-hidden=\"true\"></span></label><div class=\"task-copy\"><h3 id=\"task-title-task-outline-slides\" data-testid=\"task-title-task-outline-slides\">Prepare slide outline</h3><p><span class=\"status\">Active</",
+      "language_text": "Prepare slide outline Active Priority: High Due: 2026-06-03 Edit Delete",
+      "word_count": 10,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_eea5a79a",
+      "kind": "language_sample",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#task-title-task-outline-slides",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[1]/div[1]/h3[1]",
+      "text": "Prepare slide outline",
+      "accessible_name": "Prepare slide outline",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 292,
+        "width": 273.13,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_dfc5f6c9",
+          "tag": "h2",
+          "text": "All tasks",
+          "selector": "h2#task-view-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ActivePriority: HighDue: 2026-06-03",
+        "parent_text": "Prepare slide outlineActivePriority: HighDue: 2026-06-03",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<h3 id=\"task-title-task-outline-slides\" data-testid=\"task-title-task-outline-slides\">Prepare slide outline</h3>",
+      "language_text": "Prepare slide outline",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_834accd3",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[1]/div[1]/p[1]",
+      "text": "Active Priority: High Due: 2026-06-03",
+      "accessible_name": "Active Priority: High Due: 2026-06-03",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 321,
+        "width": 273.13,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(93, 106, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_eea5a79a",
+          "tag": "h3",
+          "text": "Prepare slide outline",
+          "selector": "h3#task-title-task-outline-slides"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Prepare slide outline",
+        "parent_text": "Prepare slide outlineActivePriority: HighDue: 2026-06-03",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<p><span class=\"status\">Active</span><span>Priority: High</span><span>Due: 2026-06-03</span></p>",
+      "language_text": "Active Priority: High Due: 2026-06-03",
+      "word_count": 5,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_4c54117c",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[2]",
+      "text": "Review consent wording Active Priority: Medium Due: 2026-06-05 Edit Delete",
+      "accessible_name": "Review consent wording",
+      "aria_label": null,
+      "aria_labelledby": "task-title-task-review-copy",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 73,
+        "y": 373,
+        "width": 1134,
+        "height": 88
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgb(251, 252, 252)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_eea5a79a",
+          "tag": "h3",
+          "text": "Prepare slide outline",
+          "selector": "h3#task-title-task-outline-slides"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Prepare slide outlineActivePriority: HighDue: 2026-06-03EditDelete Archive crawl notesCompletedPriority: LowDue: 2026-06-07EditDelete",
+        "parent_text": "Prepare slide outlineActivePriority: HighDue: 2026-06-03EditDeleteReview consent wordingActivePriority: MediumDue: 2026-06-05EditDeleteArchive crawl notesCompletedPriority: LowDue: 2026-06-07EditDelete",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<li class=\"task-card\" tabindex=\"-1\" aria-labelledby=\"task-title-task-review-copy\" data-testid=\"task-task-review-copy\"><div class=\"task-main\"><label class=\"completion-control\"><input aria-label=\"Mark Review consent wording complete\" data-testid=\"task-complete-task-review-copy\" type=\"checkbox\"><span aria-hidden=\"true\"></span></label><div class=\"task-copy\"><h3 id=\"task-title-task-review-copy\" data-testid=\"task-title-task-review-copy\">Review consent wording</h3><p><span class=\"status\">Active</span><",
+      "language_text": "Review consent wording Active Priority: Medium Due: 2026-06-05 Edit Delete",
+      "word_count": 10,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_c6a53ec5",
+      "kind": "language_sample",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#task-title-task-review-copy",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[2]/div[1]/div[1]/h3[1]",
+      "text": "Review consent wording",
+      "accessible_name": "Review consent wording",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 392,
+        "width": 298.28,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_eea5a79a",
+          "tag": "h3",
+          "text": "Prepare slide outline",
+          "selector": "h3#task-title-task-outline-slides"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ActivePriority: MediumDue: 2026-06-05",
+        "parent_text": "Review consent wordingActivePriority: MediumDue: 2026-06-05",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<h3 id=\"task-title-task-review-copy\" data-testid=\"task-title-task-review-copy\">Review consent wording</h3>",
+      "language_text": "Review consent wording",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_15ecdb55",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[2]/div[1]/div[1]/p[1]",
+      "text": "Active Priority: Medium Due: 2026-06-05",
+      "accessible_name": "Active Priority: Medium Due: 2026-06-05",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 421,
+        "width": 298.28,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(93, 106, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c6a53ec5",
+          "tag": "h3",
+          "text": "Review consent wording",
+          "selector": "h3#task-title-task-review-copy"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Review consent wording",
+        "parent_text": "Review consent wordingActivePriority: MediumDue: 2026-06-05",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<p><span class=\"status\">Active</span><span>Priority: Medium</span><span>Due: 2026-06-05</span></p>",
+      "language_text": "Active Priority: Medium Due: 2026-06-05",
+      "word_count": 5,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_d297ee13",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(3)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[3]",
+      "text": "Archive crawl notes Completed Priority: Low Due: 2026-06-07 Edit Delete",
+      "accessible_name": "Archive crawl notes",
+      "aria_label": null,
+      "aria_labelledby": "task-title-task-archive-notes",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 73,
+        "y": 473,
+        "width": 1134,
+        "height": 88
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgb(251, 252, 252)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c6a53ec5",
+          "tag": "h3",
+          "text": "Review consent wording",
+          "selector": "h3#task-title-task-review-copy"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Review consent wordingActivePriority: MediumDue: 2026-06-05EditDelete",
+        "parent_text": "Prepare slide outlineActivePriority: HighDue: 2026-06-03EditDeleteReview consent wordingActivePriority: MediumDue: 2026-06-05EditDeleteArchive crawl notesCompletedPriority: LowDue: 2026-06-07EditDelete",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<li class=\"task-card\" tabindex=\"-1\" aria-labelledby=\"task-title-task-archive-notes\" data-testid=\"task-task-archive-notes\"><div class=\"task-main\"><label class=\"completion-control\"><input aria-label=\"Mark Archive crawl notes active\" data-testid=\"task-complete-task-archive-notes\" type=\"checkbox\" checked=\"\"><span aria-hidden=\"true\"></span></label><div class=\"task-copy\"><h3 id=\"task-title-task-archive-notes\" data-testid=\"task-title-task-archive-notes\">Archive crawl notes</h3><p><span class=\"status do",
+      "language_text": "Archive crawl notes Completed Priority: Low Due: 2026-06-07 Edit Delete",
+      "word_count": 10,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_eecae6f0",
+      "kind": "language_sample",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#task-title-task-archive-notes",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[3]/div[1]/div[1]/h3[1]",
+      "text": "Archive crawl notes",
+      "accessible_name": "Archive crawl notes",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 492,
+        "width": 303.28,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c6a53ec5",
+          "tag": "h3",
+          "text": "Review consent wording",
+          "selector": "h3#task-title-task-review-copy"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CompletedPriority: LowDue: 2026-06-07",
+        "parent_text": "Archive crawl notesCompletedPriority: LowDue: 2026-06-07",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<h3 id=\"task-title-task-archive-notes\" data-testid=\"task-title-task-archive-notes\">Archive crawl notes</h3>",
+      "language_text": "Archive crawl notes",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_df843070",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[3]/div[1]/div[1]/p[1]",
+      "text": "Completed Priority: Low Due: 2026-06-07",
+      "accessible_name": "Completed Priority: Low Due: 2026-06-07",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 521,
+        "width": 303.28,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(93, 106, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_eecae6f0",
+          "tag": "h3",
+          "text": "Archive crawl notes",
+          "selector": "h3#task-title-task-archive-notes"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Archive crawl notes",
+        "parent_text": "Archive crawl notesCompletedPriority: LowDue: 2026-06-07",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<p><span class=\"status done\">Completed</span><span>Priority: Low</span><span>Due: 2026-06-07</span></p>",
+      "language_text": "Completed Priority: Low Due: 2026-06-07",
+      "word_count": 5,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    }
+  ],
+  "visual_cues": [
+    {
+      "element_id": "e_29eb3cd8",
+      "kind": "visual_cue",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "text": "All",
+      "accessible_name": "All",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 116,
+        "width": 52.08,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(36, 72, 59)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2bf300ce",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Task filters",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "All",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<a href=\"/tasks\" aria-current=\"page\" class=\"filter-link active\" data-testid=\"filter-all\">All</a>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "page",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_2fdd398a",
+      "kind": "visual_cue",
+      "tag": "span",
+      "role": null,
+      "selector": "span:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[1]/div[1]/p[1]/span[1]",
+      "text": "Active",
+      "accessible_name": "Active",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 321,
+        "width": 46.88,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(122, 74, 8)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "p",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_eea5a79a",
+          "tag": "h3",
+          "text": "Prepare slide outline",
+          "selector": "h3#task-title-task-outline-slides"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Priority: High",
+        "parent_text": "ActivePriority: HighDue: 2026-06-03",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<span class=\"status\">Active</span>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(93, 106, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_08b5afe5",
+      "kind": "visual_cue",
+      "tag": "span",
+      "role": null,
+      "selector": "span:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[2]/div[1]/div[1]/p[1]/span[1]",
+      "text": "Active",
+      "accessible_name": "Active",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 421,
+        "width": 46.88,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(122, 74, 8)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "p",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c6a53ec5",
+          "tag": "h3",
+          "text": "Review consent wording",
+          "selector": "h3#task-title-task-review-copy"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Priority: Medium",
+        "parent_text": "ActivePriority: MediumDue: 2026-06-05",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<span class=\"status\">Active</span>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(93, 106, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_ae71d7b3",
+      "kind": "visual_cue",
+      "tag": "span",
+      "role": null,
+      "selector": "span:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[3]/div[1]/div[1]/p[1]/span[1]",
+      "text": "Completed",
+      "accessible_name": "Completed",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 521,
+        "width": 82.28,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(38, 99, 69)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "p",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_eecae6f0",
+          "tag": "h3",
+          "text": "Archive crawl notes",
+          "selector": "h3#task-title-task-archive-notes"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Priority: Low",
+        "parent_text": "CompletedPriority: LowDue: 2026-06-07",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<span class=\"status done\">Completed</span>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(93, 106, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    }
+  ],
+  "focusables": [
+    {
+      "element_id": "e_29eb3cd8",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "text": "All",
+      "accessible_name": "All",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 116,
+        "width": 52.08,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(36, 72, 59)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2bf300ce",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Task filters",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "All",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<a href=\"/tasks\" aria-current=\"page\" class=\"filter-link active\" data-testid=\"filter-all\">All</a>",
+      "href": "/tasks",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 0,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_e4104a82",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "text": "Active",
+      "accessible_name": "Active",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 110.08,
+        "y": 116,
+        "width": 77.05,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(33, 48, 54)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2bf300ce",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Task filters",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Active",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<a href=\"/tasks/active\" class=\"filter-link\" data-testid=\"filter-active\">Active</a>",
+      "href": "/tasks/active",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 1,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_a80c6740",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/nav[1]/ul[1]/li[3]/a[1]",
+      "text": "Completed",
+      "accessible_name": "Completed",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 195.13,
+        "y": 116,
+        "width": 111.92,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(33, 48, 54)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2bf300ce",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Task filters",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Completed",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<a href=\"/tasks/completed\" class=\"filter-link\" data-testid=\"filter-completed\">Completed</a>",
+      "href": "/tasks/completed",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 2,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_09db8880",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/div[1]/button[1]",
+      "text": "Create task",
+      "accessible_name": "Create task",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1098.55,
+        "y": 199,
+        "width": 108.45,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(36, 72, 59)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_dfc5f6c9",
+          "tag": "h2",
+          "text": "All tasks",
+          "selector": "h2#task-view-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "All tasks3 total tasks visible",
+        "parent_text": "All tasks3 total tasks visibleCreate task",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<button type=\"button\" class=\"primary-action\" data-testid=\"create-task-button\">Create task</button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 3,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_9862a0ce",
+      "kind": "focusable",
+      "tag": "input",
+      "role": null,
+      "selector": "input:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[1]/label[1]/input[1]",
+      "text": "",
+      "accessible_name": "Delete Prepare slide outline",
+      "aria_label": "Delete Prepare slide outline",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 90,
+        "y": 306,
+        "width": 22,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "label",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_dfc5f6c9",
+          "tag": "h2",
+          "text": "All tasks",
+          "selector": "h2#task-view-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<input aria-label=\"Delete Prepare slide outline\" data-testid=\"task-complete-task-outline-slides\" type=\"checkbox\">",
+      "href": "",
+      "type": "checkbox",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 4,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_51f031c8",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[2]/button[1]",
+      "text": "Edit",
+      "accessible_name": "Edit Prepare slide outline",
+      "aria_label": "Edit Prepare slide outline",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1049.56,
+        "y": 297,
+        "width": 56.81,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 43, 48)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_eea5a79a",
+          "tag": "h3",
+          "text": "Prepare slide outline",
+          "selector": "h3#task-title-task-outline-slides"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Delete",
+        "parent_text": "EditDelete",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<button type=\"button\" aria-label=\"Edit Prepare slide outline\" data-testid=\"task-edit-task-outline-slides\">Edit</button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 5,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_b626ff6e",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[2]/button[2]",
+      "text": "Delete",
+      "accessible_name": "Delete Prepare slide outline",
+      "aria_label": "Delete Prepare slide outline",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1114.38,
+        "y": 297,
+        "width": 75.63,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 43, 48)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_eea5a79a",
+          "tag": "h3",
+          "text": "Prepare slide outline",
+          "selector": "h3#task-title-task-outline-slides"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Edit",
+        "parent_text": "EditDelete",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<button type=\"button\" aria-label=\"Delete Prepare slide outline\" data-testid=\"task-delete-task-outline-slides\">Delete</button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 6,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_f6130514",
+      "kind": "focusable",
+      "tag": "input",
+      "role": null,
+      "selector": "input:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[2]/div[1]/label[1]/input[1]",
+      "text": "",
+      "accessible_name": "Mark Review consent wording complete",
+      "aria_label": "Mark Review consent wording complete",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 90,
+        "y": 406,
+        "width": 22,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "label",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_eea5a79a",
+          "tag": "h3",
+          "text": "Prepare slide outline",
+          "selector": "h3#task-title-task-outline-slides"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<input aria-label=\"Mark Review consent wording complete\" data-testid=\"task-complete-task-review-copy\" type=\"checkbox\">",
+      "href": "",
+      "type": "checkbox",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 7,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_a48e8ad7",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[2]/div[2]/button[1]",
+      "text": "Edit",
+      "accessible_name": "Edit Review consent wording",
+      "aria_label": "Edit Review consent wording",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1049.56,
+        "y": 397,
+        "width": 56.81,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 43, 48)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c6a53ec5",
+          "tag": "h3",
+          "text": "Review consent wording",
+          "selector": "h3#task-title-task-review-copy"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Delete",
+        "parent_text": "EditDelete",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<button type=\"button\" aria-label=\"Edit Review consent wording\" data-testid=\"task-edit-task-review-copy\">Edit</button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 8,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_f0aced21",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[2]/div[2]/button[2]",
+      "text": "Delete",
+      "accessible_name": "Delete Review consent wording",
+      "aria_label": "Delete Review consent wording",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1114.38,
+        "y": 397,
+        "width": 75.63,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 43, 48)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c6a53ec5",
+          "tag": "h3",
+          "text": "Review consent wording",
+          "selector": "h3#task-title-task-review-copy"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Edit",
+        "parent_text": "EditDelete",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<button type=\"button\" aria-label=\"Delete Review consent wording\" data-testid=\"task-delete-task-review-copy\">Delete</button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 9,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_9db5a208",
+      "kind": "focusable",
+      "tag": "input",
+      "role": null,
+      "selector": "input:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[3]/div[1]/label[1]/input[1]",
+      "text": "",
+      "accessible_name": "Mark Archive crawl notes active",
+      "aria_label": "Mark Archive crawl notes active",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 90,
+        "y": 506,
+        "width": 22,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "label",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c6a53ec5",
+          "tag": "h3",
+          "text": "Review consent wording",
+          "selector": "h3#task-title-task-review-copy"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<input aria-label=\"Mark Archive crawl notes active\" data-testid=\"task-complete-task-archive-notes\" type=\"checkbox\" checked=\"\">",
+      "href": "",
+      "type": "checkbox",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 10,
+      "checked": true,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_45c0384e",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[3]/div[2]/button[1]",
+      "text": "Edit",
+      "accessible_name": "Edit Archive crawl notes",
+      "aria_label": "Edit Archive crawl notes",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1049.56,
+        "y": 497,
+        "width": 56.81,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 43, 48)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_eecae6f0",
+          "tag": "h3",
+          "text": "Archive crawl notes",
+          "selector": "h3#task-title-task-archive-notes"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Delete",
+        "parent_text": "EditDelete",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<button type=\"button\" aria-label=\"Edit Archive crawl notes\" data-testid=\"task-edit-task-archive-notes\">Edit</button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 11,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_7732f500",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[3]/div[2]/button[2]",
+      "text": "Delete",
+      "accessible_name": "Delete Archive crawl notes",
+      "aria_label": "Delete Archive crawl notes",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1114.38,
+        "y": 497,
+        "width": 75.63,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 43, 48)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_36121082",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "All tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_eecae6f0",
+          "tag": "h3",
+          "text": "Archive crawl notes",
+          "selector": "h3#task-title-task-archive-notes"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Edit",
+        "parent_text": "EditDelete",
+        "section_heading": "All tasks"
+      },
+      "raw_html": "<button type=\"button\" aria-label=\"Delete Archive crawl notes\" data-testid=\"task-delete-task-archive-notes\">Delete</button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 12,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "focus_order": [
+    {
+      "order": 1,
+      "element_id": "e_29eb3cd8"
+    },
+    {
+      "order": 2,
+      "element_id": "e_e4104a82"
+    },
+    {
+      "order": 3,
+      "element_id": "e_a80c6740"
+    },
+    {
+      "order": 4,
+      "element_id": "e_09db8880"
+    },
+    {
+      "order": 5,
+      "element_id": "e_9862a0ce"
+    },
+    {
+      "order": 6,
+      "element_id": "e_51f031c8"
+    },
+    {
+      "order": 7,
+      "element_id": "e_b626ff6e"
+    },
+    {
+      "order": 8,
+      "element_id": "e_f6130514"
+    },
+    {
+      "order": 9,
+      "element_id": "e_a48e8ad7"
+    },
+    {
+      "order": 10,
+      "element_id": "e_f0aced21"
+    },
+    {
+      "order": 11,
+      "element_id": "e_9db5a208"
+    },
+    {
+      "order": 12,
+      "element_id": "e_45c0384e"
+    },
+    {
+      "order": 13,
+      "element_id": "e_7732f500"
+    }
+  ],
+  "focus_traversal": [
+    {
+      "selector": "a.filter-link.active",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "All",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 0,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 50,
+        "y": 116,
+        "width": 52.08,
+        "height": 42
+      },
+      "order": 1
+    },
+    {
+      "selector": "a.filter-link",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Active",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 1,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 110.08,
+        "y": 116,
+        "width": 77.05,
+        "height": 42
+      },
+      "order": 2
+    },
+    {
+      "selector": "a.filter-link",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/nav[1]/ul[1]/li[3]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Completed",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 2,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 195.13,
+        "y": 116,
+        "width": 111.92,
+        "height": 42
+      },
+      "order": 3
+    },
+    {
+      "selector": "button.primary-action",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/div[1]/button[1]",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "Create task",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 3,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1098.55,
+        "y": 199,
+        "width": 108.45,
+        "height": 40
+      },
+      "order": 4
+    },
+    {
+      "selector": "input:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[1]/label[1]/input[1]",
+      "tag": "input",
+      "role": null,
+      "type": "checkbox",
+      "text": "Delete Prepare slide outline",
+      "accessible_name_hint": "Delete Prepare slide outline",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 4,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 90,
+        "y": 306,
+        "width": 22,
+        "height": 22
+      },
+      "order": 5
+    },
+    {
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[2]/button[1]",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "Edit",
+      "accessible_name_hint": "Edit Prepare slide outline",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 5,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1049.56,
+        "y": 297,
+        "width": 56.81,
+        "height": 40
+      },
+      "order": 6
+    },
+    {
+      "selector": "button:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[2]/button[2]",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "Delete",
+      "accessible_name_hint": "Delete Prepare slide outline",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 6,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1114.38,
+        "y": 297,
+        "width": 75.63,
+        "height": 40
+      },
+      "order": 7
+    },
+    {
+      "selector": "input:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[2]/div[1]/label[1]/input[1]",
+      "tag": "input",
+      "role": null,
+      "type": "checkbox",
+      "text": "Mark Review consent wording complete",
+      "accessible_name_hint": "Mark Review consent wording complete",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 7,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 90,
+        "y": 406,
+        "width": 22,
+        "height": 22
+      },
+      "order": 8
+    },
+    {
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[2]/div[2]/button[1]",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "Edit",
+      "accessible_name_hint": "Edit Review consent wording",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 8,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1049.56,
+        "y": 397,
+        "width": 56.81,
+        "height": 40
+      },
+      "order": 9
+    },
+    {
+      "selector": "button:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[2]/div[2]/button[2]",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "Delete",
+      "accessible_name_hint": "Delete Review consent wording",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 9,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1114.38,
+        "y": 397,
+        "width": 75.63,
+        "height": 40
+      },
+      "order": 10
+    },
+    {
+      "selector": "input:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[3]/div[1]/label[1]/input[1]",
+      "tag": "input",
+      "role": null,
+      "type": "checkbox",
+      "text": "Mark Archive crawl notes active",
+      "accessible_name_hint": "Mark Archive crawl notes active",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 10,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 90,
+        "y": 506,
+        "width": 22,
+        "height": 22
+      },
+      "order": 11
+    },
+    {
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[3]/div[2]/button[1]",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "Edit",
+      "accessible_name_hint": "Edit Archive crawl notes",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 11,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1049.56,
+        "y": 497,
+        "width": 56.81,
+        "height": 40
+      },
+      "order": 12
+    },
+    {
+      "selector": "button:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[3]/div[2]/button[2]",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "Delete",
+      "accessible_name_hint": "Delete Archive crawl notes",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 12,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1114.38,
+        "y": 497,
+        "width": 75.63,
+        "height": 40
+      },
+      "order": 13
+    }
+  ],
+  "relationships": [
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2bf300ce",
+      "to_element_id": "e_29eb3cd8",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_29eb3cd8",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2bf300ce",
+      "to_element_id": "e_e4104a82",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_e4104a82",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2bf300ce",
+      "to_element_id": "e_a80c6740",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_a80c6740",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_09db8880",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_dfc5f6c9",
+      "to_element_id": "e_09db8880",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_51f031c8",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_eea5a79a",
+      "to_element_id": "e_51f031c8",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_b626ff6e",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_eea5a79a",
+      "to_element_id": "e_b626ff6e",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_a48e8ad7",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c6a53ec5",
+      "to_element_id": "e_a48e8ad7",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_f0aced21",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c6a53ec5",
+      "to_element_id": "e_f0aced21",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_45c0384e",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_eecae6f0",
+      "to_element_id": "e_45c0384e",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_7732f500",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_eecae6f0",
+      "to_element_id": "e_7732f500",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_0be06ddb",
+      "to_element_id": "e_9862a0ce",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_9862a0ce",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_dfc5f6c9",
+      "to_element_id": "e_9862a0ce",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_13bf9ba0",
+      "to_element_id": "e_f6130514",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_f6130514",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_eea5a79a",
+      "to_element_id": "e_f6130514",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_c36a5f25",
+      "to_element_id": "e_9db5a208",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_9db5a208",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c6a53ec5",
+      "to_element_id": "e_9db5a208",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_dfc5f6c9",
+      "to_element_id": "e_36121082",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0c942001",
+      "to_element_id": "e_d73e6ce7",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0c942001",
+      "to_element_id": "e_a0c3b434",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0c942001",
+      "to_element_id": "e_c0c1d5fc",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0c942001",
+      "to_element_id": "e_44ee9574",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_44ee9574",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0c942001",
+      "to_element_id": "e_b0159842",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_b0159842",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0c942001",
+      "to_element_id": "e_03ca6c5f",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_03ca6c5f",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2bf300ce",
+      "to_element_id": "e_0c9739e9",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_0c9739e9",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2bf300ce",
+      "to_element_id": "e_516680d1",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_516680d1",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2bf300ce",
+      "to_element_id": "e_12880f31",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_12880f31",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_8407b861",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_8407b861",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_2fac9a17",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_2fac9a17",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_dfc5f6c9",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_dfc5f6c9",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_2a456425",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_dfc5f6c9",
+      "to_element_id": "e_2a456425",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_eea5a79a",
+      "to_element_id": "e_93ae4f0d",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_93ae4f0d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_dfc5f6c9",
+      "to_element_id": "e_93ae4f0d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_1dd7dfaf",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_dfc5f6c9",
+      "to_element_id": "e_1dd7dfaf",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_0be06ddb",
+      "to_element_id": "e_0be06ddb",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_0be06ddb",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_dfc5f6c9",
+      "to_element_id": "e_0be06ddb",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_6733e010",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_dfc5f6c9",
+      "to_element_id": "e_6733e010",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_eea5a79a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_dfc5f6c9",
+      "to_element_id": "e_eea5a79a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_834accd3",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_eea5a79a",
+      "to_element_id": "e_834accd3",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_2fdd398a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_eea5a79a",
+      "to_element_id": "e_2fdd398a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_6e2b29df",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_eea5a79a",
+      "to_element_id": "e_6e2b29df",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_62e1a535",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_eea5a79a",
+      "to_element_id": "e_62e1a535",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_2403b9a5",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_eea5a79a",
+      "to_element_id": "e_2403b9a5",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_c6a53ec5",
+      "to_element_id": "e_4c54117c",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_4c54117c",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_eea5a79a",
+      "to_element_id": "e_4c54117c",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_00d475b1",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_eea5a79a",
+      "to_element_id": "e_00d475b1",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_13bf9ba0",
+      "to_element_id": "e_13bf9ba0",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_13bf9ba0",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_eea5a79a",
+      "to_element_id": "e_13bf9ba0",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_903b63f6",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_eea5a79a",
+      "to_element_id": "e_903b63f6",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_c6a53ec5",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_eea5a79a",
+      "to_element_id": "e_c6a53ec5",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_15ecdb55",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c6a53ec5",
+      "to_element_id": "e_15ecdb55",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_08b5afe5",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c6a53ec5",
+      "to_element_id": "e_08b5afe5",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_af488c7b",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c6a53ec5",
+      "to_element_id": "e_af488c7b",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_ad1f6192",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c6a53ec5",
+      "to_element_id": "e_ad1f6192",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_ed6654b4",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c6a53ec5",
+      "to_element_id": "e_ed6654b4",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_eecae6f0",
+      "to_element_id": "e_d297ee13",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_d297ee13",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c6a53ec5",
+      "to_element_id": "e_d297ee13",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_5bbd6814",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c6a53ec5",
+      "to_element_id": "e_5bbd6814",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_c36a5f25",
+      "to_element_id": "e_c36a5f25",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_c36a5f25",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c6a53ec5",
+      "to_element_id": "e_c36a5f25",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_e4e61423",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c6a53ec5",
+      "to_element_id": "e_e4e61423",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_eecae6f0",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c6a53ec5",
+      "to_element_id": "e_eecae6f0",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_df843070",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_eecae6f0",
+      "to_element_id": "e_df843070",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_ae71d7b3",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_eecae6f0",
+      "to_element_id": "e_ae71d7b3",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_93a2f5d1",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_eecae6f0",
+      "to_element_id": "e_93a2f5d1",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_fc05c3b7",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_eecae6f0",
+      "to_element_id": "e_fc05c3b7",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_36121082",
+      "to_element_id": "e_d0930793",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_eecae6f0",
+      "to_element_id": "e_d0930793",
+      "method": "nearest_preceding"
+    }
+  ],
+  "extraction_metadata": {
+    "status": "success",
+    "screenshot_path": "screenshot.png",
+    "truncated": false,
+    "truncation": {},
+    "limits": {
+      "max_text_length": 500,
+      "max_referenced_elements_per_state": 200,
+      "max_images_per_state": 100,
+      "max_videos_per_state": 50,
+      "max_media_cues_per_track": 500,
+      "max_media_track_wait_ms": 1500,
+      "max_links_per_state": 150,
+      "max_buttons_per_state": 100,
+      "max_forms_per_state": 50,
+      "max_form_groups_per_state": 50,
+      "max_form_group_members_per_group": 50,
+      "max_form_controls_per_state": 200,
+      "max_headings_per_state": 100,
+      "max_landmarks_per_state": 50,
+      "max_tables_per_state": 50,
+      "max_language_samples_per_state": 120,
+      "max_visual_cues_per_state": 120,
+      "max_focusables_per_state": 250,
+      "max_focus_traversal_steps": 40,
+      "max_relationships_per_state": 500
+    }
+  },
+  "focus_traversal_metadata": {
+    "start_strategy": "focus_body_scroll_to_top_then_tab",
+    "max_steps": 40,
+    "captured_steps": 13,
+    "traversal_complete": true,
+    "partial": false,
+    "cycle_detected": false,
+    "stop_reason": "no_focusable_element",
+    "initial_focus_selector": "",
+    "focus_reset_target": "document.body"
+  }
+}

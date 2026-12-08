@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "Change appointment",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"change-appointment\"]",
+        "data_testid": "change-appointment",
+        "dom_path": "div#root>div>main>div:nth-of-type(2)>section>div:nth-of-type(2)>section:nth-of-type(2)>a",
+        "href": "/schedule",
+        "text": "Change appointment",
+        "accessible_name": "Change appointment",
+        "tag_name": "a"
+      }
+    }
+  }
+]

@@ -1,0 +1,3270 @@
+{
+  "schema_version": "1",
+  "state_id": "state_0000",
+  "state_context": {
+    "depth": 0,
+    "parent_state": null,
+    "action_from_parent": null
+  },
+  "page": {
+    "url": "http://127.0.0.1:61859/tasks/completed",
+    "title": "Completed tasks | Task Manager Benchmark",
+    "document_lang": "en",
+    "html_lang": "en",
+    "body_lang": null,
+    "page_lang": "en",
+    "body_text_sample": "AccessGraph local SPA benchmark Task Manager Total 3 Active 2 Completed 1 All Active Completed Completed tasks 1 completed task visible Create task Archive crawl notes Completed Priority: Low Due: 2026-06-07 Edit Delete Delete Archive crawl notes? Task selected: Archive crawl notes. Cancel Delete",
+    "body_text_length": 297
+  },
+  "referenced_elements": [
+    {
+      "element_id": "e_0be06ddb",
+      "kind": "referenced",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[1]/label[1]",
+      "text": "",
+      "accessible_name": null,
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 90,
+        "y": 306,
+        "width": 22,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d8605a94",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Completed tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1b9c03a3",
+          "tag": "h2",
+          "text": "Completed tasks",
+          "selector": "h2#task-view-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Archive crawl notesCompletedPriority: LowDue: 2026-06-07",
+        "parent_text": "Archive crawl notesCompletedPriority: LowDue: 2026-06-07",
+        "section_heading": "Completed tasks"
+      },
+      "raw_html": "<label class=\"completion-control\"><input aria-label=\"Archive crawl notes completion can be changed from All tasks view\" data-testid=\"task-complete-task-archive-notes\" type=\"checkbox\" checked=\"\" disabled=\"\"><span aria-hidden=\"true\"></span></label>",
+      "reference_type": "label-wrapper"
+    },
+    {
+      "element_id": "e_1b9c03a3",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#task-view-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/div[1]/div[1]/h2[1]",
+      "text": "Completed tasks",
+      "accessible_name": "Completed tasks",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 73,
+        "y": 199,
+        "width": 180.59,
+        "height": 31
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "23.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d8605a94",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Completed tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "1 completed task visible",
+        "parent_text": "Completed tasks1 completed task visible",
+        "section_heading": "Completed tasks"
+      },
+      "raw_html": "<h2 id=\"task-view-heading\">Completed tasks</h2>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_f9eca1ee",
+      "kind": "referenced",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#task-title-task-archive-notes",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[1]/div[1]/h3[1]",
+      "text": "Archive crawl notes",
+      "accessible_name": "Archive crawl notes",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 292,
+        "width": 303.28,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d8605a94",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Completed tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1b9c03a3",
+          "tag": "h2",
+          "text": "Completed tasks",
+          "selector": "h2#task-view-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CompletedPriority: LowDue: 2026-06-07",
+        "parent_text": "Archive crawl notesCompletedPriority: LowDue: 2026-06-07",
+        "section_heading": "Completed tasks"
+      },
+      "raw_html": "<h3 id=\"task-title-task-archive-notes\" data-testid=\"task-title-task-archive-notes\">Archive crawl notes</h3>",
+      "reference_type": "aria-labelledby"
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "links": [
+    {
+      "element_id": "e_29eb3cd8",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "text": "All",
+      "accessible_name": "All",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 116,
+        "width": 52.08,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(33, 48, 54)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2bf300ce",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Task filters",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "All",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<a href=\"/tasks\" class=\"filter-link\" data-testid=\"filter-all\">All</a>",
+      "href": "/tasks",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/tasks",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    },
+    {
+      "element_id": "e_e4104a82",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "text": "Active",
+      "accessible_name": "Active",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 110.08,
+        "y": 116,
+        "width": 77.05,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(33, 48, 54)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2bf300ce",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Task filters",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Active",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<a href=\"/tasks/active\" class=\"filter-link\" data-testid=\"filter-active\">Active</a>",
+      "href": "/tasks/active",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/tasks/active",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    },
+    {
+      "element_id": "e_a80c6740",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/nav[1]/ul[1]/li[3]/a[1]",
+      "text": "Completed",
+      "accessible_name": "Completed",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 195.13,
+        "y": 116,
+        "width": 111.92,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(36, 72, 59)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2bf300ce",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Task filters",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Completed",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<a href=\"/tasks/completed\" class=\"filter-link active\" data-testid=\"filter-completed\" aria-current=\"page\">Completed</a>",
+      "href": "/tasks/completed",
+      "target": null,
+      "aria_current": "page",
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/tasks/completed",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    }
+  ],
+  "buttons": [
+    {
+      "element_id": "e_09db8880",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/div[1]/button[1]",
+      "text": "Create task",
+      "accessible_name": "Create task",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1098.55,
+        "y": 199,
+        "width": 108.45,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(36, 72, 59)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d8605a94",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Completed tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1b9c03a3",
+          "tag": "h2",
+          "text": "Completed tasks",
+          "selector": "h2#task-view-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Completed tasks1 completed task visible",
+        "parent_text": "Completed tasks1 completed task visibleCreate task",
+        "section_heading": "Completed tasks"
+      },
+      "raw_html": "<button type=\"button\" class=\"primary-action\" data-testid=\"create-task-button\">Create task</button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_23ca5d3c",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[2]/button[1]",
+      "text": "Edit",
+      "accessible_name": "Edit Archive crawl notes",
+      "aria_label": "Edit Archive crawl notes",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1049.56,
+        "y": 297,
+        "width": 56.81,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 43, 48)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d8605a94",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Completed tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f9eca1ee",
+          "tag": "h3",
+          "text": "Archive crawl notes",
+          "selector": "h3#task-title-task-archive-notes"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Delete",
+        "parent_text": "EditDelete",
+        "section_heading": "Completed tasks"
+      },
+      "raw_html": "<button type=\"button\" aria-label=\"Edit Archive crawl notes\" data-testid=\"task-edit-task-archive-notes\">Edit</button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_1f08786a",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[2]/button[2]",
+      "text": "Delete",
+      "accessible_name": "Delete Archive crawl notes",
+      "aria_label": "Delete Archive crawl notes",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1114.38,
+        "y": 297,
+        "width": 75.63,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 43, 48)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d8605a94",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Completed tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f9eca1ee",
+          "tag": "h3",
+          "text": "Archive crawl notes",
+          "selector": "h3#task-title-task-archive-notes"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Edit",
+        "parent_text": "EditDelete",
+        "section_heading": "Completed tasks"
+      },
+      "raw_html": "<button type=\"button\" aria-label=\"Delete Archive crawl notes\" data-testid=\"task-delete-task-archive-notes\">Delete</button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_ab0459b9",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/dialog[1]/div[3]/button[1]",
+      "text": "Cancel",
+      "accessible_name": "Cancel",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 716.64,
+        "y": 481,
+        "width": 76.73,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 43, 48)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_010dc6e3",
+          "tag": "h2",
+          "text": "Delete Archive crawl notes?",
+          "selector": "h2#delete-task-dialog-title-task-archive-notes"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Delete",
+        "parent_text": "CancelDelete",
+        "section_heading": "Delete Archive crawl notes?"
+      },
+      "raw_html": "<button type=\"button\" data-testid=\"delete-task-dialog-cancel\">Cancel</button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_766c5fbd",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/dialog[1]/div[3]/button[2]",
+      "text": "Delete",
+      "accessible_name": "Delete",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 801.38,
+        "y": 481,
+        "width": 75.63,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 43, 48)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_010dc6e3",
+          "tag": "h2",
+          "text": "Delete Archive crawl notes?",
+          "selector": "h2#delete-task-dialog-title-task-archive-notes"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Cancel",
+        "parent_text": "CancelDelete",
+        "section_heading": "Delete Archive crawl notes?"
+      },
+      "raw_html": "<button type=\"button\" data-testid=\"delete-task-dialog-confirm\">Delete</button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "forms": [],
+  "form_groups": [],
+  "form_controls": [
+    {
+      "element_id": "e_cb1f2768",
+      "kind": "form_control",
+      "tag": "input",
+      "role": null,
+      "selector": "input:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[1]/label[1]/input[1]",
+      "text": "",
+      "accessible_name": "Archive crawl notes completion can be changed from All tasks view",
+      "aria_label": "Archive crawl notes completion can be changed from All tasks view",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 90,
+        "y": 306,
+        "width": 22,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(84, 84, 84)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "label",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d8605a94",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Completed tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1b9c03a3",
+          "tag": "h2",
+          "text": "Completed tasks",
+          "selector": "h2#task-view-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "",
+        "section_heading": "Completed tasks"
+      },
+      "raw_html": "<input aria-label=\"Archive crawl notes completion can be changed from All tasks view\" data-testid=\"task-complete-task-archive-notes\" type=\"checkbox\" checked=\"\" disabled=\"\">",
+      "type": "checkbox",
+      "name": null,
+      "id": null,
+      "label": null,
+      "wrapping_label": null,
+      "placeholder": null,
+      "autocomplete": null,
+      "required": false,
+      "disabled": true,
+      "readonly": false,
+      "aria_invalid": null,
+      "invalid": false,
+      "native_validity": {
+        "valid": true,
+        "value_missing": false,
+        "type_mismatch": false,
+        "pattern_mismatch": false,
+        "too_long": false,
+        "too_short": false,
+        "range_underflow": false,
+        "range_overflow": false,
+        "step_mismatch": false,
+        "bad_input": false,
+        "custom_error": false
+      },
+      "parent_form": null,
+      "has_value": true,
+      "checked": true,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "headings": [
+    {
+      "element_id": "e_c0c1d5fc",
+      "kind": "heading",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/h1[1]",
+      "text": "Task Manager",
+      "accessible_name": "Task Manager",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 58.16,
+        "width": 223.95,
+        "height": 37.84
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "34.4px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0c942001",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "AccessGraph local SPA benchmark Task Manager Total 3 Active 2 Completed 1",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph local SPA benchmark",
+        "parent_text": "AccessGraph local SPA benchmarkTask Manager",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<h1>Task Manager</h1>",
+      "level": 1,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "All All Active Active Completed Completed 1 completed task visible Create task",
+        "truncated": true,
+        "content_counts": {
+          "paragraphs": 3,
+          "list_items": 4,
+          "buttons": 5,
+          "links": 3,
+          "form_controls": 1,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 8,
+          "omitted_items": 8
+        },
+        "sampled_items": [
+          {
+            "kind": "list_item",
+            "element_id": "e_0c9739e9",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "All"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_29eb3cd8",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "All"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_516680d1",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "Active"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_e4104a82",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Active"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_12880f31",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(3)",
+            "text": "Completed"
+          },
+          {
+            "kind": "link",
+            "element_id": "e_a80c6740",
+            "tag": "a",
+            "role": null,
+            "selector": "a:nth-of-type(1)",
+            "text": "Completed"
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_2ce283e7",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "1 completed task visible"
+          },
+          {
+            "kind": "button",
+            "element_id": "e_09db8880",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(1)",
+            "text": "Create task"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_1b9c03a3",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#task-view-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/div[1]/div[1]/h2[1]",
+      "text": "Completed tasks",
+      "accessible_name": "Completed tasks",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 73,
+        "y": 199,
+        "width": 180.59,
+        "height": 31
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "23.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d8605a94",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Completed tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "1 completed task visible",
+        "parent_text": "Completed tasks1 completed task visible",
+        "section_heading": "Completed tasks"
+      },
+      "raw_html": "<h2 id=\"task-view-heading\">Completed tasks</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "1 completed task visible Create task Archive crawl notes Archive crawl notes completion can be changed from All tasks view checkbox Completed Priority: Low Due: 2026-06-07 Edit Archive crawl notes Delete Archive crawl notes",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 2,
+          "list_items": 1,
+          "buttons": 3,
+          "links": 0,
+          "form_controls": 1,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 7,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_2ce283e7",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "1 completed task visible"
+          },
+          {
+            "kind": "button",
+            "element_id": "e_09db8880",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(1)",
+            "text": "Create task"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_87c62e11",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Archive crawl notes"
+          },
+          {
+            "kind": "form_control",
+            "element_id": "e_cb1f2768",
+            "tag": "input",
+            "role": null,
+            "selector": "input:nth-of-type(1)",
+            "text": "Archive crawl notes completion can be changed from All tasks view checkbox"
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_45d4dd62",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Completed Priority: Low Due: 2026-06-07"
+          },
+          {
+            "kind": "button",
+            "element_id": "e_23ca5d3c",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(1)",
+            "text": "Edit Archive crawl notes"
+          },
+          {
+            "kind": "button",
+            "element_id": "e_1f08786a",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(2)",
+            "text": "Delete Archive crawl notes"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_f9eca1ee",
+      "kind": "heading",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#task-title-task-archive-notes",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[1]/div[1]/h3[1]",
+      "text": "Archive crawl notes",
+      "accessible_name": "Archive crawl notes",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 292,
+        "width": 303.28,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d8605a94",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Completed tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1b9c03a3",
+          "tag": "h2",
+          "text": "Completed tasks",
+          "selector": "h2#task-view-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CompletedPriority: LowDue: 2026-06-07",
+        "parent_text": "Archive crawl notesCompletedPriority: LowDue: 2026-06-07",
+        "section_heading": "Completed tasks"
+      },
+      "raw_html": "<h3 id=\"task-title-task-archive-notes\" data-testid=\"task-title-task-archive-notes\">Archive crawl notes</h3>",
+      "level": 3,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Completed Priority: Low Due: 2026-06-07 Edit Archive crawl notes Delete Archive crawl notes",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 0,
+          "buttons": 2,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 3,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_45d4dd62",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Completed Priority: Low Due: 2026-06-07"
+          },
+          {
+            "kind": "button",
+            "element_id": "e_23ca5d3c",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(1)",
+            "text": "Edit Archive crawl notes"
+          },
+          {
+            "kind": "button",
+            "element_id": "e_1f08786a",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(2)",
+            "text": "Delete Archive crawl notes"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_010dc6e3",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#delete-task-dialog-title-task-archive-notes",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/dialog[1]/div[1]/h2[1]",
+      "text": "Delete Archive crawl notes?",
+      "accessible_name": "Delete Archive crawl notes?",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 403,
+        "y": 381,
+        "width": 474,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_f9eca1ee",
+          "tag": "h3",
+          "text": "Archive crawl notes",
+          "selector": "h3#task-title-task-archive-notes"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Delete Archive crawl notes?",
+        "section_heading": "Archive crawl notes"
+      },
+      "raw_html": "<h2 id=\"delete-task-dialog-title-task-archive-notes\" data-testid=\"delete-task-dialog-title\">Delete Archive crawl notes?</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Task selected: Archive crawl notes. Cancel Delete",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 0,
+          "buttons": 2,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 3,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_fbbe6f60",
+            "tag": "p",
+            "role": null,
+            "selector": "p#delete-task-dialog-description-task-archive-notes",
+            "text": "Task selected: Archive crawl notes."
+          },
+          {
+            "kind": "button",
+            "element_id": "e_ab0459b9",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(1)",
+            "text": "Cancel"
+          },
+          {
+            "kind": "button",
+            "element_id": "e_766c5fbd",
+            "tag": "button",
+            "role": null,
+            "selector": "button:nth-of-type(2)",
+            "text": "Delete"
+          }
+        ]
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "element_id": "e_0c942001",
+      "kind": "landmark",
+      "tag": "header",
+      "role": null,
+      "selector": "header:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]",
+      "text": "AccessGraph local SPA benchmark Task Manager Total 3 Active 2 Completed 1",
+      "accessible_name": "AccessGraph local SPA benchmark Task Manager Total 3 Active 2 Completed 1",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 28,
+        "width": 1180,
+        "height": 68
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AllActiveCompleted",
+        "parent_text": "AccessGraph local SPA benchmarkTask ManagerTotal3Active2Completed1AllActiveCompletedCompleted tasks1 completed task visibleCreate taskArchive crawl notesCompletedPriority: LowDue: 2026-06-07EditDeleteDelete Archive crawl notes?Task selected: Archive crawl notes.CancelDelete",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<header class=\"app-header\"><div><p class=\"eyebrow\">AccessGraph local SPA benchmark</p><h1>Task Manager</h1></div><dl class=\"summary-counts\" aria-label=\"Task summary\"><div><dt>Total</dt><dd data-testid=\"summary-total\">3</dd></div><div><dt>Active</dt><dd data-testid=\"summary-active\">2</dd></div><div><dt>Completed</dt><dd data-testid=\"summary-completed\">1</dd></div></dl></header>",
+      "text_sample": "AccessGraph local SPA benchmark Task Manager Total 3 Active 2 Completed 1"
+    },
+    {
+      "element_id": "e_2bf300ce",
+      "kind": "landmark",
+      "tag": "nav",
+      "role": null,
+      "selector": "nav:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/nav[1]",
+      "text": "All Active Completed",
+      "accessible_name": "Task filters",
+      "aria_label": "Task filters",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 116,
+        "width": 1180,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph local SPA benchmarkTask ManagerTotal3Active2Completed1 Completed tasks1 completed task visibleCreate taskArchive crawl notesCompletedPriority: LowDue: 2026-06-07EditDelete",
+        "parent_text": "AccessGraph local SPA benchmarkTask ManagerTotal3Active2Completed1AllActiveCompletedCompleted tasks1 completed task visibleCreate taskArchive crawl notesCompletedPriority: LowDue: 2026-06-07EditDeleteDelete Archive crawl notes?Task selected: Archive crawl notes.CancelDelete",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<nav class=\"filter-nav\" aria-label=\"Task filters\" data-testid=\"filter-nav\"><ul><li><a href=\"/tasks\" class=\"filter-link\" data-testid=\"filter-all\">All</a></li><li><a href=\"/tasks/active\" class=\"filter-link\" data-testid=\"filter-active\">Active</a></li><li><a href=\"/tasks/completed\" class=\"filter-link active\" data-testid=\"filter-completed\" aria-current=\"page\">Completed</a></li></ul></nav>",
+      "text_sample": "All Active Completed"
+    },
+    {
+      "element_id": "e_10a68ae4",
+      "kind": "landmark",
+      "tag": "main",
+      "role": null,
+      "selector": "main:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]",
+      "text": "Completed tasks 1 completed task visible Create task Archive crawl notes Completed Priority: Low Due: 2026-06-07 Edit Delete",
+      "accessible_name": "Completed tasks 1 completed task visible Create task Archive crawl notes Completed Priority: Low Due: 2026-06-07 Edit Delete",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 176,
+        "width": 1180,
+        "height": 430
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AllActiveCompleted",
+        "parent_text": "AccessGraph local SPA benchmarkTask ManagerTotal3Active2Completed1AllActiveCompletedCompleted tasks1 completed task visibleCreate taskArchive crawl notesCompletedPriority: LowDue: 2026-06-07EditDeleteDelete Archive crawl notes?Task selected: Archive crawl notes.CancelDelete",
+        "section_heading": "Completed tasks"
+      },
+      "raw_html": "<main class=\"main-content\"><section class=\"task-panel\" aria-labelledby=\"task-view-heading\" data-testid=\"task-view-completed\"><div class=\"task-panel-header\"><div><h2 id=\"task-view-heading\">Completed tasks</h2><p class=\"view-summary\" data-testid=\"visible-task-count\">1 completed task visible</p></div><button type=\"button\" class=\"primary-action\" data-testid=\"create-task-button\">Create task</button></div><ul class=\"task-list\" data-testid=\"task-list\"><li class=\"task-card\" tabindex=\"-1\" aria-labelledby",
+      "text_sample": "Completed tasks 1 completed task visible Create task Archive crawl notes Completed Priority: Low Due: 2026-06-07 Edit Delete"
+    },
+    {
+      "element_id": "e_d8605a94",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]",
+      "text": "Completed tasks 1 completed task visible Create task Archive crawl notes Completed Priority: Low Due: 2026-06-07 Edit Delete",
+      "accessible_name": "Completed tasks",
+      "aria_label": null,
+      "aria_labelledby": "task-view-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 176,
+        "width": 1180,
+        "height": 430
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "main",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Completed tasks1 completed task visibleCreate taskArchive crawl notesCompletedPriority: LowDue: 2026-06-07EditDelete",
+        "section_heading": "Completed tasks"
+      },
+      "raw_html": "<section class=\"task-panel\" aria-labelledby=\"task-view-heading\" data-testid=\"task-view-completed\"><div class=\"task-panel-header\"><div><h2 id=\"task-view-heading\">Completed tasks</h2><p class=\"view-summary\" data-testid=\"visible-task-count\">1 completed task visible</p></div><button type=\"button\" class=\"primary-action\" data-testid=\"create-task-button\">Create task</button></div><ul class=\"task-list\" data-testid=\"task-list\"><li class=\"task-card\" tabindex=\"-1\" aria-labelledby=\"task-title-task-archive-n",
+      "text_sample": "Completed tasks 1 completed task visible Create task Archive crawl notes Completed Priority: Low Due: 2026-06-07 Edit Delete"
+    }
+  ],
+  "tables": [],
+  "language_samples": [
+    {
+      "element_id": "e_a0c3b434",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/p[1]",
+      "text": "AccessGraph local SPA benchmark",
+      "accessible_name": "AccessGraph local SPA benchmark",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 34.16,
+        "width": 223.95,
+        "height": 18
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(88, 102, 107)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "13.6px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0c942001",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "AccessGraph local SPA benchmark Task Manager Total 3 Active 2 Completed 1",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Task Manager",
+        "parent_text": "AccessGraph local SPA benchmarkTask Manager",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<p class=\"eyebrow\">AccessGraph local SPA benchmark</p>",
+      "language_text": "AccessGraph local SPA benchmark",
+      "word_count": 4,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_c0c1d5fc",
+      "kind": "language_sample",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/h1[1]",
+      "text": "Task Manager",
+      "accessible_name": "Task Manager",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 58.16,
+        "width": 223.95,
+        "height": 37.84
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "34.4px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0c942001",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "AccessGraph local SPA benchmark Task Manager Total 3 Active 2 Completed 1",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph local SPA benchmark",
+        "parent_text": "AccessGraph local SPA benchmarkTask Manager",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<h1>Task Manager</h1>",
+      "language_text": "Task Manager",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_1b9c03a3",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#task-view-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/div[1]/div[1]/h2[1]",
+      "text": "Completed tasks",
+      "accessible_name": "Completed tasks",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 73,
+        "y": 199,
+        "width": 180.59,
+        "height": 31
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "23.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d8605a94",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Completed tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "1 completed task visible",
+        "parent_text": "Completed tasks1 completed task visible",
+        "section_heading": "Completed tasks"
+      },
+      "raw_html": "<h2 id=\"task-view-heading\">Completed tasks</h2>",
+      "language_text": "Completed tasks",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_2ce283e7",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/div[1]/div[1]/p[1]",
+      "text": "1 completed task visible",
+      "accessible_name": "1 completed task visible",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 73,
+        "y": 234,
+        "width": 180.59,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 106, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d8605a94",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Completed tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1b9c03a3",
+          "tag": "h2",
+          "text": "Completed tasks",
+          "selector": "h2#task-view-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Completed tasks",
+        "parent_text": "Completed tasks1 completed task visible",
+        "section_heading": "Completed tasks"
+      },
+      "raw_html": "<p class=\"view-summary\" data-testid=\"visible-task-count\">1 completed task visible</p>",
+      "language_text": "1 completed task visible",
+      "word_count": 4,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_87c62e11",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]",
+      "text": "Archive crawl notes Completed Priority: Low Due: 2026-06-07 Edit Delete",
+      "accessible_name": "Archive crawl notes",
+      "aria_label": null,
+      "aria_labelledby": "task-title-task-archive-notes",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 73,
+        "y": 273,
+        "width": 1134,
+        "height": 88
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgb(251, 252, 252)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d8605a94",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Completed tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1b9c03a3",
+          "tag": "h2",
+          "text": "Completed tasks",
+          "selector": "h2#task-view-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Archive crawl notesCompletedPriority: LowDue: 2026-06-07EditDelete",
+        "section_heading": "Completed tasks"
+      },
+      "raw_html": "<li class=\"task-card\" tabindex=\"-1\" aria-labelledby=\"task-title-task-archive-notes\" data-testid=\"task-task-archive-notes\"><div class=\"task-main\"><label class=\"completion-control\"><input aria-label=\"Archive crawl notes completion can be changed from All tasks view\" data-testid=\"task-complete-task-archive-notes\" type=\"checkbox\" checked=\"\" disabled=\"\"><span aria-hidden=\"true\"></span></label><div class=\"task-copy\"><h3 id=\"task-title-task-archive-notes\" data-testid=\"task-title-task-archive-notes\">Arc",
+      "language_text": "Archive crawl notes Completed Priority: Low Due: 2026-06-07 Edit Delete",
+      "word_count": 10,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_f9eca1ee",
+      "kind": "language_sample",
+      "tag": "h3",
+      "role": null,
+      "selector": "h3#task-title-task-archive-notes",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[1]/div[1]/h3[1]",
+      "text": "Archive crawl notes",
+      "accessible_name": "Archive crawl notes",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 292,
+        "width": 303.28,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16.8px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d8605a94",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Completed tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1b9c03a3",
+          "tag": "h2",
+          "text": "Completed tasks",
+          "selector": "h2#task-view-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CompletedPriority: LowDue: 2026-06-07",
+        "parent_text": "Archive crawl notesCompletedPriority: LowDue: 2026-06-07",
+        "section_heading": "Completed tasks"
+      },
+      "raw_html": "<h3 id=\"task-title-task-archive-notes\" data-testid=\"task-title-task-archive-notes\">Archive crawl notes</h3>",
+      "language_text": "Archive crawl notes",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_45d4dd62",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[1]/div[1]/p[1]",
+      "text": "Completed Priority: Low Due: 2026-06-07",
+      "accessible_name": "Completed Priority: Low Due: 2026-06-07",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 321,
+        "width": 303.28,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(93, 106, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d8605a94",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Completed tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f9eca1ee",
+          "tag": "h3",
+          "text": "Archive crawl notes",
+          "selector": "h3#task-title-task-archive-notes"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Archive crawl notes",
+        "parent_text": "Archive crawl notesCompletedPriority: LowDue: 2026-06-07",
+        "section_heading": "Completed tasks"
+      },
+      "raw_html": "<p><span class=\"status done\">Completed</span><span>Priority: Low</span><span>Due: 2026-06-07</span></p>",
+      "language_text": "Completed Priority: Low Due: 2026-06-07",
+      "word_count": 5,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_010dc6e3",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#delete-task-dialog-title-task-archive-notes",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/dialog[1]/div[1]/h2[1]",
+      "text": "Delete Archive crawl notes?",
+      "accessible_name": "Delete Archive crawl notes?",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 403,
+        "y": 381,
+        "width": 474,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_f9eca1ee",
+          "tag": "h3",
+          "text": "Archive crawl notes",
+          "selector": "h3#task-title-task-archive-notes"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Delete Archive crawl notes?",
+        "section_heading": "Archive crawl notes"
+      },
+      "raw_html": "<h2 id=\"delete-task-dialog-title-task-archive-notes\" data-testid=\"delete-task-dialog-title\">Delete Archive crawl notes?</h2>",
+      "language_text": "Delete Archive crawl notes?",
+      "word_count": 4,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_fbbe6f60",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p#delete-task-dialog-description-task-archive-notes",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/dialog[1]/div[2]/p[1]",
+      "text": "Task selected: Archive crawl notes.",
+      "accessible_name": "Task selected: Archive crawl notes.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 403,
+        "y": 425,
+        "width": 474,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(88, 102, 107)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_010dc6e3",
+          "tag": "h2",
+          "text": "Delete Archive crawl notes?",
+          "selector": "h2#delete-task-dialog-title-task-archive-notes"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Task selected: Archive crawl notes.",
+        "section_heading": "Delete Archive crawl notes?"
+      },
+      "raw_html": "<p id=\"delete-task-dialog-description-task-archive-notes\">Task selected: Archive crawl notes.</p>",
+      "language_text": "Task selected: Archive crawl notes.",
+      "word_count": 5,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    }
+  ],
+  "visual_cues": [
+    {
+      "element_id": "e_a80c6740",
+      "kind": "visual_cue",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/nav[1]/ul[1]/li[3]/a[1]",
+      "text": "Completed",
+      "accessible_name": "Completed",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 195.13,
+        "y": 116,
+        "width": 111.92,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(36, 72, 59)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2bf300ce",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Task filters",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Completed",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<a href=\"/tasks/completed\" class=\"filter-link active\" data-testid=\"filter-completed\" aria-current=\"page\">Completed</a>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(29, 36, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "page",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    },
+    {
+      "element_id": "e_b2c3e589",
+      "kind": "visual_cue",
+      "tag": "span",
+      "role": null,
+      "selector": "span:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[1]/div[1]/p[1]/span[1]",
+      "text": "Completed",
+      "accessible_name": "Completed",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 126,
+        "y": 321,
+        "width": 82.28,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(38, 99, 69)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "p",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d8605a94",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Completed tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f9eca1ee",
+          "tag": "h3",
+          "text": "Archive crawl notes",
+          "selector": "h3#task-title-task-archive-notes"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Priority: Low",
+        "parent_text": "CompletedPriority: LowDue: 2026-06-07",
+        "section_heading": "Completed tasks"
+      },
+      "raw_html": "<span class=\"status done\">Completed</span>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(93, 106, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    }
+  ],
+  "focusables": [
+    {
+      "element_id": "e_29eb3cd8",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "text": "All",
+      "accessible_name": "All",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 116,
+        "width": 52.08,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(33, 48, 54)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2bf300ce",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Task filters",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "All",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<a href=\"/tasks\" class=\"filter-link\" data-testid=\"filter-all\">All</a>",
+      "href": "/tasks",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 0,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_e4104a82",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "text": "Active",
+      "accessible_name": "Active",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 110.08,
+        "y": 116,
+        "width": 77.05,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(33, 48, 54)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2bf300ce",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Task filters",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Active",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<a href=\"/tasks/active\" class=\"filter-link\" data-testid=\"filter-active\">Active</a>",
+      "href": "/tasks/active",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 1,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_a80c6740",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/nav[1]/ul[1]/li[3]/a[1]",
+      "text": "Completed",
+      "accessible_name": "Completed",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 195.13,
+        "y": 116,
+        "width": 111.92,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(36, 72, 59)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2bf300ce",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Task filters",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_c0c1d5fc",
+          "tag": "h1",
+          "text": "Task Manager",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Completed",
+        "section_heading": "Task Manager"
+      },
+      "raw_html": "<a href=\"/tasks/completed\" class=\"filter-link active\" data-testid=\"filter-completed\" aria-current=\"page\">Completed</a>",
+      "href": "/tasks/completed",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 2,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_09db8880",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/div[1]/button[1]",
+      "text": "Create task",
+      "accessible_name": "Create task",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1098.55,
+        "y": 199,
+        "width": 108.45,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(36, 72, 59)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d8605a94",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Completed tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1b9c03a3",
+          "tag": "h2",
+          "text": "Completed tasks",
+          "selector": "h2#task-view-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Completed tasks1 completed task visible",
+        "parent_text": "Completed tasks1 completed task visibleCreate task",
+        "section_heading": "Completed tasks"
+      },
+      "raw_html": "<button type=\"button\" class=\"primary-action\" data-testid=\"create-task-button\">Create task</button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 3,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_cb1f2768",
+      "kind": "focusable",
+      "tag": "input",
+      "role": null,
+      "selector": "input:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[1]/label[1]/input[1]",
+      "text": "",
+      "accessible_name": "Archive crawl notes completion can be changed from All tasks view",
+      "aria_label": "Archive crawl notes completion can be changed from All tasks view",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 90,
+        "y": 306,
+        "width": 22,
+        "height": 22
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(84, 84, 84)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "label",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d8605a94",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Completed tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_1b9c03a3",
+          "tag": "h2",
+          "text": "Completed tasks",
+          "selector": "h2#task-view-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "",
+        "section_heading": "Completed tasks"
+      },
+      "raw_html": "<input aria-label=\"Archive crawl notes completion can be changed from All tasks view\" data-testid=\"task-complete-task-archive-notes\" type=\"checkbox\" checked=\"\" disabled=\"\">",
+      "href": "",
+      "type": "checkbox",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": true,
+      "dom_order_index": 4,
+      "checked": true,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_23ca5d3c",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[2]/button[1]",
+      "text": "Edit",
+      "accessible_name": "Edit Archive crawl notes",
+      "aria_label": "Edit Archive crawl notes",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1049.56,
+        "y": 297,
+        "width": 56.81,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 43, 48)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d8605a94",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Completed tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f9eca1ee",
+          "tag": "h3",
+          "text": "Archive crawl notes",
+          "selector": "h3#task-title-task-archive-notes"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Delete",
+        "parent_text": "EditDelete",
+        "section_heading": "Completed tasks"
+      },
+      "raw_html": "<button type=\"button\" aria-label=\"Edit Archive crawl notes\" data-testid=\"task-edit-task-archive-notes\">Edit</button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 5,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_1f08786a",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/section[1]/ul[1]/li[1]/div[2]/button[2]",
+      "text": "Delete",
+      "accessible_name": "Delete Archive crawl notes",
+      "aria_label": "Delete Archive crawl notes",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1114.38,
+        "y": 297,
+        "width": 75.63,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 43, 48)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d8605a94",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Completed tasks",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f9eca1ee",
+          "tag": "h3",
+          "text": "Archive crawl notes",
+          "selector": "h3#task-title-task-archive-notes"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Edit",
+        "parent_text": "EditDelete",
+        "section_heading": "Completed tasks"
+      },
+      "raw_html": "<button type=\"button\" aria-label=\"Delete Archive crawl notes\" data-testid=\"task-delete-task-archive-notes\">Delete</button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 6,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_ab0459b9",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/dialog[1]/div[3]/button[1]",
+      "text": "Cancel",
+      "accessible_name": "Cancel",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 716.64,
+        "y": 481,
+        "width": 76.73,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 43, 48)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_010dc6e3",
+          "tag": "h2",
+          "text": "Delete Archive crawl notes?",
+          "selector": "h2#delete-task-dialog-title-task-archive-notes"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Delete",
+        "parent_text": "CancelDelete",
+        "section_heading": "Delete Archive crawl notes?"
+      },
+      "raw_html": "<button type=\"button\" data-testid=\"delete-task-dialog-cancel\">Cancel</button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 7,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_766c5fbd",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/dialog[1]/div[3]/button[2]",
+      "text": "Delete",
+      "accessible_name": "Delete",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 801.38,
+        "y": 481,
+        "width": 75.63,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 43, 48)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_010dc6e3",
+          "tag": "h2",
+          "text": "Delete Archive crawl notes?",
+          "selector": "h2#delete-task-dialog-title-task-archive-notes"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Cancel",
+        "parent_text": "CancelDelete",
+        "section_heading": "Delete Archive crawl notes?"
+      },
+      "raw_html": "<button type=\"button\" data-testid=\"delete-task-dialog-confirm\">Delete</button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 8,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "focus_order": [
+    {
+      "order": 1,
+      "element_id": "e_29eb3cd8"
+    },
+    {
+      "order": 2,
+      "element_id": "e_e4104a82"
+    },
+    {
+      "order": 3,
+      "element_id": "e_a80c6740"
+    },
+    {
+      "order": 4,
+      "element_id": "e_09db8880"
+    },
+    {
+      "order": 5,
+      "element_id": "e_cb1f2768"
+    },
+    {
+      "order": 6,
+      "element_id": "e_23ca5d3c"
+    },
+    {
+      "order": 7,
+      "element_id": "e_1f08786a"
+    },
+    {
+      "order": 8,
+      "element_id": "e_ab0459b9"
+    },
+    {
+      "order": 9,
+      "element_id": "e_766c5fbd"
+    }
+  ],
+  "focus_traversal": [
+    {
+      "selector": "button:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/dialog[1]/div[3]/button[2]",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "Delete",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 8,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 801.38,
+        "y": 481,
+        "width": 75.63,
+        "height": 40
+      },
+      "order": 1
+    },
+    {
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/dialog[1]/div[3]/button[1]",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "Cancel",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 7,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 716.64,
+        "y": 481,
+        "width": 76.73,
+        "height": 40
+      },
+      "order": 2
+    }
+  ],
+  "relationships": [
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2bf300ce",
+      "to_element_id": "e_29eb3cd8",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_29eb3cd8",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2bf300ce",
+      "to_element_id": "e_e4104a82",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_e4104a82",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2bf300ce",
+      "to_element_id": "e_a80c6740",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_a80c6740",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d8605a94",
+      "to_element_id": "e_09db8880",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1b9c03a3",
+      "to_element_id": "e_09db8880",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d8605a94",
+      "to_element_id": "e_23ca5d3c",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f9eca1ee",
+      "to_element_id": "e_23ca5d3c",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d8605a94",
+      "to_element_id": "e_1f08786a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f9eca1ee",
+      "to_element_id": "e_1f08786a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_010dc6e3",
+      "to_element_id": "e_ab0459b9",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_010dc6e3",
+      "to_element_id": "e_766c5fbd",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_0be06ddb",
+      "to_element_id": "e_cb1f2768",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d8605a94",
+      "to_element_id": "e_cb1f2768",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1b9c03a3",
+      "to_element_id": "e_cb1f2768",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_1b9c03a3",
+      "to_element_id": "e_d8605a94",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0c942001",
+      "to_element_id": "e_d73e6ce7",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0c942001",
+      "to_element_id": "e_a0c3b434",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0c942001",
+      "to_element_id": "e_c0c1d5fc",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0c942001",
+      "to_element_id": "e_44ee9574",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_44ee9574",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0c942001",
+      "to_element_id": "e_b0159842",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_b0159842",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0c942001",
+      "to_element_id": "e_03ca6c5f",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_03ca6c5f",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2bf300ce",
+      "to_element_id": "e_0c9739e9",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_0c9739e9",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2bf300ce",
+      "to_element_id": "e_516680d1",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_516680d1",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2bf300ce",
+      "to_element_id": "e_12880f31",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_12880f31",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d8605a94",
+      "to_element_id": "e_8ab01057",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_8ab01057",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d8605a94",
+      "to_element_id": "e_a791533b",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_a791533b",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d8605a94",
+      "to_element_id": "e_1b9c03a3",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_c0c1d5fc",
+      "to_element_id": "e_1b9c03a3",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d8605a94",
+      "to_element_id": "e_2ce283e7",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1b9c03a3",
+      "to_element_id": "e_2ce283e7",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_f9eca1ee",
+      "to_element_id": "e_87c62e11",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d8605a94",
+      "to_element_id": "e_87c62e11",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1b9c03a3",
+      "to_element_id": "e_87c62e11",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d8605a94",
+      "to_element_id": "e_0abf4922",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1b9c03a3",
+      "to_element_id": "e_0abf4922",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_0be06ddb",
+      "to_element_id": "e_0be06ddb",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d8605a94",
+      "to_element_id": "e_0be06ddb",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1b9c03a3",
+      "to_element_id": "e_0be06ddb",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d8605a94",
+      "to_element_id": "e_186d8141",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1b9c03a3",
+      "to_element_id": "e_186d8141",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d8605a94",
+      "to_element_id": "e_f9eca1ee",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_1b9c03a3",
+      "to_element_id": "e_f9eca1ee",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d8605a94",
+      "to_element_id": "e_45d4dd62",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f9eca1ee",
+      "to_element_id": "e_45d4dd62",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d8605a94",
+      "to_element_id": "e_b2c3e589",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f9eca1ee",
+      "to_element_id": "e_b2c3e589",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d8605a94",
+      "to_element_id": "e_6ecfd4c3",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f9eca1ee",
+      "to_element_id": "e_6ecfd4c3",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d8605a94",
+      "to_element_id": "e_5ee19ee9",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f9eca1ee",
+      "to_element_id": "e_5ee19ee9",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d8605a94",
+      "to_element_id": "e_6f62f679",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f9eca1ee",
+      "to_element_id": "e_6f62f679",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f9eca1ee",
+      "to_element_id": "e_50894bdc",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f9eca1ee",
+      "to_element_id": "e_010dc6e3",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_010dc6e3",
+      "to_element_id": "e_43456497",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_010dc6e3",
+      "to_element_id": "e_fbbe6f60",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_010dc6e3",
+      "to_element_id": "e_cf2330cb",
+      "method": "nearest_preceding"
+    }
+  ],
+  "extraction_metadata": {
+    "status": "success",
+    "screenshot_path": "screenshot.png",
+    "truncated": false,
+    "truncation": {},
+    "limits": {
+      "max_text_length": 500,
+      "max_referenced_elements_per_state": 200,
+      "max_images_per_state": 100,
+      "max_videos_per_state": 50,
+      "max_media_cues_per_track": 500,
+      "max_media_track_wait_ms": 1500,
+      "max_links_per_state": 150,
+      "max_buttons_per_state": 100,
+      "max_forms_per_state": 50,
+      "max_form_groups_per_state": 50,
+      "max_form_group_members_per_group": 50,
+      "max_form_controls_per_state": 200,
+      "max_headings_per_state": 100,
+      "max_landmarks_per_state": 50,
+      "max_tables_per_state": 50,
+      "max_language_samples_per_state": 120,
+      "max_visual_cues_per_state": 120,
+      "max_focusables_per_state": 250,
+      "max_focus_traversal_steps": 40,
+      "max_relationships_per_state": 500
+    }
+  },
+  "focus_traversal_metadata": {
+    "start_strategy": "focus_body_scroll_to_top_then_tab",
+    "max_steps": 40,
+    "captured_steps": 2,
+    "traversal_complete": true,
+    "partial": false,
+    "cycle_detected": true,
+    "stop_reason": "cycle_detected",
+    "initial_focus_selector": "button:nth-of-type(1)",
+    "focus_reset_target": "document.body"
+  }
+}

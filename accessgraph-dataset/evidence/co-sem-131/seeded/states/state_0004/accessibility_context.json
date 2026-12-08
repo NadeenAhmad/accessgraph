@@ -1,0 +1,4360 @@
+{
+  "schema_version": "1",
+  "state_id": "state_0004",
+  "state_context": {
+    "depth": 4,
+    "parent_state": "state_0003",
+    "action_from_parent": {
+      "type": "focused_script_step",
+      "text": "Submit payment details"
+    }
+  },
+  "page": {
+    "url": "http://127.0.0.1:49893/checkout/review",
+    "title": "Review | Brightlane Checkout",
+    "document_lang": "en",
+    "html_lang": "en",
+    "body_lang": null,
+    "page_lang": "en",
+    "body_text_sample": "Brightlane Shop Checkout Flow Products Cart Review Review shipping, payment, and order totals. Checkout progress Cart Previous step Shipping address Previous step Payment Previous step Review Current step Shipping address Review the submitted shipping details. Jordan Lee jordan.lee@example.test 42 Market Street Portland, OR 97205 United States Payment method Card information is shown as a short review summary. Cardholder Jordan Lee Card Card ending in 4242 Expiry 12/30 Order items Confirm the pr",
+    "body_text_length": 784
+  },
+  "referenced_elements": [
+    {
+      "element_id": "e_5f166817",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#checkout-progress-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/h2[1]",
+      "text": "Checkout progress",
+      "accessible_name": "Checkout progress",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 67,
+        "y": 196.63,
+        "width": 1146,
+        "height": 23
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "17.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d65da21e",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Checkout progress",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_d77e7f96",
+          "tag": "h1",
+          "text": "Review",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CartPrevious stepShipping addressPrevious stepPaymentPrevious stepReviewCurrent step",
+        "parent_text": "Checkout progressCartPrevious stepShipping addressPrevious stepPaymentPrevious stepReviewCurrent step",
+        "section_heading": "Checkout progress"
+      },
+      "raw_html": "<h2 id=\"checkout-progress-heading\">Checkout progress</h2>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_d4c18d9d",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#review-shipping-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/div[1]/section[1]/div[1]/h2[1]",
+      "text": "Shipping address",
+      "accessible_name": "Shipping address",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 345.63,
+        "width": 804,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2d5e6e7b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Shipping address",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_5f166817",
+          "tag": "h2",
+          "text": "Checkout progress",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Review the submitted shipping details.",
+        "parent_text": "Shipping addressReview the submitted shipping details.",
+        "section_heading": "Shipping address"
+      },
+      "raw_html": "<h2 id=\"review-shipping-heading\">Shipping address</h2>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_7e8ce18f",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#review-payment-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/div[1]/section[2]/div[1]/h2[1]",
+      "text": "Payment method",
+      "accessible_name": "Payment method",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 604.56,
+        "width": 804,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_6e6050b5",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Payment method",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_d4c18d9d",
+          "tag": "h2",
+          "text": "Shipping address",
+          "selector": "h2#review-shipping-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Card information is shown as a short review summary.",
+        "parent_text": "Payment methodCard information is shown as a short review summary.",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<h2 id=\"review-payment-heading\">Payment method</h2>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_f59c8403",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#review-order-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/div[1]/section[3]/div[1]/h2[1]",
+      "text": "Order items",
+      "accessible_name": "Order items",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 806.56,
+        "width": 804,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f4c1bff9",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Order items",
+          "selector": "section:nth-of-type(3)"
+        },
+        "nearest_heading": {
+          "element_id": "e_7e8ce18f",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#review-payment-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Confirm the products included in this checkout.",
+        "parent_text": "Order itemsConfirm the products included in this checkout.",
+        "section_heading": "Order items"
+      },
+      "raw_html": "<h2 id=\"review-order-heading\">Order items</h2>",
+      "reference_type": "aria-labelledby"
+    },
+    {
+      "element_id": "e_f9265171",
+      "kind": "referenced",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#cart-summary-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/section[1]/h2[1]",
+      "text": "Cart summary",
+      "accessible_name": "Cart summary",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 929,
+        "y": 345.63,
+        "width": 282,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_808ce2ac",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Cart summary",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f59c8403",
+          "tag": "h2",
+          "text": "Order items",
+          "selector": "h2#review-order-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Items2 itemsSubtotal$50.00Shipping$5.00Order total$55.00",
+        "parent_text": "Cart summaryItems2 itemsSubtotal$50.00Shipping$5.00Order total$55.00",
+        "section_heading": "Cart summary"
+      },
+      "raw_html": "<h2 id=\"cart-summary-heading\">Cart summary</h2>",
+      "reference_type": "aria-labelledby"
+    }
+  ],
+  "images": [
+    {
+      "element_id": "e_a5b8affc",
+      "kind": "image",
+      "tag": "img",
+      "role": null,
+      "selector": "img:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/div[1]/section[3]/table[1]/tbody[1]/tr[1]/th[1]/span[1]/img[1]",
+      "text": "Desk lamp with adjustable brass shade",
+      "accessible_name": "Desk lamp with adjustable brass shade",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 81,
+        "y": 959.56,
+        "width": 64,
+        "height": 64
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(248, 250, 249)",
+        "font_size": "16px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "span",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f4c1bff9",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Order items",
+          "selector": "section:nth-of-type(3)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f59c8403",
+          "tag": "h2",
+          "text": "Order items",
+          "selector": "h2#review-order-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Desk lamp",
+        "parent_text": "Desk lamp",
+        "section_heading": "Order items"
+      },
+      "raw_html": "<img class=\"review-product-image\" alt=\"Desk lamp with adjustable brass shade\" width=\"64\" height=\"64\" data-testid=\"review-product-image-prod-desk-lamp\" src=\"/desk-lamp.svg\">",
+      "data_testid": "review-product-image-prod-desk-lamp",
+      "src": "http://127.0.0.1:49893/desk-lamp.svg",
+      "alt": "Desk lamp with adjustable brass shade"
+    },
+    {
+      "element_id": "e_173ffedd",
+      "kind": "image",
+      "tag": "img",
+      "role": null,
+      "selector": "img:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/div[1]/section[3]/table[1]/tbody[1]/tr[2]/th[1]/span[1]/img[1]",
+      "text": "Three notebooks with blue, teal, and coral covers",
+      "accessible_name": "Three notebooks with blue, teal, and coral covers",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 81,
+        "y": 1046.56,
+        "width": 64,
+        "height": 64
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(248, 250, 249)",
+        "font_size": "16px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "span",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f4c1bff9",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Order items",
+          "selector": "section:nth-of-type(3)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f59c8403",
+          "tag": "h2",
+          "text": "Order items",
+          "selector": "h2#review-order-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Notebook set",
+        "parent_text": "Notebook set",
+        "section_heading": "Order items"
+      },
+      "raw_html": "<img class=\"review-product-image\" alt=\"Three notebooks with blue, teal, and coral covers\" width=\"64\" height=\"64\" data-testid=\"review-product-image-prod-notebook-set\" src=\"/notebook-set.svg\">",
+      "data_testid": "review-product-image-prod-notebook-set",
+      "src": "http://127.0.0.1:49893/notebook-set.svg",
+      "alt": "Three notebooks with blue, teal, and coral covers"
+    }
+  ],
+  "videos": [],
+  "links": [
+    {
+      "element_id": "e_5bf5c396",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "text": "Products",
+      "accessible_name": "Products",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1062.98,
+        "y": 37,
+        "width": 95.98,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a22058fd",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Checkout routes",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Products",
+        "section_heading": ""
+      },
+      "raw_html": "<a class=\"nav-link\" href=\"/products\" data-testid=\"nav-products\">Products</a>",
+      "href": "/products",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/products",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    },
+    {
+      "element_id": "e_6b2559f9",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "text": "Cart",
+      "accessible_name": "Cart",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1166.97,
+        "y": 37,
+        "width": 63.03,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a22058fd",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Checkout routes",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Cart",
+        "section_heading": ""
+      },
+      "raw_html": "<a class=\"nav-link\" href=\"/cart\" data-testid=\"nav-cart\">Cart</a>",
+      "href": "/cart",
+      "target": null,
+      "aria_current": null,
+      "fragment_resolution": {
+        "schema_version": "fragment_resolution_v1",
+        "status": "unsupported",
+        "raw_href": "/cart",
+        "fragment_id": null,
+        "match_count": null,
+        "target": null,
+        "reason": "not_fragment_only"
+      }
+    }
+  ],
+  "buttons": [
+    {
+      "element_id": "e_6e328c79",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/button[1]",
+      "text": "Place order",
+      "accessible_name": "Place order",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 544.63,
+        "width": 320,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(21, 94, 84)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "aside",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d11e70d5",
+          "tag": "aside",
+          "role": "",
+          "accessible_name": "Order totals",
+          "selector": "aside:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f9265171",
+          "tag": "h2",
+          "text": "Cart summary",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Cart summaryItems2 itemsSubtotal$50.00Shipping$5.00Order total$55.00",
+        "parent_text": "Cart summaryItems2 itemsSubtotal$50.00Shipping$5.00Order total$55.00Place order",
+        "section_heading": "Cart summary"
+      },
+      "raw_html": "<button type=\"button\" class=\"primary-action checkout-action\" data-testid=\"review-place-order\">Place order</button>",
+      "type": "button",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "forms": [],
+  "form_groups": [],
+  "form_controls": [],
+  "headings": [
+    {
+      "element_id": "e_d77e7f96",
+      "kind": "heading",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/h1[1]",
+      "text": "Review",
+      "accessible_name": "Review",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 99,
+        "width": 1180,
+        "height": 37.63
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "33.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_62a94bc5",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Review Review shipping, payment, and order totals. Checkout progress Cart Previous step Shipping address Previous step Payment Previous step Review Current step Shipping address Review the submitted shipping details. Jordan Lee jordan.lee@example.test 42 Market Street Portland, OR 97205 United States Payment method Card information is shown as a short review summary. Cardholder Jordan Lee Card Card ending in 4242 Expiry 12/30 Order items Confirm the products included in this checkout. Product qu",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Review shipping, payment, and order totals.",
+        "parent_text": "ReviewReview shipping, payment, and order totals.",
+        "section_heading": "Review"
+      },
+      "raw_html": "<h1 tabindex=\"-1\">Review</h1>",
+      "level": 1,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Review shipping, payment, and order totals. Cart Previous step Shipping address Previous step Payment Previous step Review Current step Review the submitted shipping details. Card information is shown as a short review summary. Confirm the products included in this checkout.",
+        "truncated": true,
+        "content_counts": {
+          "paragraphs": 4,
+          "list_items": 4,
+          "buttons": 1,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 8,
+          "omitted_items": 1
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_94a1d99e",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Review shipping, payment, and order totals."
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_18d34b50",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Cart Previous step"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_60d33615",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "Shipping address Previous step"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_3231d6fc",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(3)",
+            "text": "Payment Previous step"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_f288d7c5",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(4)",
+            "text": "Review Current step"
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_9996ee89",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Review the submitted shipping details."
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_d4e537b2",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Card information is shown as a short review summary."
+          },
+          {
+            "kind": "paragraph",
+            "element_id": "e_280b6e45",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Confirm the products included in this checkout."
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_5f166817",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#checkout-progress-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/h2[1]",
+      "text": "Checkout progress",
+      "accessible_name": "Checkout progress",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 67,
+        "y": 196.63,
+        "width": 1146,
+        "height": 23
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "17.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d65da21e",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Checkout progress",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_d77e7f96",
+          "tag": "h1",
+          "text": "Review",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CartPrevious stepShipping addressPrevious stepPaymentPrevious stepReviewCurrent step",
+        "parent_text": "Checkout progressCartPrevious stepShipping addressPrevious stepPaymentPrevious stepReviewCurrent step",
+        "section_heading": "Checkout progress"
+      },
+      "raw_html": "<h2 id=\"checkout-progress-heading\">Checkout progress</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Cart Previous step Shipping address Previous step Payment Previous step Review Current step",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 4,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 4,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "list_item",
+            "element_id": "e_18d34b50",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(1)",
+            "text": "Cart Previous step"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_60d33615",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(2)",
+            "text": "Shipping address Previous step"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_3231d6fc",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(3)",
+            "text": "Payment Previous step"
+          },
+          {
+            "kind": "list_item",
+            "element_id": "e_f288d7c5",
+            "tag": "li",
+            "role": null,
+            "selector": "li:nth-of-type(4)",
+            "text": "Review Current step"
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_d4c18d9d",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#review-shipping-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/div[1]/section[1]/div[1]/h2[1]",
+      "text": "Shipping address",
+      "accessible_name": "Shipping address",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 345.63,
+        "width": 804,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2d5e6e7b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Shipping address",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_5f166817",
+          "tag": "h2",
+          "text": "Checkout progress",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Review the submitted shipping details.",
+        "parent_text": "Shipping addressReview the submitted shipping details.",
+        "section_heading": "Shipping address"
+      },
+      "raw_html": "<h2 id=\"review-shipping-heading\">Shipping address</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Review the submitted shipping details.",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 1,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_9996ee89",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Review the submitted shipping details."
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_7e8ce18f",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#review-payment-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/div[1]/section[2]/div[1]/h2[1]",
+      "text": "Payment method",
+      "accessible_name": "Payment method",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 604.56,
+        "width": 804,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_6e6050b5",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Payment method",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_d4c18d9d",
+          "tag": "h2",
+          "text": "Shipping address",
+          "selector": "h2#review-shipping-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Card information is shown as a short review summary.",
+        "parent_text": "Payment methodCard information is shown as a short review summary.",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<h2 id=\"review-payment-heading\">Payment method</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Card information is shown as a short review summary.",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 1,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_d4e537b2",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Card information is shown as a short review summary."
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_f59c8403",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#review-order-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/div[1]/section[3]/div[1]/h2[1]",
+      "text": "Order items",
+      "accessible_name": "Order items",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 806.56,
+        "width": 804,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f4c1bff9",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Order items",
+          "selector": "section:nth-of-type(3)"
+        },
+        "nearest_heading": {
+          "element_id": "e_7e8ce18f",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#review-payment-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Confirm the products included in this checkout.",
+        "parent_text": "Order itemsConfirm the products included in this checkout.",
+        "section_heading": "Order items"
+      },
+      "raw_html": "<h2 id=\"review-order-heading\">Order items</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Confirm the products included in this checkout.",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 1,
+          "omitted_items": 0
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_280b6e45",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Confirm the products included in this checkout."
+          }
+        ]
+      }
+    },
+    {
+      "element_id": "e_f9265171",
+      "kind": "heading",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#cart-summary-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/section[1]/h2[1]",
+      "text": "Cart summary",
+      "accessible_name": "Cart summary",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 929,
+        "y": 345.63,
+        "width": 282,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_808ce2ac",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Cart summary",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f59c8403",
+          "tag": "h2",
+          "text": "Order items",
+          "selector": "h2#review-order-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Items2 itemsSubtotal$50.00Shipping$5.00Order total$55.00",
+        "parent_text": "Cart summaryItems2 itemsSubtotal$50.00Shipping$5.00Order total$55.00",
+        "section_heading": "Cart summary"
+      },
+      "raw_html": "<h2 id=\"cart-summary-heading\">Cart summary</h2>",
+      "level": 2,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "",
+        "truncated": false,
+        "content_counts": {
+          "paragraphs": 0,
+          "list_items": 0,
+          "buttons": 0,
+          "links": 0,
+          "form_controls": 0,
+          "labels": 0,
+          "legends": 0,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 0,
+          "omitted_items": 0
+        },
+        "sampled_items": []
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "element_id": "e_7acfd700",
+      "kind": "landmark",
+      "tag": "header",
+      "role": null,
+      "selector": "header:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]",
+      "text": "Brightlane Shop Checkout Flow Products Cart",
+      "accessible_name": "Brightlane Shop Checkout Flow Products Cart",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 28,
+        "width": 1180,
+        "height": 51
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "ReviewReview shipping, payment, and order totals.Checkout progressCartPrevious stepShipping addressPrevious stepPaymentPrevious stepReviewCurrent stepShipping addressReview the submitted shipping details.Jordan Leejordan.lee@example.test42 Market Str",
+        "parent_text": "Brightlane ShopCheckout FlowProductsCartReviewReview shipping, payment, and order totals.Checkout progressCartPrevious stepShipping addressPrevious stepPaymentPrevious stepReviewCurrent stepShipping addressReview the submitted shipping details.Jordan Leejordan.lee@example.test42 Market StreetPortland, OR 97205United StatesPayment methodCard information is shown as a short review summary.CardholderJordan LeeCardCard ending in 4242Expiry12/30Order itemsConfirm the products included in this checkou",
+        "section_heading": ""
+      },
+      "raw_html": "<header class=\"app-header\"><div><p class=\"eyebrow\">Brightlane Shop</p><p class=\"app-name\">Checkout Flow</p></div><nav class=\"app-nav\" aria-label=\"Checkout routes\"><ul><li><a class=\"nav-link\" href=\"/products\" data-testid=\"nav-products\">Products</a></li><li><a class=\"nav-link\" href=\"/cart\" data-testid=\"nav-cart\">Cart</a></li></ul></nav></header>",
+      "text_sample": "Brightlane Shop Checkout Flow Products Cart"
+    },
+    {
+      "element_id": "e_a22058fd",
+      "kind": "landmark",
+      "tag": "nav",
+      "role": null,
+      "selector": "nav:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]",
+      "text": "Products Cart",
+      "accessible_name": "Checkout routes",
+      "aria_label": "Checkout routes",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1062.98,
+        "y": 37,
+        "width": 167.02,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "header",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Brightlane ShopCheckout Flow",
+        "parent_text": "Brightlane ShopCheckout FlowProductsCart",
+        "section_heading": ""
+      },
+      "raw_html": "<nav class=\"app-nav\" aria-label=\"Checkout routes\"><ul><li><a class=\"nav-link\" href=\"/products\" data-testid=\"nav-products\">Products</a></li><li><a class=\"nav-link\" href=\"/cart\" data-testid=\"nav-cart\">Cart</a></li></ul></nav>",
+      "text_sample": "Products Cart"
+    },
+    {
+      "element_id": "e_62a94bc5",
+      "kind": "landmark",
+      "tag": "main",
+      "role": null,
+      "selector": "main:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]",
+      "text": "Review Review shipping, payment, and order totals. Checkout progress Cart Previous step Shipping address Previous step Payment Previous step Review Current step Shipping address Review the submitted shipping details. Jordan Lee jordan.lee@example.test 42 Market Street Portland, OR 97205 United States Payment method Card information is shown as a short review summary. Cardholder Jordan Lee Card Card ending in 4242 Expiry 12/30 Order items Confirm the products included in this checkout. Product qu",
+      "accessible_name": "Review Review shipping, payment, and order totals. Checkout progress Cart Previous step Shipping address Previous step Payment Previous step Review Current step Shipping address Review the submitted shipping details. Jordan Lee jordan.lee@example.test 42 Market Street Portland, OR 97205 United States Payment method Card information is shown as a short review summary. Cardholder Jordan Lee Card Card ending in 4242 Expiry 12/30 Order items Confirm the products included in this checkout. Product qu",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 99,
+        "width": 1180,
+        "height": 1041.56
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Brightlane ShopCheckout FlowProductsCart",
+        "parent_text": "Brightlane ShopCheckout FlowProductsCartReviewReview shipping, payment, and order totals.Checkout progressCartPrevious stepShipping addressPrevious stepPaymentPrevious stepReviewCurrent stepShipping addressReview the submitted shipping details.Jordan Leejordan.lee@example.test42 Market StreetPortland, OR 97205United StatesPayment methodCard information is shown as a short review summary.CardholderJordan LeeCardCard ending in 4242Expiry12/30Order itemsConfirm the products included in this checkou",
+        "section_heading": "Review"
+      },
+      "raw_html": "<main class=\"main-content\" data-testid=\"route-review\"><div class=\"route-heading\"><h1 tabindex=\"-1\">Review</h1><p>Review shipping, payment, and order totals.</p></div><div class=\"checkout-step-route\" data-testid=\"checkout-review-content\"><section class=\"checkout-progress\" aria-labelledby=\"checkout-progress-heading\" data-testid=\"checkout-progress\"><h2 id=\"checkout-progress-heading\">Checkout progress</h2><ol><li class=\"progress-step\" data-testid=\"checkout-progress-cart\"><span class=\"progress-label\"",
+      "text_sample": "Review Review shipping, payment, and order totals. Checkout progress Cart Previous step Shipping address Previous step Payment Previous step Review Current step Shipping address Review the submitted shipping details. Jordan Lee jordan.lee@example.test 42 Market Street Portland, OR 97205 United States Payment method Card information is shown as a short review summary. Cardholder Jordan Lee Card Card ending in 4242 Expiry 12/30 Order items Confirm the products included in this checkout. Product qu"
+    },
+    {
+      "element_id": "e_d65da21e",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]",
+      "text": "Checkout progress Cart Previous step Shipping address Previous step Payment Previous step Review Current step",
+      "accessible_name": "Checkout progress",
+      "aria_label": null,
+      "aria_labelledby": "checkout-progress-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 181.63,
+        "width": 1180,
+        "height": 129
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_d77e7f96",
+          "tag": "h1",
+          "text": "Review",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Shipping addressReview the submitted shipping details.Jordan Leejordan.lee@example.test42 Market StreetPortland, OR 97205United StatesPayment methodCard information is shown as a short review summary.CardholderJordan LeeCardCard ending in 4242Expiry1",
+        "parent_text": "Checkout progressCartPrevious stepShipping addressPrevious stepPaymentPrevious stepReviewCurrent stepShipping addressReview the submitted shipping details.Jordan Leejordan.lee@example.test42 Market StreetPortland, OR 97205United StatesPayment methodCard information is shown as a short review summary.CardholderJordan LeeCardCard ending in 4242Expiry12/30Order itemsConfirm the products included in this checkout.Product quantities and totalsItemQuantityLine totalDesk lamp1$32.00Notebook set1$18.00C",
+        "section_heading": "Checkout progress"
+      },
+      "raw_html": "<section class=\"checkout-progress\" aria-labelledby=\"checkout-progress-heading\" data-testid=\"checkout-progress\"><h2 id=\"checkout-progress-heading\">Checkout progress</h2><ol><li class=\"progress-step\" data-testid=\"checkout-progress-cart\"><span class=\"progress-label\">Cart</span><span class=\"progress-state\">Previous step</span></li><li class=\"progress-step\" data-testid=\"checkout-progress-address\"><span class=\"progress-label\">Shipping address</span><span class=\"progress-state\">Previous step</span></li",
+      "text_sample": "Checkout progress Cart Previous step Shipping address Previous step Payment Previous step Review Current step"
+    },
+    {
+      "element_id": "e_2d5e6e7b",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/div[1]/section[1]",
+      "text": "Shipping address Review the submitted shipping details. Jordan Lee jordan.lee@example.test 42 Market Street Portland, OR 97205 United States",
+      "accessible_name": "Shipping address",
+      "aria_label": null,
+      "aria_labelledby": "review-shipping-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 326.63,
+        "width": 842,
+        "height": 244.94
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_5f166817",
+          "tag": "h2",
+          "text": "Checkout progress",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Payment methodCard information is shown as a short review summary.CardholderJordan LeeCardCard ending in 4242Expiry12/30",
+        "parent_text": "Shipping addressReview the submitted shipping details.Jordan Leejordan.lee@example.test42 Market StreetPortland, OR 97205United StatesPayment methodCard information is shown as a short review summary.CardholderJordan LeeCardCard ending in 4242Expiry12/30Order itemsConfirm the products included in this checkout.Product quantities and totalsItemQuantityLine totalDesk lamp1$32.00Notebook set1$18.00",
+        "section_heading": "Shipping address"
+      },
+      "raw_html": "<section class=\"review-section\" aria-labelledby=\"review-shipping-heading\" data-testid=\"review-shipping-summary\"><div class=\"section-heading\"><h2 id=\"review-shipping-heading\">Shipping address</h2><p>Review the submitted shipping details.</p></div><address class=\"summary-lines\"><span data-testid=\"review-shipping-full-name\">Jordan Lee</span><span data-testid=\"review-shipping-email\">jordan.lee@example.test</span><span data-testid=\"review-shipping-street\">42 Market Street</span><span><span data-testi",
+      "text_sample": "Shipping address Review the submitted shipping details. Jordan Lee jordan.lee@example.test 42 Market Street Portland, OR 97205 United States"
+    },
+    {
+      "element_id": "e_6e6050b5",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/div[1]/section[2]",
+      "text": "Payment method Card information is shown as a short review summary. Cardholder Jordan Lee Card Card ending in 4242 Expiry 12/30",
+      "accessible_name": "Payment method",
+      "aria_label": null,
+      "aria_labelledby": "review-payment-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 585.56,
+        "width": 842,
+        "height": 188
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_d4c18d9d",
+          "tag": "h2",
+          "text": "Shipping address",
+          "selector": "h2#review-shipping-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Shipping addressReview the submitted shipping details.Jordan Leejordan.lee@example.test42 Market StreetPortland, OR 97205United States Order itemsConfirm the products included in this checkout.Product quantities and totalsItemQuantityLine totalDesk lamp1$32.00Notebook set1$18.00",
+        "parent_text": "Shipping addressReview the submitted shipping details.Jordan Leejordan.lee@example.test42 Market StreetPortland, OR 97205United StatesPayment methodCard information is shown as a short review summary.CardholderJordan LeeCardCard ending in 4242Expiry12/30Order itemsConfirm the products included in this checkout.Product quantities and totalsItemQuantityLine totalDesk lamp1$32.00Notebook set1$18.00",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<section class=\"review-section\" aria-labelledby=\"review-payment-heading\" data-testid=\"review-payment-summary\"><div class=\"section-heading\"><h2 id=\"review-payment-heading\">Payment method</h2><p>Card information is shown as a short review summary.</p></div><dl class=\"summary-dl\"><div><dt>Cardholder</dt><dd data-testid=\"review-payment-cardholder\">Jordan Lee</dd></div><div><dt>Card</dt><dd data-testid=\"review-payment-card\">Card ending in 4242</dd></div><div><dt>Expiry</dt><dd data-testid=\"review-pay",
+      "text_sample": "Payment method Card information is shown as a short review summary. Cardholder Jordan Lee Card Card ending in 4242 Expiry 12/30"
+    },
+    {
+      "element_id": "e_f4c1bff9",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(3)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/div[1]/section[3]",
+      "text": "Order items Confirm the products included in this checkout. Product quantities and totals Item Quantity Line total Desk lamp 1 $32.00 Notebook set 1 $18.00",
+      "accessible_name": "Order items",
+      "aria_label": null,
+      "aria_labelledby": "review-order-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 787.56,
+        "width": 842,
+        "height": 353
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_7e8ce18f",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#review-payment-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Payment methodCard information is shown as a short review summary.CardholderJordan LeeCardCard ending in 4242Expiry12/30",
+        "parent_text": "Shipping addressReview the submitted shipping details.Jordan Leejordan.lee@example.test42 Market StreetPortland, OR 97205United StatesPayment methodCard information is shown as a short review summary.CardholderJordan LeeCardCard ending in 4242Expiry12/30Order itemsConfirm the products included in this checkout.Product quantities and totalsItemQuantityLine totalDesk lamp1$32.00Notebook set1$18.00",
+        "section_heading": "Order items"
+      },
+      "raw_html": "<section class=\"review-section\" aria-labelledby=\"review-order-heading\" data-testid=\"review-order-summary\"><div class=\"section-heading\"><h2 id=\"review-order-heading\">Order items</h2><p>Confirm the products included in this checkout.</p></div><table class=\"review-order-table\" data-testid=\"review-order-table\"><caption>Product quantities and totals</caption><thead><tr><th id=\"review-item-header\" scope=\"col\">Item</th><th id=\"review-quantity-header\" scope=\"col\">Quantity</th><th id=\"review-line-total-h",
+      "text_sample": "Order items Confirm the products included in this checkout. Product quantities and totals Item Quantity Line total Desk lamp 1 $32.00 Notebook set 1 $18.00"
+    },
+    {
+      "element_id": "e_d11e70d5",
+      "kind": "landmark",
+      "tag": "aside",
+      "role": null,
+      "selector": "aside:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]",
+      "text": "Cart summary Items 2 items Subtotal $50.00 Shipping $5.00 Order total $55.00 Place order",
+      "accessible_name": "Order totals",
+      "aria_label": "Order totals",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 326.63,
+        "width": 320,
+        "height": 258
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_f59c8403",
+          "tag": "h2",
+          "text": "Order items",
+          "selector": "h2#review-order-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Shipping addressReview the submitted shipping details.Jordan Leejordan.lee@example.test42 Market StreetPortland, OR 97205United StatesPayment methodCard information is shown as a short review summary.CardholderJordan LeeCardCard ending in 4242Expiry1",
+        "parent_text": "Shipping addressReview the submitted shipping details.Jordan Leejordan.lee@example.test42 Market StreetPortland, OR 97205United StatesPayment methodCard information is shown as a short review summary.CardholderJordan LeeCardCard ending in 4242Expiry12/30Order itemsConfirm the products included in this checkout.Product quantities and totalsItemQuantityLine totalDesk lamp1$32.00Notebook set1$18.00Cart summaryItems2 itemsSubtotal$50.00Shipping$5.00Order total$55.00Place order",
+        "section_heading": "Cart summary"
+      },
+      "raw_html": "<aside class=\"route-aside\" aria-label=\"Order totals\"><section class=\"cart-summary cart-summary-full\" aria-labelledby=\"cart-summary-heading\" data-testid=\"cart-summary\"><h2 id=\"cart-summary-heading\">Cart summary</h2><dl><div><dt>Items</dt><dd data-testid=\"cart-summary-count\">2 items</dd></div><div><dt>Subtotal</dt><dd data-testid=\"cart-summary-subtotal\">$50.00</dd></div><div><dt>Shipping</dt><dd data-testid=\"cart-summary-shipping\">$5.00</dd></div><div><dt>Order total</dt><dd data-testid=\"cart-summ",
+      "text_sample": "Cart summary Items 2 items Subtotal $50.00 Shipping $5.00 Order total $55.00 Place order"
+    },
+    {
+      "element_id": "e_808ce2ac",
+      "kind": "landmark",
+      "tag": "section",
+      "role": null,
+      "selector": "section:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/section[1]",
+      "text": "Cart summary Items 2 items Subtotal $50.00 Shipping $5.00 Order total $55.00",
+      "accessible_name": "Cart summary",
+      "aria_label": null,
+      "aria_labelledby": "cart-summary-heading",
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 326.63,
+        "width": 320,
+        "height": 190
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "aside",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_f59c8403",
+          "tag": "h2",
+          "text": "Order items",
+          "selector": "h2#review-order-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Place order",
+        "parent_text": "Cart summaryItems2 itemsSubtotal$50.00Shipping$5.00Order total$55.00Place order",
+        "section_heading": "Cart summary"
+      },
+      "raw_html": "<section class=\"cart-summary cart-summary-full\" aria-labelledby=\"cart-summary-heading\" data-testid=\"cart-summary\"><h2 id=\"cart-summary-heading\">Cart summary</h2><dl><div><dt>Items</dt><dd data-testid=\"cart-summary-count\">2 items</dd></div><div><dt>Subtotal</dt><dd data-testid=\"cart-summary-subtotal\">$50.00</dd></div><div><dt>Shipping</dt><dd data-testid=\"cart-summary-shipping\">$5.00</dd></div><div><dt>Order total</dt><dd data-testid=\"cart-summary-total\">$55.00</dd></div></dl></section>",
+      "text_sample": "Cart summary Items 2 items Subtotal $50.00 Shipping $5.00 Order total $55.00"
+    },
+    {
+      "element_id": "e_cb064f62",
+      "kind": "landmark",
+      "tag": "footer",
+      "role": null,
+      "selector": "footer:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/footer[1]",
+      "text": "AccessGraph Shop Demo checkout experience © 2026 AccessGraph Shop",
+      "accessible_name": "AccessGraph Shop Demo checkout experience © 2026 AccessGraph Shop",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 1168.56,
+        "width": 1180,
+        "height": 59
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "14.72px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_f9265171",
+          "tag": "h2",
+          "text": "Cart summary",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Brightlane ShopCheckout FlowProductsCartReviewReview shipping, payment, and order totals.Checkout progressCartPrevious stepShipping addressPrevious stepPaymentPrevious stepReviewCurrent stepShipping addressReview the submitted shipping details.Jordan Leejordan.lee@example.test42 Market StreetPortland, OR 97205United StatesPayment methodCard information is shown as a short review summary.CardholderJordan LeeCardCard ending in 4242Expiry12/30Order itemsConfirm the products included in this checkou",
+        "section_heading": "Cart summary"
+      },
+      "raw_html": "<footer class=\"app-footer\" data-testid=\"app-footer\"><div><p class=\"footer-brand\">AccessGraph Shop</p><p>Demo checkout experience</p></div><p>© 2026 AccessGraph Shop</p></footer>",
+      "text_sample": "AccessGraph Shop Demo checkout experience © 2026 AccessGraph Shop"
+    }
+  ],
+  "tables": [
+    {
+      "element_id": "e_b9c0395a",
+      "kind": "table",
+      "tag": "table",
+      "role": null,
+      "selector": "table:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/div[1]/section[3]/table[1]",
+      "text": "Product quantities and totals Item Quantity Line total Desk lamp 1 $32.00 Notebook set 1 $18.00",
+      "accessible_name": "Product quantities and totals Item Quantity Line total Desk lamp 1 $32.00 Notebook set 1 $18.00",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 873.56,
+        "width": 804,
+        "height": 248
+      },
+      "computed_style": {
+        "display": "table",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f4c1bff9",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Order items",
+          "selector": "section:nth-of-type(3)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f59c8403",
+          "tag": "h2",
+          "text": "Order items",
+          "selector": "h2#review-order-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Order itemsConfirm the products included in this checkout.",
+        "parent_text": "Order itemsConfirm the products included in this checkout.Product quantities and totalsItemQuantityLine totalDesk lamp1$32.00Notebook set1$18.00",
+        "section_heading": "Order items"
+      },
+      "raw_html": "<table class=\"review-order-table\" data-testid=\"review-order-table\"><caption>Product quantities and totals</caption><thead><tr><th id=\"review-item-header\" scope=\"col\">Item</th><th id=\"review-quantity-header\" scope=\"col\">Quantity</th><th id=\"review-line-total-header\" scope=\"col\">Line total</th></tr></thead><tbody><tr data-testid=\"review-order-item-prod-desk-lamp\"><th class=\"review-order-item-header\" id=\"review-item-header-prod-desk-lamp\" scope=\"row\"><span class=\"review-order-item-header-content\"><",
+      "caption": "Product quantities and totals",
+      "header_count": 5,
+      "data_cell_count": 4,
+      "headers": [
+        {
+          "id": "review-item-header",
+          "element_id": "e_18d69f67",
+          "selector": "th#review-item-header",
+          "tag": "th",
+          "role": null,
+          "text": "Item",
+          "scope": "col",
+          "row_index": 0,
+          "column_index": 0
+        },
+        {
+          "id": "review-quantity-header",
+          "element_id": "e_896be66c",
+          "selector": "th#review-quantity-header",
+          "tag": "th",
+          "role": null,
+          "text": "Quantity",
+          "scope": "col",
+          "row_index": 0,
+          "column_index": 1
+        },
+        {
+          "id": "review-line-total-header",
+          "element_id": "e_aca9c6fa",
+          "selector": "th#review-line-total-header",
+          "tag": "th",
+          "role": null,
+          "text": "Line total",
+          "scope": "col",
+          "row_index": 0,
+          "column_index": 2
+        },
+        {
+          "id": "review-item-header-prod-desk-lamp",
+          "element_id": "e_46b504df",
+          "selector": "th#review-item-header-prod-desk-lamp",
+          "tag": "th",
+          "role": null,
+          "text": "Desk lamp",
+          "scope": "row",
+          "row_index": 1,
+          "column_index": 0
+        },
+        {
+          "id": "review-item-header-prod-notebook-set",
+          "element_id": "e_d73a306a",
+          "selector": "th#review-item-header-prod-notebook-set",
+          "tag": "th",
+          "role": null,
+          "text": "Notebook set",
+          "scope": "row",
+          "row_index": 2,
+          "column_index": 0
+        }
+      ],
+      "data_cells": [
+        {
+          "element_id": "e_b6d01eb9",
+          "selector": "td:nth-of-type(1)",
+          "tag": "td",
+          "role": null,
+          "text": "1",
+          "header_ids": [
+            "review-item-header-prod-desk-lamp",
+            "review-quantity-header"
+          ],
+          "headers_all_resolved": true,
+          "associated_headers": [
+            {
+              "id": "review-item-header-prod-desk-lamp",
+              "element_id": "e_46b504df",
+              "selector": "th#review-item-header-prod-desk-lamp",
+              "tag": "th",
+              "role": null,
+              "text": "Desk lamp",
+              "scope": "row",
+              "row_index": 1,
+              "column_index": 0
+            },
+            {
+              "id": "review-quantity-header",
+              "element_id": "e_896be66c",
+              "selector": "th#review-quantity-header",
+              "tag": "th",
+              "role": null,
+              "text": "Quantity",
+              "scope": "col",
+              "row_index": 0,
+              "column_index": 1
+            }
+          ],
+          "row_index": 1,
+          "column_index": 1
+        },
+        {
+          "element_id": "e_89df0e8e",
+          "selector": "td:nth-of-type(2)",
+          "tag": "td",
+          "role": null,
+          "text": "$32.00",
+          "header_ids": [
+            "review-item-header-prod-notebook-set",
+            "review-line-total-header"
+          ],
+          "headers_all_resolved": true,
+          "associated_headers": [
+            {
+              "id": "review-item-header-prod-notebook-set",
+              "element_id": "e_d73a306a",
+              "selector": "th#review-item-header-prod-notebook-set",
+              "tag": "th",
+              "role": null,
+              "text": "Notebook set",
+              "scope": "row",
+              "row_index": 2,
+              "column_index": 0
+            },
+            {
+              "id": "review-line-total-header",
+              "element_id": "e_aca9c6fa",
+              "selector": "th#review-line-total-header",
+              "tag": "th",
+              "role": null,
+              "text": "Line total",
+              "scope": "col",
+              "row_index": 0,
+              "column_index": 2
+            }
+          ],
+          "row_index": 1,
+          "column_index": 2
+        },
+        {
+          "element_id": "e_3945c3a6",
+          "selector": "td:nth-of-type(1)",
+          "tag": "td",
+          "role": null,
+          "text": "1",
+          "header_ids": [
+            "review-item-header-prod-notebook-set",
+            "review-quantity-header"
+          ],
+          "headers_all_resolved": true,
+          "associated_headers": [
+            {
+              "id": "review-item-header-prod-notebook-set",
+              "element_id": "e_d73a306a",
+              "selector": "th#review-item-header-prod-notebook-set",
+              "tag": "th",
+              "role": null,
+              "text": "Notebook set",
+              "scope": "row",
+              "row_index": 2,
+              "column_index": 0
+            },
+            {
+              "id": "review-quantity-header",
+              "element_id": "e_896be66c",
+              "selector": "th#review-quantity-header",
+              "tag": "th",
+              "role": null,
+              "text": "Quantity",
+              "scope": "col",
+              "row_index": 0,
+              "column_index": 1
+            }
+          ],
+          "row_index": 2,
+          "column_index": 1
+        },
+        {
+          "element_id": "e_1ba3a5db",
+          "selector": "td:nth-of-type(2)",
+          "tag": "td",
+          "role": null,
+          "text": "$18.00",
+          "header_ids": [
+            "review-item-header-prod-notebook-set",
+            "review-line-total-header"
+          ],
+          "headers_all_resolved": true,
+          "associated_headers": [
+            {
+              "id": "review-item-header-prod-notebook-set",
+              "element_id": "e_d73a306a",
+              "selector": "th#review-item-header-prod-notebook-set",
+              "tag": "th",
+              "role": null,
+              "text": "Notebook set",
+              "scope": "row",
+              "row_index": 2,
+              "column_index": 0
+            },
+            {
+              "id": "review-line-total-header",
+              "element_id": "e_aca9c6fa",
+              "selector": "th#review-line-total-header",
+              "tag": "th",
+              "role": null,
+              "text": "Line total",
+              "scope": "col",
+              "row_index": 0,
+              "column_index": 2
+            }
+          ],
+          "row_index": 2,
+          "column_index": 2
+        }
+      ]
+    }
+  ],
+  "language_samples": [
+    {
+      "element_id": "e_18a1c582",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/p[1]",
+      "text": "Brightlane Shop",
+      "accessible_name": "Brightlane Shop",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 28,
+        "width": 155.05,
+        "height": 18
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "13.6px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_7acfd700",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "Brightlane Shop Checkout Flow Products Cart",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Checkout Flow",
+        "parent_text": "Brightlane ShopCheckout Flow",
+        "section_heading": ""
+      },
+      "raw_html": "<p class=\"eyebrow\">Brightlane Shop</p>",
+      "language_text": "Brightlane Shop",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_8f02bc69",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/div[1]/p[2]",
+      "text": "Checkout Flow",
+      "accessible_name": "Checkout Flow",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 51,
+        "width": 155.05,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_7acfd700",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "Brightlane Shop Checkout Flow Products Cart",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Brightlane Shop",
+        "parent_text": "Brightlane ShopCheckout Flow",
+        "section_heading": ""
+      },
+      "raw_html": "<p class=\"app-name\">Checkout Flow</p>",
+      "language_text": "Checkout Flow",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_94a1d99e",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/p[1]",
+      "text": "Review shipping, payment, and order totals.",
+      "accessible_name": "Review shipping, payment, and order totals.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 142.63,
+        "width": 1180,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_62a94bc5",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Review Review shipping, payment, and order totals. Checkout progress Cart Previous step Shipping address Previous step Payment Previous step Review Current step Shipping address Review the submitted shipping details. Jordan Lee jordan.lee@example.test 42 Market Street Portland, OR 97205 United States Payment method Card information is shown as a short review summary. Cardholder Jordan Lee Card Card ending in 4242 Expiry 12/30 Order items Confirm the products included in this checkout. Product qu",
+          "selector": "main:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_d77e7f96",
+          "tag": "h1",
+          "text": "Review",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Review",
+        "parent_text": "ReviewReview shipping, payment, and order totals.",
+        "section_heading": "Review"
+      },
+      "raw_html": "<p>Review shipping, payment, and order totals.</p>",
+      "language_text": "Review shipping, payment, and order totals.",
+      "word_count": 6,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_5f166817",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#checkout-progress-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/h2[1]",
+      "text": "Checkout progress",
+      "accessible_name": "Checkout progress",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 67,
+        "y": 196.63,
+        "width": 1146,
+        "height": 23
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "17.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d65da21e",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Checkout progress",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_d77e7f96",
+          "tag": "h1",
+          "text": "Review",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CartPrevious stepShipping addressPrevious stepPaymentPrevious stepReviewCurrent step",
+        "parent_text": "Checkout progressCartPrevious stepShipping addressPrevious stepPaymentPrevious stepReviewCurrent step",
+        "section_heading": "Checkout progress"
+      },
+      "raw_html": "<h2 id=\"checkout-progress-heading\">Checkout progress</h2>",
+      "language_text": "Checkout progress",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_18d34b50",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/ol[1]/li[1]",
+      "text": "Cart Previous step",
+      "accessible_name": "Cart Previous step",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 67,
+        "y": 229.63,
+        "width": 279,
+        "height": 66
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(248, 250, 249)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d65da21e",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Checkout progress",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_5f166817",
+          "tag": "h2",
+          "text": "Checkout progress",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Shipping addressPrevious step",
+        "parent_text": "CartPrevious stepShipping addressPrevious stepPaymentPrevious stepReviewCurrent step",
+        "section_heading": "Checkout progress"
+      },
+      "raw_html": "<li class=\"progress-step\" data-testid=\"checkout-progress-cart\"><span class=\"progress-label\">Cart</span><span class=\"progress-state\">Previous step</span></li>",
+      "language_text": "Cart Previous step",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_60d33615",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/ol[1]/li[2]",
+      "text": "Shipping address Previous step",
+      "accessible_name": "Shipping address Previous step",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 356,
+        "y": 229.63,
+        "width": 279,
+        "height": 66
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(248, 250, 249)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d65da21e",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Checkout progress",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_5f166817",
+          "tag": "h2",
+          "text": "Checkout progress",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CartPrevious step PaymentPrevious step",
+        "parent_text": "CartPrevious stepShipping addressPrevious stepPaymentPrevious stepReviewCurrent step",
+        "section_heading": "Checkout progress"
+      },
+      "raw_html": "<li class=\"progress-step\" data-testid=\"checkout-progress-address\"><span class=\"progress-label\">Shipping address</span><span class=\"progress-state\">Previous step</span></li>",
+      "language_text": "Shipping address Previous step",
+      "word_count": 4,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_3231d6fc",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(3)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/ol[1]/li[3]",
+      "text": "Payment Previous step",
+      "accessible_name": "Payment Previous step",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 645,
+        "y": 229.63,
+        "width": 279,
+        "height": 66
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(248, 250, 249)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d65da21e",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Checkout progress",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_5f166817",
+          "tag": "h2",
+          "text": "Checkout progress",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Shipping addressPrevious step ReviewCurrent step",
+        "parent_text": "CartPrevious stepShipping addressPrevious stepPaymentPrevious stepReviewCurrent step",
+        "section_heading": "Checkout progress"
+      },
+      "raw_html": "<li class=\"progress-step\" data-testid=\"checkout-progress-payment\"><span class=\"progress-label\">Payment</span><span class=\"progress-state\">Previous step</span></li>",
+      "language_text": "Payment Previous step",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_f288d7c5",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(4)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/ol[1]/li[4]",
+      "text": "Review Current step",
+      "accessible_name": "Review Current step",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 934,
+        "y": 229.63,
+        "width": 279,
+        "height": 66
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(227, 241, 237)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d65da21e",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Checkout progress",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_5f166817",
+          "tag": "h2",
+          "text": "Checkout progress",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "PaymentPrevious step",
+        "parent_text": "CartPrevious stepShipping addressPrevious stepPaymentPrevious stepReviewCurrent step",
+        "section_heading": "Checkout progress"
+      },
+      "raw_html": "<li class=\"progress-step is-current\" aria-current=\"step\" data-testid=\"checkout-progress-review\"><span class=\"progress-label\">Review</span><span class=\"progress-state\">Current step</span></li>",
+      "language_text": "Review Current step",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_d4c18d9d",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#review-shipping-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/div[1]/section[1]/div[1]/h2[1]",
+      "text": "Shipping address",
+      "accessible_name": "Shipping address",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 345.63,
+        "width": 804,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2d5e6e7b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Shipping address",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_5f166817",
+          "tag": "h2",
+          "text": "Checkout progress",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Review the submitted shipping details.",
+        "parent_text": "Shipping addressReview the submitted shipping details.",
+        "section_heading": "Shipping address"
+      },
+      "raw_html": "<h2 id=\"review-shipping-heading\">Shipping address</h2>",
+      "language_text": "Shipping address",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_9996ee89",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/div[1]/section[1]/div[1]/p[1]",
+      "text": "Review the submitted shipping details.",
+      "accessible_name": "Review the submitted shipping details.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 377.63,
+        "width": 804,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_2d5e6e7b",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Shipping address",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_d4c18d9d",
+          "tag": "h2",
+          "text": "Shipping address",
+          "selector": "h2#review-shipping-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Shipping address",
+        "parent_text": "Shipping addressReview the submitted shipping details.",
+        "section_heading": "Shipping address"
+      },
+      "raw_html": "<p>Review the submitted shipping details.</p>",
+      "language_text": "Review the submitted shipping details.",
+      "word_count": 5,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_7e8ce18f",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#review-payment-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/div[1]/section[2]/div[1]/h2[1]",
+      "text": "Payment method",
+      "accessible_name": "Payment method",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 604.56,
+        "width": 804,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_6e6050b5",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Payment method",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_d4c18d9d",
+          "tag": "h2",
+          "text": "Shipping address",
+          "selector": "h2#review-shipping-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Card information is shown as a short review summary.",
+        "parent_text": "Payment methodCard information is shown as a short review summary.",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<h2 id=\"review-payment-heading\">Payment method</h2>",
+      "language_text": "Payment method",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_d4e537b2",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/div[1]/section[2]/div[1]/p[1]",
+      "text": "Card information is shown as a short review summary.",
+      "accessible_name": "Card information is shown as a short review summary.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 636.56,
+        "width": 804,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_6e6050b5",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Payment method",
+          "selector": "section:nth-of-type(2)"
+        },
+        "nearest_heading": {
+          "element_id": "e_7e8ce18f",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#review-payment-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Payment method",
+        "parent_text": "Payment methodCard information is shown as a short review summary.",
+        "section_heading": "Payment method"
+      },
+      "raw_html": "<p>Card information is shown as a short review summary.</p>",
+      "language_text": "Card information is shown as a short review summary.",
+      "word_count": 9,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_f59c8403",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#review-order-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/div[1]/section[3]/div[1]/h2[1]",
+      "text": "Order items",
+      "accessible_name": "Order items",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 806.56,
+        "width": 804,
+        "height": 28
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "21.6px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f4c1bff9",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Order items",
+          "selector": "section:nth-of-type(3)"
+        },
+        "nearest_heading": {
+          "element_id": "e_7e8ce18f",
+          "tag": "h2",
+          "text": "Payment method",
+          "selector": "h2#review-payment-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Confirm the products included in this checkout.",
+        "parent_text": "Order itemsConfirm the products included in this checkout.",
+        "section_heading": "Order items"
+      },
+      "raw_html": "<h2 id=\"review-order-heading\">Order items</h2>",
+      "language_text": "Order items",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_280b6e45",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/div[1]/section[3]/div[1]/p[1]",
+      "text": "Confirm the products included in this checkout.",
+      "accessible_name": "Confirm the products included in this checkout.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 838.56,
+        "width": 804,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f4c1bff9",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Order items",
+          "selector": "section:nth-of-type(3)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f59c8403",
+          "tag": "h2",
+          "text": "Order items",
+          "selector": "h2#review-order-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Order items",
+        "parent_text": "Order itemsConfirm the products included in this checkout.",
+        "section_heading": "Order items"
+      },
+      "raw_html": "<p>Confirm the products included in this checkout.</p>",
+      "language_text": "Confirm the products included in this checkout.",
+      "word_count": 7,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_aca9c6fa",
+      "kind": "language_sample",
+      "tag": "th",
+      "role": null,
+      "selector": "th#review-line-total-header",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/div[1]/section[3]/table[1]/thead[1]/tr[1]/th[3]",
+      "text": "Line total",
+      "accessible_name": "Line total",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 686.13,
+        "y": 905.06,
+        "width": 186.88,
+        "height": 43
+      },
+      "computed_style": {
+        "display": "table-cell",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgb(248, 250, 249)",
+        "font_size": "14.4px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "tr",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f4c1bff9",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Order items",
+          "selector": "section:nth-of-type(3)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f59c8403",
+          "tag": "h2",
+          "text": "Order items",
+          "selector": "h2#review-order-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Quantity",
+        "parent_text": "ItemQuantityLine total",
+        "section_heading": "Order items"
+      },
+      "raw_html": "<th id=\"review-line-total-header\" scope=\"col\">Line total</th>",
+      "language_text": "Line total",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_46b504df",
+      "kind": "language_sample",
+      "tag": "th",
+      "role": null,
+      "selector": "th#review-item-header-prod-desk-lamp",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/div[1]/section[3]/table[1]/tbody[1]/tr[1]/th[1]",
+      "text": "Desk lamp",
+      "accessible_name": "Desk lamp",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 948.06,
+        "width": 440.05,
+        "height": 87
+      },
+      "computed_style": {
+        "display": "table-cell",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "tr",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f4c1bff9",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Order items",
+          "selector": "section:nth-of-type(3)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f59c8403",
+          "tag": "h2",
+          "text": "Order items",
+          "selector": "h2#review-order-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "1",
+        "parent_text": "Desk lamp1$32.00",
+        "section_heading": "Order items"
+      },
+      "raw_html": "<th class=\"review-order-item-header\" id=\"review-item-header-prod-desk-lamp\" scope=\"row\"><span class=\"review-order-item-header-content\"><img class=\"review-product-image\" alt=\"Desk lamp with adjustable brass shade\" width=\"64\" height=\"64\" data-testid=\"review-product-image-prod-desk-lamp\" src=\"/desk-lamp.svg\"><span class=\"review-order-item-name\">Desk lamp</span></span></th>",
+      "language_text": "Desk lamp",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_d73a306a",
+      "kind": "language_sample",
+      "tag": "th",
+      "role": null,
+      "selector": "th#review-item-header-prod-notebook-set",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/div[1]/section[3]/table[1]/tbody[1]/tr[2]/th[1]",
+      "text": "Notebook set",
+      "accessible_name": "Notebook set",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 69,
+        "y": 1035.06,
+        "width": 440.05,
+        "height": 86.5
+      },
+      "computed_style": {
+        "display": "table-cell",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "tr",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_f4c1bff9",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Order items",
+          "selector": "section:nth-of-type(3)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f59c8403",
+          "tag": "h2",
+          "text": "Order items",
+          "selector": "h2#review-order-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "1",
+        "parent_text": "Notebook set1$18.00",
+        "section_heading": "Order items"
+      },
+      "raw_html": "<th class=\"review-order-item-header\" id=\"review-item-header-prod-notebook-set\" scope=\"row\"><span class=\"review-order-item-header-content\"><img class=\"review-product-image\" alt=\"Three notebooks with blue, teal, and coral covers\" width=\"64\" height=\"64\" data-testid=\"review-product-image-prod-notebook-set\" src=\"/notebook-set.svg\"><span class=\"review-order-item-name\">Notebook set</span></span></th>",
+      "language_text": "Notebook set",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_f9265171",
+      "kind": "language_sample",
+      "tag": "h2",
+      "role": null,
+      "selector": "h2#cart-summary-heading",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/section[1]/h2[1]",
+      "text": "Cart summary",
+      "accessible_name": "Cart summary",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 929,
+        "y": 345.63,
+        "width": 282,
+        "height": 26
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "19.2px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "section",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_808ce2ac",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Cart summary",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f59c8403",
+          "tag": "h2",
+          "text": "Order items",
+          "selector": "h2#review-order-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Items2 itemsSubtotal$50.00Shipping$5.00Order total$55.00",
+        "parent_text": "Cart summaryItems2 itemsSubtotal$50.00Shipping$5.00Order total$55.00",
+        "section_heading": "Cart summary"
+      },
+      "raw_html": "<h2 id=\"cart-summary-heading\">Cart summary</h2>",
+      "language_text": "Cart summary",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_0cdaec2c",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/p[1]",
+      "text": "AccessGraph Shop",
+      "accessible_name": "AccessGraph Shop",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 1187.56,
+        "width": 176.3,
+        "height": 20
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "14.72px",
+        "font_weight": "800"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_cb064f62",
+          "tag": "footer",
+          "role": "",
+          "accessible_name": "AccessGraph Shop Demo checkout experience © 2026 AccessGraph Shop",
+          "selector": "footer:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f9265171",
+          "tag": "h2",
+          "text": "Cart summary",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Demo checkout experience",
+        "parent_text": "AccessGraph ShopDemo checkout experience",
+        "section_heading": "Cart summary"
+      },
+      "raw_html": "<p class=\"footer-brand\">AccessGraph Shop</p>",
+      "language_text": "AccessGraph Shop",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_3af8860e",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/footer[1]/div[1]/p[2]",
+      "text": "Demo checkout experience",
+      "accessible_name": "Demo checkout experience",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 50,
+        "y": 1207.56,
+        "width": 176.3,
+        "height": 20
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "14.72px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_cb064f62",
+          "tag": "footer",
+          "role": "",
+          "accessible_name": "AccessGraph Shop Demo checkout experience © 2026 AccessGraph Shop",
+          "selector": "footer:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f9265171",
+          "tag": "h2",
+          "text": "Cart summary",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph Shop",
+        "parent_text": "AccessGraph ShopDemo checkout experience",
+        "section_heading": "Cart summary"
+      },
+      "raw_html": "<p>Demo checkout experience</p>",
+      "language_text": "Demo checkout experience",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_b6322f6c",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/footer[1]/p[1]",
+      "text": "© 2026 AccessGraph Shop",
+      "accessible_name": "© 2026 AccessGraph Shop",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1056.66,
+        "y": 1207.56,
+        "width": 173.34,
+        "height": 20
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(93, 104, 112)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "14.72px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "footer",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_cb064f62",
+          "tag": "footer",
+          "role": "",
+          "accessible_name": "AccessGraph Shop Demo checkout experience © 2026 AccessGraph Shop",
+          "selector": "footer:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f9265171",
+          "tag": "h2",
+          "text": "Cart summary",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "AccessGraph ShopDemo checkout experience",
+        "parent_text": "AccessGraph ShopDemo checkout experience© 2026 AccessGraph Shop",
+        "section_heading": "Cart summary"
+      },
+      "raw_html": "<p>© 2026 AccessGraph Shop</p>",
+      "language_text": "© 2026 AccessGraph Shop",
+      "word_count": 4,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    }
+  ],
+  "visual_cues": [
+    {
+      "element_id": "e_f288d7c5",
+      "kind": "visual_cue",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(4)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/section[1]/ol[1]/li[4]",
+      "text": "Review Current step",
+      "accessible_name": "Review Current step",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 934,
+        "y": 229.63,
+        "width": 279,
+        "height": 66
+      },
+      "computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgb(227, 241, 237)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d65da21e",
+          "tag": "section",
+          "role": "",
+          "accessible_name": "Checkout progress",
+          "selector": "section:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_5f166817",
+          "tag": "h2",
+          "text": "Checkout progress",
+          "selector": "h2#checkout-progress-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "PaymentPrevious step",
+        "parent_text": "CartPrevious stepShipping addressPrevious stepPaymentPrevious stepReviewCurrent step",
+        "section_heading": "Checkout progress"
+      },
+      "raw_html": "<li class=\"progress-step is-current\" aria-current=\"step\" data-testid=\"checkout-progress-review\"><span class=\"progress-label\">Review</span><span class=\"progress-state\">Current step</span></li>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "grid",
+        "visibility": "visible",
+        "color": "rgb(31, 37, 40)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "step",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    }
+  ],
+  "focusables": [
+    {
+      "element_id": "e_5bf5c396",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "text": "Products",
+      "accessible_name": "Products",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1062.98,
+        "y": 37,
+        "width": 95.98,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a22058fd",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Checkout routes",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Products",
+        "section_heading": ""
+      },
+      "raw_html": "<a class=\"nav-link\" href=\"/products\" data-testid=\"nav-products\">Products</a>",
+      "href": "/products",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 0,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_6b2559f9",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "text": "Cart",
+      "accessible_name": "Cart",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1166.97,
+        "y": 37,
+        "width": 63.03,
+        "height": 42
+      },
+      "computed_style": {
+        "display": "inline-flex",
+        "visibility": "visible",
+        "color": "rgb(35, 48, 54)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_a22058fd",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Checkout routes",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Cart",
+        "section_heading": ""
+      },
+      "raw_html": "<a class=\"nav-link\" href=\"/cart\" data-testid=\"nav-cart\">Cart</a>",
+      "href": "/cart",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 1,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_6e328c79",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/button[1]",
+      "text": "Place order",
+      "accessible_name": "Place order",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 910,
+        "y": 544.63,
+        "width": 320,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(255, 255, 255)",
+        "background_color": "rgb(21, 94, 84)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "aside",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d11e70d5",
+          "tag": "aside",
+          "role": "",
+          "accessible_name": "Order totals",
+          "selector": "aside:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_f9265171",
+          "tag": "h2",
+          "text": "Cart summary",
+          "selector": "h2#cart-summary-heading"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Cart summaryItems2 itemsSubtotal$50.00Shipping$5.00Order total$55.00",
+        "parent_text": "Cart summaryItems2 itemsSubtotal$50.00Shipping$5.00Order total$55.00Place order",
+        "section_heading": "Cart summary"
+      },
+      "raw_html": "<button type=\"button\" class=\"primary-action checkout-action\" data-testid=\"review-place-order\">Place order</button>",
+      "href": "",
+      "type": "button",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 2,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "focus_order": [
+    {
+      "order": 1,
+      "element_id": "e_5bf5c396"
+    },
+    {
+      "order": 2,
+      "element_id": "e_6b2559f9"
+    },
+    {
+      "order": 3,
+      "element_id": "e_6e328c79"
+    }
+  ],
+  "focus_traversal": [
+    {
+      "selector": "a.nav-link",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Products",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 0,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1062.98,
+        "y": 37,
+        "width": 95.98,
+        "height": 42
+      },
+      "order": 1
+    },
+    {
+      "selector": "a.nav-link",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Cart",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 1,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1166.97,
+        "y": 37,
+        "width": 63.03,
+        "height": 42
+      },
+      "order": 2
+    },
+    {
+      "selector": "button.primary-action.checkout-action",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[2]/div[1]/aside[1]/button[1]",
+      "tag": "button",
+      "role": null,
+      "type": "button",
+      "text": "Place order",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 2,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 910,
+        "y": 544.63,
+        "width": 320,
+        "height": 40
+      },
+      "order": 3
+    }
+  ],
+  "relationships": [
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f4c1bff9",
+      "to_element_id": "e_a5b8affc",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f59c8403",
+      "to_element_id": "e_a5b8affc",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f4c1bff9",
+      "to_element_id": "e_173ffedd",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f59c8403",
+      "to_element_id": "e_173ffedd",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a22058fd",
+      "to_element_id": "e_5bf5c396",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a22058fd",
+      "to_element_id": "e_6b2559f9",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d11e70d5",
+      "to_element_id": "e_6e328c79",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f9265171",
+      "to_element_id": "e_6e328c79",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_5f166817",
+      "to_element_id": "e_d65da21e",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_d4c18d9d",
+      "to_element_id": "e_2d5e6e7b",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_7e8ce18f",
+      "to_element_id": "e_6e6050b5",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_f59c8403",
+      "to_element_id": "e_f4c1bff9",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "labelledby",
+      "from_element_id": "e_f9265171",
+      "to_element_id": "e_808ce2ac",
+      "method": "aria-labelledby"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f4c1bff9",
+      "to_element_id": "e_b9c0395a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f59c8403",
+      "to_element_id": "e_b9c0395a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_7acfd700",
+      "to_element_id": "e_14bd77a1",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_7acfd700",
+      "to_element_id": "e_18a1c582",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_7acfd700",
+      "to_element_id": "e_8f02bc69",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a22058fd",
+      "to_element_id": "e_8a935821",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_a22058fd",
+      "to_element_id": "e_4d3c0fee",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_62a94bc5",
+      "to_element_id": "e_f8ed63bf",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_62a94bc5",
+      "to_element_id": "e_d77e7f96",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_62a94bc5",
+      "to_element_id": "e_94a1d99e",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d77e7f96",
+      "to_element_id": "e_94a1d99e",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_62a94bc5",
+      "to_element_id": "e_fe28a70b",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d77e7f96",
+      "to_element_id": "e_fe28a70b",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d65da21e",
+      "to_element_id": "e_5f166817",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d77e7f96",
+      "to_element_id": "e_5f166817",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d65da21e",
+      "to_element_id": "e_18d34b50",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_5f166817",
+      "to_element_id": "e_18d34b50",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d65da21e",
+      "to_element_id": "e_2223c966",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_5f166817",
+      "to_element_id": "e_2223c966",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d65da21e",
+      "to_element_id": "e_f72b9b0a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_5f166817",
+      "to_element_id": "e_f72b9b0a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d65da21e",
+      "to_element_id": "e_60d33615",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_5f166817",
+      "to_element_id": "e_60d33615",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d65da21e",
+      "to_element_id": "e_b53d621f",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_5f166817",
+      "to_element_id": "e_b53d621f",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d65da21e",
+      "to_element_id": "e_aeb7d02d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_5f166817",
+      "to_element_id": "e_aeb7d02d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d65da21e",
+      "to_element_id": "e_3231d6fc",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_5f166817",
+      "to_element_id": "e_3231d6fc",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d65da21e",
+      "to_element_id": "e_0da33b98",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_5f166817",
+      "to_element_id": "e_0da33b98",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d65da21e",
+      "to_element_id": "e_0b7f5ed0",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_5f166817",
+      "to_element_id": "e_0b7f5ed0",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d65da21e",
+      "to_element_id": "e_f288d7c5",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_5f166817",
+      "to_element_id": "e_f288d7c5",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d65da21e",
+      "to_element_id": "e_aacdb7f7",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_5f166817",
+      "to_element_id": "e_aacdb7f7",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d65da21e",
+      "to_element_id": "e_98204c5f",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_5f166817",
+      "to_element_id": "e_98204c5f",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_62a94bc5",
+      "to_element_id": "e_df08da8a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_5f166817",
+      "to_element_id": "e_df08da8a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_62a94bc5",
+      "to_element_id": "e_7e423215",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_5f166817",
+      "to_element_id": "e_7e423215",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2d5e6e7b",
+      "to_element_id": "e_94286fd8",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_5f166817",
+      "to_element_id": "e_94286fd8",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2d5e6e7b",
+      "to_element_id": "e_d4c18d9d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_5f166817",
+      "to_element_id": "e_d4c18d9d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2d5e6e7b",
+      "to_element_id": "e_9996ee89",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d4c18d9d",
+      "to_element_id": "e_9996ee89",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2d5e6e7b",
+      "to_element_id": "e_a1f5fdec",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d4c18d9d",
+      "to_element_id": "e_a1f5fdec",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2d5e6e7b",
+      "to_element_id": "e_356cdaf9",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d4c18d9d",
+      "to_element_id": "e_356cdaf9",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2d5e6e7b",
+      "to_element_id": "e_8e32d6c3",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d4c18d9d",
+      "to_element_id": "e_8e32d6c3",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2d5e6e7b",
+      "to_element_id": "e_28decbed",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d4c18d9d",
+      "to_element_id": "e_28decbed",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2d5e6e7b",
+      "to_element_id": "e_6bfa9ea1",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d4c18d9d",
+      "to_element_id": "e_6bfa9ea1",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2d5e6e7b",
+      "to_element_id": "e_fa955787",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d4c18d9d",
+      "to_element_id": "e_fa955787",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2d5e6e7b",
+      "to_element_id": "e_5273045a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d4c18d9d",
+      "to_element_id": "e_5273045a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_2d5e6e7b",
+      "to_element_id": "e_8694b8e7",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d4c18d9d",
+      "to_element_id": "e_8694b8e7",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_6e6050b5",
+      "to_element_id": "e_8378d030",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d4c18d9d",
+      "to_element_id": "e_8378d030",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_6e6050b5",
+      "to_element_id": "e_7e8ce18f",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_d4c18d9d",
+      "to_element_id": "e_7e8ce18f",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_6e6050b5",
+      "to_element_id": "e_d4e537b2",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_7e8ce18f",
+      "to_element_id": "e_d4e537b2",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_6e6050b5",
+      "to_element_id": "e_78424ad9",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_7e8ce18f",
+      "to_element_id": "e_78424ad9",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_6e6050b5",
+      "to_element_id": "e_58a86e86",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_7e8ce18f",
+      "to_element_id": "e_58a86e86",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_6e6050b5",
+      "to_element_id": "e_f451649d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_7e8ce18f",
+      "to_element_id": "e_f451649d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f4c1bff9",
+      "to_element_id": "e_30ef0c84",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_7e8ce18f",
+      "to_element_id": "e_30ef0c84",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f4c1bff9",
+      "to_element_id": "e_f59c8403",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_7e8ce18f",
+      "to_element_id": "e_f59c8403",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f4c1bff9",
+      "to_element_id": "e_280b6e45",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f59c8403",
+      "to_element_id": "e_280b6e45",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f4c1bff9",
+      "to_element_id": "e_830c1273",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f59c8403",
+      "to_element_id": "e_830c1273",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f4c1bff9",
+      "to_element_id": "e_16ed094b",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f59c8403",
+      "to_element_id": "e_16ed094b",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f4c1bff9",
+      "to_element_id": "e_aa205f7a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f59c8403",
+      "to_element_id": "e_aa205f7a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_f4c1bff9",
+      "to_element_id": "e_8dc6645a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f59c8403",
+      "to_element_id": "e_8dc6645a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_808ce2ac",
+      "to_element_id": "e_f9265171",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f59c8403",
+      "to_element_id": "e_f9265171",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_808ce2ac",
+      "to_element_id": "e_c78bfceb",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f9265171",
+      "to_element_id": "e_c78bfceb",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_808ce2ac",
+      "to_element_id": "e_1543fff1",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f9265171",
+      "to_element_id": "e_1543fff1",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_808ce2ac",
+      "to_element_id": "e_94374fac",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f9265171",
+      "to_element_id": "e_94374fac",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_808ce2ac",
+      "to_element_id": "e_4824b634",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f9265171",
+      "to_element_id": "e_4824b634",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_cb064f62",
+      "to_element_id": "e_6119f288",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f9265171",
+      "to_element_id": "e_6119f288",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_cb064f62",
+      "to_element_id": "e_0cdaec2c",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f9265171",
+      "to_element_id": "e_0cdaec2c",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_cb064f62",
+      "to_element_id": "e_3af8860e",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f9265171",
+      "to_element_id": "e_3af8860e",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_cb064f62",
+      "to_element_id": "e_b6322f6c",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_f9265171",
+      "to_element_id": "e_b6322f6c",
+      "method": "nearest_preceding"
+    }
+  ],
+  "extraction_metadata": {
+    "status": "success",
+    "screenshot_path": "screenshot.png",
+    "truncated": false,
+    "truncation": {},
+    "limits": {
+      "max_text_length": 500,
+      "max_referenced_elements_per_state": 200,
+      "max_images_per_state": 100,
+      "max_videos_per_state": 50,
+      "max_media_cues_per_track": 500,
+      "max_media_track_wait_ms": 1500,
+      "max_links_per_state": 150,
+      "max_buttons_per_state": 100,
+      "max_forms_per_state": 50,
+      "max_form_groups_per_state": 50,
+      "max_form_group_members_per_group": 50,
+      "max_form_controls_per_state": 200,
+      "max_headings_per_state": 100,
+      "max_landmarks_per_state": 50,
+      "max_tables_per_state": 50,
+      "max_language_samples_per_state": 120,
+      "max_visual_cues_per_state": 120,
+      "max_focusables_per_state": 250,
+      "max_focus_traversal_steps": 40,
+      "max_relationships_per_state": 500
+    }
+  },
+  "focus_traversal_metadata": {
+    "start_strategy": "focus_body_scroll_to_top_then_tab",
+    "max_steps": 40,
+    "captured_steps": 3,
+    "traversal_complete": true,
+    "partial": false,
+    "cycle_detected": false,
+    "stop_reason": "no_focusable_element",
+    "initial_focus_selector": "h1:nth-of-type(1)",
+    "focus_reset_target": "document.body"
+  }
+}

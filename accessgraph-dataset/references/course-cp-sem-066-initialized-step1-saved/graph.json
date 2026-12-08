@@ -1,0 +1,77 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:63766/catalog",
+      "route": "/catalog",
+      "title": "Course catalogue | Halden Academy",
+      "html_hash": "8db1192096f5a677f9494329fddb33964e1482ba34bb305a85acbf82997122a2",
+      "dom_identity_hash": "a1de53ed2597af0b9c3703893faa19cb31d9b1974c7a651ad439b5a63e31fc92",
+      "stable_state_key": "9b2e0edbd48986a6b7374d5942295ba2fab0a9633f0f1b1b4772d1f901524ee0",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S001",
+      "focused_state_name": "catalog-before-enroll"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:63766/enroll",
+      "route": "/enroll",
+      "title": "Enroll | Halden Academy",
+      "html_hash": "cf36dc27ba9f81b15bc902c9dee8a83e20f362822f5d7eac38a953492295d690",
+      "dom_identity_hash": "aad719d018520f721080fbb7c9152283cfb2a846b2b333fdc042f41ca0215bcd",
+      "stable_state_key": "98de1e6ead806bf1bb2db52d4514a701867559b17d024d37a93c1be4abae6b16",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Enroll in main navigation",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "nav[aria-label=\"Main\"] a[href=\"/enroll\"]",
+          "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(4)>a",
+          "href": "/enroll",
+          "text": "Enroll",
+          "accessible_name": "Enroll",
+          "tag_name": "a"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S010",
+      "focused_state_name": "enroll-initialized-saved-details"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Enroll in main navigation",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "nav[aria-label=\"Main\"] a[href=\"/enroll\"]",
+          "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(4)>a",
+          "href": "/enroll",
+          "text": "Enroll",
+          "accessible_name": "Enroll",
+          "tag_name": "a"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "clean-reference-course-cp-sem-066-initialized-step1-saved",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

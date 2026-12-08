@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:64254/course/data-analysis",
+      "route": "/course/data-analysis",
+      "title": "Data Analysis Basics | Halden Academy",
+      "html_hash": "eab852ae7c7dd03b8f93e2349bfd258c85e557f34bc0dbc8b70b6f9fd64063ac",
+      "dom_identity_hash": "75439aa2016a120c391aa7413c8af6e7fcd73aeacc3533f93cd040d6e67f6172",
+      "stable_state_key": "34aa105d398c4ac3b97b01c1f369c80c14eb0a4e502412ef46941be2b8cfc556",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S003",
+      "focused_state_name": "course-cp-sem-063-clean-fees-source"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:64254/course/data-analysis#fees",
+      "route": "/course/data-analysis",
+      "title": "Data Analysis Basics | Halden Academy",
+      "html_hash": "07673facfcff97d466574bdbfa292d5edc8f9cd1e2c2387657cb30a0527c8494",
+      "dom_identity_hash": "67bca51e8d15f7cd52cc121f386796970dd60af107db15b380fd860d0b6b01c1",
+      "stable_state_key": "551ea0a67080504530260f2270e7a2cf9c65bf0178eb3cdab1b238a6c3ddcce2",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Jump to fees",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"jump-to-fees\"]",
+          "data_testid": "jump-to-fees",
+          "dom_path": "main#main-content>div>p:nth-of-type(2)>a",
+          "href": "#fees",
+          "text": "Jump to fees",
+          "accessible_name": "Jump to fees",
+          "tag_name": "a"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S003",
+      "focused_state_name": "course-cp-sem-063-clean-fees-destination"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Jump to fees",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"jump-to-fees\"]",
+          "data_testid": "jump-to-fees",
+          "dom_path": "main#main-content>div>p:nth-of-type(2)>a",
+          "href": "#fees",
+          "text": "Jump to fees",
+          "accessible_name": "Jump to fees",
+          "tag_name": "a"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "clean-reference-course-cp-sem-063-clean-fees",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

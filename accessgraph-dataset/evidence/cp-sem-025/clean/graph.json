@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:57716/grades",
+      "route": "/grades",
+      "title": "Grades - Spring term | Halden Academy",
+      "html_hash": "714ab9f59f56c78d3458156ca97550cfde2bb9201edae51053bf976c2d4624fa",
+      "dom_identity_hash": "fdc0ba14ef3be294af901b6ad9cee77e22b00c66fae16c21e026638a4392495d",
+      "stable_state_key": "8553475bfbbb5d9cfeeec0eddb0dee3bf211583194bc19a85be47709a804aa95",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S009",
+      "focused_state_name": "grades-spring"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "course-portal-clean",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}

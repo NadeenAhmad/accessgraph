@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate View details for Bakery Lane",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"details-p01\"]",
+        "data_testid": "details-p01",
+        "dom_path": "main#main-content>div>div>section:nth-of-type(1)>ul>li:nth-of-type(2)>a",
+        "href": "/transaction-details?id=p01",
+        "text": "View details",
+        "accessible_name": "View details",
+        "tag_name": "a"
+      }
+    }
+  }
+]

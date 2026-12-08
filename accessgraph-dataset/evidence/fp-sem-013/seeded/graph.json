@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:61644/accounts",
+      "route": "/accounts",
+      "title": "Accounts overview | Fennick Bank",
+      "html_hash": "146e30f09d474ff6501f04edcdbd6b9fc29cbcacb9bb495dee6a1a4a34b51508",
+      "dom_identity_hash": "da052eacc9b443a7b87b2acf0404cb5a08a3ccfc1e71ac220cd99c28a1a7d334",
+      "stable_state_key": "7296d8229f764666e05e853e799c473e241867587ea15431970a9e436ece0361",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "FP-S001",
+      "focused_state_name": "accounts"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "finance-portal",
+    "benchmark_name": "finance-portal-accounts-finance-portal-fp-sem-013",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}

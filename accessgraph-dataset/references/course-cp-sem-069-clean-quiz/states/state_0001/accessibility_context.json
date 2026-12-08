@@ -1,0 +1,3783 @@
+{
+  "schema_version": "1",
+  "state_id": "state_0001",
+  "state_context": {
+    "depth": 1,
+    "parent_state": "state_0000",
+    "action_from_parent": {
+      "type": "focused_script_step",
+      "text": "activate Start quiz"
+    }
+  },
+  "page": {
+    "url": "http://127.0.0.1:64254/course/data-analysis/quiz-1",
+    "title": "Module 1 quiz | Halden Academy",
+    "document_lang": "en",
+    "html_lang": "en",
+    "body_lang": null,
+    "page_lang": "en",
+    "body_text_sample": "Skip to main content Halden Academy Catalogue My courses Grades Enroll Help Catalogue Data Analysis Basics Module 1 quiz Module 1 quiz Question 1 of 3. The quiz takes about ten minutes. Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer © 2026 Halden Academy. Courses, people and data on this site are fictional.",
+    "body_text_length": 377
+  },
+  "referenced_elements": [
+    {
+      "element_id": "e_9422be7d",
+      "kind": "referenced",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/form[1]/fieldset[1]/div[1]/label[1]",
+      "text": "At zero",
+      "accessible_name": "At zero",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 159,
+        "y": 269.06,
+        "width": 50.67,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_08c65e8c",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_320fe4a5",
+          "tag": "h1",
+          "text": "Module 1 quiz",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_08c65e8c",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer"
+        }
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "At zero",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<label for=\"quiz-option-1\">At zero</label>",
+      "reference_type": "label-wrapper",
+      "text_segments": [
+        "At zero"
+      ]
+    },
+    {
+      "element_id": "e_3ccf6f3d",
+      "kind": "referenced",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/form[1]/fieldset[1]/div[2]/label[1]",
+      "text": "At the smallest value",
+      "accessible_name": "At the smallest value",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 159,
+        "y": 293.06,
+        "width": 145.88,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_08c65e8c",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_320fe4a5",
+          "tag": "h1",
+          "text": "Module 1 quiz",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_08c65e8c",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer"
+        }
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "At the smallest value",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<label for=\"quiz-option-2\">At the smallest value</label>",
+      "reference_type": "label-wrapper",
+      "text_segments": [
+        "At the smallest value"
+      ]
+    },
+    {
+      "element_id": "e_03b4dd8d",
+      "kind": "referenced",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/form[1]/fieldset[1]/div[3]/label[1]",
+      "text": "At the largest value",
+      "accessible_name": "At the largest value",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 159,
+        "y": 317.06,
+        "width": 136.42,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_08c65e8c",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_320fe4a5",
+          "tag": "h1",
+          "text": "Module 1 quiz",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_08c65e8c",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer"
+        }
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "At the largest value",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<label for=\"quiz-option-3\">At the largest value</label>",
+      "reference_type": "label-wrapper",
+      "text_segments": [
+        "At the largest value"
+      ]
+    }
+  ],
+  "images": [],
+  "videos": [],
+  "links": [
+    {
+      "element_id": "e_3b4ee8bb",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/a[1]",
+      "text": "Skip to main content",
+      "accessible_name": "Skip to main content",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 12,
+        "y": -48,
+        "width": 170.63,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Halden AcademyCatalogueMy coursesGradesEnrollHelp",
+        "parent_text": "Skip to main contentHalden AcademyCatalogueMy coursesGradesEnrollHelpCatalogueData Analysis BasicsModule 1 quizModule 1 quizQuestion 1 of 3. The quiz takes about ten minutes.Where should the vertical axis of a bar chart start?At zeroAt the smallest valueAt the largest valueSave answer© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+        "section_heading": ""
+      },
+      "raw_html": "<a class=\"skip-link\" href=\"#main-content\" data-testid=\"skip-link\">Skip to main content</a>",
+      "href": "#main-content",
+      "target": null
+    },
+    {
+      "element_id": "e_3ea8e90d",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/p[1]/a[1]",
+      "text": "Halden Academy",
+      "accessible_name": "Halden Academy home",
+      "aria_label": "Halden Academy home",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 17,
+        "width": 178.42,
+        "height": 30
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "22.4px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "p",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0ad225ef",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "Halden Academy Catalogue My courses Grades Enroll Help",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Halden Academy",
+        "section_heading": ""
+      },
+      "raw_html": "<a aria-label=\"Halden Academy home\" data-testid=\"home-link\" href=\"/catalog\">Halden Academy</a>",
+      "href": "/catalog",
+      "target": null
+    },
+    {
+      "element_id": "e_8b573adc",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "text": "Catalogue",
+      "accessible_name": "Catalogue",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 804.34,
+        "y": 21.8,
+        "width": 71.7,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Catalogue",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/catalog\">Catalogue</a>",
+      "href": "/catalog",
+      "target": null
+    },
+    {
+      "element_id": "e_d65069ea",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "text": "My courses",
+      "accessible_name": "My courses",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 896.05,
+        "y": 21.8,
+        "width": 79.83,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "My courses",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/my-courses\">My courses</a>",
+      "href": "/my-courses",
+      "target": null
+    },
+    {
+      "element_id": "e_7927a9cd",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[3]/a[1]",
+      "text": "Grades",
+      "accessible_name": "Grades",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 995.88,
+        "y": 21.8,
+        "width": 49.27,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Grades",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/grades\">Grades</a>",
+      "href": "/grades",
+      "target": null
+    },
+    {
+      "element_id": "e_4158c724",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[4]/a[1]",
+      "text": "Enroll",
+      "accessible_name": "Enroll",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1065.14,
+        "y": 21.8,
+        "width": 39.84,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Enroll",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/enroll\">Enroll</a>",
+      "href": "/enroll",
+      "target": null
+    },
+    {
+      "element_id": "e_84e62074",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[5]/a[1]",
+      "text": "Help",
+      "accessible_name": "Help",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1124.98,
+        "y": 21.8,
+        "width": 33.02,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Help",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/help\">Help</a>",
+      "href": "/help",
+      "target": null
+    },
+    {
+      "element_id": "e_c95b0953",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/nav[1]/ol[1]/li[1]/a[1]",
+      "text": "Catalogue",
+      "accessible_name": "Catalogue",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 80.61,
+        "width": 71.7,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8e38c4d6",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Breadcrumb",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Catalogue",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/catalog\">Catalogue</a>",
+      "href": "/catalog",
+      "target": null
+    },
+    {
+      "element_id": "e_00d71bd6",
+      "kind": "link",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/nav[1]/ol[1]/li[2]/a[1]",
+      "text": "Data Analysis Basics",
+      "accessible_name": "Data Analysis Basics",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 215.94,
+        "y": 80.61,
+        "width": 140.44,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8e38c4d6",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Breadcrumb",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Data Analysis Basics",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/course/data-analysis\">Data Analysis Basics</a>",
+      "href": "/course/data-analysis",
+      "target": null
+    }
+  ],
+  "buttons": [
+    {
+      "element_id": "e_52e9e8a2",
+      "kind": "button",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/form[1]/button[1]",
+      "text": "Save answer",
+      "accessible_name": "Save answer",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 352.06,
+        "width": 102.53,
+        "height": 30
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgb(240, 240, 240)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "form",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_08c65e8c",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_320fe4a5",
+          "tag": "h1",
+          "text": "Module 1 quiz",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_08c65e8c",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer"
+        }
+      },
+      "context": {
+        "nearby_text": "Where should the vertical axis of a bar chart start?At zeroAt the smallest valueAt the largest value",
+        "parent_text": "Where should the vertical axis of a bar chart start?At zeroAt the smallest valueAt the largest valueSave answer",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<button type=\"submit\">Save answer</button>",
+      "type": "submit",
+      "value": "",
+      "disabled": false,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "forms": [
+    {
+      "element_id": "e_08c65e8c",
+      "kind": "form",
+      "tag": "form",
+      "role": null,
+      "selector": "form:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/form[1]",
+      "text": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+      "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 238.47,
+        "width": 1036,
+        "height": 143.59
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_320fe4a5",
+          "tag": "h1",
+          "text": "Module 1 quiz",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Question 1 of 3. The quiz takes about ten minutes.",
+        "parent_text": "CatalogueData Analysis BasicsModule 1 quizModule 1 quizQuestion 1 of 3. The quiz takes about ten minutes.Where should the vertical axis of a bar chart start?At zeroAt the smallest valueAt the largest valueSave answer",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<form><fieldset><legend>Where should the vertical axis of a bar chart start?</legend><div><input id=\"quiz-option-1\" type=\"radio\" name=\"quiz-question-1\" style=\"\"><label for=\"quiz-option-1\">At zero</label></div><div><input id=\"quiz-option-2\" type=\"radio\" name=\"quiz-question-1\" style=\"\"><label for=\"quiz-option-2\">At the smallest value</label></div><div><input id=\"quiz-option-3\" type=\"radio\" name=\"quiz-question-1\" style=\"\"><label for=\"quiz-option-3\">At the largest value</label></div></fieldset><butt",
+      "method": null,
+      "action": "",
+      "name": null
+    }
+  ],
+  "form_controls": [
+    {
+      "element_id": "e_c69aca7d",
+      "kind": "form_control",
+      "tag": "input",
+      "role": null,
+      "selector": "input#quiz-option-1",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/form[1]/fieldset[1]/div[1]/input[1]",
+      "text": "",
+      "accessible_name": "At zero",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 143,
+        "y": 273.06,
+        "width": 13,
+        "height": 13
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_08c65e8c",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_320fe4a5",
+          "tag": "h1",
+          "text": "Module 1 quiz",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_08c65e8c",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer"
+        }
+      },
+      "context": {
+        "nearby_text": "At zero",
+        "parent_text": "At zero",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<input id=\"quiz-option-1\" type=\"radio\" name=\"quiz-question-1\" style=\"\">",
+      "type": "radio",
+      "name": "quiz-question-1",
+      "id": "quiz-option-1",
+      "label": "At zero",
+      "wrapping_label": null,
+      "placeholder": null,
+      "autocomplete": null,
+      "required": false,
+      "disabled": false,
+      "readonly": false,
+      "aria_invalid": null,
+      "invalid": false,
+      "native_validity": {
+        "valid": true,
+        "value_missing": false,
+        "type_mismatch": false,
+        "pattern_mismatch": false,
+        "too_long": false,
+        "too_short": false,
+        "range_underflow": false,
+        "range_overflow": false,
+        "step_mismatch": false,
+        "bad_input": false,
+        "custom_error": false
+      },
+      "parent_form": {
+        "element_id": "e_08c65e8c",
+        "selector": "form:nth-of-type(1)",
+        "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer"
+      },
+      "has_value": false,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_4e54f0ed",
+      "kind": "form_control",
+      "tag": "input",
+      "role": null,
+      "selector": "input#quiz-option-2",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/form[1]/fieldset[1]/div[2]/input[1]",
+      "text": "",
+      "accessible_name": "At the smallest value",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 143,
+        "y": 297.06,
+        "width": 13,
+        "height": 13
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_08c65e8c",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_320fe4a5",
+          "tag": "h1",
+          "text": "Module 1 quiz",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_08c65e8c",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer"
+        }
+      },
+      "context": {
+        "nearby_text": "At the smallest value",
+        "parent_text": "At the smallest value",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<input id=\"quiz-option-2\" type=\"radio\" name=\"quiz-question-1\" style=\"\">",
+      "type": "radio",
+      "name": "quiz-question-1",
+      "id": "quiz-option-2",
+      "label": "At the smallest value",
+      "wrapping_label": null,
+      "placeholder": null,
+      "autocomplete": null,
+      "required": false,
+      "disabled": false,
+      "readonly": false,
+      "aria_invalid": null,
+      "invalid": false,
+      "native_validity": {
+        "valid": true,
+        "value_missing": false,
+        "type_mismatch": false,
+        "pattern_mismatch": false,
+        "too_long": false,
+        "too_short": false,
+        "range_underflow": false,
+        "range_overflow": false,
+        "step_mismatch": false,
+        "bad_input": false,
+        "custom_error": false
+      },
+      "parent_form": {
+        "element_id": "e_08c65e8c",
+        "selector": "form:nth-of-type(1)",
+        "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer"
+      },
+      "has_value": false,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_a5eb5b75",
+      "kind": "form_control",
+      "tag": "input",
+      "role": null,
+      "selector": "input#quiz-option-3",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/form[1]/fieldset[1]/div[3]/input[1]",
+      "text": "",
+      "accessible_name": "At the largest value",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 143,
+        "y": 321.06,
+        "width": 13,
+        "height": 13
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_08c65e8c",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_320fe4a5",
+          "tag": "h1",
+          "text": "Module 1 quiz",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_08c65e8c",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer"
+        }
+      },
+      "context": {
+        "nearby_text": "At the largest value",
+        "parent_text": "At the largest value",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<input id=\"quiz-option-3\" type=\"radio\" name=\"quiz-question-1\" style=\"\">",
+      "type": "radio",
+      "name": "quiz-question-1",
+      "id": "quiz-option-3",
+      "label": "At the largest value",
+      "wrapping_label": null,
+      "placeholder": null,
+      "autocomplete": null,
+      "required": false,
+      "disabled": false,
+      "readonly": false,
+      "aria_invalid": null,
+      "invalid": false,
+      "native_validity": {
+        "valid": true,
+        "value_missing": false,
+        "type_mismatch": false,
+        "pattern_mismatch": false,
+        "too_long": false,
+        "too_short": false,
+        "range_underflow": false,
+        "range_overflow": false,
+        "step_mismatch": false,
+        "bad_input": false,
+        "custom_error": false
+      },
+      "parent_form": {
+        "element_id": "e_08c65e8c",
+        "selector": "form:nth-of-type(1)",
+        "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer"
+      },
+      "has_value": false,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "headings": [
+    {
+      "element_id": "e_320fe4a5",
+      "kind": "heading",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/h1[1]",
+      "text": "Module 1 quiz",
+      "accessible_name": "Module 1 quiz",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 125.05,
+        "width": 1036,
+        "height": 48
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "32px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_98639a34",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Catalogue Data Analysis Basics Module 1 quiz Module 1 quiz Question 1 of 3. The quiz takes about ten minutes. Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+          "selector": "main#main-content"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CatalogueData Analysis BasicsModule 1 quiz Question 1 of 3. The quiz takes about ten minutes.",
+        "parent_text": "CatalogueData Analysis BasicsModule 1 quizModule 1 quizQuestion 1 of 3. The quiz takes about ten minutes.Where should the vertical axis of a bar chart start?At zeroAt the smallest valueAt the largest valueSave answer",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<h1 tabindex=\"-1\">Module 1 quiz</h1>",
+      "level": 1,
+      "heading_scope": {
+        "schema_version": "heading_scope_v1",
+        "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+        "text_excerpt": "Question 1 of 3. The quiz takes about ten minutes. Where should the vertical axis of a bar chart start? At zero radio At zero At the smallest value radio At the smallest value At the largest value radio At the largest value",
+        "truncated": true,
+        "content_counts": {
+          "paragraphs": 1,
+          "list_items": 0,
+          "buttons": 1,
+          "links": 0,
+          "form_controls": 3,
+          "labels": 3,
+          "legends": 1,
+          "figcaptions": 0,
+          "blockquotes": 0,
+          "cards": 0,
+          "other_text_blocks": 0,
+          "sampled_items": 8,
+          "omitted_items": 1
+        },
+        "sampled_items": [
+          {
+            "kind": "paragraph",
+            "element_id": "e_bcb036d3",
+            "tag": "p",
+            "role": null,
+            "selector": "p:nth-of-type(1)",
+            "text": "Question 1 of 3. The quiz takes about ten minutes."
+          },
+          {
+            "kind": "legend",
+            "element_id": "e_10c35d8b",
+            "tag": "legend",
+            "role": null,
+            "selector": "legend:nth-of-type(1)",
+            "text": "Where should the vertical axis of a bar chart start?"
+          },
+          {
+            "kind": "form_control",
+            "element_id": "e_c69aca7d",
+            "tag": "input",
+            "role": null,
+            "selector": "input#quiz-option-1",
+            "text": "At zero radio"
+          },
+          {
+            "kind": "label",
+            "element_id": "e_9422be7d",
+            "tag": "label",
+            "role": null,
+            "selector": "label:nth-of-type(1)",
+            "text": "At zero"
+          },
+          {
+            "kind": "form_control",
+            "element_id": "e_4e54f0ed",
+            "tag": "input",
+            "role": null,
+            "selector": "input#quiz-option-2",
+            "text": "At the smallest value radio"
+          },
+          {
+            "kind": "label",
+            "element_id": "e_3ccf6f3d",
+            "tag": "label",
+            "role": null,
+            "selector": "label:nth-of-type(1)",
+            "text": "At the smallest value"
+          },
+          {
+            "kind": "form_control",
+            "element_id": "e_a5eb5b75",
+            "tag": "input",
+            "role": null,
+            "selector": "input#quiz-option-3",
+            "text": "At the largest value radio"
+          },
+          {
+            "kind": "label",
+            "element_id": "e_03b4dd8d",
+            "tag": "label",
+            "role": null,
+            "selector": "label:nth-of-type(1)",
+            "text": "At the largest value"
+          }
+        ]
+      }
+    }
+  ],
+  "landmarks": [
+    {
+      "element_id": "e_0ad225ef",
+      "kind": "landmark",
+      "tag": "header",
+      "role": null,
+      "selector": "header:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]",
+      "text": "Halden Academy Catalogue My courses Grades Enroll Help",
+      "accessible_name": "Halden Academy Catalogue My courses Grades Enroll Help",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 16,
+        "width": 1036,
+        "height": 47.61
+      },
+      "computed_style": {
+        "display": "flex",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Skip to main content CatalogueData Analysis BasicsModule 1 quizModule 1 quizQuestion 1 of 3. The quiz takes about ten minutes.Where should the vertical axis of a bar chart start?At zeroAt the smallest valueAt the largest valueSave answer",
+        "parent_text": "Skip to main contentHalden AcademyCatalogueMy coursesGradesEnrollHelpCatalogueData Analysis BasicsModule 1 quizModule 1 quizQuestion 1 of 3. The quiz takes about ten minutes.Where should the vertical axis of a bar chart start?At zeroAt the smallest valueAt the largest valueSave answer© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+        "section_heading": ""
+      },
+      "raw_html": "<header class=\"site-header\"><p class=\"site-name\"><a aria-label=\"Halden Academy home\" data-testid=\"home-link\" href=\"/catalog\">Halden Academy</a></p><nav aria-label=\"Main\" class=\"main-nav\"><ul><li><a href=\"/catalog\">Catalogue</a></li><li><a href=\"/my-courses\">My courses</a></li><li><a href=\"/grades\">Grades</a></li><li><a href=\"/enroll\">Enroll</a></li><li><a href=\"/help\">Help</a></li></ul></nav></header>",
+      "text_sample": "Halden Academy Catalogue My courses Grades Enroll Help"
+    },
+    {
+      "element_id": "e_d29d395f",
+      "kind": "landmark",
+      "tag": "nav",
+      "role": null,
+      "selector": "nav:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]",
+      "text": "Catalogue My courses Grades Enroll Help",
+      "accessible_name": "Main",
+      "aria_label": "Main",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 804.34,
+        "y": 20.8,
+        "width": 353.66,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "header",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Halden Academy",
+        "parent_text": "Halden AcademyCatalogueMy coursesGradesEnrollHelp",
+        "section_heading": ""
+      },
+      "raw_html": "<nav aria-label=\"Main\" class=\"main-nav\"><ul><li><a href=\"/catalog\">Catalogue</a></li><li><a href=\"/my-courses\">My courses</a></li><li><a href=\"/grades\">Grades</a></li><li><a href=\"/enroll\">Enroll</a></li><li><a href=\"/help\">Help</a></li></ul></nav>",
+      "text_sample": "Catalogue My courses Grades Enroll Help"
+    },
+    {
+      "element_id": "e_98639a34",
+      "kind": "landmark",
+      "tag": "main",
+      "role": null,
+      "selector": "main#main-content",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]",
+      "text": "Catalogue Data Analysis Basics Module 1 quiz Module 1 quiz Question 1 of 3. The quiz takes about ten minutes. Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+      "accessible_name": "Catalogue Data Analysis Basics Module 1 quiz Module 1 quiz Question 1 of 3. The quiz takes about ten minutes. Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 63.61,
+        "width": 1036,
+        "height": 350.45
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Halden AcademyCatalogueMy coursesGradesEnrollHelp",
+        "parent_text": "Skip to main contentHalden AcademyCatalogueMy coursesGradesEnrollHelpCatalogueData Analysis BasicsModule 1 quizModule 1 quizQuestion 1 of 3. The quiz takes about ten minutes.Where should the vertical axis of a bar chart start?At zeroAt the smallest valueAt the largest valueSave answer© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<main id=\"main-content\" tabindex=\"-1\" class=\"site-main\"><div data-testid=\"route-quiz-1\" class=\"route route-quiz-1\"><nav aria-label=\"Breadcrumb\" class=\"breadcrumb\"><ol><li><a href=\"/catalog\">Catalogue</a></li><li><a href=\"/course/data-analysis\">Data Analysis Basics</a></li><li><span aria-current=\"page\">Module 1 quiz</span></li></ol></nav><h1 tabindex=\"-1\">Module 1 quiz</h1><p class=\"lead\">Question 1 of 3. The quiz takes about ten minutes.</p><form><fieldset><legend>Where should the vertical axis ",
+      "text_sample": "Catalogue Data Analysis Basics Module 1 quiz Module 1 quiz Question 1 of 3. The quiz takes about ten minutes. Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer"
+    },
+    {
+      "element_id": "e_8e38c4d6",
+      "kind": "landmark",
+      "tag": "nav",
+      "role": null,
+      "selector": "nav:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/nav[1]",
+      "text": "Catalogue Data Analysis Basics Module 1 quiz",
+      "accessible_name": "Breadcrumb",
+      "aria_label": "Breadcrumb",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 79.61,
+        "width": 1036,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Module 1 quiz",
+        "parent_text": "CatalogueData Analysis BasicsModule 1 quizModule 1 quizQuestion 1 of 3. The quiz takes about ten minutes.Where should the vertical axis of a bar chart start?At zeroAt the smallest valueAt the largest valueSave answer",
+        "section_heading": ""
+      },
+      "raw_html": "<nav aria-label=\"Breadcrumb\" class=\"breadcrumb\"><ol><li><a href=\"/catalog\">Catalogue</a></li><li><a href=\"/course/data-analysis\">Data Analysis Basics</a></li><li><span aria-current=\"page\">Module 1 quiz</span></li></ol></nav>",
+      "text_sample": "Catalogue Data Analysis Basics Module 1 quiz"
+    },
+    {
+      "element_id": "e_08c65e8c",
+      "kind": "landmark",
+      "tag": "form",
+      "role": null,
+      "selector": "form:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/form[1]",
+      "text": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+      "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 238.47,
+        "width": 1036,
+        "height": 143.59
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_320fe4a5",
+          "tag": "h1",
+          "text": "Module 1 quiz",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Question 1 of 3. The quiz takes about ten minutes.",
+        "parent_text": "CatalogueData Analysis BasicsModule 1 quizModule 1 quizQuestion 1 of 3. The quiz takes about ten minutes.Where should the vertical axis of a bar chart start?At zeroAt the smallest valueAt the largest valueSave answer",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<form><fieldset><legend>Where should the vertical axis of a bar chart start?</legend><div><input id=\"quiz-option-1\" type=\"radio\" name=\"quiz-question-1\" style=\"\"><label for=\"quiz-option-1\">At zero</label></div><div><input id=\"quiz-option-2\" type=\"radio\" name=\"quiz-question-1\" style=\"\"><label for=\"quiz-option-2\">At the smallest value</label></div><div><input id=\"quiz-option-3\" type=\"radio\" name=\"quiz-question-1\" style=\"\"><label for=\"quiz-option-3\">At the largest value</label></div></fieldset><butt",
+      "text_sample": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer"
+    },
+    {
+      "element_id": "e_8f3067c1",
+      "kind": "landmark",
+      "tag": "footer",
+      "role": null,
+      "selector": "footer#site-footer",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/footer[1]",
+      "text": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+      "accessible_name": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 414.06,
+        "width": 1036,
+        "height": 54
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(79, 86, 80)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {
+          "element_id": "e_320fe4a5",
+          "tag": "h1",
+          "text": "Module 1 quiz",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Skip to main contentHalden AcademyCatalogueMy coursesGradesEnrollHelpCatalogueData Analysis BasicsModule 1 quizModule 1 quizQuestion 1 of 3. The quiz takes about ten minutes.Where should the vertical axis of a bar chart start?At zeroAt the smallest valueAt the largest valueSave answer© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<footer id=\"site-footer\" data-testid=\"site-footer\" class=\"site-footer\"><p>© 2026 Halden Academy. Courses, people and data on this site are fictional.</p></footer>",
+      "text_sample": "© 2026 Halden Academy. Courses, people and data on this site are fictional."
+    }
+  ],
+  "tables": [],
+  "language_samples": [
+    {
+      "element_id": "e_044da53e",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/p[1]",
+      "text": "Halden Academy",
+      "accessible_name": "Halden Academy",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 16,
+        "width": 178.42,
+        "height": 33.61
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "22.4px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "header",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0ad225ef",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "Halden Academy Catalogue My courses Grades Enroll Help",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CatalogueMy coursesGradesEnrollHelp",
+        "parent_text": "Halden AcademyCatalogueMy coursesGradesEnrollHelp",
+        "section_heading": ""
+      },
+      "raw_html": "<p class=\"site-name\"><a aria-label=\"Halden Academy home\" data-testid=\"home-link\" href=\"/catalog\">Halden Academy</a></p>",
+      "language_text": "Halden Academy",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_d5189345",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]",
+      "text": "My courses",
+      "accessible_name": "My courses",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 896.05,
+        "y": 20.8,
+        "width": 79.83,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ul",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Catalogue Grades",
+        "parent_text": "CatalogueMy coursesGradesEnrollHelp",
+        "section_heading": ""
+      },
+      "raw_html": "<li><a href=\"/my-courses\">My courses</a></li>",
+      "language_text": "My courses",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_da8b0f25",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(2)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/nav[1]/ol[1]/li[2]",
+      "text": "Data Analysis Basics",
+      "accessible_name": "Data Analysis Basics",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 201.7,
+        "y": 79.61,
+        "width": 154.67,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8e38c4d6",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Breadcrumb",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Catalogue Module 1 quiz",
+        "parent_text": "CatalogueData Analysis BasicsModule 1 quiz",
+        "section_heading": ""
+      },
+      "raw_html": "<li><a href=\"/course/data-analysis\">Data Analysis Basics</a></li>",
+      "language_text": "Data Analysis Basics",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_fddca9e1",
+      "kind": "language_sample",
+      "tag": "li",
+      "role": null,
+      "selector": "li:nth-of-type(3)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/nav[1]/ol[1]/li[3]",
+      "text": "Module 1 quiz",
+      "accessible_name": "Module 1 quiz",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 364.38,
+        "y": 79.61,
+        "width": 115.67,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "ol",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8e38c4d6",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Breadcrumb",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Data Analysis Basics",
+        "parent_text": "CatalogueData Analysis BasicsModule 1 quiz",
+        "section_heading": ""
+      },
+      "raw_html": "<li><span aria-current=\"page\">Module 1 quiz</span></li>",
+      "language_text": "Module 1 quiz",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_320fe4a5",
+      "kind": "language_sample",
+      "tag": "h1",
+      "role": null,
+      "selector": "h1:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/h1[1]",
+      "text": "Module 1 quiz",
+      "accessible_name": "Module 1 quiz",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 125.05,
+        "width": 1036,
+        "height": 48
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "32px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_98639a34",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Catalogue Data Analysis Basics Module 1 quiz Module 1 quiz Question 1 of 3. The quiz takes about ten minutes. Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+          "selector": "main#main-content"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "CatalogueData Analysis BasicsModule 1 quiz Question 1 of 3. The quiz takes about ten minutes.",
+        "parent_text": "CatalogueData Analysis BasicsModule 1 quizModule 1 quizQuestion 1 of 3. The quiz takes about ten minutes.Where should the vertical axis of a bar chart start?At zeroAt the smallest valueAt the largest valueSave answer",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<h1 tabindex=\"-1\">Module 1 quiz</h1>",
+      "language_text": "Module 1 quiz",
+      "word_count": 3,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_bcb036d3",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/p[1]",
+      "text": "Question 1 of 3. The quiz takes about ten minutes.",
+      "accessible_name": "Question 1 of 3. The quiz takes about ten minutes.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 194.48,
+        "width": 1036,
+        "height": 26.39
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "17.6px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_98639a34",
+          "tag": "main",
+          "role": "",
+          "accessible_name": "Catalogue Data Analysis Basics Module 1 quiz Module 1 quiz Question 1 of 3. The quiz takes about ten minutes. Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+          "selector": "main#main-content"
+        },
+        "nearest_heading": {
+          "element_id": "e_320fe4a5",
+          "tag": "h1",
+          "text": "Module 1 quiz",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Module 1 quiz Where should the vertical axis of a bar chart start?At zeroAt the smallest valueAt the largest valueSave answer",
+        "parent_text": "CatalogueData Analysis BasicsModule 1 quizModule 1 quizQuestion 1 of 3. The quiz takes about ten minutes.Where should the vertical axis of a bar chart start?At zeroAt the smallest valueAt the largest valueSave answer",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<p class=\"lead\">Question 1 of 3. The quiz takes about ten minutes.</p>",
+      "language_text": "Question 1 of 3. The quiz takes about ten minutes.",
+      "word_count": 10,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_10c35d8b",
+      "kind": "language_sample",
+      "tag": "legend",
+      "role": null,
+      "selector": "legend:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/form[1]/fieldset[1]/legend[1]",
+      "text": "Where should the vertical axis of a bar chart start?",
+      "accessible_name": "Where should the vertical axis of a bar chart start?",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 138,
+        "y": 238.47,
+        "width": 356.31,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "fieldset",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_08c65e8c",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_320fe4a5",
+          "tag": "h1",
+          "text": "Module 1 quiz",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_08c65e8c",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer"
+        }
+      },
+      "context": {
+        "nearby_text": "At zero",
+        "parent_text": "Where should the vertical axis of a bar chart start?At zeroAt the smallest valueAt the largest value",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<legend>Where should the vertical axis of a bar chart start?</legend>",
+      "language_text": "Where should the vertical axis of a bar chart start?",
+      "word_count": 10,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_9422be7d",
+      "kind": "language_sample",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/form[1]/fieldset[1]/div[1]/label[1]",
+      "text": "At zero",
+      "accessible_name": "At zero",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 159,
+        "y": 269.06,
+        "width": 50.67,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_08c65e8c",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_320fe4a5",
+          "tag": "h1",
+          "text": "Module 1 quiz",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_08c65e8c",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer"
+        }
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "At zero",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<label for=\"quiz-option-1\">At zero</label>",
+      "language_text": "At zero",
+      "word_count": 2,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_3ccf6f3d",
+      "kind": "language_sample",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/form[1]/fieldset[1]/div[2]/label[1]",
+      "text": "At the smallest value",
+      "accessible_name": "At the smallest value",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 159,
+        "y": 293.06,
+        "width": 145.88,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_08c65e8c",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_320fe4a5",
+          "tag": "h1",
+          "text": "Module 1 quiz",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_08c65e8c",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer"
+        }
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "At the smallest value",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<label for=\"quiz-option-2\">At the smallest value</label>",
+      "language_text": "At the smallest value",
+      "word_count": 4,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_03b4dd8d",
+      "kind": "language_sample",
+      "tag": "label",
+      "role": null,
+      "selector": "label:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/form[1]/fieldset[1]/div[3]/label[1]",
+      "text": "At the largest value",
+      "accessible_name": "At the largest value",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 159,
+        "y": 317.06,
+        "width": 136.42,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_08c65e8c",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_320fe4a5",
+          "tag": "h1",
+          "text": "Module 1 quiz",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_08c65e8c",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer"
+        }
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "At the largest value",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<label for=\"quiz-option-3\">At the largest value</label>",
+      "language_text": "At the largest value",
+      "word_count": 4,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    },
+    {
+      "element_id": "e_f1353d0e",
+      "kind": "language_sample",
+      "tag": "p",
+      "role": null,
+      "selector": "p:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/footer[1]/p[1]",
+      "text": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+      "accessible_name": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 444.06,
+        "width": 1036,
+        "height": 24
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(79, 86, 80)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "footer",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8f3067c1",
+          "tag": "footer",
+          "role": "",
+          "accessible_name": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+          "selector": "footer#site-footer"
+        },
+        "nearest_heading": {
+          "element_id": "e_320fe4a5",
+          "tag": "h1",
+          "text": "Module 1 quiz",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<p>© 2026 Halden Academy. Courses, people and data on this site are fictional.</p>",
+      "language_text": "© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+      "word_count": 13,
+      "root_lang": "en",
+      "body_lang": "",
+      "page_lang": "en",
+      "local_lang": "",
+      "ancestor_lang": "",
+      "effective_lang": "en"
+    }
+  ],
+  "visual_cues": [
+    {
+      "element_id": "e_378e4d88",
+      "kind": "visual_cue",
+      "tag": "span",
+      "role": null,
+      "selector": "span:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/nav[1]/ol[1]/li[3]/span[1]",
+      "text": "Module 1 quiz",
+      "accessible_name": "Module 1 quiz",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 378.61,
+        "y": 80.61,
+        "width": 101.44,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8e38c4d6",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Breadcrumb",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Module 1 quiz",
+        "section_heading": ""
+      },
+      "raw_html": "<span aria-current=\"page\">Module 1 quiz</span>",
+      "inline_style": "",
+      "has_inline_color": false,
+      "parent_computed_style": {
+        "display": "list-item",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "cue_attributes": {
+        "role": "",
+        "aria_current": "page",
+        "aria_selected": "",
+        "aria_invalid": "",
+        "aria_expanded": "",
+        "aria_checked": "",
+        "aria_pressed": "",
+        "data_state": "",
+        "data_status": ""
+      }
+    }
+  ],
+  "focusables": [
+    {
+      "element_id": "e_3b4ee8bb",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/a[1]",
+      "text": "Skip to main content",
+      "accessible_name": "Skip to main content",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 12,
+        "y": -48,
+        "width": 170.63,
+        "height": 40
+      },
+      "computed_style": {
+        "display": "block",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgb(255, 255, 255)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {},
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "Halden AcademyCatalogueMy coursesGradesEnrollHelp",
+        "parent_text": "Skip to main contentHalden AcademyCatalogueMy coursesGradesEnrollHelpCatalogueData Analysis BasicsModule 1 quizModule 1 quizQuestion 1 of 3. The quiz takes about ten minutes.Where should the vertical axis of a bar chart start?At zeroAt the smallest valueAt the largest valueSave answer© 2026 Halden Academy. Courses, people and data on this site are fictional.",
+        "section_heading": ""
+      },
+      "raw_html": "<a class=\"skip-link\" href=\"#main-content\" data-testid=\"skip-link\">Skip to main content</a>",
+      "href": "#main-content",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 0,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_3ea8e90d",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/p[1]/a[1]",
+      "text": "Halden Academy",
+      "accessible_name": "Halden Academy home",
+      "aria_label": "Halden Academy home",
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 17,
+        "width": 178.42,
+        "height": 30
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(29, 35, 41)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "22.4px",
+        "font_weight": "700"
+      },
+      "structure": {
+        "parent_tag": "p",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_0ad225ef",
+          "tag": "header",
+          "role": "",
+          "accessible_name": "Halden Academy Catalogue My courses Grades Enroll Help",
+          "selector": "header:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Halden Academy",
+        "section_heading": ""
+      },
+      "raw_html": "<a aria-label=\"Halden Academy home\" data-testid=\"home-link\" href=\"/catalog\">Halden Academy</a>",
+      "href": "/catalog",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 1,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_8b573adc",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "text": "Catalogue",
+      "accessible_name": "Catalogue",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 804.34,
+        "y": 21.8,
+        "width": 71.7,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Catalogue",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/catalog\">Catalogue</a>",
+      "href": "/catalog",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 2,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_d65069ea",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "text": "My courses",
+      "accessible_name": "My courses",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 896.05,
+        "y": 21.8,
+        "width": 79.83,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "My courses",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/my-courses\">My courses</a>",
+      "href": "/my-courses",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 3,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_7927a9cd",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[3]/a[1]",
+      "text": "Grades",
+      "accessible_name": "Grades",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 995.88,
+        "y": 21.8,
+        "width": 49.27,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Grades",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/grades\">Grades</a>",
+      "href": "/grades",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 4,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_4158c724",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[4]/a[1]",
+      "text": "Enroll",
+      "accessible_name": "Enroll",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1065.14,
+        "y": 21.8,
+        "width": 39.84,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Enroll",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/enroll\">Enroll</a>",
+      "href": "/enroll",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 5,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_84e62074",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[5]/a[1]",
+      "text": "Help",
+      "accessible_name": "Help",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 1124.98,
+        "y": 21.8,
+        "width": 33.02,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_d29d395f",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Main",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Help",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/help\">Help</a>",
+      "href": "/help",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 6,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_c95b0953",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/nav[1]/ol[1]/li[1]/a[1]",
+      "text": "Catalogue",
+      "accessible_name": "Catalogue",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 80.61,
+        "width": 71.7,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8e38c4d6",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Breadcrumb",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Catalogue",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/catalog\">Catalogue</a>",
+      "href": "/catalog",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 7,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_00d71bd6",
+      "kind": "focusable",
+      "tag": "a",
+      "role": null,
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/nav[1]/ol[1]/li[2]/a[1]",
+      "text": "Data Analysis Basics",
+      "accessible_name": "Data Analysis Basics",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 215.94,
+        "y": 80.61,
+        "width": 140.44,
+        "height": 21
+      },
+      "computed_style": {
+        "display": "inline",
+        "visibility": "visible",
+        "color": "rgb(28, 79, 184)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "li",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_8e38c4d6",
+          "tag": "nav",
+          "role": "",
+          "accessible_name": "Breadcrumb",
+          "selector": "nav:nth-of-type(1)"
+        },
+        "nearest_heading": {},
+        "ancestor_roles": [],
+        "parent_form": null
+      },
+      "context": {
+        "nearby_text": "",
+        "parent_text": "Data Analysis Basics",
+        "section_heading": ""
+      },
+      "raw_html": "<a href=\"/course/data-analysis\">Data Analysis Basics</a>",
+      "href": "/course/data-analysis",
+      "type": "",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 8,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_c69aca7d",
+      "kind": "focusable",
+      "tag": "input",
+      "role": null,
+      "selector": "input#quiz-option-1",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/form[1]/fieldset[1]/div[1]/input[1]",
+      "text": "",
+      "accessible_name": "At zero",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 143,
+        "y": 273.06,
+        "width": 13,
+        "height": 13
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_08c65e8c",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_320fe4a5",
+          "tag": "h1",
+          "text": "Module 1 quiz",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_08c65e8c",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer"
+        }
+      },
+      "context": {
+        "nearby_text": "At zero",
+        "parent_text": "At zero",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<input id=\"quiz-option-1\" type=\"radio\" name=\"quiz-question-1\" style=\"\">",
+      "href": "",
+      "type": "radio",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 9,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_4e54f0ed",
+      "kind": "focusable",
+      "tag": "input",
+      "role": null,
+      "selector": "input#quiz-option-2",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/form[1]/fieldset[1]/div[2]/input[1]",
+      "text": "",
+      "accessible_name": "At the smallest value",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 143,
+        "y": 297.06,
+        "width": 13,
+        "height": 13
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_08c65e8c",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_320fe4a5",
+          "tag": "h1",
+          "text": "Module 1 quiz",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_08c65e8c",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer"
+        }
+      },
+      "context": {
+        "nearby_text": "At the smallest value",
+        "parent_text": "At the smallest value",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<input id=\"quiz-option-2\" type=\"radio\" name=\"quiz-question-1\" style=\"\">",
+      "href": "",
+      "type": "radio",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 10,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_a5eb5b75",
+      "kind": "focusable",
+      "tag": "input",
+      "role": null,
+      "selector": "input#quiz-option-3",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/form[1]/fieldset[1]/div[3]/input[1]",
+      "text": "",
+      "accessible_name": "At the largest value",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 143,
+        "y": 321.06,
+        "width": 13,
+        "height": 13
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgba(0, 0, 0, 0)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "div",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_08c65e8c",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_320fe4a5",
+          "tag": "h1",
+          "text": "Module 1 quiz",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_08c65e8c",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer"
+        }
+      },
+      "context": {
+        "nearby_text": "At the largest value",
+        "parent_text": "At the largest value",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<input id=\"quiz-option-3\" type=\"radio\" name=\"quiz-question-1\" style=\"\">",
+      "href": "",
+      "type": "radio",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 11,
+      "checked": false,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    },
+    {
+      "element_id": "e_52e9e8a2",
+      "kind": "focusable",
+      "tag": "button",
+      "role": null,
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/form[1]/button[1]",
+      "text": "Save answer",
+      "accessible_name": "Save answer",
+      "aria_label": null,
+      "aria_labelledby": null,
+      "aria_describedby": null,
+      "title": null,
+      "visible": true,
+      "bounding_box": {
+        "x": 122,
+        "y": 352.06,
+        "width": 102.53,
+        "height": 30
+      },
+      "computed_style": {
+        "display": "inline-block",
+        "visibility": "visible",
+        "color": "rgb(0, 0, 0)",
+        "background_color": "rgb(240, 240, 240)",
+        "font_size": "16px",
+        "font_weight": "400"
+      },
+      "structure": {
+        "parent_tag": "form",
+        "parent_role": null,
+        "nearest_landmark": {
+          "element_id": "e_08c65e8c",
+          "tag": "form",
+          "role": "",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer",
+          "selector": "form:nth-of-type(1)"
+        },
+        "nearest_heading": {
+          "element_id": "e_320fe4a5",
+          "tag": "h1",
+          "text": "Module 1 quiz",
+          "selector": "h1:nth-of-type(1)"
+        },
+        "ancestor_roles": [],
+        "parent_form": {
+          "element_id": "e_08c65e8c",
+          "selector": "form:nth-of-type(1)",
+          "accessible_name": "Where should the vertical axis of a bar chart start? At zero At the smallest value At the largest value Save answer"
+        }
+      },
+      "context": {
+        "nearby_text": "Where should the vertical axis of a bar chart start?At zeroAt the smallest valueAt the largest value",
+        "parent_text": "Where should the vertical axis of a bar chart start?At zeroAt the smallest valueAt the largest valueSave answer",
+        "section_heading": "Module 1 quiz"
+      },
+      "raw_html": "<button type=\"submit\">Save answer</button>",
+      "href": "",
+      "type": "submit",
+      "tabindex": null,
+      "tabindex_raw": null,
+      "tabindex_value": null,
+      "disabled": false,
+      "dom_order_index": 12,
+      "checked": null,
+      "selected": null,
+      "aria_controls": null,
+      "aria_expanded": null,
+      "aria_selected": null,
+      "aria_checked": null,
+      "aria_pressed": null
+    }
+  ],
+  "focus_order": [
+    {
+      "order": 1,
+      "element_id": "e_3b4ee8bb"
+    },
+    {
+      "order": 2,
+      "element_id": "e_3ea8e90d"
+    },
+    {
+      "order": 3,
+      "element_id": "e_8b573adc"
+    },
+    {
+      "order": 4,
+      "element_id": "e_d65069ea"
+    },
+    {
+      "order": 5,
+      "element_id": "e_7927a9cd"
+    },
+    {
+      "order": 6,
+      "element_id": "e_4158c724"
+    },
+    {
+      "order": 7,
+      "element_id": "e_84e62074"
+    },
+    {
+      "order": 8,
+      "element_id": "e_c95b0953"
+    },
+    {
+      "order": 9,
+      "element_id": "e_00d71bd6"
+    },
+    {
+      "order": 10,
+      "element_id": "e_c69aca7d"
+    },
+    {
+      "order": 11,
+      "element_id": "e_4e54f0ed"
+    },
+    {
+      "order": 12,
+      "element_id": "e_a5eb5b75"
+    },
+    {
+      "order": 13,
+      "element_id": "e_52e9e8a2"
+    }
+  ],
+  "focus_traversal": [
+    {
+      "selector": "a.skip-link",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Skip to main content",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 0,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 12,
+        "y": 12,
+        "width": 170.63,
+        "height": 40
+      },
+      "order": 1
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/p[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Halden Academy",
+      "accessible_name_hint": "Halden Academy home",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 1,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 122,
+        "y": 17,
+        "width": 178.42,
+        "height": 30
+      },
+      "order": 2
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Catalogue",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 2,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 804.34,
+        "y": 21.8,
+        "width": 71.7,
+        "height": 21
+      },
+      "order": 3
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[2]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "My courses",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 3,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 896.05,
+        "y": 21.8,
+        "width": 79.83,
+        "height": 21
+      },
+      "order": 4
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[3]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Grades",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 4,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 995.88,
+        "y": 21.8,
+        "width": 49.27,
+        "height": 21
+      },
+      "order": 5
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[4]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Enroll",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 5,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1065.14,
+        "y": 21.8,
+        "width": 39.84,
+        "height": 21
+      },
+      "order": 6
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/header[1]/nav[1]/ul[1]/li[5]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Help",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 6,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 1124.98,
+        "y": 21.8,
+        "width": 33.02,
+        "height": 21
+      },
+      "order": 7
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/nav[1]/ol[1]/li[1]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Catalogue",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 7,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 122,
+        "y": 80.61,
+        "width": 71.7,
+        "height": 21
+      },
+      "order": 8
+    },
+    {
+      "selector": "a:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/nav[1]/ol[1]/li[2]/a[1]",
+      "tag": "a",
+      "role": null,
+      "type": "",
+      "text": "Data Analysis Basics",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 8,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 215.94,
+        "y": 80.61,
+        "width": 140.44,
+        "height": 21
+      },
+      "order": 9
+    },
+    {
+      "selector": "input#quiz-option-1",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/form[1]/fieldset[1]/div[1]/input[1]",
+      "tag": "input",
+      "role": null,
+      "type": "radio",
+      "text": "",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 9,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 143,
+        "y": 273.06,
+        "width": 13,
+        "height": 13
+      },
+      "order": 10
+    },
+    {
+      "selector": "button:nth-of-type(1)",
+      "xpath": "/html[1]/body[1]/div[1]/div[1]/main[1]/div[1]/form[1]/button[1]",
+      "tag": "button",
+      "role": null,
+      "type": "submit",
+      "text": "Save answer",
+      "accessible_name_hint": "",
+      "tabindex": null,
+      "tabindex_value": null,
+      "dom_order_index": 12,
+      "is_visible": true,
+      "is_disabled": false,
+      "hidden": false,
+      "bounding_box": {
+        "x": 122,
+        "y": 352.06,
+        "width": 102.53,
+        "height": 30
+      },
+      "order": 11
+    }
+  ],
+  "relationships": [
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0ad225ef",
+      "to_element_id": "e_3ea8e90d",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_8b573adc",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_d65069ea",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_7927a9cd",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_4158c724",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_84e62074",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8e38c4d6",
+      "to_element_id": "e_c95b0953",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8e38c4d6",
+      "to_element_id": "e_00d71bd6",
+      "method": "nearest"
+    },
+    {
+      "type": "form_contains",
+      "from_element_id": "e_08c65e8c",
+      "to_element_id": "e_52e9e8a2",
+      "method": "descendant"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_08c65e8c",
+      "to_element_id": "e_52e9e8a2",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_320fe4a5",
+      "to_element_id": "e_52e9e8a2",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_320fe4a5",
+      "to_element_id": "e_08c65e8c",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_9422be7d",
+      "to_element_id": "e_c69aca7d",
+      "method": "for"
+    },
+    {
+      "type": "form_contains",
+      "from_element_id": "e_08c65e8c",
+      "to_element_id": "e_c69aca7d",
+      "method": "descendant"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_08c65e8c",
+      "to_element_id": "e_c69aca7d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_320fe4a5",
+      "to_element_id": "e_c69aca7d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_3ccf6f3d",
+      "to_element_id": "e_4e54f0ed",
+      "method": "for"
+    },
+    {
+      "type": "form_contains",
+      "from_element_id": "e_08c65e8c",
+      "to_element_id": "e_4e54f0ed",
+      "method": "descendant"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_08c65e8c",
+      "to_element_id": "e_4e54f0ed",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_320fe4a5",
+      "to_element_id": "e_4e54f0ed",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_03b4dd8d",
+      "to_element_id": "e_a5eb5b75",
+      "method": "for"
+    },
+    {
+      "type": "form_contains",
+      "from_element_id": "e_08c65e8c",
+      "to_element_id": "e_a5eb5b75",
+      "method": "descendant"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_08c65e8c",
+      "to_element_id": "e_a5eb5b75",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_320fe4a5",
+      "to_element_id": "e_a5eb5b75",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_0ad225ef",
+      "to_element_id": "e_044da53e",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_6cd1e2d5",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_d5189345",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_cc20ebce",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_ca9bf8eb",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_d29d395f",
+      "to_element_id": "e_415100db",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_98639a34",
+      "to_element_id": "e_69355573",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8e38c4d6",
+      "to_element_id": "e_fc70ce5a",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8e38c4d6",
+      "to_element_id": "e_da8b0f25",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8e38c4d6",
+      "to_element_id": "e_fddca9e1",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8e38c4d6",
+      "to_element_id": "e_378e4d88",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_98639a34",
+      "to_element_id": "e_320fe4a5",
+      "method": "nearest"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_98639a34",
+      "to_element_id": "e_bcb036d3",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_320fe4a5",
+      "to_element_id": "e_bcb036d3",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_08c65e8c",
+      "to_element_id": "e_10c35d8b",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_320fe4a5",
+      "to_element_id": "e_10c35d8b",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_08c65e8c",
+      "to_element_id": "e_127c432a",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_320fe4a5",
+      "to_element_id": "e_127c432a",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_9422be7d",
+      "to_element_id": "e_9422be7d",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_08c65e8c",
+      "to_element_id": "e_9422be7d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_320fe4a5",
+      "to_element_id": "e_9422be7d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_08c65e8c",
+      "to_element_id": "e_652605bc",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_320fe4a5",
+      "to_element_id": "e_652605bc",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_3ccf6f3d",
+      "to_element_id": "e_3ccf6f3d",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_08c65e8c",
+      "to_element_id": "e_3ccf6f3d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_320fe4a5",
+      "to_element_id": "e_3ccf6f3d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_08c65e8c",
+      "to_element_id": "e_7cf991d0",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_320fe4a5",
+      "to_element_id": "e_7cf991d0",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "labels",
+      "from_element_id": "e_03b4dd8d",
+      "to_element_id": "e_03b4dd8d",
+      "method": "wrapper"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_08c65e8c",
+      "to_element_id": "e_03b4dd8d",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_320fe4a5",
+      "to_element_id": "e_03b4dd8d",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_08c65e8c",
+      "to_element_id": "e_e39cee27",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_320fe4a5",
+      "to_element_id": "e_e39cee27",
+      "method": "nearest_preceding"
+    },
+    {
+      "type": "landmark_contains",
+      "from_element_id": "e_8f3067c1",
+      "to_element_id": "e_f1353d0e",
+      "method": "nearest"
+    },
+    {
+      "type": "heading_context",
+      "from_element_id": "e_320fe4a5",
+      "to_element_id": "e_f1353d0e",
+      "method": "nearest_preceding"
+    }
+  ],
+  "extraction_metadata": {
+    "status": "success",
+    "screenshot_path": "screenshot.png",
+    "truncated": false,
+    "truncation": {},
+    "limits": {
+      "max_text_length": 500,
+      "max_referenced_elements_per_state": 200,
+      "max_images_per_state": 100,
+      "max_videos_per_state": 50,
+      "max_media_cues_per_track": 500,
+      "max_media_track_wait_ms": 1500,
+      "max_links_per_state": 150,
+      "max_buttons_per_state": 100,
+      "max_forms_per_state": 50,
+      "max_form_controls_per_state": 200,
+      "max_headings_per_state": 100,
+      "max_landmarks_per_state": 50,
+      "max_tables_per_state": 50,
+      "max_language_samples_per_state": 120,
+      "max_visual_cues_per_state": 120,
+      "max_focusables_per_state": 250,
+      "max_focus_traversal_steps": 40,
+      "max_relationships_per_state": 500
+    }
+  },
+  "focus_traversal_metadata": {
+    "start_strategy": "focus_body_scroll_to_top_then_tab",
+    "max_steps": 40,
+    "captured_steps": 11,
+    "traversal_complete": true,
+    "partial": false,
+    "cycle_detected": false,
+    "stop_reason": "no_focusable_element",
+    "initial_focus_selector": "h1:nth-of-type(1)",
+    "focus_reset_target": "document.body"
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "confirm deletion of Archive crawl notes",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"delete-task-dialog-confirm\"]",
+        "data_testid": "delete-task-dialog-confirm",
+        "dom_path": "div#root>div>dialog>div:nth-of-type(3)>button:nth-of-type(2)",
+        "text": "Delete",
+        "accessible_name": "Delete",
+        "button_type": "button",
+        "tag_name": "button"
+      }
+    }
+  }
+]

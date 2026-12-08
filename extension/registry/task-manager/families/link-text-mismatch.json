@@ -1,0 +1,112 @@
+{
+  "candidate_type": "link-text-mismatch",
+  "variants": [
+    {
+      "variant_id": "tm-sem-102",
+      "candidate_type": "link-text-mismatch",
+      "app": "task-manager",
+      "profile": "task-manager-tm-sem-102",
+      "workflow_state": "TM-S10-PRE /tasks/active Active tasks before completion",
+      "baseline_behavior": "The Active filter link visibly says Active, has the accessible name Active, points to /tasks/active, and opens the Active tasks view.",
+      "seeded_behavior": "Keep the visible Active text, /tasks/active destination, and navigation behavior unchanged, but expose the accessible name Completed tasks.",
+      "expected_candidate": {
+        "candidate_type": "link-text-mismatch",
+        "type": "link-text-mismatch",
+        "selector_hint": "[data-testid=\"filter-active\"]",
+        "selection_reason": "visible_link_with_text_destination_and_context",
+        "visible_text": "Active",
+        "accessible_name": "Completed tasks"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": ["TM-S10-PRE"],
+        "routes": ["/tasks/active"]
+      },
+      "mutation_targets": [
+        {
+          "subject": "taskManager.filters.activeLink",
+          "mutation_property": "accessibleName"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "links",
+        "primary_evidence_key": "link",
+        "selector_hint": "[data-testid=\"filter-active\"]",
+        "attributes": {
+          "tag": "a",
+          "text": "Active",
+          "accessible_name": "Completed tasks",
+          "aria_label": "Completed tasks",
+          "href": "/tasks/active"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "link": {
+              "tag": "a",
+              "text": "Active",
+              "accessible_name": "Completed tasks",
+              "aria_label": "Completed tasks",
+              "href": "/tasks/active"
+            }
+          },
+          "supporting": {
+            "context": {
+              "parent_text": "Active",
+              "section_heading": "Task Manager"
+            },
+            "structure": {
+              "parent_tag": "li",
+              "nearest_landmark": {
+                "tag": "nav",
+                "accessible_name": "Task filters"
+              },
+              "nearest_heading": {
+                "tag": "h1",
+                "text": "Task Manager"
+              }
+            },
+            "link_destination_context_v1": {
+              "schema_version": "link_destination_context_v1",
+              "resolved_path": "/tasks/active",
+              "match_status": "matched_state",
+              "target_state_route": "/tasks/active",
+              "target_state_title": "Active tasks | Task Manager Benchmark",
+              "target_state_headings": [
+                {
+                  "level": 1,
+                  "tag": "h1",
+                  "text": "Task Manager",
+                  "accessible_name": "Task Manager"
+                },
+                {
+                  "level": 2,
+                  "tag": "h2",
+                  "text": "Active tasks",
+                  "accessible_name": "Active tasks"
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/tasks/active",
+          "canonical_state": "TM-S10-PRE",
+          "purpose_evidence": "The current filter link visibly says Active and still opens the Active tasks view, while its accessible name says Completed tasks."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context",
+          "criterion": "2.4.4 Link Purpose (In Context)"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name",
+          "criterion": "2.5.3 Label in Name"
+        }
+      ],
+      "validation_approach": "Capture clean and task-manager-tm-sem-102 at TM-S10-PRE, verify the same current Active filter link and /tasks/active destination, build production link-text candidates, and recover only the seeded accessible-name mismatch."
+    }
+  ]
+}

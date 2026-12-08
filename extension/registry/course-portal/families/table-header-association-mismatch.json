@@ -1,0 +1,596 @@
+{
+ "candidate_type": "table-header-association-mismatch",
+ "variants": [
+  {
+   "variant_id": "cp-sem-008",
+   "candidate_type": "table-header-association-mismatch",
+   "seeded_behavior": "The Quiz 1 score cell (18/20) keeps its row and Score associations but its headers attribute additionally references the Due date column header.",
+   "expected_candidate": {
+    "candidate_type": "table-header-association-mismatch",
+    "type": "table-header-association-mismatch",
+    "selection_reason": "table_with_structural_header_associations"
+   },
+   "baseline_behavior": "The gradebook Quiz 1 score cell (18/20) is associated with the Quiz 1 row header and the Score column header.",
+   "why_semantic": "A score value is declared to also be a due date, which contradicts its column and its content.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-008",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/grades"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.grades.quiz1.score",
+     "mutation_property": "table_header_association"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "tables",
+    "primary_evidence_key": "table",
+    "selector_hint": "[data-testid=\"gradebook-table\"]",
+    "attributes": {
+     "caption": "Data Analysis Basics, Autumn term 2026",
+     "header_count": 10,
+     "data_cell_count": 20
+    },
+    "data_cell": {
+     "text": "18/20",
+     "header_ids": [
+      "grade-row-quiz1",
+      "grade-col-score",
+      "grade-col-due"
+     ],
+     "headers_all_resolved": true,
+     "row_index": 1,
+     "column_index": 1
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "table_header_association_context_v1": {
+       "associated_data_cells": [
+        {
+         "text": "18/20",
+         "associated_headers": [
+          {
+           "id": "grade-col-due",
+           "text": "Due date"
+          }
+         ]
+        }
+       ]
+      }
+     }
+    },
+    "context": {
+     "route": "/grades",
+     "document_title": "Grades - Autumn term | Halden Academy",
+     "table_caption": "Data Analysis Basics, Autumn term 2026",
+     "target": "grade-cell-quiz1-score",
+     "purpose_evidence": "The 18/20 cell sits in the Score column but also resolves to the Due date header."
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/grades Grades page, Autumn term (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+     "criterion": "1.3.1 Info and Relationships"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Techniques/html/H43",
+     "technique": "H43"
+    }
+   ],
+   "validation_approach": "Acquire the Grades page, Autumn term (initial state) through real UI actions with the clean and cp-sem-008 profiles, compare the artifacts, build the table-header-association-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-010",
+   "candidate_type": "table-header-association-mismatch",
+   "seeded_behavior": "All four Course total footer cells reference the Quiz 1 row header instead of the Course total row header while retaining their correct column-header references.",
+   "expected_candidate": {
+    "candidate_type": "table-header-association-mismatch",
+    "type": "table-header-association-mismatch",
+    "selection_reason": "table_with_structural_header_associations"
+   },
+   "baseline_behavior": "The four Course total footer cells reference the Course total row header and their respective Score, Weight, Due date, and Status column headers.",
+   "why_semantic": "The footer values summarize the whole course, but their declared row relationship incorrectly identifies them as Quiz 1 values even though Quiz 1 remains a separate row.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-010",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/grades"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.grades.totalRow",
+     "mutation_property": "table_header_association"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "tables",
+    "primary_evidence_key": "table",
+    "selector_hint": "[data-testid=\"gradebook-table\"]",
+    "attributes": {
+     "caption": "Data Analysis Basics, Autumn term 2026",
+     "header_count": 10,
+     "data_cell_count": 20
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "table_header_association_context_v1": {
+       "relationship_summary": {
+        "total_associated_data_cell_count": 20,
+        "included_associated_data_cell_count": 20,
+        "associated_data_cells_omitted": false,
+        "associated_data_cell_selection_strategy": "all"
+       },
+       "associated_data_cells": [
+        {
+         "text": "95/110",
+         "header_ids": [
+          "grade-row-quiz1",
+          "grade-col-score"
+         ],
+         "headers_all_resolved": true,
+         "row_index": 5,
+         "column_index": 1,
+         "associated_headers": [
+          {
+           "id": "grade-row-quiz1",
+           "text": "Quiz 1",
+           "scope": "row",
+           "row_index": 1,
+           "column_index": 0
+          },
+          {
+           "id": "grade-col-score",
+           "text": "Score",
+           "scope": "col",
+           "row_index": 0,
+           "column_index": 1
+          }
+         ]
+        },
+        {
+         "text": "100%",
+         "header_ids": [
+          "grade-row-quiz1",
+          "grade-col-weight"
+         ],
+         "headers_all_resolved": true,
+         "row_index": 5,
+         "column_index": 2,
+         "associated_headers": [
+          {
+           "id": "grade-row-quiz1",
+           "text": "Quiz 1",
+           "scope": "row",
+           "row_index": 1,
+           "column_index": 0
+          },
+          {
+           "id": "grade-col-weight",
+           "text": "Weight",
+           "scope": "col",
+           "row_index": 0,
+           "column_index": 2
+          }
+         ]
+        },
+        {
+         "text": "18 December 2026",
+         "header_ids": [
+          "grade-row-quiz1",
+          "grade-col-due"
+         ],
+         "headers_all_resolved": true,
+         "row_index": 5,
+         "column_index": 3,
+         "associated_headers": [
+          {
+           "id": "grade-row-quiz1",
+           "text": "Quiz 1",
+           "scope": "row",
+           "row_index": 1,
+           "column_index": 0
+          },
+          {
+           "id": "grade-col-due",
+           "text": "Due date",
+           "scope": "col",
+           "row_index": 0,
+           "column_index": 3
+          }
+         ]
+        },
+        {
+         "text": "In progress",
+         "header_ids": [
+          "grade-row-quiz1",
+          "grade-col-status"
+         ],
+         "headers_all_resolved": true,
+         "row_index": 5,
+         "column_index": 4,
+         "associated_headers": [
+          {
+           "id": "grade-row-quiz1",
+           "text": "Quiz 1",
+           "scope": "row",
+           "row_index": 1,
+           "column_index": 0
+          },
+          {
+           "id": "grade-col-status",
+           "text": "Status",
+           "scope": "col",
+           "row_index": 0,
+           "column_index": 4
+          }
+         ]
+        }
+       ]
+      }
+     }
+    },
+    "context": {
+     "route": "/grades",
+     "canonical_state": "CP-S009",
+     "document_title": "Grades - Autumn term | Halden Academy",
+     "table_caption": "Data Analysis Basics, Autumn term 2026",
+     "row": "Course total",
+     "declared_row_header": "Quiz 1"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/grades Grades page, Autumn term (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+     "criterion": "1.3.1 Info and Relationships"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Techniques/html/H43",
+     "technique": "H43"
+    }
+   ],
+   "validation_approach": "Acquire the Grades page, Autumn term (initial state) through real UI actions with the clean and cp-sem-010 profiles, compare the artifacts, build table-header-association-mismatch candidates, and require all four footer relationships through matcher-evaluated evidence: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-011",
+   "candidate_type": "table-header-association-mismatch",
+   "seeded_behavior": "Only the ids of the Score and Weight column header cells are swapped; every data cell keeps its headers attribute, so score cells resolve to Weight and weight cells resolve to Score.",
+   "expected_candidate": {
+    "candidate_type": "table-header-association-mismatch",
+    "type": "table-header-association-mismatch",
+    "selection_reason": "table_with_structural_header_associations"
+   },
+   "baseline_behavior": "The Score and Weight column headers keep their own ids and every cell references the matching header.",
+   "why_semantic": "Scores such as 18/20 are declared to be weights and percentages are declared to be scores.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-011",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/grades"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.grades.header.score",
+     "mutation_property": "id"
+    },
+    {
+     "subject": "course.grades.header.weight",
+     "mutation_property": "id"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "tables",
+    "primary_evidence_key": "table",
+    "selector_hint": "[data-testid=\"gradebook-table\"]",
+    "attributes": {
+     "caption": "Data Analysis Basics, Autumn term 2026",
+     "header_count": 10,
+     "data_cell_count": 20
+    },
+    "data_cell": {
+     "text": "18/20",
+     "header_ids": [
+      "grade-row-quiz1",
+      "grade-col-score"
+     ],
+     "headers_all_resolved": true,
+     "row_index": 1,
+     "column_index": 1
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "table_header_association_context_v1": {
+       "headers": [
+        {
+         "id": "grade-col-weight",
+         "text": "Score",
+         "column_index": 1
+        },
+        {
+         "id": "grade-col-score",
+         "text": "Weight",
+         "column_index": 2
+        }
+       ],
+       "associated_data_cells": [
+        {
+         "text": "18/20",
+         "row_index": 1,
+         "column_index": 1,
+         "associated_headers": [
+          {
+           "id": "grade-col-score",
+           "text": "Weight"
+          }
+         ]
+        },
+        {
+         "text": "10%",
+         "row_index": 1,
+         "column_index": 2,
+         "associated_headers": [
+          {
+           "id": "grade-col-weight",
+           "text": "Score"
+          }
+         ]
+        }
+       ]
+      }
+     }
+    },
+    "context": {
+     "route": "/grades",
+     "document_title": "Grades - Autumn term | Halden Academy",
+     "table_caption": "Data Analysis Basics, Autumn term 2026",
+     "targets": [
+      "grade-header-score",
+      "grade-header-weight"
+     ],
+     "purpose_evidence": "The visible Score header carries the Weight id and vice versa, so 18/20 resolves to Weight and 10% to Score."
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/grades Grades page, Autumn term (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+     "criterion": "1.3.1 Info and Relationships"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Techniques/html/H43",
+     "technique": "H43"
+    }
+   ],
+   "validation_approach": "Acquire the Grades page, Autumn term (initial state) through real UI actions with the clean and cp-sem-011 profiles, compare the artifacts, build the table-header-association-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-012",
+   "candidate_type": "table-header-association-mismatch",
+   "seeded_behavior": "The Wednesday afternoon cell (Office hours, 14:00–15:00) references the Morning (09:00) column header instead of Afternoon (14:00).",
+   "expected_candidate": {
+    "candidate_type": "table-header-association-mismatch",
+    "type": "table-header-association-mismatch",
+    "selection_reason": "table_with_structural_header_associations"
+   },
+   "baseline_behavior": "The Wednesday afternoon cell Office hours, 14:00–15:00 is associated with Wednesday and Afternoon (14:00).",
+   "why_semantic": "The cell sits under Afternoon and its content says 14:00 while its declared header says 09:00.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-012",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/grades"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.grades.sessions.wednesday.afternoon",
+     "mutation_property": "table_header_association"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "tables",
+    "primary_evidence_key": "table",
+    "selector_hint": "[data-testid=\"sessions-table\"]",
+    "attributes": {
+     "caption": "Weekly live sessions for Data Analysis Basics",
+     "header_count": 6,
+     "data_cell_count": 6
+    },
+    "data_cell": {
+     "text": "Office hours, 14:00–15:00",
+     "header_ids": [
+      "sessions-row-wednesday",
+      "sessions-col-morning"
+     ],
+     "headers_all_resolved": true,
+     "row_index": 2,
+     "column_index": 2
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "table_header_association_context_v1": {
+       "associated_data_cells": [
+        {
+         "text": "Office hours, 14:00–15:00",
+         "column_index": 2,
+         "associated_headers": [
+          {
+           "id": "sessions-col-morning",
+           "text": "Morning (09:00)"
+          }
+         ]
+        }
+       ]
+      }
+     }
+    },
+    "context": {
+     "route": "/grades",
+     "document_title": "Grades - Autumn term | Halden Academy",
+     "table_caption": "Weekly live sessions for Data Analysis Basics",
+     "target": "session-cell-wednesday-afternoon",
+     "purpose_evidence": "The 14:00 office-hours cell in the Afternoon column resolves to Morning (09:00)."
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/grades Grades page (initial state), Live sessions table",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+     "criterion": "1.3.1 Info and Relationships"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Techniques/html/H43",
+     "technique": "H43"
+    }
+   ],
+   "validation_approach": "Acquire the Grades page (initial state), Live sessions table through real UI actions with the clean and cp-sem-012 profiles, compare the artifacts, build the table-header-association-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-058",
+   "candidate_type": "table-header-association-mismatch",
+   "seeded_behavior": "All four Final exam data cells reference the Midterm row header instead of the Final exam row header; Midterm keeps its own cells.",
+   "expected_candidate": {
+    "candidate_type": "table-header-association-mismatch",
+    "type": "table-header-association-mismatch",
+    "selection_reason": "table_with_structural_header_associations"
+   },
+   "baseline_behavior": "The gradebook Final exam row cells reference the Final exam row header and their column headers.",
+   "why_semantic": "The cells sit in the Final exam row and show the final exam's score, weight, date and status.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-058",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/grades"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.grades.finalExamRow",
+     "mutation_property": "table_header_association"
+    }
+   ],
+   "expected_evidence": {
+    "all_of": [
+     {
+      "bucket": "tables",
+      "primary_evidence_key": "table",
+      "selector_hint": "[data-testid=\"gradebook-table\"]",
+      "attributes": {
+       "caption": "Data Analysis Basics, Autumn term 2026",
+       "header_count": 10,
+       "data_cell_count": 20
+      },
+      "data_cell": {
+       "text": "Not graded",
+       "header_ids": [
+        "grade-row-midterm",
+        "grade-col-score"
+       ],
+       "headers_all_resolved": true,
+       "row_index": 4,
+       "column_index": 1
+      }
+     },
+     {
+      "bucket": "tables",
+      "primary_evidence_key": "table",
+      "selector_hint": "[data-testid=\"gradebook-table\"]",
+      "attributes": {
+       "caption": "Data Analysis Basics, Autumn term 2026",
+       "header_count": 10,
+       "data_cell_count": 20
+      },
+      "data_cell": {
+       "text": "40%",
+       "header_ids": [
+        "grade-row-midterm",
+        "grade-col-weight"
+       ],
+       "headers_all_resolved": true,
+       "row_index": 4,
+       "column_index": 2
+      }
+     },
+     {
+      "bucket": "tables",
+      "primary_evidence_key": "table",
+      "selector_hint": "[data-testid=\"gradebook-table\"]",
+      "attributes": {
+       "caption": "Data Analysis Basics, Autumn term 2026",
+       "header_count": 10,
+       "data_cell_count": 20
+      },
+      "data_cell": {
+       "text": "18 December 2026",
+       "header_ids": [
+        "grade-row-midterm",
+        "grade-col-due"
+       ],
+       "headers_all_resolved": true,
+       "row_index": 4,
+       "column_index": 3
+      }
+     },
+     {
+      "bucket": "tables",
+      "primary_evidence_key": "table",
+      "selector_hint": "[data-testid=\"gradebook-table\"]",
+      "attributes": {
+       "caption": "Data Analysis Basics, Autumn term 2026",
+       "header_count": 10,
+       "data_cell_count": 20
+      },
+      "data_cell": {
+       "text": "Not yet taken",
+       "header_ids": [
+        "grade-row-midterm",
+        "grade-col-status"
+       ],
+       "headers_all_resolved": true,
+       "row_index": 4,
+       "column_index": 4
+      }
+     }
+    ],
+    "context": {
+     "route": "/grades",
+     "row": "Final exam",
+     "declared_row_header": "Midterm"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/grades Grades page, Autumn term (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+     "criterion": "1.3.1 Info and Relationships"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Techniques/html/H43",
+     "technique": "H43"
+    }
+   ],
+   "validation_approach": "Acquire the Grades page, Autumn term (initial state) through real UI actions with the clean and cp-sem-058 profiles, compare the artifacts, build the table-header-association-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  }
+ ]
+}

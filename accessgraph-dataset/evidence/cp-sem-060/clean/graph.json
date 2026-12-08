@@ -1,0 +1,31 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:56195/course/spanish/intro",
+      "route": "/course/spanish/intro",
+      "title": "Introducción al curso | Halden Academy",
+      "html_hash": "c43ebf8f2ebd57c6966fd7a1da656b32865f07baaf0d15d31398f40ebc5adaaf",
+      "dom_identity_hash": "374bf870f3dde751ca9153a963a9a14df3f5fa4aef9ba3a0744dd78167bb8876",
+      "stable_state_key": "6fef7ad8a2f7058e43bd79c387a1f7e0b9365974965e641f90a0a06a0d48981b",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S008",
+      "focused_state_name": "spanish-intro"
+    }
+  ],
+  "edges": [],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "course-portal-clean",
+    "state_count": 1,
+    "transition_count": 0
+  }
+}
