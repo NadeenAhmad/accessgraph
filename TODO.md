@@ -2,10 +2,7 @@
 
 ## Benchmark Explorer
 
-- [ ] Three Explorer tests still expect the case list and registry of 5 November (`test_case_metadata.py`, two tests;
-  `test_explorer_session.py::test_all_implemented_booking_cases_have_supported_functional_states`); update them to
-  the accepted release. Three browser and local-server tests fail on macOS (`test_coverage_browser.py`,
-  `test_explorer_server.py`, two tests); they fail on the pushed branch as well.
+- [ ] Optional: launching the live applications from the Explorer works only on Windows (`scripts/benchmarks/explorer/live.py`); browsing works everywhere.
 
 ## After the expert study (D5)
 

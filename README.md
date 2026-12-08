@@ -142,7 +142,8 @@ detector should report nothing (288 counterparts).
   the expected findings per case; `benchmarks/accepted-datasets/`: the accepted 300 cases used for the results.
 - **Benchmark Explorer:** `python scripts/benchmarks/serve_benchmark_explorer.py --port 8765` opens a local page
   to browse the cases by type and application and to inspect each case, seeded and unmodified, with its evidence.
-  Opening the live applications needs Node.js; see [docs/getting-started.md](docs/getting-started.md).
+  Browsing the saved evidence works on every system; launching the live applications from the Explorer currently
+  needs Windows and Node.js; see [docs/getting-started.md](docs/getting-started.md).
 
 How the cases were designed, built and checked: [docs/benchmark.md](docs/benchmark.md).
 

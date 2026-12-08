@@ -117,7 +117,7 @@ def test_all_implemented_booking_cases_have_supported_functional_states():
     and row["status"] in LAUNCHABLE_STATUSES
   ]
 
-  assert len(booking_case_ids) == 27
+  assert len(booking_case_ids) == 50
   assert {
     booking_target_state(resolve_case(case_id))
     for case_id in booking_case_ids

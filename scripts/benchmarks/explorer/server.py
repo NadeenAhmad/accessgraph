@@ -24,6 +24,14 @@ STATIC = {
 }
 
 
+
+def _sha256(stream) -> str:
+  """SHA-256 of an open binary stream, read in chunks (hashlib.file_digest needs Python 3.11; the repository supports 3.10)."""
+  digest = hashlib.sha256()
+  for chunk in iter(lambda: stream.read(1 << 20), b""):
+    digest.update(chunk)
+  return digest.hexdigest()
+
 class ExplorerHandler(BaseHTTPRequestHandler):
   dataset: Dataset
   live: LiveExplorer
@@ -128,7 +136,7 @@ class ExplorerHandler(BaseHTTPRequestHandler):
       size = os.fstat(stream.fileno()).st_size
       if artifact.digest:
         # Verify the same opened file that will be served, even for a range request.
-        if hashlib.file_digest(stream, "sha256").hexdigest() != artifact.digest:
+        if _sha256(stream) != artifact.digest:
           raise FileNotFoundError("Recorded media digest mismatch.")
         stream.seek(0)
       start, end, status = 0, size - 1, 200

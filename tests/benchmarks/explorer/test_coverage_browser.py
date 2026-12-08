@@ -117,7 +117,7 @@ def test_saved_explorer_workflows(explorer, monkeypatch):
       page.get_by_text("Narration / transcript", exact=True).click()
       playwright.expect(page.locator("pre:visible").last).to_contain_text("Shopping with Brightlane")
       page.locator("video").scroll_into_view_if_needed()
-      page.wait_for_function("document.querySelector('video').readyState >= 1")
+      page.wait_for_function("() => document.querySelector('video').readyState >= 1")
       if screenshot_dir:
         page.screenshot(path=str(Path(screenshot_dir) / "checkout-multimedia.png"))
 
