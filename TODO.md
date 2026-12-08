@@ -18,6 +18,6 @@ The tool's per-item D5 verdicts and the saved model answers stay **out of the pu
 
 ## Release
 
-- [ ] D1 captures (`runs/w4a-d1`, about 2.7 GB) and the baselines' working files: into the data archive with the final data.
-- [ ] Final data (D1, D5 verdicts, expert labels, answer cache): publish as a **new version of the same Zenodo record** ("New version" on the record page), so the all-versions DOI in `README.md` stays valid; the same files as GitHub release assets (each at most 2 GB).
+- [ ] Publish the two DaRUS records (software; benchmark with recordings and results), then put their DOIs into `README.md` and `docs/data.md`.
+- [ ] Final data (D5 verdicts, expert labels, answer cache): add to the DaRUS dataset as a new version after the expert study.
 - [ ] Add the paper's citation to `README.md` once it is published; tag the final release.
