@@ -18,6 +18,6 @@ The tool's per-item D5 verdicts and the saved model answers stay **out of the pu
 
 ## Release
 
-- [ ] Publish the two DaRUS records (software; benchmark with recordings and results), then put their DOIs into `README.md` and `docs/data.md`.
+- [ ] Publish the two DaRUS records (software doi:10.18419/DARUS-6837, benchmark doi:10.18419/DARUS-6843); their DOIs resolve only after publication.
 - [ ] Final data (D5 verdicts, expert labels, answer cache): add to the DaRUS dataset as a new version after the expert study.
 - [ ] Add the paper's citation to `README.md` once it is published; tag the final release.

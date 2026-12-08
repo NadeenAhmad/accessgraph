@@ -4,6 +4,8 @@
 [![Python 3.10–3.12](https://img.shields.io/badge/Python-3.10%E2%80%933.12-blue.svg)](requirements-lock.txt)
 [![Release](https://img.shields.io/github/v/release/NadeenAhmad/accessgraph?include_prereleases&label=Release)](https://github.com/NadeenAhmad/accessgraph/releases)
 [![WCAG 2.2](https://img.shields.io/badge/WCAG-2.2-purple.svg)](https://www.w3.org/TR/WCAG22/)
+[![Software DOI](https://img.shields.io/badge/Software%20DOI-10.18419%2FDARUS--6837-blue.svg)](https://doi.org/10.18419/DARUS-6837)
+[![Data DOI](https://img.shields.io/badge/Data%20DOI-10.18419%2FDARUS--6843-blue.svg)](https://doi.org/10.18419/DARUS-6843)
 
 AccessGraph detects **semantic Web accessibility violations across the states and transitions of single-page
 applications (SPAs)**: page titles, headings, landmark names and labels that no longer describe what is on screen,
@@ -143,8 +145,9 @@ Full tables, confidence intervals and per-run results: [results/README.md](resul
 
 ## Data
 
-Software and data are archived on DaRUS, the University of Stuttgart's data repository (DOIs follow once the
-records are published). Recordings that are too large for Git are also
+Software and data are archived on DaRUS, the University of Stuttgart's data repository: the software at
+[doi:10.18419/DARUS-6837](https://doi.org/10.18419/DARUS-6837), and the benchmark with the recordings and results of all experiments at
+[doi:10.18419/DARUS-6843](https://doi.org/10.18419/DARUS-6843). Recordings that are too large for Git are also
 [GitHub release assets](https://github.com/NadeenAhmad/accessgraph/releases): the explorations of the ten real SPAs,
 the recordings of the W3C ACT and Rampa pages, and the expert review material. What each file holds, and what is not
 included and where its owners publish it (InterA11y's datasets, the W3C ACT test cases, Rampa's pairs): [docs/data.md](docs/data.md).

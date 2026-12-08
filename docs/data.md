@@ -5,7 +5,8 @@ Across the States and Transitions of Single-Page Applications". The code, the re
 the repository https://github.com/NadeenAhmad/accessgraph; `python -m eval.reproduce` there rebuilds every number
 of the paper from the repository alone. These files are needed only to inspect the recordings or to re-judge them.
 
-Download: DaRUS, the University of Stuttgart's data repository (DOIs follow once the records are published), or the
+Download: DaRUS, the University of Stuttgart's data repository, [doi:10.18419/DARUS-6843](https://doi.org/10.18419/DARUS-6843) (the software is
+[doi:10.18419/DARUS-6837](https://doi.org/10.18419/DARUS-6837)), or the
 [GitHub release v1.0-paper](https://github.com/NadeenAhmad/accessgraph/releases/tag/v1.0-paper).
 
 ## Files
