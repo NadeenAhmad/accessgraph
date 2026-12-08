@@ -130,49 +130,55 @@ with unchanged prompts costs nothing.
 
 ## Benchmark and Benchmark Explorer
 
-The benchmark (D1) has 300 semantic Web accessibility violations seeded into five working single-page applications
-(checkout flow, booking scheduler, course portal, finance portal, task manager), covering all fifteen types; 35 of
-them are transition-dependent. Each case is paired with the same element in the unmodified application, on which a
-detector should report nothing (288 counterparts).
+**The benchmark** is a set of 300 test cases for accessibility checkers. We built five small web apps (a shop
+checkout, an appointment booking, a course portal, a banking portal and a task list). In each case, we broke the
+accessibility of one element on purpose. For example, a link says "Change service", but it opens the page for
+changing the date and time instead. A screen reader user trusts the link and ends up somewhere else. Each case also
+comes with the same app unbroken, where a checker should find nothing. In 35 of the 300 cases, the problem only
+shows when you click the element and see what happens.
 
-- `accessgraph-dataset/`: the released dataset: `cases.jsonl` (membership, application, type, transition
-  dependence, target and the selected states), `annotations.jsonl` (expected judgment and rationale), and the
-  recorded evidence of every case, seeded and unmodified.
-- `benchmarks/local-spas/`, `extension/apps/`: the applications; `benchmarks/registry/`, `extension/registry/`:
-  the expected findings per case; `benchmarks/accepted-datasets/`: the accepted 300 cases used for the results.
-- **Benchmark Explorer:** `python scripts/benchmarks/serve_benchmark_explorer.py --port 8790` opens a local page
-  to browse the cases by type and application and to inspect each case, seeded and unmodified, with its evidence.
-  Browsing the saved evidence works on every system; launching the live applications from the Explorer currently
-  needs Windows and Node.js; see [docs/getting-started.md](docs/getting-started.md).
+**The Benchmark Explorer** is a small web page that runs on your own computer. It lets you look at every case without
+installing the apps:
 
-How the cases were designed, built and checked: [docs/benchmark.md](docs/benchmark.md).
+1. Start it from the repository folder (Python 3.10 or newer); your browser opens it:
+   `python scripts/benchmarks/serve_benchmark_explorer.py --port 8790`
+2. **Coverage** shows how many cases there are for each app and each type of problem. Click a number to see those
+   cases.
+3. **Cases** lists all 300. Pick one to see the unbroken app on the left and the broken one on the right: the screen
+   before and after the click, the page code, what a screen reader reads, and an explanation of what is wrong.
 
-![The Benchmark Explorer's coverage page: 300 researcher-accepted cases, 5 applications and 15 violation families, above a table with one row per violation family and one column per application, each cell giving the number of cases and opening them.](docs/figures/explorer-coverage.png)
+Looking at the saved screens works on every computer. Starting the real apps from the Explorer currently works only
+on Windows ([docs/getting-started.md](docs/getting-started.md)).
 
-<details>
-<summary>Full description of the coverage page</summary>
-
-The page header reads "AccessGraph Benchmark Explorer, Release 1.0.1", with two buttons, Coverage and Cases. Below,
-three figures: 300 researcher-accepted cases, 5 applications and 15 violation families. The table "Application by
-violation family" has one row per violation family, such as aria-state-mismatch (24 cases) or button-label-mismatch
-(30), and one column per application: Checkout, Course Portal, Finance Portal, Booking Scheduler and Task Manager.
-Each non-zero cell is a button that lists those cases.
-</details>
-
-![One case in the Benchmark Explorer, bs-sem-115, a link whose text promises more than it does. Left, the unmodified application: on the Review page, clicking Change service opens Select service. Right, the seeded version: the same link, with the same name, opens Schedule appointment instead. Each side shows the recorded page before and after the click.](docs/figures/explorer-case.png)
+![The Explorer's Coverage page: 300 cases, 5 apps and 15 types of problem, and a table that counts the cases for each type of problem in each app.](docs/figures/explorer-coverage.png)
 
 <details>
-<summary>Full description of the case view</summary>
+<summary>Full description of the Coverage page</summary>
 
-The view "Recorded comparison" has two columns, Clean (the unmodified application) and Seeded. Each column starts
-with the recorded transition: source /review, action "Click: Change service", destination /services on the clean
-side and /schedule on the seeded side. Below, each column shows the source capture, the recorded "Review
-appointment" page, which looks the same on both sides, with links to its page code (DOM/HTML), accessibility
-snapshot and semantic context. At the bottom, each column shows the destination capture: "Select service" on the
-clean side, where the user can choose another service, and "Schedule appointment" on the seeded side, where only the
-date and time can be changed. Further down the page (not in the image), the ground truth states that the clean side
-has no violation and the seeded side has the targeted link-text violation, with a short rationale.
+At the top: the title "AccessGraph Benchmark Explorer" and two buttons, Coverage and Cases. Below, three numbers: 300
+cases, 5 apps and 15 types of problem. Then a table: one row for each type of problem (for example, a button whose
+name does not say what it does), one column for each app, and in each cell the number of cases. Clicking a number
+shows those cases.
 </details>
+
+![One case in the Explorer. Left, the unbroken app: on the Review page, the link Change service opens the page for choosing a service. Right, the broken app: the same link opens the page for choosing a date and time instead.](docs/figures/explorer-case.png)
+
+<details>
+<summary>Full description of the case</summary>
+
+The case is shown in two columns: on the left the unbroken app ("Clean"), on the right the broken one ("Seeded").
+Each column starts with one line: the user is on the page /review and clicks "Change service". On the left, this
+leads to /services; on the right, to /schedule. Below, both columns show the Review page as it looked before the
+click; it is the same on both sides. At the bottom, both columns show the page after the click: on the left "Select
+service", where the user can pick another service; on the right "Schedule appointment", where only the date and time
+can be changed. Under each screen are links to the page code, to what a screen reader reads, and to more details.
+Further down (not in the picture), the Explorer explains that the left side is fine and the right side has the
+problem.
+</details>
+
+**Where the files are:** the cases, their expected answers and all saved screens are in `accessgraph-dataset/`; the
+apps are in `benchmarks/local-spas/` and `extension/apps/`. How we designed, built and checked the cases:
+[docs/benchmark.md](docs/benchmark.md).
 
 ## Results at a glance
 
