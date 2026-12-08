@@ -1,5 +1,5 @@
-{"case_id": "bs-sem-115", "profile": "booking-bs-sem-115", "kind": "seeded", "run_dir": "runs/w4a-d1/booking/booking-bs-sem-115/seeded", "candidate_ids": ["cand_45c7c1baf58a"], "status": "recovered_to_candidate"}
-{"case_id": "bs-sem-115~clean", "profile": "booking-bs-sem-115", "kind": "clean", "run_dir": "runs/w4a-d1/booking/booking-bs-sem-115/clean", "candidate_ids": ["cand_ae20dd37d1f7"], "status": "linked"}
+{"case_id": "bs-sem-115", "profile": "booking-bs-sem-115", "kind": "seeded", "run_dir": "runs/w4a-d1/booking/booking-bs-sem-115/seeded", "candidate_ids": ["cand_146e4846d100"], "status": "recovered_to_candidate"}
+{"case_id": "bs-sem-115~clean", "profile": "booking-bs-sem-115", "kind": "clean", "run_dir": "runs/w4a-d1/booking/booking-bs-sem-115/clean", "candidate_ids": ["cand_11da665618d3"], "status": "linked"}
 {"case_id": "bs-sem-123", "profile": "booking-bs-sem-123", "kind": "seeded", "run_dir": "runs/w4a-d1/booking/booking-bs-sem-123/seeded", "candidate_ids": ["cand_1dec2fbe1bdf"], "status": "recovered_to_candidate"}
 {"case_id": "bs-sem-123~clean", "profile": "booking-bs-sem-123", "kind": "clean", "run_dir": "runs/w4a-d1/booking/booking-bs-sem-123/clean", "candidate_ids": ["cand_1eebbba26957"], "status": "linked"}
 {"case_id": "bs-sem-124", "profile": "booking-bs-sem-124", "kind": "seeded", "run_dir": "runs/w4a-d1/booking/booking-bs-sem-124/seeded", "candidate_ids": ["cand_d09e1c6c32d1"], "status": "recovered_to_candidate"}
@@ -44,8 +44,6 @@
 {"case_id": "fp-sem-027~clean", "profile": "finance-portal-fp-sem-027", "kind": "clean", "run_dir": "runs/w4a-d1/finance-portal/finance-portal-fp-sem-027/clean", "candidate_ids": ["cand_eb97bed45fe0"], "status": "linked"}
 {"case_id": "fp-sem-028", "profile": "finance-portal-fp-sem-028", "kind": "seeded", "run_dir": "runs/w4a-d1/finance-portal/finance-portal-fp-sem-028/seeded", "candidate_ids": ["cand_3c8b428161c7"], "status": "recovered_to_candidate"}
 {"case_id": "fp-sem-028~clean", "profile": "finance-portal-fp-sem-028", "kind": "clean", "run_dir": "runs/w4a-d1/finance-portal/finance-portal-fp-sem-028/clean", "candidate_ids": ["cand_8c201c6b2692"], "status": "linked"}
-{"case_id": "fp-sem-029", "profile": "finance-portal-fp-sem-029", "kind": "seeded", "run_dir": "runs/w4a-d1/finance-portal/finance-portal-fp-sem-029/seeded", "candidate_ids": ["cand_dd05158928da"], "status": "recovered_to_candidate"}
-{"case_id": "fp-sem-029~clean", "profile": "finance-portal-fp-sem-029", "kind": "clean", "run_dir": "runs/w4a-d1/finance-portal/finance-portal-fp-sem-029/clean", "candidate_ids": ["cand_8629f6f9c16c"], "status": "linked"}
 {"case_id": "fp-sem-030", "profile": "finance-portal-fp-sem-030", "kind": "seeded", "run_dir": "runs/w4a-d1/finance-portal/finance-portal-fp-sem-030/seeded", "candidate_ids": ["cand_60fd1692f4eb"], "status": "recovered_to_candidate"}
 {"case_id": "fp-sem-030~clean", "profile": "finance-portal-fp-sem-030", "kind": "clean", "run_dir": "runs/w4a-d1/finance-portal/finance-portal-fp-sem-030/clean", "candidate_ids": ["cand_2d0317a54224"], "status": "linked"}
 {"case_id": "fp-sem-055", "profile": "finance-portal-fp-sem-055", "kind": "seeded", "run_dir": "runs/w4a-d1/finance-portal/finance-portal-fp-sem-055/seeded", "candidate_ids": ["cand_ae6e25c8a9eb"], "status": "recovered_to_candidate"}
@@ -64,7 +62,5 @@
 {"case_id": "fp-sem-061~clean", "profile": "finance-portal-fp-sem-061", "kind": "clean", "run_dir": "runs/w4a-d1/finance-portal/finance-portal-fp-sem-061/clean", "candidate_ids": ["cand_f53517a48b8d"], "status": "linked"}
 {"case_id": "fp-sem-062", "profile": "finance-portal-fp-sem-062", "kind": "seeded", "run_dir": "runs/w4a-d1/finance-portal/finance-portal-fp-sem-062/seeded", "candidate_ids": ["cand_0b4b04c47def"], "status": "recovered_to_candidate"}
 {"case_id": "fp-sem-062~clean", "profile": "finance-portal-fp-sem-062", "kind": "clean", "run_dir": "runs/w4a-d1/finance-portal/finance-portal-fp-sem-062/clean", "candidate_ids": ["cand_d0e085b869e6"], "status": "linked"}
-{"case_id": "fp-sem-063", "profile": "finance-portal-fp-sem-063", "kind": "seeded", "run_dir": "runs/w4a-d1/finance-portal/finance-portal-fp-sem-063/seeded", "candidate_ids": ["cand_6083ce6a3441"], "status": "recovered_to_candidate"}
-{"case_id": "fp-sem-063~clean", "profile": "finance-portal-fp-sem-063", "kind": "clean", "run_dir": "runs/w4a-d1/finance-portal/finance-portal-fp-sem-063/clean", "candidate_ids": ["cand_93fd970ecad7"], "status": "linked"}
 {"case_id": "tm-sem-015", "profile": "task-manager-tm-sem-015", "kind": "seeded", "run_dir": "runs/w4a-d1/task-manager/task-manager-tm-sem-015/seeded", "candidate_ids": ["cand_9c40d0c2311f"], "status": "recovered_to_candidate"}
 {"case_id": "tm-sem-015~clean", "profile": "task-manager-tm-sem-015", "kind": "clean", "run_dir": "runs/w4a-d1/task-manager/task-manager-tm-sem-015/clean", "candidate_ids": ["cand_1577b62ea2f5"], "status": "linked"}

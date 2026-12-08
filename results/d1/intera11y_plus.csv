@@ -5,8 +5,8 @@ intera11y_plus,openai-gpt-6-luna,bs-sem-113,prediction,violation,static,0.001624
 intera11y_plus,openai-gpt-6-luna,bs-sem-113~clean,prediction,no_violation,static,0.001199565
 intera11y_plus,openai-gpt-6-luna,bs-sem-114,prediction,no_violation,static,0.0014232799999999999
 intera11y_plus,openai-gpt-6-luna,bs-sem-114~clean,prediction,no_violation,static,0.000742475
-intera11y_plus,openai-gpt-6-luna,bs-sem-115,prediction,no_violation,static,0.000911725
-intera11y_plus,openai-gpt-6-luna,bs-sem-115~clean,prediction,no_violation,static,0.00096613
+intera11y_plus,openai-gpt-6-luna,bs-sem-115,prediction,no_violation,static,0.0008004749999999999
+intera11y_plus,openai-gpt-6-luna,bs-sem-115~clean,prediction,no_violation,static,0.000805975
 intera11y_plus,openai-gpt-6-luna,bs-sem-116,prediction,no_violation,static,0.00091961
 intera11y_plus,openai-gpt-6-luna,bs-sem-116~clean,prediction,no_violation,static,0.000927485
 intera11y_plus,openai-gpt-6-luna,bs-sem-118,prediction,violation,static,0.0011547950000000001

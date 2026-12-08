@@ -24828,3 +24828,21 @@
 {"at": "2026-12-07T15:53:21+00:00", "stage": "d1_intera11y_plus", "usd": 0.001095225, "run_id": "intera11y-plus-openai/gpt-6-luna", "note": "intera11y+ tm-sem-102~clean"}
 {"at": "2026-12-07T15:53:37+00:00", "stage": "d1_intera11y_plus", "usd": 0.00114283, "run_id": "intera11y-plus-openai/gpt-6-luna", "note": "intera11y+ tm-sem-104"}
 {"at": "2026-12-07T15:53:51+00:00", "stage": "d1_intera11y_plus", "usd": 0.0009534299999999999, "run_id": "intera11y-plus-openai/gpt-6-luna", "note": "intera11y+ tm-sem-111~clean"}
+{"at": "2026-12-08T11:57:48+00:00", "stage": "d1_accessgraph", "usd": 0.00144055, "run_id": "dev-ag-main-20261208T115738Z-35f9ea", "note": "openrouter-vision/openai/gpt-6-luna"}
+{"at": "2026-12-08T11:57:50+00:00", "stage": "d1_accessgraph", "usd": 0.00211207, "run_id": "dev-ag-main-20261208T115738Z-35f9ea", "note": "openrouter-vision/openai/gpt-6-luna"}
+{"at": "2026-12-08T11:57:56+00:00", "stage": "d1_accessgraph", "usd": 0.002185195, "run_id": "dev-ag-main-20261208T115738Z-35f9ea", "note": "openrouter-vision/openai/gpt-6-luna"}
+{"at": "2026-12-08T11:58:04+00:00", "stage": "d1_accessgraph", "usd": 0.00098932, "run_id": "dev-ag-main-20261208T115738Z-35f9ea", "note": "openrouter-vision/openai/gpt-6-luna"}
+{"at": "2026-12-08T11:58:10+00:00", "stage": "d1_accessgraph", "usd": 0.001066695, "run_id": "dev-ag-main-20261208T115738Z-35f9ea", "note": "openrouter-vision/openai/gpt-6-luna"}
+{"at": "2026-12-08T11:58:15+00:00", "stage": "d1_accessgraph", "usd": 0.000886195, "run_id": "dev-ag-main-20261208T115738Z-35f9ea", "note": "openrouter-vision/openai/gpt-6-luna"}
+{"at": "2026-12-08T11:58:15+00:00", "stage": "d1_intera11y_plus", "usd": 0.0008004749999999999, "run_id": "intera11y-plus-openai/gpt-6-luna", "note": "intera11y+ bs-sem-115"}
+{"at": "2026-12-08T11:58:26+00:00", "stage": "d1_intera11y_plus", "usd": 0.000805975, "run_id": "intera11y-plus-openai/gpt-6-luna", "note": "intera11y+ bs-sem-115~clean"}
+{"at": "2026-12-08T11:58:49+00:00", "stage": "d1_baselines", "usd": 0.0001593611111111111, "run_id": "rampa-openai/gpt-6-luna", "note": "rampa bs-sem-115"}
+{"at": "2026-12-08T11:58:56+00:00", "stage": "d1_baselines", "usd": 0.00016005555555555554, "run_id": "rampa-openai/gpt-6-luna", "note": "rampa bs-sem-115~clean"}
+{"at": "2026-12-08T11:59:45+00:00", "stage": "d1_accessgraph", "usd": 0.000799445, "run_id": "dev-ag-isolated-20261208T115943Z-bc9cfe", "note": "openrouter-vision/openai/gpt-6-luna"}
+{"at": "2026-12-08T11:59:48+00:00", "stage": "d1_accessgraph", "usd": 0.000794945, "run_id": "dev-ag-isolated-20261208T115943Z-bc9cfe", "note": "openrouter-vision/openai/gpt-6-luna"}
+{"at": "2026-12-08T12:00:01+00:00", "stage": "d1_accessgraph", "usd": 0.0005185, "run_id": "dev-ag-main-20261208T115953Z-eed5eb", "note": "openrouter-vision/openai/gpt-6-luna"}
+{"at": "2026-12-08T12:00:04+00:00", "stage": "d1_accessgraph", "usd": 0.00027922, "run_id": "dev-ag-main-20261208T115953Z-eed5eb", "note": "openrouter-vision/openai/gpt-6-luna"}
+{"at": "2026-12-08T12:00:07+00:00", "stage": "d1_accessgraph", "usd": 0.00032141, "run_id": "dev-ag-main-20261208T115953Z-eed5eb", "note": "openrouter-vision/openai/gpt-6-luna"}
+{"at": "2026-12-08T12:00:15+00:00", "stage": "d1_accessgraph", "usd": 0.00057197, "run_id": "dev-ag-main-20261208T115953Z-eed5eb", "note": "openrouter-vision/openai/gpt-6-luna"}
+{"at": "2026-12-08T12:01:00+00:00", "stage": "d1_accessgraph", "usd": 0.00030122, "run_id": "dev-ag-main-20261208T120057Z-3ffcb0", "note": "openrouter-vision/openai/gpt-6-luna"}
+{"at": "2026-12-08T12:01:04+00:00", "stage": "d1_accessgraph", "usd": 0.00035191, "run_id": "dev-ag-main-20261208T120057Z-3ffcb0", "note": "openrouter-vision/openai/gpt-6-luna"}

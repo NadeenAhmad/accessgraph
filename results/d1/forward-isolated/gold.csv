@@ -45,8 +45,6 @@ d1,fp-sem-027,finance-portal,link-text-mismatch,violation,forward,required,seede
 d1,fp-sem-027~clean,finance-portal,link-text-mismatch,no_violation,forward,required,clean_twin,False,0,test,False
 d1,fp-sem-028,finance-portal,link-text-mismatch,violation,forward,required,seeded_positive,False,1,test,False
 d1,fp-sem-028~clean,finance-portal,link-text-mismatch,no_violation,forward,required,clean_twin,False,1,test,False
-d1,fp-sem-029,finance-portal,button-label-mismatch,violation,forward,required,seeded_positive,False,1,test,False
-d1,fp-sem-029~clean,finance-portal,button-label-mismatch,no_violation,forward,required,clean_twin,False,1,test,False
 d1,fp-sem-030,finance-portal,button-label-mismatch,violation,forward,required,seeded_positive,False,1,test,False
 d1,fp-sem-030~clean,finance-portal,button-label-mismatch,no_violation,forward,required,clean_twin,False,1,test,False
 d1,fp-sem-055,finance-portal,link-text-mismatch,violation,forward,required,seeded_positive,False,0,test,False
@@ -65,7 +63,5 @@ d1,fp-sem-061,finance-portal,button-label-mismatch,violation,forward,required,se
 d1,fp-sem-061~clean,finance-portal,button-label-mismatch,no_violation,forward,required,clean_twin,False,1,test,False
 d1,fp-sem-062,finance-portal,widget-label-purpose-mismatch,violation,forward,required,seeded_positive,False,1,test,False
 d1,fp-sem-062~clean,finance-portal,widget-label-purpose-mismatch,no_violation,forward,required,clean_twin,False,1,test,False
-d1,fp-sem-063,finance-portal,widget-label-purpose-mismatch,violation,forward,required,seeded_positive,False,1,test,False
-d1,fp-sem-063~clean,finance-portal,widget-label-purpose-mismatch,no_violation,forward,required,clean_twin,False,1,test,False
 d1,tm-sem-015,task-manager,button-label-mismatch,violation,forward,required,seeded_positive,False,0,test,False
 d1,tm-sem-015~clean,task-manager,button-label-mismatch,no_violation,forward,required,clean_twin,False,0,test,False

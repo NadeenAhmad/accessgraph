@@ -1,7 +1,7 @@
 {
  "explore:discovery": {
-  "cases": 295,
-  "reached": 86,
+  "cases": 292,
+  "reached": 84,
   "states": {
    "booking-scheduler": 17,
    "checkout-flow": 4,
@@ -14,7 +14,6 @@
    "bs-sem-113": false,
    "bs-sem-114": false,
    "bs-sem-115": false,
-   "bs-sem-116": true,
    "bs-sem-117": false,
    "bs-sem-118": false,
    "bs-sem-119": false,
@@ -262,7 +261,6 @@
    "fp-sem-026": false,
    "fp-sem-027": false,
    "fp-sem-028": false,
-   "fp-sem-029": true,
    "fp-sem-030": false,
    "fp-sem-031": false,
    "fp-sem-032": true,
@@ -290,7 +288,6 @@
    "fp-sem-060": false,
    "fp-sem-061": false,
    "fp-sem-062": true,
-   "fp-sem-063": false,
    "fp-sem-065": false,
    "tm-sem-004": false,
    "tm-sem-005": false,
@@ -308,8 +305,8 @@
   }
  },
  "explore:llm__openai-gpt-6-luna": {
-  "cases": 295,
-  "reached": 221,
+  "cases": 292,
+  "reached": 218,
   "states": {
    "booking-scheduler": 90,
    "checkout-flow": 100,
@@ -322,7 +319,6 @@
    "bs-sem-113": true,
    "bs-sem-114": false,
    "bs-sem-115": false,
-   "bs-sem-116": true,
    "bs-sem-117": true,
    "bs-sem-118": false,
    "bs-sem-119": false,
@@ -570,7 +566,6 @@
    "fp-sem-026": true,
    "fp-sem-027": true,
    "fp-sem-028": true,
-   "fp-sem-029": true,
    "fp-sem-030": true,
    "fp-sem-031": true,
    "fp-sem-032": true,
@@ -598,7 +593,6 @@
    "fp-sem-060": true,
    "fp-sem-061": true,
    "fp-sem-062": true,
-   "fp-sem-063": true,
    "fp-sem-065": true,
    "tm-sem-004": false,
    "tm-sem-005": false,

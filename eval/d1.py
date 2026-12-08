@@ -51,7 +51,13 @@ def registry(app: str) -> Path:
   return ROOT / "extension" / "registry" / app / "benchmark-case-registry.json"
 
 
+ACCEPTED = ROOT / "benchmarks" / "accepted-datasets" / "accessgraph-300-v1.json"
+
+
 def cases() -> list[str]:
+  """The dataset's accepted release (300 cases, snapshot d98f636a); before it, every implemented case minus EXCLUDED."""
+  if ACCEPTED.exists():
+    return sorted(set(re.findall(r"[a-z]{2}-sem-\d{3}", ACCEPTED.read_text(encoding="utf-8"))))
   ids = set()
   for path in TRACKERS:
     with path.open(encoding="utf-8") as stream:

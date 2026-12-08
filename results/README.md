@@ -21,8 +21,8 @@ files and checks every number against `PAPER_NUMBERS.md`.
 | `d5/sample.csv`, `population.json` | The stratified sample of 600 candidates and the strata sizes |
 | `d5/RQ4.md` | Real SPAs, expert-confirmed: precision of AccessGraph's violation verdicts (overall, by direction), negative predictive value, shares of confirmed violations beyond the initial state and depending on a transition, labeller agreement (aggregate numbers) |
 | `d5/axe/SUMMARY.md` | axe-core 4.14.0 on the recorded state of every confirmed violation (aggregate) |
-| `d1/REPORT.md`, `report.json` | D1 (our benchmark: 303 seeded violations in five applications and 291 unmodified counterparts): recall and false alarms of every system for state-local and forward transition-dependent cases, AccessGraph minus each baseline with bootstrap CIs and Holm-adjusted permutation tests, and the repeatability of three AccessGraph runs |
-| `d1/cases.csv`, `gold.csv`, `links.jsonl` | The 303 cases (type, transition dependence, direction), the gold rows (a seeded violation and its counterpart), and the candidates linked to each row |
+| `d1/REPORT.md`, `report.json` | D1 (our benchmark: 300 seeded violations in five applications and 288 unmodified counterparts): recall and false alarms of every system for state-local and forward transition-dependent cases, AccessGraph minus each baseline with bootstrap CIs and Holm-adjusted permutation tests, and the repeatability of three AccessGraph runs |
+| `d1/cases.csv`, `gold.csv`, `links.jsonl` | The 300 cases (type, transition dependence, direction), the gold rows (a seeded violation and its counterpart), and the candidates linked to each row |
 | `d1/predictions/` | AccessGraph's verdict for every gold row, three runs |
 | `d1/forward-isolated/` | AccessGraph with isolated context (no history) on the forward transition-dependent cases |
 | `d1/vlm_batch.csv`, `accessguru.csv`, `intera11y_plus.csv`, `rampa.csv`, `d1/raw/` | The baselines on the recorded states: one row per case (Rampa: per reading), and their raw outputs |

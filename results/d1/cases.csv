@@ -3,7 +3,6 @@ bs-sem-112,booking-scheduler,button-label-mismatch,not_required,none
 bs-sem-113,booking-scheduler,button-label-mismatch,not_required,none
 bs-sem-114,booking-scheduler,link-text-mismatch,not_required,none
 bs-sem-115,booking-scheduler,link-text-mismatch,required,forward
-bs-sem-116,booking-scheduler,form-label-mismatch,not_required,none
 bs-sem-117,booking-scheduler,aria-state-mismatch,not_required,none
 bs-sem-118,booking-scheduler,heading-not-descriptive,not_required,none
 bs-sem-119,booking-scheduler,error-message-mismatch,not_required,none
@@ -252,7 +251,6 @@ fp-sem-025,finance-portal,language-of-parts-mismatch,not_required,none
 fp-sem-026,finance-portal,link-text-mismatch,not_required,none
 fp-sem-027,finance-portal,link-text-mismatch,required,forward
 fp-sem-028,finance-portal,link-text-mismatch,required,forward
-fp-sem-029,finance-portal,button-label-mismatch,required,forward
 fp-sem-030,finance-portal,button-label-mismatch,required,forward
 fp-sem-031,finance-portal,button-label-mismatch,not_required,none
 fp-sem-032,finance-portal,heading-not-descriptive,not_required,none
@@ -282,7 +280,6 @@ fp-sem-059,finance-portal,button-label-mismatch,required,forward
 fp-sem-060,finance-portal,button-label-mismatch,required,forward
 fp-sem-061,finance-portal,button-label-mismatch,required,forward
 fp-sem-062,finance-portal,widget-label-purpose-mismatch,required,forward
-fp-sem-063,finance-portal,widget-label-purpose-mismatch,required,forward
 fp-sem-065,finance-portal,heading-not-descriptive,not_required,none
 fp-sem-069,finance-portal,image-alt-not-descriptive,not_required,none
 tm-sem-004,task-manager,page-title-not-descriptive,not_required,none

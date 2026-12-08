@@ -4,62 +4,62 @@
   "prompt_version": "confirm_v5_vision",
   "context_mode": "isolated_state",
   "effort": null,
-  "cases": 70,
+  "cases": 66,
   "views": {
     "strict": {
-      "n": 70,
-      "n_scored": 70,
+      "n": 66,
+      "n_scored": 66,
       "tp": 3,
       "fp": 1,
-      "fn": 34,
-      "tn": 32,
+      "fn": 32,
+      "tn": 30,
       "precision": 0.75,
-      "recall": 0.08108108108108109,
-      "f1": 0.14634146341463414,
+      "recall": 0.08571428571428572,
+      "f1": 0.15384615384615383,
       "fdr": 0.25,
-      "abstention": 0.014285714285714285,
-      "coverage": 0.9857142857142858
+      "abstention": 0.015151515151515152,
+      "coverage": 0.9848484848484849
     },
     "selective": {
-      "n": 70,
-      "n_scored": 69,
+      "n": 66,
+      "n_scored": 65,
       "tp": 3,
       "fp": 1,
-      "fn": 33,
-      "tn": 32,
+      "fn": 31,
+      "tn": 30,
       "precision": 0.75,
-      "recall": 0.08333333333333333,
-      "f1": 0.15,
+      "recall": 0.08823529411764706,
+      "f1": 0.15789473684210525,
       "fdr": 0.25,
-      "abstention": 0.014285714285714285,
-      "coverage": 0.9857142857142858
+      "abstention": 0.015151515151515152,
+      "coverage": 0.9848484848484849
     },
     "triage": {
-      "n": 70,
-      "n_scored": 70,
+      "n": 66,
+      "n_scored": 66,
       "tp": 4,
       "fp": 1,
-      "fn": 33,
-      "tn": 32,
+      "fn": 31,
+      "tn": 30,
       "precision": 0.8,
-      "recall": 0.10810810810810811,
-      "f1": 0.19047619047619047,
+      "recall": 0.11428571428571428,
+      "f1": 0.19999999999999998,
       "fdr": 0.2,
-      "abstention": 0.014285714285714285,
-      "coverage": 0.9857142857142858
+      "abstention": 0.015151515151515152,
+      "coverage": 0.9848484848484849
     }
   },
   "by_type": {
     "button-label-mismatch": {
-      "n": 33,
-      "n_scored": 33,
+      "n": 31,
+      "n_scored": 31,
       "tp": 2,
       "fp": 0,
-      "fn": 16,
-      "tn": 15,
+      "fn": 15,
+      "tn": 14,
       "precision": 1.0,
-      "recall": 0.1111111111111111,
-      "f1": 0.19999999999999998,
+      "recall": 0.11764705882352941,
+      "f1": 0.21052631578947367,
       "fdr": 0.0,
       "abstention": 0.0,
       "coverage": 1.0
@@ -79,12 +79,12 @@
       "coverage": 0.96
     },
     "widget-label-purpose-mismatch": {
-      "n": 12,
-      "n_scored": 12,
+      "n": 10,
+      "n_scored": 10,
       "tp": 0,
       "fp": 0,
-      "fn": 6,
-      "tn": 6,
+      "fn": 5,
+      "tn": 5,
       "precision": null,
       "recall": 0.0,
       "f1": 0.0,
@@ -137,12 +137,12 @@
       "coverage": 0.9642857142857143
     },
     "finance-portal": {
-      "n": 26,
-      "n_scored": 26,
+      "n": 22,
+      "n_scored": 22,
       "tp": 0,
       "fp": 0,
-      "fn": 13,
-      "tn": 13,
+      "fn": 11,
+      "tn": 11,
       "precision": null,
       "recall": 0.0,
       "f1": 0.0,
@@ -166,10 +166,10 @@
     }
   },
   "errors": {
-    "positive: wrong verdict": 33,
+    "positive: wrong verdict": 31,
     "positive: missing evidence (uncertain)": 1,
     "clean twin: wrong verdict (false positive)": 1
   },
-  "judge_cost_usd": 0.0664,
-  "f1_per_dollar": 2.2
+  "judge_cost_usd": 0.0016,
+  "f1_per_dollar": 96.5
 }

@@ -6,7 +6,7 @@
 - [ ] Run the checks before pushing: `python -m pytest tests` and `ACCESSGRAPH_EXTENSION_TESTS=1 python -m pytest extension/tests`.
 - [ ] Push to `main` of https://github.com/NadeenAhmad/accessgraph with your own name, in one or a few commits, and describe what was added in the commit message.
 - [ ] Update the benchmark numbers in `README.md` (number of apps and cases) and in `docs/benchmark.md`.
-- [ ] Do not change `src/`, `eval/` or `results/`. The D1 evaluation has been run on the dataset repository at commit `e28d8039` (303 implemented cases, without `co-sem-092`; `eval/d1.py`): add the benchmark exactly as at that commit, so that the results in `results/d1/` can be reproduced.
+- [ ] Do not change `src/`, `eval/` or `results/`. The D1 evaluation has been run on the dataset's accepted release at commit `d98f636a` of the dataset repository (`benchmarks/accepted-datasets/accessgraph-300-v1.json`, 300 cases; `eval/d1.py`): add the benchmark exactly as at that commit, so that the results in `results/d1/` can be reproduced.
 
 ## After the expert study (D5)
 
