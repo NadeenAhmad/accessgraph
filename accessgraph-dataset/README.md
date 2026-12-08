@@ -1,4 +1,4 @@
-# AccessGraph controlled SPA benchmark, release 1.0.0
+# AccessGraph controlled SPA benchmark, release 1.0.1
 
 This package contains the exact 300 researcher-accepted cases. The
 AccessGraph maintainer has confirmed permission to publish this finalized
@@ -7,6 +7,12 @@ dataset, including its media-dependent evidence, on the public
 screenshots, captions, narration, and associated semantic-context evidence.
 It does not grant a general redistribution license. The manifest's
 `redistribution_permission` field records the status at export.
+
+Release 1.0.1 makes the ground-truth rationales easier to read without changing
+case membership, expected judgments, captured evidence, taxonomy, or statistics.
+The researcher acceptance and production evaluation records still refer to the
+original 1.0.0 release; they do not hash the revised annotations. This release's
+annotation digest is recorded in dataset-manifest.json.
 
 ## Reading the data
 
