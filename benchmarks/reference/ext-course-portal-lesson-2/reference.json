@@ -1,0 +1,15 @@
+{
+  "schema_version": "1",
+  "media": {
+    "src": "/media/lesson-2.mp4"
+  },
+  "reference": {
+    "kind": "narration_transcript",
+    "language": "en",
+    "source": "generated_tts_script",
+    "exactness_claim": "Exact narration transcript",
+    "text": "In this lesson, we compare the mean and the median. The median is the middle value when the data are sorted. Use the median when the data contain extreme outliers. Each quiz in this module takes about ten minutes.",
+    "transcript_path": "narration-transcript.txt",
+    "provenance_path": "provenance.txt"
+  }
+}

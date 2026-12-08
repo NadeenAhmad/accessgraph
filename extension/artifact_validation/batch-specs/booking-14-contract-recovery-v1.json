@@ -1,0 +1,558 @@
+{
+  "schema_version": "booking-contract-recovery-batch-v1",
+  "status": "fixed-planning-cohort",
+  "application": "booking-scheduler",
+  "baseline": {
+    "commit": "e28d8039fe0302024ce367198ff7bf9a94296273",
+    "tree": "4f3676ee2de307e7042d1e09741ebf94d0fce72e",
+    "active_cases": 286,
+    "selected_manifests": 174,
+    "references": 54,
+    "graph_requirements": 35
+  },
+  "retained_source": {
+    "booking_git_tree": "517a65aadffcd65ae9a2f4e2197d657a3368db5c",
+    "preparation_root": "D:\\Thesis\\checkpoint-reviews\\accessgraph-booking-50-preparation-ce5a0a10-v1",
+    "scaled_batch_root": "D:\\Thesis\\checkpoint-reviews\\accessgraph-booking-50-scaled-batch-ce5a0a10-v3",
+    "scaled_batch_manifest_sha256": "0b3c6f13b75fad20d9121893520878d5b55d35cb7c632fd9f7c50a6d6076c33b",
+    "scaled_batch_tree_sha256": "def5a8221a6060633e1c44c30688b117fb09f01c134e7037f3e387bce00c8160"
+  },
+  "evidence_reference_convention": {
+    "run_path": "{preparation_root}/{work_subdirectory}/{clean_run|seeded_run}",
+    "candidate_recovery_path": "{run_path}/evaluation/seeded_recovery/{case_id}-{clean|seeded}/seeded_recovery_summary.json"
+  },
+  "case_count": 14,
+  "batches": {
+    "A": [
+      "bs-sem-128",
+      "bs-sem-129",
+      "bs-sem-130",
+      "bs-sem-119",
+      "bs-sem-138",
+      "bs-sem-140"
+    ],
+    "B": [
+      "bs-sem-118",
+      "bs-sem-133",
+      "bs-sem-134",
+      "bs-sem-159",
+      "bs-sem-161",
+      "bs-sem-162"
+    ],
+    "C": [
+      "bs-sem-115",
+      "bs-sem-124"
+    ]
+  },
+  "cases": [
+    {
+      "case_id": "bs-sem-128",
+      "application": "booking-scheduler",
+      "taxonomy": "form-label-mismatch",
+      "intended_mutation": "booking.schedule.date labelText: Appointment date -> Appointment time",
+      "semantic_effect_under_review": "The date input is named as a time input while retaining date purpose and type.",
+      "evidence": {
+        "work_subdirectory": "work/test_bs_sem_128_schedule_date_0",
+        "clean_run": "clean",
+        "seeded_run": "seeded",
+        "clean_recovery_sha256": "6e3ee723be530ca730c8de0d76933bd6aa52b03b4cc3fccd089f0cf4228c521f",
+        "seeded_recovery_sha256": "99707bf4fa8595f77becdf98c1aed71245e6404e1c685bfd15632a41bd453332"
+      },
+      "candidate_recovery": {
+        "candidate_id": "cand_e71cc6bbd05c",
+        "expected_clean": 0,
+        "expected_seeded": 1,
+        "observed_clean": 0,
+        "observed_seeded": 1,
+        "seeded_linked_elements": 1
+      },
+      "source_contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-128.json",
+        "sha256": "3268f772da2e2aecbfe7fdc59c120ff5047c0c030152dd7e68507a5666180f6b"
+      },
+      "technical_status": "technical-pass-pending-independent-review",
+      "semantic_assessment_status": "not-performed",
+      "approval_status": "not-created",
+      "graph_context": "not-required-state-local",
+      "technical_checkpoint": "A",
+      "known_blockers": []
+    },
+    {
+      "case_id": "bs-sem-129",
+      "application": "booking-scheduler",
+      "taxonomy": "form-label-mismatch",
+      "intended_mutation": "booking.details.phone labelText: Phone -> Email",
+      "semantic_effect_under_review": "The telephone input is named Email while a separate email input remains present.",
+      "evidence": {
+        "work_subdirectory": "work/test_bs_sem_129_phone_native_l0",
+        "clean_run": "clean",
+        "seeded_run": "seeded",
+        "clean_recovery_sha256": "8f33ce8f3ea1e4b7de98f4060e3ae4eb13452f593aa23bf1703e6e3c7b618bfb",
+        "seeded_recovery_sha256": "34ac34db2763e3abf11b81f835c9de4b7cf7dd47d65141f6e8ccc9a5a7ba9b5a"
+      },
+      "candidate_recovery": {
+        "candidate_id": "cand_5eb499566e81",
+        "expected_clean": 0,
+        "expected_seeded": 1,
+        "observed_clean": 0,
+        "observed_seeded": 1,
+        "seeded_linked_elements": 1
+      },
+      "source_contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-129.json",
+        "sha256": "3a00f78857313b0f08256fcebe243a84e827c3dcba4c5f55a6dc2d1b084d358a"
+      },
+      "technical_status": "technical-pass-pending-independent-review",
+      "semantic_assessment_status": "not-performed",
+      "approval_status": "not-created",
+      "graph_context": "not-required-state-local",
+      "technical_checkpoint": "A",
+      "known_blockers": []
+    },
+    {
+      "case_id": "bs-sem-130",
+      "application": "booking-scheduler",
+      "taxonomy": "form-label-mismatch",
+      "intended_mutation": "booking.details.accessibilityNeeds labelText: Accessibility needs -> Phone",
+      "semantic_effect_under_review": "The accessibility-needs textarea is named Phone while the genuine phone input remains present.",
+      "evidence": {
+        "work_subdirectory": "work/test_bs_sem_130_accessibility_0",
+        "clean_run": "clean",
+        "seeded_run": "seeded",
+        "clean_recovery_sha256": "9e240c19464269b77b1b63911151302c9825eb982ebf413e952d525e5b3b5d18",
+        "seeded_recovery_sha256": "f6ddd287780b26c5be5536bba789f35b0443d25ec0ce346a75c451f9a25dca8c"
+      },
+      "candidate_recovery": {
+        "candidate_id": "cand_ce0dbcb1b3a9",
+        "expected_clean": 0,
+        "expected_seeded": 1,
+        "observed_clean": 0,
+        "observed_seeded": 1,
+        "seeded_linked_elements": 1
+      },
+      "source_contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-130.json",
+        "sha256": "461042ea6a4f489234f8c63f5a43c7e90ff411b1134e4dbf653a341410f5dbcb"
+      },
+      "technical_status": "technical-pass-pending-independent-review",
+      "semantic_assessment_status": "not-performed",
+      "approval_status": "not-created",
+      "graph_context": "not-required-state-local",
+      "technical_checkpoint": "A",
+      "known_blockers": []
+    },
+    {
+      "case_id": "bs-sem-119",
+      "application": "booking-scheduler",
+      "taxonomy": "error-message-mismatch",
+      "intended_mutation": "booking.details.phone validationMessage: Phone is required. -> unrelated schedule prerequisite",
+      "semantic_effect_under_review": "The required empty phone control exposes an unrelated error through aria-describedby.",
+      "evidence": {
+        "work_subdirectory": "work/test_bs_sem_119_phone_required0",
+        "clean_run": "clean",
+        "seeded_run": "seeded",
+        "clean_recovery_sha256": "ea5e5d7244bbc95747ffcc988b704a32818566146ef7f55b85424d35eca259a8",
+        "seeded_recovery_sha256": "ab0048a3f9dd4702155e8a29e2d39912afa6985d274a0c85e1fc801d4b8d640e"
+      },
+      "candidate_recovery": {
+        "candidate_id": "cand_80db6e7a38f3",
+        "expected_clean": 0,
+        "expected_seeded": 1,
+        "observed_clean": 0,
+        "observed_seeded": 1,
+        "seeded_linked_elements": 2
+      },
+      "source_contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-119.json",
+        "sha256": "cc90731d730847f48760a6de5e12a793cc6bc21c5f4087386eefe5a7948e6af5"
+      },
+      "technical_status": "technical-pass-pending-independent-review",
+      "semantic_assessment_status": "not-performed",
+      "approval_status": "not-created",
+      "graph_context": "not-required-state-local",
+      "technical_checkpoint": "A",
+      "known_blockers": []
+    },
+    {
+      "case_id": "bs-sem-138",
+      "application": "booking-scheduler",
+      "taxonomy": "error-message-mismatch",
+      "intended_mutation": "booking.details.fullName validationMessage: Full name is required. -> Email is required.",
+      "semantic_effect_under_review": "The required empty full-name control exposes an Email error while a genuine email input remains present.",
+      "evidence": {
+        "work_subdirectory": "work/test_bs_sem_138_full_name_requ0",
+        "clean_run": "clean",
+        "seeded_run": "seeded",
+        "clean_recovery_sha256": "093ee5366d8ff13db17e5016cef45ea1f3d729f0b542ab318bf530dd80de7547",
+        "seeded_recovery_sha256": "5bd04da99b586f1bdfe58e95faf834851325017b36ac565dba86d6771d39ef3d"
+      },
+      "candidate_recovery": {
+        "candidate_id": "cand_376f42e763dc",
+        "expected_clean": 0,
+        "expected_seeded": 1,
+        "observed_clean": 0,
+        "observed_seeded": 1,
+        "seeded_linked_elements": 2
+      },
+      "source_contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-138.json",
+        "sha256": "52e26a81306087e0822b96771df26df8045b728a19b3c86fb1d60b4ed0073336"
+      },
+      "technical_status": "technical-pass-pending-independent-review",
+      "semantic_assessment_status": "not-performed",
+      "approval_status": "not-created",
+      "graph_context": "not-required-state-local",
+      "technical_checkpoint": "A",
+      "known_blockers": []
+    },
+    {
+      "case_id": "bs-sem-140",
+      "application": "booking-scheduler",
+      "taxonomy": "error-message-mismatch",
+      "intended_mutation": "booking.details.phone validationMessage: Phone is required. -> Phone is optional.",
+      "semantic_effect_under_review": "A required invalid empty phone control exposes an error that describes the field as optional.",
+      "evidence": {
+        "work_subdirectory": "work/test_bs_sem_140_empty_phone_re0",
+        "clean_run": "clean",
+        "seeded_run": "seeded",
+        "clean_recovery_sha256": "45284e17b7fa27cb4565b4bd556942fb81ce4a94fc51bcb781830f73156f67e5",
+        "seeded_recovery_sha256": "c0aa4efb5270c8e3a67f1234f3ddca699df9ce1388bbd1759f0d4ead2ab2a341"
+      },
+      "candidate_recovery": {
+        "candidate_id": "cand_ce13eee88b95",
+        "expected_clean": 0,
+        "expected_seeded": 1,
+        "observed_clean": 0,
+        "observed_seeded": 1,
+        "seeded_linked_elements": 2
+      },
+      "source_contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-140.json",
+        "sha256": "6fd736e4b659a397cdfeb1275b9b2b6c47725f269f82c8da287d0bb4ae2abfd0"
+      },
+      "technical_status": "technical-pass-pending-independent-review",
+      "semantic_assessment_status": "not-performed",
+      "approval_status": "not-created",
+      "graph_context": "not-required-state-local",
+      "technical_checkpoint": "A",
+      "known_blockers": []
+    },
+    {
+      "case_id": "bs-sem-118",
+      "application": "booking-scheduler",
+      "taxonomy": "heading-not-descriptive",
+      "intended_mutation": "booking.review.serviceHeading text: Service -> Date and time",
+      "semantic_effect_under_review": "The service-summary heading duplicates the date/time sibling's purpose.",
+      "evidence": {
+        "work_subdirectory": "work/test_bs_sem_118_review_service0",
+        "clean_run": "clean",
+        "seeded_run": "seeded",
+        "clean_recovery_sha256": "31354db3117c9c772880644c99f9f40816bf7d9b3bbfaeb4f927943e9a207a96",
+        "seeded_recovery_sha256": "6d51b79eae5cd13530f7af3cee57a6a030e8a84f146833f21ef24f2791388929"
+      },
+      "candidate_recovery": {
+        "candidate_id": "cand_206937b28eb9",
+        "expected_clean": 0,
+        "expected_seeded": 1,
+        "observed_clean": 0,
+        "observed_seeded": 1,
+        "seeded_linked_elements": 1
+      },
+      "source_contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-118.json",
+        "sha256": "871c1ee6c0bf461d0e11787a360385b288527033589c39e159ac189d9200ef85"
+      },
+      "technical_status": "draft-fail-deferred",
+      "semantic_assessment_status": "not-performed",
+      "approval_status": "not-created",
+      "graph_context": "not-required-state-local",
+      "technical_checkpoint": "B",
+      "known_blockers": [
+        "Existing provisional contract fails production isolation and has not been corrected in this checkpoint."
+      ]
+    },
+    {
+      "case_id": "bs-sem-133",
+      "application": "booking-scheduler",
+      "taxonomy": "heading-not-descriptive",
+      "intended_mutation": "booking.review.heading text: Review appointment -> Your appointment is confirmed",
+      "semantic_effect_under_review": "The unconfirmed review page heading prematurely claims confirmation.",
+      "evidence": {
+        "work_subdirectory": "work/test_bs_sem_133_review_heading0",
+        "clean_run": "clean",
+        "seeded_run": "seeded",
+        "clean_recovery_sha256": "0c505d08ca14c8ef06527497d9a5c128e88d710b837100dc7df4e45d69e912a0",
+        "seeded_recovery_sha256": "9ec81d6b89dd77067ed6601a696ef9d5de1b3532b299810d09960a92c453135c"
+      },
+      "candidate_recovery": {
+        "candidate_id": "cand_60e2eea4cb41",
+        "expected_clean": 0,
+        "expected_seeded": 1,
+        "observed_clean": 0,
+        "observed_seeded": 1,
+        "seeded_linked_elements": 1
+      },
+      "source_contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-133.json",
+        "sha256": "f6b6c15f4d8fd5deb7dacdb4fbb96b1d7b85adf74f3bc8ae8a7074043ee39c72"
+      },
+      "technical_status": "draft-fail-deferred",
+      "semantic_assessment_status": "not-performed",
+      "approval_status": "not-created",
+      "graph_context": "not-required-state-local",
+      "technical_checkpoint": "B",
+      "known_blockers": [
+        "Existing provisional contract fails production isolation and has not been corrected in this checkpoint."
+      ]
+    },
+    {
+      "case_id": "bs-sem-134",
+      "application": "booking-scheduler",
+      "taxonomy": "heading-not-descriptive",
+      "intended_mutation": "booking.help.directionsHeading text: Directions -> Email and phone",
+      "semantic_effect_under_review": "The directions section heading adopts the genuine contact sibling's purpose.",
+      "evidence": {
+        "work_subdirectory": "work/test_bs_sem_134_directions_hea0",
+        "clean_run": "clean",
+        "seeded_run": "seeded",
+        "clean_recovery_sha256": "a3f708f9e20b330811b9336c77b37714f44994f1f443008bf000d82bc74d09ae",
+        "seeded_recovery_sha256": "ff6c573ecc097b0a67f23f7f75ae1b3217c24fe52ab90e27b4ee7646f676c5ab"
+      },
+      "candidate_recovery": {
+        "candidate_id": "cand_74fd3d3ad87c",
+        "expected_clean": 0,
+        "expected_seeded": 1,
+        "observed_clean": 0,
+        "observed_seeded": 1,
+        "seeded_linked_elements": 1
+      },
+      "source_contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-134.json",
+        "sha256": "2a51e79840f1e6643535748414c95ea92efda351e5653c72c2cb44c56289cd04"
+      },
+      "technical_status": "draft-fail-deferred",
+      "semantic_assessment_status": "not-performed",
+      "approval_status": "not-created",
+      "graph_context": "not-required-state-local",
+      "technical_checkpoint": "B",
+      "known_blockers": [
+        "Existing provisional contract fails production isolation and has not been corrected in this checkpoint."
+      ]
+    },
+    {
+      "case_id": "bs-sem-159",
+      "application": "booking-scheduler",
+      "taxonomy": "lang-mismatch",
+      "intended_mutation": "booking.page.help lang: en -> de",
+      "semantic_effect_under_review": "The English Help page declares German as its document language.",
+      "evidence": {
+        "work_subdirectory": "work/test_bs_sem_159_help_page_decl0",
+        "clean_run": "clean",
+        "seeded_run": "seeded",
+        "clean_recovery_sha256": "cd0739bf33fdf87bc1ce06acae83c3892c34a22aede4a16713d5e216157f0833",
+        "seeded_recovery_sha256": "3e7c2529ad8f3586bf231b1e9d4f265f491bf9adc6303646ed5e42addc976db1"
+      },
+      "candidate_recovery": {
+        "candidate_id": "cand_b8c79c76f420",
+        "expected_clean": 0,
+        "expected_seeded": 1,
+        "observed_clean": 0,
+        "observed_seeded": 1,
+        "seeded_linked_elements": 1
+      },
+      "source_contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-159.json",
+        "sha256": "803d40bbf2c637e23c4e1edf85aeed292bc532f970d7c76355d370d12c55a25d"
+      },
+      "technical_status": "draft-insufficient-evidence-deferred",
+      "semantic_assessment_status": "not-performed",
+      "approval_status": "not-created",
+      "graph_context": "not-required-state-local",
+      "technical_checkpoint": "B",
+      "known_blockers": [
+        "Existing provisional contract is insufficient under production isolation and has not been corrected in this checkpoint."
+      ]
+    },
+    {
+      "case_id": "bs-sem-161",
+      "application": "booking-scheduler",
+      "taxonomy": "lang-mismatch",
+      "intended_mutation": "booking.page.details lang: en -> de",
+      "semantic_effect_under_review": "The English Details page declares German as its document language.",
+      "evidence": {
+        "work_subdirectory": "work/test_bs_sem_161_details_page_d0",
+        "clean_run": "clean",
+        "seeded_run": "seeded",
+        "clean_recovery_sha256": "2cbdea0d2fa4be86beea395e147ada2e6f032d34d181974455719f2c5eb1c03b",
+        "seeded_recovery_sha256": "e0a170cb799863a5709bfe05bfb27952d22794bca30d64839018b986ae88138b"
+      },
+      "candidate_recovery": {
+        "candidate_id": "cand_b8c79c76f420",
+        "expected_clean": 0,
+        "expected_seeded": 1,
+        "observed_clean": 0,
+        "observed_seeded": 1,
+        "seeded_linked_elements": 1
+      },
+      "source_contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-161.json",
+        "sha256": "242122633eddf83130abf0d176cd9cb94a75309d3690b4d833a639e56854b937"
+      },
+      "technical_status": "draft-insufficient-evidence-deferred",
+      "semantic_assessment_status": "not-performed",
+      "approval_status": "not-created",
+      "graph_context": "not-required-state-local",
+      "technical_checkpoint": "B",
+      "known_blockers": [
+        "Existing provisional contract is insufficient under production isolation and has not been corrected in this checkpoint."
+      ]
+    },
+    {
+      "case_id": "bs-sem-162",
+      "application": "booking-scheduler",
+      "taxonomy": "lang-mismatch",
+      "intended_mutation": "booking.page.review lang: en -> fr",
+      "semantic_effect_under_review": "The English Review page declares French as its document language.",
+      "evidence": {
+        "work_subdirectory": "work/test_bs_sem_162_review_page_de0",
+        "clean_run": "clean",
+        "seeded_run": "seeded",
+        "clean_recovery_sha256": "69fafeff4ab2dedab58d05cb2087bd692235c8a88a9c061d3a3e3c36485bce1c",
+        "seeded_recovery_sha256": "55e9e1b823c4e68d18c9437479d5083f668b6132a4faed895db9a6dc0f1d287e"
+      },
+      "candidate_recovery": {
+        "candidate_id": "cand_b8c79c76f420",
+        "expected_clean": 0,
+        "expected_seeded": 1,
+        "observed_clean": 0,
+        "observed_seeded": 1,
+        "seeded_linked_elements": 1
+      },
+      "source_contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-162.json",
+        "sha256": "42a9c935d6f506e8dc806a10cd4f21f612c5d8f788727eec74500c4b9977006a"
+      },
+      "technical_status": "draft-insufficient-evidence-deferred",
+      "semantic_assessment_status": "not-performed",
+      "approval_status": "not-created",
+      "graph_context": "not-required-state-local",
+      "technical_checkpoint": "B",
+      "known_blockers": [
+        "Existing provisional contract is insufficient under production isolation and has not been corrected in this checkpoint."
+      ]
+    },
+    {
+      "case_id": "bs-sem-115",
+      "application": "booking-scheduler",
+      "taxonomy": "link-text-mismatch",
+      "intended_mutation": "booking.review.changeAppointment activationTargetRoute: /schedule -> /services",
+      "semantic_effect_under_review": "The Change appointment link activates an unrelated Services destination.",
+      "evidence": {
+        "work_subdirectory": "work/test_bs_sem_115_review_link_re0",
+        "clean_run": "clean",
+        "seeded_run": "seeded",
+        "clean_recovery_sha256": "ea340ad2cf72c09f621bc5bf524f768f5c05bb10c8987a272872d7da8724c7ec",
+        "seeded_recovery_sha256": "e926fc4c2482c4b2c497d3fc24f5de9307b45f197d8a092d0ce34ea7355fa91a"
+      },
+      "candidate_recovery": {
+        "candidate_id": "cand_45c7c1baf58a",
+        "expected_clean": 0,
+        "expected_seeded": 1,
+        "observed_clean": 0,
+        "observed_seeded": 1,
+        "seeded_linked_elements": 1
+      },
+      "source_contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-115.json",
+        "sha256": "322d45cf6e4be546f213328fcc5a1fdc690776264f0d50acddf5ed6745b4d291"
+      },
+      "technical_status": "draft-insufficient-evidence-deferred",
+      "semantic_assessment_status": "not-performed",
+      "approval_status": "not-created",
+      "graph_context": "required-clean-review-to-schedule-and-seeded-review-to-services",
+      "technical_checkpoint": "C",
+      "known_blockers": [
+        "Graph-dependent contract requires separate correction and production graph validation."
+      ]
+    },
+    {
+      "case_id": "bs-sem-124",
+      "application": "booking-scheduler",
+      "taxonomy": "button-label-mismatch",
+      "intended_mutation": "booking.review.confirmButton activationTargetRoute: /confirmation -> /details",
+      "semantic_effect_under_review": "Confirm booking activates an unconfirmed Details destination instead of Confirmation.",
+      "evidence": {
+        "work_subdirectory": "work/test_bs_sem_124_confirm_button0",
+        "clean_run": "clean",
+        "seeded_run": "seeded",
+        "clean_recovery_sha256": "8fb702d1a1c414210f1b317e5010c666fae2cfc789d7f02f6c0e5a9b23c6d5d4",
+        "seeded_recovery_sha256": "b5c6c925c1c45b491ed8df61005d0a654c55526172148226ee47d08071dd5446"
+      },
+      "candidate_recovery": {
+        "candidate_id": "cand_d09e1c6c32d1",
+        "expected_clean": 0,
+        "expected_seeded": 1,
+        "observed_clean": 0,
+        "observed_seeded": 1,
+        "seeded_linked_elements": 1
+      },
+      "source_contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-124.json",
+        "sha256": "03dd5dc6f902b264bfa7e8daf342cd8b3912e42111554e715abd5a586f4e67bc"
+      },
+      "technical_status": "draft-insufficient-evidence-deferred",
+      "semantic_assessment_status": "not-performed",
+      "approval_status": "not-created",
+      "graph_context": "required-clean-review-to-confirmation-and-seeded-review-to-details",
+      "technical_checkpoint": "C",
+      "known_blockers": [
+        "Graph-dependent contract requires separate correction and production graph validation.",
+        "Draft clean expected_canonical_state is an empty string and must become schema-consistent null during Batch C work."
+      ]
+    }
+  ],
+  "reserves": [
+    {
+      "case_id": "bs-sem-160",
+      "status": "not-reserve-ready",
+      "reason": "Longest language workflow; canonical confirmation state remains unresolved."
+    },
+    {
+      "case_id": "bs-sem-139",
+      "status": "not-reserve-ready",
+      "reason": "Error wording has a competing interpretation."
+    },
+    {
+      "case_id": "bs-sem-116",
+      "status": "not-reserve-ready",
+      "reason": "Seeded evidence is incomplete."
+    },
+    {
+      "case_id": "co-sem-092",
+      "status": "excluded",
+      "reason": "Normative ambiguity remains unresolved; the case is not reserve-ready."
+    }
+  ],
+  "required_gates": [
+    "accepted-technical-contract",
+    "independent-technical-review",
+    "semantic-assessment",
+    "independent-semantic-review",
+    "formal-approval-preparation",
+    "authoritative-approval",
+    "prospective-production-validation",
+    "activation-and-post-activation-validation"
+  ],
+  "substitution_policy": "No reserve substitution is automatic; any membership change requires a separately reviewed cohort revision.",
+  "projected_if_all_fourteen_pass": {
+    "active_cases": 300,
+    "selected_manifests": 188,
+    "references": 54,
+    "graph_requirements": 37,
+    "new_graph_requirement_cases": [
+      "bs-sem-115",
+      "bs-sem-124"
+    ]
+  },
+  "planning_boundary": "This specification is not a semantic assessment, approval, active-policy selection, or validation-results record."
+}

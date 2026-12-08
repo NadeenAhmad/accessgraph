@@ -1,5 +1,12 @@
-function subject(id, testId, description) {
-  return Object.freeze({ id, testId, description });
+function subject(id, testId, description, validationTargetTestId = undefined) {
+  return Object.freeze({
+    id,
+    testId,
+    description,
+    ...(validationTargetTestId === undefined
+      ? {}
+      : { validationTargetTestId }),
+  });
 }
 
 export const BOOKING_SUBJECTS = Object.freeze({
@@ -18,24 +25,33 @@ export const BOOKING_SUBJECTS = Object.freeze({
       "booking.page.details",
       "route-details",
       "Customer-details route page and document title.",
+      "document-title",
     ),
     review: subject(
       "booking.page.review",
       "route-review",
       "Appointment-review route page and document title.",
+      "document-title",
     ),
     confirmation: subject(
       "booking.page.confirmation",
       "route-confirmation",
       "Booking-confirmation route page and document title.",
+      "document-title",
     ),
     help: subject(
       "booking.page.help",
       "route-help",
       "Help and policies route page and document title.",
+      "document-title",
     ),
   }),
   navigation: Object.freeze({
+    general: subject(
+      "booking.navigation.general",
+      "general-navigation",
+      "General application navigation landmark.",
+    ),
     help: subject(
       "booking.navigation.help",
       null,
@@ -85,6 +101,11 @@ export const BOOKING_SUBJECTS = Object.freeze({
     ),
   }),
   services: Object.freeze({
+    region: subject(
+      "booking.services.region",
+      "service-selection-region",
+      "Service-selection region containing provider context and service controls.",
+    ),
     heading: subject(
       "booking.services.heading",
       null,
@@ -231,6 +252,11 @@ export const BOOKING_SUBJECTS = Object.freeze({
     ),
   }),
   review: Object.freeze({
+    summaryAside: subject(
+      "booking.review.summaryAside",
+      "review-booking-summary-aside",
+      "Review-page complementary landmark containing the current booking summary.",
+    ),
     heading: subject(
       "booking.review.heading",
       null,

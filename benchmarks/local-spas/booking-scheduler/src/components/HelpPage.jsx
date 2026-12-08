@@ -4,6 +4,12 @@ import { BOOKING_PROVIDER } from "../data/fixtures.js";
 import { ProviderDetails } from "./ProviderDetails.jsx";
 
 export function HelpPage({ benchmarkEffects }) {
+  const directionsHeading = getBookingEffect(
+    benchmarkEffects,
+    BOOKING_SUBJECTS.help.directionsHeading.id,
+    "text",
+    "Directions",
+  );
   const cancellationPolicyLang = getBookingEffect(
     benchmarkEffects,
     BOOKING_SUBJECTS.help.cancellationPolicy.id,
@@ -72,7 +78,7 @@ export function HelpPage({ benchmarkEffects }) {
       </section>
 
       <section className="help-section" id="directions">
-        <h2>Directions</h2>
+        <h2>{directionsHeading}</h2>
         <p>
           <strong>{BOOKING_PROVIDER.name}</strong>
           <br />

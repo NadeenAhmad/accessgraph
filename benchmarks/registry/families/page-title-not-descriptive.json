@@ -331,6 +331,465 @@
         }
       ],
       "validation_approach": "Run the Checkout co-sem-121 focused acquisition through Address to Payment, inspect page-title evidence on the Payment state, build page-title-not-descriptive candidates, and match the page candidate with title Review | Brightlane Checkout on route /checkout/payment while the Payment heading, form, checkout progress, and Continue to review action remain unchanged."
+    },
+    {
+      "variant_id": "bs-sem-147",
+      "why_semantic": "Help & policies is the correct title for Booking's Help resource, but the saved /details route, Booking details h1, Customer details form, required customer inputs, selected appointment summary, current Details progress state, and Continue to review action establish that the current page collects booking details rather than presenting help content.",
+      "seeded_behavior": "On canonical Details state BS-S003, keep the route, h1, customer form labels and controls, validation behavior, selected appointment summary, progress state, continuation action, navigation, language, and behavior unchanged but change only the document title to Help & policies | Booking Scheduler Benchmark.",
+      "expected_candidate": {
+        "candidate_type": "page-title-not-descriptive",
+        "selection_reason": "page_title_with_route_and_content_context",
+        "type": "page-title-not-descriptive",
+        "title": "Help & policies | Booking Scheduler Benchmark",
+        "route": "/details",
+        "primary_heading": "Booking details"
+      },
+      "baseline_behavior": "Canonical Details state BS-S003 uses document title Booking details | Booking Scheduler Benchmark and presents the Booking details h1, Customer details form, required Full name, Email, and Phone controls, selected appointment summary, current Details progress state, and Continue to review action.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-147",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_evidence": {
+        "bucket": "page",
+        "primary_evidence_key": "page",
+        "attributes": {
+          "title": "Help & policies | Booking Scheduler Benchmark"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "page": {
+              "title": "Help & policies | Booking Scheduler Benchmark",
+              "document_lang": "en",
+              "html_lang": "en"
+            }
+          },
+          "supporting": {
+            "route": "/details",
+            "headings": [
+              {
+                "level": 1,
+                "text": "Booking details"
+              },
+              {
+                "level": 2,
+                "text": "Booking progress"
+              },
+              {
+                "level": 2,
+                "text": "Customer details"
+              },
+              {
+                "level": 2,
+                "text": "Booking summary"
+              }
+            ],
+            "buttons": [
+              {
+                "tag": "button",
+                "type": "submit",
+                "text": "Continue to review",
+                "accessible_name": "Continue to review",
+                "disabled": false,
+                "visible": true
+              }
+            ],
+            "form_controls": [
+              {
+                "tag": "input",
+                "type": "text",
+                "name": "fullName",
+                "id": "details-fullName",
+                "label": "Full nameRequired",
+                "accessible_name": "Full nameRequired",
+                "autocomplete": "name",
+                "required": true,
+                "has_value": false
+              },
+              {
+                "tag": "input",
+                "type": "email",
+                "name": "email",
+                "id": "details-email",
+                "label": "EmailRequired",
+                "accessible_name": "EmailRequired",
+                "autocomplete": "email",
+                "required": true,
+                "has_value": false
+              },
+              {
+                "tag": "input",
+                "type": "tel",
+                "name": "phone",
+                "id": "details-phone",
+                "label": "PhoneRequired",
+                "accessible_name": "PhoneRequired",
+                "autocomplete": "tel",
+                "required": true,
+                "has_value": false
+              }
+            ],
+            "landmarks": [
+              {
+                "tag": "aside",
+                "accessible_name": "Current booking summary",
+                "aria_label": "Current booking summary",
+                "text_sample": "Booking summary Service Consultation Duration 30 minutes Date June 16, 2026 Time 09:00",
+                "visible": true
+              }
+            ],
+            "body_text_sample": "AccessGraph local SPA benchmark Booking Scheduler Help & policies Booking details Enter required customer details for the selected appointment. Booking progress Service Completed Schedule Completed Details Current step Review Not available Confirmation Not available Back to schedule Customer details Enter local fixture customer details for this benchmark booking. Full name REQUIRED Email REQUIRED Phone REQUIRED Notes OPTIONAL Accessibility needs OPTIONAL Share accessibility needs, preparation no"
+          }
+        },
+        "context": {
+          "route": "/details",
+          "benchmark_state_id": "BS-S003",
+          "expected_visible_heading": "Booking details",
+          "expected_customer_form_context": "The Customer details form exposes required Full name, Email, and Phone controls and an enabled Continue to review action.",
+          "expected_selected_appointment": "The named Current booking summary landmark contains Consultation, June 16, 2026, and 09:00."
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "BS-S003 /details Booking details",
+      "mutation_targets": [
+        {
+          "subject": "booking.page.details",
+          "mutation_property": "documentTitle"
+        }
+      ],
+      "candidate_type": "page-title-not-descriptive",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "BS-S003"
+        ],
+        "routes": [
+          "/details"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/page-titled",
+          "criterion": "2.4.2 Page Titled"
+        }
+      ],
+      "validation_approach": "Acquire equivalent clean and booking-bs-sem-147 runs through the canonical Booking workflow to BS-S003, verify title-only DOM isolation and unchanged AX, visible content, screenshot, customer-form controls and validation, selected appointment summary, progress state, and continuation behavior, build page-title-not-descriptive candidates with structured form, action, and landmark evidence, and recover only the seeded /details candidate whose Help title conflicts with the complete Booking details context.",
+      "distinct_from": {
+        "variant_id": "bs-sem-150",
+        "reason": "bs-sem-147 places the genuine Help title on the customer-details form, while bs-sem-150 places a scheduling title on the genuine Help page; bs-sem-148 and bs-sem-149 target later Review and Confirmation states."
+      }
+    },
+    {
+      "variant_id": "bs-sem-148",
+      "why_semantic": "Booking confirmed is the correct title for the completed Confirmation page, but the saved /review route, Review appointment h1, explicit pending-confirmation notice, appointment and customer summaries, and available Confirm booking action establish that confirmation has not occurred yet.",
+      "seeded_behavior": "On canonical Review state BS-S004, keep the route, h1, progress state, pending-confirmation notice, appointment and customer summaries, final confirmation action, navigation, language, and behavior unchanged but change only the document title to Booking confirmed | Booking Scheduler Benchmark.",
+      "expected_candidate": {
+        "candidate_type": "page-title-not-descriptive",
+        "selection_reason": "page_title_with_route_and_content_context",
+        "type": "page-title-not-descriptive",
+        "title": "Booking confirmed | Booking Scheduler Benchmark",
+        "route": "/review",
+        "primary_heading": "Review appointment"
+      },
+      "baseline_behavior": "Canonical Review state BS-S004 uses document title Review appointment | Booking Scheduler Benchmark and presents the Review appointment h1, an explicit notice that no appointment has been confirmed, the selected appointment and customer details, and the Confirm booking action.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-148",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_evidence": {
+        "bucket": "page",
+        "primary_evidence_key": "page",
+        "attributes": {
+          "title": "Booking confirmed | Booking Scheduler Benchmark"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "page": {
+              "title": "Booking confirmed | Booking Scheduler Benchmark",
+              "document_lang": "en",
+              "html_lang": "en"
+            }
+          },
+          "supporting": {
+            "route": "/review",
+            "headings": [
+              {
+                "level": 1,
+                "text": "Review appointment"
+              },
+              {
+                "level": 2,
+                "text": "Booking progress"
+              },
+              {
+                "level": 2,
+                "text": "Review appointment details"
+              },
+              {
+                "level": 3,
+                "text": "Service"
+              },
+              {
+                "level": 3,
+                "text": "Date and time"
+              },
+              {
+                "level": 3,
+                "text": "Customer details"
+              },
+              {
+                "level": 3,
+                "text": "Clinic and location"
+              },
+              {
+                "level": 2,
+                "text": "Booking summary"
+              }
+            ],
+            "buttons": [
+              {
+                "tag": "button",
+                "type": "button",
+                "text": "Confirm booking",
+                "accessible_name": "Confirm booking",
+                "disabled": false,
+                "visible": true
+              }
+            ],
+            "body_text_sample": "AccessGraph local SPA benchmark Booking Scheduler Help & policies Review appointment Review the selected appointment and submitted customer details. Booking progress Service Completed Schedule Completed Details Completed Review Current step Confirmation Not available Review appointment details Review only. No appointment has been confirmed yet. Service Name Consultation Duration 30 minutes Change service Date and time Date June 16, 2026 Time 09:00 Change appointment Customer details Full name Jo"
+          }
+        },
+        "context": {
+          "route": "/review",
+          "benchmark_state_id": "BS-S004",
+          "expected_visible_heading": "Review appointment",
+          "expected_pending_context": "The explicit review-only notice says no appointment has been confirmed yet, canonical appointment and customer summaries remain visible, and an enabled Confirm booking button is available."
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "BS-S004 /review Review appointment",
+      "mutation_targets": [
+        {
+          "subject": "booking.page.review",
+          "mutation_property": "documentTitle"
+        }
+      ],
+      "candidate_type": "page-title-not-descriptive",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "BS-S004"
+        ],
+        "routes": [
+          "/review"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/page-titled",
+          "criterion": "2.4.2 Page Titled"
+        }
+      ],
+      "validation_approach": "Acquire equivalent clean and booking-bs-sem-148 runs through the canonical Booking workflow to BS-S004, verify title-only DOM isolation and unchanged AX, visible content, screenshot, pending-confirmation notice, appointment data, customer data, and final confirmation action, build page-title-not-descriptive candidates with structured action evidence, and recover only the seeded /review candidate whose confirmation title conflicts with the complete Review context.",
+      "distinct_from": {
+        "variant_id": "bs-sem-133",
+        "reason": "bs-sem-148 changes only document metadata while bs-sem-133 changes the visible Review appointment details h2."
+      }
+    },
+    {
+      "variant_id": "bs-sem-149",
+      "why_semantic": "Confirm booking is the pending final action on the preceding Review page, but the saved /confirmation route, Booking confirmed h1, explicit completion message, immutable booking reference, completed progress state, confirmed appointment details, and Book another appointment action establish that final confirmation has already occurred.",
+      "seeded_behavior": "On the route-only Confirmation acquisition, keep the route, h1, completed progress state, successful confirmation message, booking reference, appointment and customer details, support links, Book another appointment action, navigation, language, and behavior unchanged but change only the document title to Confirm booking | Booking Scheduler Benchmark.",
+      "expected_candidate": {
+        "candidate_type": "page-title-not-descriptive",
+        "selection_reason": "page_title_with_route_and_content_context",
+        "type": "page-title-not-descriptive",
+        "title": "Confirm booking | Booking Scheduler Benchmark",
+        "route": "/confirmation",
+        "primary_heading": "Booking confirmed"
+      },
+      "baseline_behavior": "The /confirmation route uses document title Booking confirmed | Booking Scheduler Benchmark and presents the Booking confirmed h1, completed progress state, explicit successful confirmation message, immutable booking reference, appointment and customer details, and Book another appointment action.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-149",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_evidence": {
+        "bucket": "page",
+        "primary_evidence_key": "page",
+        "attributes": {
+          "title": "Confirm booking | Booking Scheduler Benchmark"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "page": {
+              "title": "Confirm booking | Booking Scheduler Benchmark",
+              "document_lang": "en",
+              "html_lang": "en"
+            }
+          },
+          "supporting": {
+            "route": "/confirmation",
+            "headings": [
+              {
+                "level": 1,
+                "text": "Booking confirmed"
+              },
+              {
+                "level": 2,
+                "text": "Booking progress"
+              },
+              {
+                "level": 2,
+                "text": "Your appointment is confirmed"
+              },
+              {
+                "level": 3,
+                "text": "Confirmed booking"
+              },
+              {
+                "level": 3,
+                "text": "Contact details"
+              },
+              {
+                "level": 3,
+                "text": "Clinic and location"
+              }
+            ],
+            "buttons": [
+              {
+                "tag": "button",
+                "type": "button",
+                "text": "Book another appointment",
+                "accessible_name": "Book another appointment",
+                "disabled": false,
+                "visible": true
+              }
+            ],
+            "body_text_sample": "AccessGraph local SPA benchmark Booking Scheduler Help & policies Booking confirmed View the completed appointment and booking reference. Booking progress Service Completed Schedule Completed Details Completed Review Completed Confirmation Current step Your appointment is confirmed Your booking is complete. A confirmation has been prepared for the contact details below. Confirmed booking Reference BKG-20260616-0900-CONSULTATION Service Consultation Duration 30 minutes Date June 16, 2026 Time 09:"
+          }
+        },
+        "context": {
+          "route": "/confirmation",
+          "expected_visible_heading": "Booking confirmed",
+          "expected_completed_context": "The page explicitly says the booking is complete, exposes immutable reference BKG-20260616-0900-CONSULTATION and confirmed appointment data, marks Confirmation as the current completed workflow step, and offers Book another appointment rather than a pending confirmation action."
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "/confirmation Booking confirmed (route-only acquisition; no canonical state ID)",
+      "mutation_targets": [
+        {
+          "subject": "booking.page.confirmation",
+          "mutation_property": "documentTitle"
+        }
+      ],
+      "candidate_type": "page-title-not-descriptive",
+      "expected_state": {
+        "routes": [
+          "/confirmation"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/page-titled",
+          "criterion": "2.4.2 Page Titled"
+        }
+      ],
+      "validation_approach": "Acquire equivalent clean and booking-bs-sem-149 runs through the Booking workflow to the route-only Confirmation page, verify title-only DOM isolation and unchanged AX, visible content, screenshot, successful confirmation message, booking reference, completed progress, appointment data, and Book another appointment action, build page-title-not-descriptive candidates with structured action evidence, and recover only the seeded /confirmation candidate whose pending-action title conflicts with the completed booking context.",
+      "distinct_from": {
+        "variant_id": "bs-sem-148",
+        "reason": "bs-sem-148 places a completed-state title on the still-pending Review page, while bs-sem-149 places the pending final action title on the already-completed Confirmation page."
+      }
+    },
+    {
+      "variant_id": "bs-sem-150",
+      "why_semantic": "Schedule appointment is the correct title for Booking's scheduling route, but the saved /help route, Help & policies h1, complete Help heading outline, clinic details, policy text, and support guidance establish that the current page is a Help resource with no scheduling controls.",
+      "seeded_behavior": "On the Help route, keep the route, h1, clinic information, cancellation and rescheduling policies, preparation guidance, contact details, directions, links, navigation, language, and behavior unchanged but change only the document title to Schedule appointment | Booking Scheduler Benchmark.",
+      "expected_candidate": {
+        "candidate_type": "page-title-not-descriptive",
+        "selection_reason": "page_title_with_route_and_content_context",
+        "type": "page-title-not-descriptive",
+        "title": "Schedule appointment | Booking Scheduler Benchmark",
+        "route": "/help",
+        "primary_heading": "Help & policies"
+      },
+      "baseline_behavior": "The /help route uses document title Help & policies | Booking Scheduler Benchmark and presents the Help & policies h1, clinic information, policies, preparation guidance, contact details, and directions.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-150",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_evidence": {
+        "bucket": "page",
+        "primary_evidence_key": "page",
+        "attributes": {
+          "title": "Schedule appointment | Booking Scheduler Benchmark"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "page": {
+              "title": "Schedule appointment | Booking Scheduler Benchmark",
+              "document_lang": "en",
+              "html_lang": "en"
+            }
+          },
+          "supporting": {
+            "route": "/help",
+            "headings": [
+              {
+                "level": 1,
+                "text": "Help & policies"
+              },
+              {
+                "level": 2,
+                "text": "Clinic information"
+              },
+              {
+                "level": 2,
+                "text": "Cancellation policy"
+              },
+              {
+                "level": 2,
+                "text": "Rescheduling"
+              },
+              {
+                "level": 2,
+                "text": "Preparing for your appointment"
+              },
+              {
+                "level": 2,
+                "text": "Contact"
+              },
+              {
+                "level": 2,
+                "text": "Directions"
+              }
+            ],
+            "body_text_sample": "AccessGraph local SPA benchmark Booking Scheduler Help & policies Help & policies Find clinic details, appointment policies, preparation guidance, and directions. Clinic information Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Cancellation policy Contact the clinic at least 24 hours before your appointment if you need to cancel. Late cancellations may require a new booking. Rescheduling Contact the clinic before your appointment. Staff will help you choose another available dat"
+          }
+        },
+        "context": {
+          "route": "/help",
+          "expected_visible_heading": "Help & policies",
+          "expected_help_context": "Clinic information, cancellation and rescheduling policies, preparation guidance, contact details, and directions are visible; no scheduling controls are present."
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "/help Help and policies (route-only acquisition; no canonical state ID)",
+      "mutation_targets": [
+        {
+          "subject": "booking.page.help",
+          "mutation_property": "documentTitle"
+        }
+      ],
+      "candidate_type": "page-title-not-descriptive",
+      "expected_state": {
+        "routes": [
+          "/help"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/page-titled",
+          "criterion": "2.4.2 Page Titled"
+        }
+      ],
+      "validation_approach": "Directly acquire the clean and booking-bs-sem-150 Help routes without a canonical state ID, verify title-only DOM isolation and unchanged AX/visible content, build page-title-not-descriptive candidates, and recover only the /help candidate whose exact scheduling title conflicts with the enforced Help heading outline and body context."
     }
   ]
 }

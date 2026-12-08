@@ -531,6 +531,614 @@
         }
       ],
       "validation_approach": "Run the Checkout co-sem-118 focused acquisition, navigate through the real UI to Shipping address, inspect landmark evidence on CO-S003, and match only the address-totals aside by its stable test ID, complementary role, Shipping details accessible name, and contained Cart summary/order-total text. Confirm the clean totals landmark, the genuine Shipping details form region, and the co-sem-117 progress-landmark case do not satisfy the expectation."
+    },
+    {
+      "variant_id": "bs-sem-141",
+      "seeded_behavior": "On the initial Services route, keep the header general-navigation landmark as a native nav containing only the unchanged Help & policies link, but change its aria-label and computed accessible name from General navigation to Booking progress. Keep the separate Booking progress navigation, workflow steps, current-step semantics, and all behavior unchanged.",
+      "expected_candidate": {
+        "candidate_type": "landmark-purpose-mismatch",
+        "selection_reason": "visible_landmark_with_role_and_context_evidence",
+        "type": "landmark-purpose-mismatch",
+        "selector_hint": "[data-testid=\"general-navigation\"]",
+        "tag": "nav",
+        "accessible_name": "Booking progress",
+        "aria_label": "Booking progress"
+      },
+      "baseline_behavior": "On the initial Services route, the header general-navigation landmark is named General navigation and contains the Help & policies application link, while a separate navigation named Booking progress contains the booking workflow steps.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-141",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "helpful_not_required",
+      "expected_evidence": {
+        "selector_hint": "[data-testid=\"general-navigation\"]",
+        "attributes": {
+          "tag": "nav",
+          "text": "Help & policies",
+          "accessible_name": "Booking progress",
+          "aria_label": "Booking progress"
+        },
+        "bucket": "landmarks",
+        "primary_evidence_key": "landmark",
+        "candidate_evidence": {
+          "primary": {
+            "landmark": {
+              "tag": "nav",
+              "text": "Help & policies",
+              "text_sample": "Help & policies",
+              "accessible_name": "Booking progress",
+              "aria_label": "Booking progress"
+            }
+          },
+          "supporting": {
+            "page": {
+              "title": "Select service | Booking Scheduler Benchmark"
+            },
+            "landmark_identity_v1": {
+              "schema_version": "landmark_identity_v1",
+              "tag": "nav",
+              "possible_exposed_role": "navigation",
+              "accessible_name": "Booking progress",
+              "label_source": "aria-label",
+              "aria_label": "Booking progress"
+            },
+            "landmark_scoped_content_v1": {
+              "schema_version": "landmark_scoped_content_v1",
+              "label_text": "Booking progress",
+              "contained_content_excerpt": "Help & policies",
+              "contained_links": [
+                {
+                  "kind": "link",
+                  "bucket": "links",
+                  "tag": "a",
+                  "text": "Help & policies"
+                }
+              ],
+              "content_counts": {
+                "links": 1
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/services",
+          "document_title": "Select service | Booking Scheduler Benchmark",
+          "implicit_role": "navigation",
+          "contained_links": "Help & policies link href /help.",
+          "neighboring_progress_landmark": "A separate navigation named Booking progress contains Service Current step, Schedule Available, Details Not available, Review Not available, and Confirmation Not available.",
+          "actual_purpose": "General application navigation"
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "BS-S001 /services Select service",
+      "mutation_targets": [
+        {
+          "subject": "booking.navigation.general",
+          "mutation_property": "accessibleName"
+        }
+      ],
+      "candidate_type": "landmark-purpose-mismatch",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "BS-S001"
+        ],
+        "routes": [
+          "/services"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+          "criterion": "1.3.1 Info and Relationships"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        }
+      ],
+      "validation_approach": "Run equivalent clean and booking-bs-sem-141 initial Services acquisitions, verify only the header general-navigation landmark name changes from General navigation to Booking progress, retain its native nav role, stable identity, scoped Help & policies link, route, title, sibling Booking progress navigation, workflow state, and behavior, and recover only the seeded general-navigation candidate."
+    },
+    {
+      "variant_id": "bs-sem-142",
+      "seeded_behavior": "After selecting Consultation and reaching Schedule, keep the Booking progress landmark as a native nav containing the unchanged Service, Schedule, Details, Review, and Confirmation workflow steps, but change its aria-label and computed accessible name from Booking progress to Help & policies. Keep Schedule current, Service completed, the remaining availability states, all links, and all navigation behavior unchanged.",
+      "expected_candidate": {
+        "candidate_type": "landmark-purpose-mismatch",
+        "selection_reason": "visible_landmark_with_role_and_context_evidence",
+        "type": "landmark-purpose-mismatch",
+        "selector_hint": "[data-testid=\"booking-progress\"]",
+        "tag": "nav",
+        "accessible_name": "Help & policies",
+        "aria_label": "Help & policies"
+      },
+      "baseline_behavior": "On the Schedule route, the native navigation named Booking progress contains the five booking workflow steps, identifies Schedule as the current step, and provides a link back to completed Service, while the separate general navigation contains the genuine Help & policies link.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-142",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_evidence": {
+        "selector_hint": "[data-testid=\"booking-progress\"]",
+        "attributes": {
+          "tag": "nav",
+          "text": "Booking progress Service Completed Schedule Current step Details Not available Review Not available Confirmation Not available",
+          "accessible_name": "Help & policies",
+          "aria_label": "Help & policies"
+        },
+        "bucket": "landmarks",
+        "primary_evidence_key": "landmark",
+        "candidate_evidence": {
+          "primary": {
+            "landmark": {
+              "tag": "nav",
+              "text": "Booking progress Service Completed Schedule Current step Details Not available Review Not available Confirmation Not available",
+              "text_sample": "Booking progress Service Completed Schedule Current step Details Not available Review Not available Confirmation Not available",
+              "accessible_name": "Help & policies",
+              "aria_label": "Help & policies"
+            }
+          },
+          "supporting": {
+            "page": {
+              "title": "Schedule appointment | Booking Scheduler Benchmark"
+            },
+            "landmark_identity_v1": {
+              "schema_version": "landmark_identity_v1",
+              "tag": "nav",
+              "possible_exposed_role": "navigation",
+              "accessible_name": "Help & policies",
+              "label_source": "aria-label",
+              "aria_label": "Help & policies"
+            },
+            "landmark_scoped_content_v1": {
+              "schema_version": "landmark_scoped_content_v1",
+              "label_text": "Help & policies",
+              "contained_content_excerpt": "Booking progress Service Completed Schedule Current step Details Not available Review Not available Confirmation Not available Booking progress Service",
+              "contained_headings": [
+                {
+                  "kind": "heading",
+                  "bucket": "headings",
+                  "tag": "h2",
+                  "text": "Booking progress"
+                }
+              ],
+              "contained_links": [
+                {
+                  "kind": "link",
+                  "bucket": "links",
+                  "tag": "a",
+                  "text": "Service"
+                }
+              ],
+              "content_counts": {
+                "headings": 1,
+                "links": 1
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/schedule",
+          "document_title": "Schedule appointment | Booking Scheduler Benchmark",
+          "implicit_role": "navigation",
+          "contained_workflow_steps": "Service Completed; Schedule Current step; Details Not available; Review Not available; Confirmation Not available.",
+          "neighboring_general_navigation": "A separate navigation named General navigation contains the genuine Help & policies link.",
+          "actual_purpose": "Booking workflow progress"
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "BS-S002 /schedule Schedule appointment",
+      "mutation_targets": [
+        {
+          "subject": "booking.progress.navigation",
+          "mutation_property": "accessibleName"
+        }
+      ],
+      "candidate_type": "landmark-purpose-mismatch",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "BS-S002"
+        ],
+        "routes": [
+          "/schedule"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+          "criterion": "1.3.1 Info and Relationships"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        }
+      ],
+      "validation_approach": "Run equivalent clean and booking-bs-sem-142 Schedule acquisitions after selecting Consultation, verify only the progress-navigation aria-label and computed accessible name change from Booking progress to Help & policies, retain its native nav role, stable test ID, five scoped workflow steps, Schedule current state, Service link, route, title, sibling general navigation, and behavior, and recover only the seeded progress-navigation candidate."
+    },
+    {
+      "variant_id": "bs-sem-143",
+      "seeded_behavior": "On the initial Services route, keep the service-selection landmark as a native section containing the unchanged Booking progress navigation, visible Choose a service heading, provider details, three service radios, preparation link, and Continue to schedule action, but replace its heading-based aria-labelledby name with aria-label Current booking summary. Keep the separate genuine Current booking summary complementary landmark and all behavior unchanged.",
+      "expected_candidate": {
+        "candidate_type": "landmark-purpose-mismatch",
+        "selection_reason": "visible_landmark_with_role_and_context_evidence",
+        "type": "landmark-purpose-mismatch",
+        "selector_hint": "[data-testid=\"service-selection-region\"]",
+        "tag": "section",
+        "accessible_name": "Current booking summary",
+        "aria_label": "Current booking summary"
+      },
+      "baseline_behavior": "On the initial Services route, a native section exposed as the Choose a service region contains the provider context, three available-service radio controls, preparation guidance link, and Continue to schedule action. A separate complementary landmark named Current booking summary contains the genuine booking summary.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-143",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_evidence": {
+        "selector_hint": "[data-testid=\"service-selection-region\"]",
+        "attributes": {
+          "tag": "section",
+          "text": "Booking progress Service Current step Schedule Not available Details Not available Review Not available Confirmation Not available Choose a service Select one deterministic fixture service before scheduling. Appointment location Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Preparation information Available services Consultation 30 minutes Initial planning appointment for the benchmark fixture. Repair assessment 45 minutes Assessment appointment with a longer fixed duration. Fol",
+          "accessible_name": "Current booking summary",
+          "aria_label": "Current booking summary"
+        },
+        "bucket": "landmarks",
+        "primary_evidence_key": "landmark",
+        "candidate_evidence": {
+          "primary": {
+            "landmark": {
+              "tag": "section",
+              "text": "Booking progress Service Current step Schedule Not available Details Not available Review Not available Confirmation Not available Choose a service Select one deterministic fixture service before scheduling. Appointment location Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Preparation information Available services Consultation 30 minutes Initial planning appointment for the benchmark fixture. Repair assessment 45 minutes Assessment appointment with a longer fixed duration. Fol",
+              "text_sample": "Booking progress Service Current step Schedule Not available Details Not available Review Not available Confirmation Not available Choose a service Select one deterministic fixture service before scheduling. Appointment location Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Preparation information Available services Consultation 30 minutes Initial planning appointment for the benchmark fixture. Repair assessment 45 minutes Assessment appointment with a longer fixed duration. Fol",
+              "accessible_name": "Current booking summary",
+              "aria_label": "Current booking summary"
+            }
+          },
+          "supporting": {
+            "page": {
+              "title": "Select service | Booking Scheduler Benchmark"
+            },
+            "landmark_identity_v1": {
+              "schema_version": "landmark_identity_v1",
+              "tag": "section",
+              "possible_exposed_role": "region",
+              "accessible_name": "Current booking summary",
+              "label_source": "aria-label",
+              "aria_label": "Current booking summary",
+              "aria_labelledby": "",
+              "labelledby_text": "",
+              "exposure_reason": "named section/region evidence"
+            },
+            "landmark_scoped_content_v1": {
+              "schema_version": "landmark_scoped_content_v1",
+              "label_text": "Current booking summary",
+              "contained_content_excerpt": "Booking progress Service Current step Schedule Not available Details Not available Review Not available Confirmation Not available Choose a service Select one deterministic fixture service before scheduling. Appointment location Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Preparation information Available services Consultation 30 minutes Initial planning appointment for the benchmark fixture. Repair assessment 45 minutes Assessment appointment with a longer fixed duration. Fol Booking progress Preparation information Continue to schedule Consultation30 minutesInitial planning appointment for the benchmark fixture. Repair assessment45 minutesAssessment appointment with a longer fixed duration. Follow-up call15 minutesShort follow-up appointment for contrast in the service list. Choose a service",
+              "contained_headings": [
+                {
+                  "kind": "heading",
+                  "bucket": "headings",
+                  "tag": "h2",
+                  "text": "Choose a service"
+                }
+              ],
+              "contained_controls": [
+                {
+                  "kind": "button",
+                  "bucket": "buttons",
+                  "tag": "button",
+                  "text": "Continue to schedule"
+                },
+                {
+                  "kind": "form_control",
+                  "bucket": "form_controls",
+                  "tag": "input",
+                  "text": "Consultation30 minutesInitial planning appointment for the benchmark fixture."
+                },
+                {
+                  "kind": "form_control",
+                  "bucket": "form_controls",
+                  "tag": "input",
+                  "text": "Repair assessment45 minutesAssessment appointment with a longer fixed duration."
+                },
+                {
+                  "kind": "form_control",
+                  "bucket": "form_controls",
+                  "tag": "input",
+                  "text": "Follow-up call15 minutesShort follow-up appointment for contrast in the service list."
+                }
+              ],
+              "contained_links": [
+                {
+                  "kind": "link",
+                  "bucket": "links",
+                  "tag": "a",
+                  "text": "Preparation information"
+                }
+              ],
+              "content_counts": {
+                "headings": 2,
+                "controls": 4,
+                "links": 1
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/services",
+          "document_title": "Select service | Booking Scheduler Benchmark",
+          "implicit_role": "region",
+          "visible_heading": "Choose a service",
+          "provider_context": "Appointment location; Harbor Point Clinic; 24 Cedar Lane, Northbridge.",
+          "contained_service_controls": "Consultation, Repair assessment, and Follow-up call radios plus Continue to schedule.",
+          "neighboring_summary_landmark": "A separate complementary landmark named Current booking summary contains the genuine Booking summary region and selected booking values.",
+          "actual_purpose": "Choose and continue with an appointment service"
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "BS-S001 /services Select service",
+      "mutation_targets": [
+        {
+          "subject": "booking.services.region",
+          "mutation_property": "accessibleName"
+        }
+      ],
+      "candidate_type": "landmark-purpose-mismatch",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "BS-S001"
+        ],
+        "routes": [
+          "/services"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+          "criterion": "1.3.1 Info and Relationships"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        }
+      ],
+      "validation_approach": "Run equivalent clean and booking-bs-sem-143 initial Services acquisitions, verify the target keeps its native section/region semantics, stable service-selection-region identity, visible Choose a service heading, provider context, three service radios, preparation link, Continue behavior, route, title, and genuine summary landmark while only aria-labelledby is replaced by aria-label and the computed target name changes to Current booking summary; recover only the seeded service-selection candidate."
+    },
+    {
+      "variant_id": "bs-sem-144",
+      "seeded_behavior": "On Review, keep the native complementary aside, nested Booking summary heading, selected Consultation service, 30-minute duration, June 16 2026 date, 09:00 time, Review actions, and confirmation behavior unchanged, but change only the aside's aria-label and computed accessible name from Current booking summary to Customer details. Keep the separate genuine Customer details region and customer record unchanged.",
+      "expected_candidate": {
+        "candidate_type": "landmark-purpose-mismatch",
+        "selection_reason": "visible_landmark_with_role_and_context_evidence",
+        "type": "landmark-purpose-mismatch",
+        "selector_hint": "[data-testid=\"review-booking-summary-aside\"]",
+        "tag": "aside",
+        "accessible_name": "Customer details",
+        "aria_label": "Customer details"
+      },
+      "baseline_behavior": "On Review, a native complementary aside named Current booking summary contains the selected service, duration, date, and time under a Booking summary heading. A separate heading-labelled Customer details region contains the customer's full name, email, phone, and optional notes.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-144",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_evidence": {
+        "selector_hint": "[data-testid=\"review-booking-summary-aside\"]",
+        "attributes": {
+          "tag": "aside",
+          "text": "Booking summary Service Consultation Duration 30 minutes Date June 16, 2026 Time 09:00",
+          "accessible_name": "Customer details",
+          "aria_label": "Customer details"
+        },
+        "bucket": "landmarks",
+        "primary_evidence_key": "landmark",
+        "candidate_evidence": {
+          "primary": {
+            "landmark": {
+              "tag": "aside",
+              "text": "Booking summary Service Consultation Duration 30 minutes Date June 16, 2026 Time 09:00",
+              "text_sample": "Booking summary Service Consultation Duration 30 minutes Date June 16, 2026 Time 09:00",
+              "accessible_name": "Customer details",
+              "aria_label": "Customer details"
+            }
+          },
+          "supporting": {
+            "page": {
+              "title": "Review appointment | Booking Scheduler Benchmark"
+            },
+            "landmark_identity_v1": {
+              "schema_version": "landmark_identity_v1",
+              "tag": "aside",
+              "possible_exposed_role": "complementary",
+              "accessible_name": "Customer details",
+              "label_source": "aria-label",
+              "aria_label": "Customer details",
+              "aria_labelledby": "",
+              "labelledby_text": "",
+              "exposure_reason": "structural landmark evidence"
+            },
+            "landmark_scoped_content_v1": {
+              "schema_version": "landmark_scoped_content_v1",
+              "label_text": "Customer details",
+              "contained_content_excerpt": "Booking summary Service Consultation Duration 30 minutes Date June 16, 2026 Time 09:00 Booking summary",
+              "contained_headings": [
+                {
+                  "kind": "heading",
+                  "bucket": "context",
+                  "text": "Booking summary"
+                }
+              ],
+              "contained_controls": [],
+              "contained_links": [],
+              "content_counts": {
+                "headings": 1
+              }
+            },
+            "context": {
+              "nearby_text": "Booking progressServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot availableReview appointment detailsReview only. No appointment has been confirmed yet.ServiceNameConsultationDuration30 minutesChange serviceDate and t",
+              "parent_text": "Booking progressServiceCompletedScheduleCompletedDetailsCompletedReviewCurrent stepConfirmationNot availableReview appointment detailsReview only. No appointment has been confirmed yet.ServiceNameConsultationDuration30 minutesChange serviceDate and timeDateJune 16, 2026Time09:00Change appointmentCustomer detailsFull nameJordan LeeEmailjordan.lee@example.testPhone555-0134Edit detailsClinic and locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeCancellation policyRescheduling helpC"
+            }
+          }
+        },
+        "context": {
+          "route": "/review",
+          "document_title": "Review appointment | Booking Scheduler Benchmark",
+          "implicit_role": "complementary",
+          "visible_heading": "Booking summary",
+          "appointment_summary": "Consultation; 30 minutes; June 16, 2026; 09:00.",
+          "review_actions": "Change service, Change appointment, Edit details, Cancellation policy, Rescheduling help, and Confirm booking remain available in the Review-page context.",
+          "neighboring_customer_landmark": "A separate section/region named Customer details contains Jordan Lee, jordan.lee@example.test, and 555-0134.",
+          "actual_purpose": "Summarize the selected appointment, not identify customer data"
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "BS-S004 /review Review appointment",
+      "mutation_targets": [
+        {
+          "subject": "booking.review.summaryAside",
+          "mutation_property": "accessibleName"
+        }
+      ],
+      "candidate_type": "landmark-purpose-mismatch",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "BS-S004"
+        ],
+        "routes": [
+          "/review"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+          "criterion": "1.3.1 Info and Relationships"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        }
+      ],
+      "validation_approach": "Run equivalent clean and booking-bs-sem-144 Review acquisitions through the canonical booking workflow, verify only the review-booking-summary-aside aria-label and computed complementary-landmark name change from Current booking summary to Customer details, retain the nested Booking summary heading, appointment values, Review actions, separate genuine Customer details region and customer record, route, title, and confirmation behavior, and recover only the seeded summary-aside candidate."
+    },
+    {
+      "variant_id": "bs-sem-145",
+      "seeded_behavior": "On Confirmation, keep the native provider section/region, visible Clinic and location heading, Harbor Point Clinic identity, 24 Cedar Lane address, Directions and Contact clinic links and destinations, confirmed-booking details, genuine Contact details region, and reset behavior unchanged, but replace the provider region's heading-based name with aria-label Customer contact details.",
+      "expected_candidate": {
+        "candidate_type": "landmark-purpose-mismatch",
+        "selection_reason": "visible_landmark_with_role_and_context_evidence",
+        "type": "landmark-purpose-mismatch",
+        "selector_hint": "[data-testid=\"confirmation-provider-summary\"]",
+        "tag": "section",
+        "accessible_name": "Customer contact details",
+        "aria_label": "Customer contact details"
+      },
+      "baseline_behavior": "On Confirmation, a native section exposed as the Clinic and location region contains Harbor Point Clinic, its postal address, and Directions and Contact clinic links. A separate heading-labelled Contact details region contains the customer's full name, email, and phone.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-145",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_evidence": {
+        "selector_hint": "[data-testid=\"confirmation-provider-summary\"]",
+        "attributes": {
+          "tag": "section",
+          "text": "Clinic and location Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Directions Contact clinic",
+          "accessible_name": "Customer contact details",
+          "aria_label": "Customer contact details"
+        },
+        "bucket": "landmarks",
+        "primary_evidence_key": "landmark",
+        "candidate_evidence": {
+          "primary": {
+            "landmark": {
+              "tag": "section",
+              "text": "Clinic and location Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Directions Contact clinic",
+              "text_sample": "Clinic and location Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Directions Contact clinic",
+              "accessible_name": "Customer contact details",
+              "aria_label": "Customer contact details"
+            }
+          },
+          "supporting": {
+            "page": {
+              "title": "Booking confirmed | Booking Scheduler Benchmark"
+            },
+            "landmark_identity_v1": {
+              "schema_version": "landmark_identity_v1",
+              "tag": "section",
+              "possible_exposed_role": "region",
+              "accessible_name": "Customer contact details",
+              "label_source": "aria-label",
+              "aria_label": "Customer contact details",
+              "aria_labelledby": "",
+              "labelledby_text": "",
+              "exposure_reason": "named section/region evidence"
+            },
+            "landmark_scoped_content_v1": {
+              "schema_version": "landmark_scoped_content_v1",
+              "label_text": "Customer contact details",
+              "contained_content_excerpt": "Clinic and location Clinic Harbor Point Clinic Location 24 Cedar Lane, Northbridge Directions Contact clinic Clinic and location Directions Contact clinic",
+              "contained_headings": [
+                {
+                  "kind": "heading",
+                  "bucket": "headings",
+                  "tag": "h3",
+                  "text": "Clinic and location"
+                }
+              ],
+              "contained_controls": [],
+              "contained_links": [
+                {
+                  "kind": "link",
+                  "bucket": "links",
+                  "tag": "a",
+                  "text": "Directions"
+                },
+                {
+                  "kind": "link",
+                  "bucket": "links",
+                  "tag": "a",
+                  "text": "Contact clinic"
+                }
+              ],
+              "content_counts": {
+                "headings": 1,
+                "links": 2
+              }
+            },
+            "context": {
+              "nearby_text": "Contact detailsFull nameJordan LeeEmailjordan.lee@example.testPhone555-0134",
+              "parent_text": "Confirmed bookingReferenceBKG-20260616-0900-CONSULTATIONServiceConsultationDuration30 minutesDateJune 16, 2026Time09:00Contact detailsFull nameJordan LeeEmailjordan.lee@example.testPhone555-0134Clinic and locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgeDirectionsContact clinic",
+              "section_heading": "Clinic and location"
+            }
+          }
+        },
+        "context": {
+          "route": "/confirmation",
+          "document_title": "Booking confirmed | Booking Scheduler Benchmark",
+          "implicit_role": "region",
+          "visible_heading": "Clinic and location",
+          "provider_context": "Clinic Harbor Point Clinic; Location 24 Cedar Lane, Northbridge.",
+          "contained_support_links": "Directions to /help#directions and Contact clinic to /help#contact.",
+          "neighboring_customer_landmark": "A separate section/region named Contact details contains Jordan Lee, jordan.lee@example.test, and 555-0134.",
+          "actual_purpose": "Identify the appointment provider and clinic location, not customer contact data"
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "/confirmation Booking confirmed (route-only acquisition)",
+      "mutation_targets": [
+        {
+          "subject": "booking.confirmation.provider",
+          "mutation_property": "accessibleName"
+        }
+      ],
+      "candidate_type": "landmark-purpose-mismatch",
+      "expected_state": {
+        "routes": [
+          "/confirmation"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+          "criterion": "1.3.1 Info and Relationships"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        }
+      ],
+      "validation_approach": "Run equivalent clean and booking-bs-sem-145 Confirmation acquisitions through the canonical booking workflow, retain the established route-only state metadata, verify only the confirmation-provider-summary naming-source attributes and computed region name change from Clinic and location to Customer contact details, retain the visible heading, provider/address data, support links and destinations, confirmed booking data, genuine Contact details region, route, title, and reset behavior, and recover only the seeded provider-region candidate."
     }
   ]
 }

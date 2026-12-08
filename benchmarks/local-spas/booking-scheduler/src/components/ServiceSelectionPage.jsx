@@ -18,11 +18,32 @@ export function ServiceSelectionPage({
   onSelectService,
   onContinue,
 }) {
+  const regionSubject = getBookingSubjectByTestId("service-selection-region");
+  const regionAccessibleName = getBookingEffect(
+    benchmarkEffects,
+    regionSubject?.id,
+    "accessibleName",
+    null,
+  );
+  const continueButtonSubject = getBookingSubjectByTestId(
+    "continue-to-schedule",
+  );
+  const continueButtonText = getBookingEffect(
+    benchmarkEffects,
+    continueButtonSubject?.id,
+    "text",
+    "Continue to schedule",
+  );
+
   return (
     <div className="route-layout route-layout-with-aside">
       <section
         className="service-section"
-        aria-labelledby="service-selection-heading"
+        aria-label={regionAccessibleName ?? undefined}
+        aria-labelledby={
+          regionAccessibleName ? undefined : "service-selection-heading"
+        }
+        data-testid="service-selection-region"
       >
         <StepProgress
           currentStep="services"
@@ -98,7 +119,7 @@ export function ServiceSelectionPage({
           data-testid="continue-to-schedule"
           onClick={onContinue}
         >
-          Continue to schedule
+          {continueButtonText}
         </button>
       </section>
 

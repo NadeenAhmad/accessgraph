@@ -1,7 +1,16 @@
+import { getBookingEffect } from "../benchmark/effects.js";
+import { BOOKING_SUBJECTS } from "../benchmark/subjects.js";
 import { BOOKING_ROUTES } from "../utils/routes.js";
 import { WorkflowLink } from "./WorkflowLink.jsx";
 
-export function AppHeader({ currentPath, onNavigate }) {
+export function AppHeader({ benchmarkEffects = {}, currentPath, onNavigate }) {
+  const navigationName = getBookingEffect(
+    benchmarkEffects,
+    BOOKING_SUBJECTS.navigation.general.id,
+    "accessibleName",
+    "General navigation",
+  );
+
   return (
     <header className="app-header">
       <div>
@@ -9,7 +18,11 @@ export function AppHeader({ currentPath, onNavigate }) {
         <p className="app-name">Booking Scheduler</p>
       </div>
 
-      <nav className="global-nav" aria-label="General navigation">
+      <nav
+        className="global-nav"
+        aria-label={navigationName}
+        data-testid={BOOKING_SUBJECTS.navigation.general.testId}
+      >
         <WorkflowLink
           to={BOOKING_ROUTES.help}
           onNavigate={onNavigate}

@@ -105,7 +105,7 @@ AUTOCOMPLETE_TARGET_PROFILE_CASES = (
   ("checkout-co-sem-063", {"address-postal-code": "address-level2"}),
   ("checkout-co-sem-122", {"address-city": "address-level1"}),
   ("checkout-co-sem-123", {"address-state": "address-level2"}),
-  ("checkout-co-sem-124", {"address-street": "billing street-address"}),
+  ("checkout-co-sem-124", {"address-street": "billing address-line1"}),
   ("checkout-co-sem-126", {"address-country": "address-level1"}),
 )
 AUTOCOMPLETE_PAYMENT_BASELINE_PROFILES = (
@@ -1287,7 +1287,7 @@ def test_checkout_autocomplete_cases_update_only_target_field_purpose():
         "id": "address-streetAddress",
         "name": "streetAddress",
         "type": "text",
-        "autocomplete": "street-address",
+        "autocomplete": "shipping address-line1",
       },
       "address-city": {
         "id": "address-city",
@@ -1577,7 +1577,7 @@ def test_checkout_delivery_instructions_label_case_preserves_textarea_behavior()
     )
     assert await street.get_attribute("id") == "address-streetAddress"
     assert await street.get_attribute("name") == "streetAddress"
-    assert await street.get_attribute("autocomplete") == "street-address"
+    assert await street.get_attribute("autocomplete") == "shipping address-line1"
     assert await street.get_attribute("required") == ""
     assert 'textbox "Street address Required"' in await street.aria_snapshot()
 
@@ -1796,7 +1796,7 @@ def test_checkout_page_title_cases_update_only_target_routes():
     expected_address_fields = {
       "address-full-name": ("Full name", "name"),
       "address-email": ("Email", "email"),
-      "address-street": ("Street address", "street-address"),
+      "address-street": ("Street address", "shipping address-line1"),
       "address-city": ("City", "address-level2"),
       "address-state": ("State", "address-level1"),
       "address-country": ("Country/region", "country-name"),

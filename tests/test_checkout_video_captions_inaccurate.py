@@ -11,9 +11,12 @@ from urllib.request import urlopen
 
 import pytest
 
+from extension.scripts.process_tree import process_group_popen_options, stop_process_tree
+
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 CHECKOUT_DIR = REPO_ROOT / "benchmarks" / "local-spas" / "checkout-flow"
+VITE_PATH = CHECKOUT_DIR / "node_modules" / "vite" / "bin" / "vite.js"
 MEDIA_DIR = CHECKOUT_DIR / "public" / "media"
 CLEAN_VTT_PATH = MEDIA_DIR / "brightlane-checkout-walkthrough.en.vtt"
 SEEDED_VTT_PATH = MEDIA_DIR / "brightlane-checkout-walkthrough.co-sem-139.en.vtt"
@@ -63,12 +66,12 @@ def _wait_for_url(url: str, *, timeout_seconds: float) -> None:
 
 
 def _start_vite_dev(*, port: int) -> subprocess.Popen[str]:
+  if not VITE_PATH.is_file():
+    pytest.fail(f"Checkout Vite executable is unavailable: {VITE_PATH}")
   return subprocess.Popen(
     [
-      "npm.cmd",
-      "run",
-      "dev",
-      "--",
+      "node",
+      str(VITE_PATH),
       "--host",
       "127.0.0.1",
       "--port",
@@ -79,17 +82,12 @@ def _start_vite_dev(*, port: int) -> subprocess.Popen[str]:
     text=True,
     stdout=subprocess.PIPE,
     stderr=subprocess.PIPE,
+    **process_group_popen_options(),
   )
 
 
 def _stop_process(process: subprocess.Popen[str]) -> None:
-  if process.poll() is not None:
-    return
-  process.terminate()
-  try:
-    process.wait(timeout=5)
-  except subprocess.TimeoutExpired:
-    process.kill()
+  stop_process_tree(process)
 
 
 def test_seeded_vtt_changes_exactly_one_cue_text() -> None:
@@ -139,7 +137,13 @@ def test_co_sem_139_profile_preserves_video_and_track_metadata() -> None:
 
       async def snapshot(page):
         await page.wait_for_function(
-          "document.querySelector('[data-testid=\"checkout-walkthrough-captions\"]').readyState === 2"
+          """() => {
+            const video = document.querySelector('.checkout-walkthrough-video');
+            const track = document.querySelector(
+              '[data-testid="checkout-walkthrough-captions"]'
+            );
+            return Number.isFinite(video?.duration) && track?.readyState === 2;
+          }"""
         )
         return await page.evaluate(
           """() => {

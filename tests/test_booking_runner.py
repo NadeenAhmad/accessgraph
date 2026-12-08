@@ -156,6 +156,54 @@ def test_profile_is_injected_before_startup_and_persists_across_navigation_and_r
   run_async(booking_browser, verify())
 
 
+@pytest.mark.parametrize(
+  ("profile", "expected_heading"),
+  [
+    (BOOKING_CLEAN_PROFILE, "Select service"),
+    ("booking-bs-sem-131", "Enter customer details"),
+  ],
+)
+def test_runner_services_state_requires_profile_controlled_nonempty_heading(
+  booking_spa,
+  booking_browser,
+  profile,
+  expected_heading,
+):
+  async def verify():
+    _, browser = booking_browser
+    async with open_booking_run(
+      browser,
+      base_url=booking_spa.base_url,
+      profile=profile,
+      target_state="services",
+    ) as run:
+      assert run.reached_route == "/services"
+      heading = run.page.get_by_role(
+        "heading",
+        name=expected_heading,
+        level=1,
+        exact=True,
+      )
+      assert await heading.is_visible()
+      assert await run.page.locator(
+        '[data-testid="service-radio-group"]'
+      ).is_visible()
+      assert await run.page.locator(
+        '[data-testid="continue-to-schedule"]'
+      ).is_disabled()
+
+      await heading.evaluate(
+        "element => { element.textContent = ''; element.style.minHeight = '1px'; }"
+      )
+      with pytest.raises(AssertionError, match="contain nonempty text"):
+        await booking_runner._expect_nonempty_text(
+          run.page,
+          '[data-testid="route-services"] h1',
+        )
+
+  run_async(booking_browser, verify())
+
+
 def test_unknown_profile_failure_does_not_poison_later_run(
   booking_spa,
   booking_browser,

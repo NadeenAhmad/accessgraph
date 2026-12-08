@@ -30,7 +30,7 @@ const AUTOCOMPLETE_VALUE_OVERRIDES_BY_SEED = Object.freeze({
   }),
   [CHECKOUT_BENCHMARK_SEEDS.addressStreetAutocompleteBillingContext]:
     Object.freeze({
-      [CHECKOUT_AUTOCOMPLETE_TARGETS.addressStreet]: "billing street-address",
+      [CHECKOUT_AUTOCOMPLETE_TARGETS.addressStreet]: "billing address-line1",
     }),
   [CHECKOUT_BENCHMARK_SEEDS.addressFullNameAutocompleteOrganizationTitle]:
     Object.freeze({

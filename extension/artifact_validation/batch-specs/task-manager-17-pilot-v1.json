@@ -1,0 +1,875 @@
+{
+  "schema_version": "batch-spec-v1",
+  "batch_id": "task-manager-17-evidence-pilot-b9e3e207-v1",
+  "status": "evidence-pilot",
+  "source": {
+    "commit": "b9e3e20786581d15d3db73007fcd5b10770084cc",
+    "tree": "b54be9232d32c2311cff4873e7f8ac6a93171ee7"
+  },
+  "application": {
+    "name": "task-manager",
+    "source_root": "extension/apps/task-manager",
+    "git_tree": "6b23cad87d5cf34e307fe07ec359cae17709f91c",
+    "tracked_file_count": 25,
+    "tracked_content_sha256": "db31e0572141c092ade1d403499bf0d9c6c82f7e92744f0f65740618b455c439",
+    "lockfile": "extension/apps/task-manager/package-lock.json",
+    "lockfile_sha256": "77528d662f6f77a4b05efce74afc4f4a94adbc2f860df8de8239da7d4022349e",
+    "python_requirements": [
+      {
+        "path": "requirements.txt",
+        "sha256": "5aa378079ad39badf7d96857f1e865293a73eece84175e26232e98780c77c39d"
+      },
+      {
+        "path": "requirements-dev.txt",
+        "sha256": "3df03dd40e5b88786d986b4c8c96d46a49c6527c3c55afc9f41d77757cc7684f"
+      }
+    ],
+    "registry": "extension/registry/task-manager/benchmark-case-registry.json"
+  },
+  "selection": {
+    "tracker": "extension/benchmarks/case-tracker-extension.csv",
+    "application": "task-manager",
+    "status": "implemented",
+    "exclude_active_policy": true
+  },
+  "smoke_cases": [
+    "tm-sem-004",
+    "tm-sem-015"
+  ],
+  "control_default": {
+    "recovered": 0,
+    "matched": 0
+  },
+  "shared_limitations": [
+    "Existing contracts remain review-pending; this pilot creates no formal approval.",
+    "Candidate recovery is taxonomy-guided deterministic scoring, not LLM-confirmed violation judgment.",
+    "The package is external evidence and is not selected by the active artifact policy."
+  ],
+  "cases": [
+    {
+      "case_id": "tm-sem-004",
+      "candidate_type": "page-title-not-descriptive",
+      "clean_profile": null,
+      "seeded_profile": "task-manager-tm-sem-004",
+      "focused_test_node": "extension/tests/task_manager/test_tm_sem_004.py::test_tm_sem_004_browser_recovery_counterfactuals_and_artifact_isolation",
+      "interaction_path": "Open Create task -> submit empty title -> enter Draft benchmark note -> Save",
+      "target": {
+        "routes": [
+          "/tasks"
+        ],
+        "states": [
+          "TM-S6"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-review-pending/tm-sem-004.json",
+        "sha256": "634532a9f21f6630799649299535def3f884f54d9135d618480143b6f0c5448e"
+      },
+      "graph_evidence": {
+        "required": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [
+        "direct-all",
+        "genuine-completed",
+        "missing-all-heading",
+        "missing-created-task",
+        "wrong-created-task",
+        "wrong-heading",
+        "wrong-route",
+        "wrong-state",
+        "wrong-title"
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "tm-sem-005",
+      "candidate_type": "heading-not-descriptive",
+      "clean_profile": null,
+      "seeded_profile": "task-manager-tm-sem-005",
+      "focused_test_node": "extension/tests/task_manager/test_tm_sem_005.py::test_tm_sem_005_browser_recovery_counterfactuals_and_artifact_isolation",
+      "interaction_path": "Completed tasks -> delete Archive crawl notes -> confirm deletion",
+      "target": {
+        "routes": [
+          "/tasks/completed"
+        ],
+        "states": [
+          "TM-S13"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-review-pending/tm-sem-005.json",
+        "sha256": "3253dd8ed6691bbf4ea125343bbeb678a5090d1a00b2433971806d49a689145e"
+      },
+      "graph_evidence": {
+        "required": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [
+        "completed-list-not-empty",
+        "completed-not-current",
+        "genuine-active-empty",
+        "missing-empty-description",
+        "wrong-filter-context",
+        "wrong-heading-identity",
+        "wrong-level",
+        "wrong-route",
+        "wrong-state"
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "tm-sem-006",
+      "candidate_type": "page-title-not-descriptive",
+      "clean_profile": null,
+      "seeded_profile": "task-manager-tm-sem-006",
+      "focused_test_node": "extension/tests/task_manager/test_tm_sem_006.py::test_tm_sem_006_browser_recovery_counterfactuals_and_artifact_isolation",
+      "interaction_path": "Completed tasks -> delete Archive crawl notes -> confirm deletion",
+      "target": {
+        "routes": [
+          "/tasks/completed"
+        ],
+        "states": [
+          "TM-S13"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-review-pending/tm-sem-006.json",
+        "sha256": "355249e5500fd26726f375e16f936dce00f90279e9d7332132c1f9cedbaf9340"
+      },
+      "graph_evidence": {
+        "required": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [
+        "completed-with-task",
+        "delete-dialog",
+        "missing-completed-heading",
+        "missing-completed-landmark",
+        "missing-empty-heading",
+        "superficial-delete-title",
+        "wrong-empty-state",
+        "wrong-heading",
+        "wrong-route",
+        "wrong-state",
+        "wrong-title"
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "tm-sem-010",
+      "candidate_type": "image-alt-not-descriptive",
+      "clean_profile": null,
+      "seeded_profile": "task-manager-tm-sem-010",
+      "focused_test_node": "extension/tests/task_manager/test_tm_sem_010.py::test_tm_sem_010_browser_semantics_recovery_and_artifact_isolation",
+      "interaction_path": "Completed tasks -> delete Archive crawl notes -> confirm deletion",
+      "target": {
+        "routes": [
+          "/tasks/completed"
+        ],
+        "states": [
+          "TM-S13"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-review-pending/tm-sem-010.json",
+        "sha256": "ff940890bdfba422b916724963a2f015e4d0ce49d16a60d9e946411b0e206479"
+      },
+      "graph_evidence": {
+        "required": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [
+        "missing-completed-context",
+        "serialized-identity-removed",
+        "wrong-alt",
+        "wrong-empty-context",
+        "wrong-heading",
+        "wrong-identity",
+        "wrong-name",
+        "wrong-route",
+        "wrong-source",
+        "wrong-state",
+        "wrong-structured-identity"
+      ],
+      "control_overrides": {
+        "serialized-identity-removed": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "limitations": [
+        "The serialized-identity-removed check is a positive robustness control, not a rejection control."
+      ]
+    },
+    {
+      "case_id": "tm-sem-014",
+      "candidate_type": "landmark-purpose-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "task-manager-tm-sem-014",
+      "focused_test_node": "extension/tests/task_manager/test_tm_sem_014.py::test_tm_sem_014_browser_recovery_counterfactuals_and_artifact_isolation",
+      "interaction_path": "Open /tasks -> activate Active filter",
+      "target": {
+        "routes": [
+          "/tasks/active"
+        ],
+        "states": [
+          "TM-S1"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-review-pending/tm-sem-014.json",
+        "sha256": "47166024c17d6236c7b53aa8ea32651f2b24fae3fe41d5f259bf7bac50082c2a"
+      },
+      "graph_evidence": {
+        "required": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [
+        "active-not-current",
+        "genuine-completed-link",
+        "missing-completed-filter",
+        "wrong-context",
+        "wrong-name-source",
+        "wrong-navigation",
+        "wrong-role",
+        "wrong-route",
+        "wrong-state"
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "tm-sem-015",
+      "candidate_type": "button-label-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "task-manager-tm-sem-015",
+      "focused_test_node": "extension/tests/task_manager/test_tm_sem_015.py::test_tm_sem_015_browser_recovery_counterfactuals_and_artifact_isolation",
+      "interaction_path": "Completed tasks -> activate Delete for Archive crawl notes -> confirm deletion",
+      "target": {
+        "routes": [
+          "/tasks/completed"
+        ],
+        "states": [
+          "TM-S11"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-review-pending/tm-sem-015.json",
+        "sha256": "96df571aea31491a1cbb8f655af3edf33dd007f53c1a79bede6f50f8417ccd6c"
+      },
+      "graph_evidence": {
+        "required": true,
+        "transition": {
+          "from_state": "state_0000",
+          "to_state": "state_0001",
+          "trigger_testid": "delete-task-dialog-confirm",
+          "result_route": "/tasks/completed",
+          "result_heading": "No completed tasks",
+          "result_status": "Archive crawl notes deleted."
+        }
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [
+        "edit-save-context",
+        "missing-cancel-context",
+        "outside-dialog",
+        "source-only",
+        "wrong-button",
+        "wrong-dialog",
+        "wrong-name",
+        "wrong-result",
+        "wrong-route",
+        "wrong-state",
+        "wrong-task",
+        "wrong-trigger"
+      ],
+      "limitations": [
+        "Production matching depends on one referentially closed observed confirmation transition."
+      ]
+    },
+    {
+      "case_id": "tm-sem-101",
+      "candidate_type": "button-label-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "task-manager-tm-sem-101",
+      "focused_test_node": "extension/tests/task_manager/test_tm_sem_101.py::test_tm_sem_101_browser_semantics_recovery_and_counterfactuals",
+      "interaction_path": "Open Create task -> submit empty required title",
+      "target": {
+        "routes": [
+          "/tasks"
+        ],
+        "states": [
+          "TM-S4"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-review-pending/tm-sem-101.json",
+        "sha256": "b1b650ae12083d6d673e52100f7311743f0358f8768b7e146ba37b7105ac9f58"
+      },
+      "graph_evidence": {
+        "required": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [
+        "missing-dialog-context",
+        "wrong-name",
+        "wrong-route",
+        "wrong-state",
+        "wrong-target"
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "tm-sem-102",
+      "candidate_type": "link-text-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "task-manager-tm-sem-102",
+      "focused_test_node": "extension/tests/task_manager/test_tm_sem_102.py::test_tm_sem_102_browser_semantics_recovery_and_artifact_isolation",
+      "interaction_path": "Open /tasks -> activate Active filter",
+      "target": {
+        "routes": [
+          "/tasks/active"
+        ],
+        "states": [
+          "TM-S10-PRE"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-review-pending/tm-sem-102.json",
+        "sha256": "f78bd0cfd2415a2855c49c8d2b264e6b1488a806c5f058b3de620f9c176c5937"
+      },
+      "graph_evidence": {
+        "required": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [
+        "missing-navigation-context",
+        "wrong-destination",
+        "wrong-name",
+        "wrong-route",
+        "wrong-state",
+        "wrong-target"
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "tm-sem-103",
+      "candidate_type": "image-alt-not-descriptive",
+      "clean_profile": null,
+      "seeded_profile": "task-manager-tm-sem-103",
+      "focused_test_node": "extension/tests/task_manager/test_tm_sem_103.py::test_tm_sem_103_browser_recovery_and_structural_isolation",
+      "interaction_path": "Open Create task -> submit empty title -> enter Draft benchmark note -> Save",
+      "target": {
+        "routes": [
+          "/tasks"
+        ],
+        "states": [
+          "TM-S6"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-review-pending/tm-sem-103.json",
+        "sha256": "405bc95d0ca3d1e155621166728ca399f7f9dc66bcc4131f7773cb80fc8dea0a"
+      },
+      "graph_evidence": {
+        "required": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [
+        "different-high-priority-task",
+        "dom-snippets-removed",
+        "evidence-wrong-alt",
+        "evidence-wrong-priority",
+        "evidence-wrong-route",
+        "evidence-wrong-source",
+        "evidence-wrong-state",
+        "identity-on-other-image",
+        "missing-high-priority",
+        "missing-image-evidence",
+        "raw-html-removed",
+        "serialized-fields-removed",
+        "structured-missing-identity",
+        "structured-wrong-identity",
+        "wrong-alt",
+        "wrong-identity",
+        "wrong-name",
+        "wrong-route",
+        "wrong-source",
+        "wrong-state",
+        "wrong-task",
+        "wrong-task-title"
+      ],
+      "control_overrides": {
+        "dom-snippets-removed": {
+          "recovered": 1,
+          "matched": 1
+        },
+        "raw-html-removed": {
+          "recovered": 1,
+          "matched": 1
+        },
+        "serialized-fields-removed": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "limitations": [
+        "Three serialization-removal controls are positive robustness controls, not rejection controls."
+      ]
+    },
+    {
+      "case_id": "tm-sem-104",
+      "candidate_type": "heading-not-descriptive",
+      "clean_profile": null,
+      "seeded_profile": "task-manager-tm-sem-104",
+      "focused_test_node": "extension/tests/task_manager/test_tm_sem_104.py::test_tm_sem_104_browser_recovery_counterfactuals_and_artifact_isolation",
+      "interaction_path": "Open /tasks -> activate Edit for Review consent wording",
+      "target": {
+        "routes": [
+          "/tasks"
+        ],
+        "states": [
+          "TM-S7"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-review-pending/tm-sem-104.json",
+        "sha256": "d4ccb44c5a5b4740de23e55911d5a7edd05766d929fe811e798a2862f3f7e165"
+      },
+      "graph_evidence": {
+        "required": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [
+        "empty-create-field",
+        "genuine-create",
+        "missing-existing-task-context",
+        "missing-save-action",
+        "wrong-description",
+        "wrong-heading-identity",
+        "wrong-level",
+        "wrong-route",
+        "wrong-state"
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "tm-sem-107",
+      "candidate_type": "lang-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "task-manager-tm-sem-107",
+      "focused_test_node": "extension/tests/task_manager/test_tm_sem_107.py::test_tm_sem_107_browser_semantics_recovery_and_artifact_isolation",
+      "interaction_path": "Open Create task -> submit empty title -> enter Draft benchmark note -> Save",
+      "target": {
+        "routes": [
+          "/tasks"
+        ],
+        "states": [
+          "TM-S6"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-review-pending/tm-sem-107.json",
+        "sha256": "915008626b4c37b8ff5148549a4999bf65621b815d15c0c298c8d98e6f40aa05"
+      },
+      "graph_evidence": {
+        "required": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [
+        "clean-language",
+        "missing-created-task",
+        "missing-language-context",
+        "predominantly-french",
+        "predominantly-french-before-fix",
+        "wrong-declared-context",
+        "wrong-route",
+        "wrong-state",
+        "wrong-title"
+      ],
+      "control_overrides": {
+        "predominantly-french-before-fix": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "limitations": [
+        "The predominantly-french-before-fix control is a retained positive diagnostic; no LLM judgment is performed."
+      ]
+    },
+    {
+      "case_id": "tm-sem-109",
+      "candidate_type": "landmark-purpose-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "task-manager-tm-sem-109",
+      "focused_test_node": "extension/tests/task_manager/test_tm_sem_109.py::test_tm_sem_109_browser_semantics_recovery_and_artifact_isolation",
+      "interaction_path": "Open /tasks -> activate Active filter",
+      "target": {
+        "routes": [
+          "/tasks/active"
+        ],
+        "states": [
+          "TM-S10-PRE"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-review-pending/tm-sem-109.json",
+        "sha256": "42916e6289d7f15554362d544785094c9b282b44704b6a79c44f47a727d20ebb"
+      },
+      "graph_evidence": {
+        "required": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [
+        "active-link-missing",
+        "active-not-current",
+        "completed-context",
+        "correct-name",
+        "missing-active-content",
+        "missing-active-heading",
+        "missing-region-evidence",
+        "unrelated-navigation-current",
+        "wrong-filter-current",
+        "wrong-landmark",
+        "wrong-role",
+        "wrong-route",
+        "wrong-state"
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "tm-sem-110",
+      "candidate_type": "aria-state-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "task-manager-tm-sem-110",
+      "focused_test_node": "extension/tests/task_manager/test_tm_sem_110.py::test_tm_sem_110_browser_recovery_counterfactuals_and_artifact_isolation",
+      "interaction_path": "Open /tasks -> activate Active filter",
+      "target": {
+        "routes": [
+          "/tasks/active"
+        ],
+        "states": [
+          "TM-S1"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-review-pending/tm-sem-110.json",
+        "sha256": "474e1cedd551ffac490a6be99bfe6728fb89b5390bfd31d8ae68c90e35d29a40"
+      },
+      "graph_evidence": {
+        "required": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [
+        "active-not-visually-selected",
+        "active-peer-also-current",
+        "both-links-current",
+        "genuine-completed",
+        "missing-active-peer",
+        "missing-active-task-context",
+        "wrong-active-peer",
+        "wrong-heading",
+        "wrong-link-identity",
+        "wrong-route",
+        "wrong-state"
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "tm-sem-111",
+      "candidate_type": "form-label-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "task-manager-tm-sem-111",
+      "focused_test_node": "extension/tests/task_manager/test_tm_sem_111.py::test_tm_sem_111_browser_recovery_counterfactuals_and_artifact_isolation",
+      "interaction_path": "Open /tasks -> activate Edit for Review consent wording",
+      "target": {
+        "routes": [
+          "/tasks"
+        ],
+        "states": [
+          "TM-S7"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-review-pending/tm-sem-111.json",
+        "sha256": "4174441cde0f1c479d756ead663dea2add985c36ba33eff52c9a8a623006e875"
+      },
+      "graph_evidence": {
+        "required": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [
+        "editable-field",
+        "editable-existing-title",
+        "genuine-create",
+        "missing-existing-task",
+        "missing-label-association",
+        "wrong-control",
+        "wrong-label-association",
+        "wrong-route",
+        "wrong-state"
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "tm-sem-112",
+      "candidate_type": "error-message-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "task-manager-tm-sem-112",
+      "focused_test_node": "extension/tests/task_manager/test_tm_sem_112.py::test_tm_sem_112_browser_recovery_counterfactuals_and_artifact_isolation",
+      "interaction_path": "Open Create task -> submit empty required title",
+      "target": {
+        "routes": [
+          "/tasks"
+        ],
+        "states": [
+          "TM-S4"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-review-pending/tm-sem-112.json",
+        "sha256": "4eec53ccddc69866f47ef5a27e19c04dd0a469d8934fd34583b0c99cc3fe609d"
+      },
+      "graph_evidence": {
+        "required": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [
+        "legitimate-message",
+        "unassociated-error",
+        "wrong-dialog",
+        "wrong-field",
+        "wrong-route",
+        "wrong-state"
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "tm-sem-113",
+      "candidate_type": "widget-label-purpose-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "task-manager-tm-sem-113",
+      "focused_test_node": "extension/tests/task_manager/test_tm_sem_113.py::test_tm_sem_113_browser_recovery_counterfactuals_and_artifact_isolation",
+      "interaction_path": "Open /tasks initial state",
+      "target": {
+        "routes": [
+          "/tasks"
+        ],
+        "states": [
+          "TM-S0"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-review-pending/tm-sem-113.json",
+        "sha256": "eb2edc84731e1b373ab1aaf2f89cd2d4316b703ffc102656145b6bad681e768a"
+      },
+      "graph_evidence": {
+        "required": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [
+        "checked",
+        "genuine-delete-button",
+        "missing-task-context",
+        "wrong-checkbox",
+        "wrong-name-source",
+        "wrong-role",
+        "wrong-route",
+        "wrong-state",
+        "wrong-task-context",
+        "wrong-type"
+      ],
+      "limitations": []
+    },
+    {
+      "case_id": "tm-sem-114",
+      "candidate_type": "landmark-purpose-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "task-manager-tm-sem-114",
+      "focused_test_node": "extension/tests/task_manager/test_tm_sem_114.py::test_tm_sem_114_browser_recovery_counterfactuals_and_artifact_isolation",
+      "interaction_path": "Open Create task -> submit empty title -> enter Draft benchmark note -> Save",
+      "target": {
+        "routes": [
+          "/tasks"
+        ],
+        "states": [
+          "TM-S6"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-review-pending/tm-sem-114.json",
+        "sha256": "934e42e61ae54e346dcd0fc20be2f0211b38753a2b78b83b516026834827071b"
+      },
+      "graph_evidence": {
+        "required": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [
+        "contradictory-heading",
+        "genuine-search-context",
+        "incomplete-identity",
+        "missing-create-action",
+        "missing-name",
+        "missing-task-context",
+        "wrong-role",
+        "wrong-route",
+        "wrong-section",
+        "wrong-state"
+      ],
+      "limitations": []
+    }
+  ]
+}

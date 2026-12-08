@@ -18,11 +18,23 @@ export function ReviewPage({
   onConfirmBooking,
 }) {
   const hasNotes = Boolean(customerDetails.notes);
+  const reviewHeading = getBookingEffect(
+    benchmarkEffects,
+    BOOKING_SUBJECTS.review.heading.id,
+    "text",
+    "Review appointment details",
+  );
   const serviceHeading = getBookingEffect(
     benchmarkEffects,
     BOOKING_SUBJECTS.review.serviceHeading.id,
     "text",
     "Service",
+  );
+  const summaryAccessibleName = getBookingEffect(
+    benchmarkEffects,
+    BOOKING_SUBJECTS.review.summaryAside.id,
+    "accessibleName",
+    "Current booking summary",
   );
   const changeServiceText = getBookingEffect(
     benchmarkEffects,
@@ -35,6 +47,12 @@ export function ReviewPage({
     BOOKING_SUBJECTS.review.changeService.id,
     "activationTargetRoute",
     BOOKING_ROUTES.services,
+  );
+  const changeServiceAccessibleName = getBookingEffect(
+    benchmarkEffects,
+    BOOKING_SUBJECTS.review.changeService.id,
+    "accessibleName",
+    null,
   );
   const changeAppointmentText = getBookingEffect(
     benchmarkEffects,
@@ -60,18 +78,40 @@ export function ReviewPage({
     "activationTargetRoute",
     BOOKING_ROUTES.details,
   );
+  const cancellationLinkHref = getBookingEffect(
+    benchmarkEffects,
+    BOOKING_SUBJECTS.review.cancellationLink.id,
+    "href",
+    `${BOOKING_ROUTES.help}#cancellation`,
+  );
+  const confirmActivationTarget = getBookingEffect(
+    benchmarkEffects,
+    BOOKING_SUBJECTS.review.confirmButton.id,
+    "activationTargetRoute",
+    null,
+  );
+
+  function handleConfirmActivation() {
+    if (confirmActivationTarget) {
+      onNavigate(confirmActivationTarget);
+      return;
+    }
+
+    onConfirmBooking();
+  }
 
   return (
     <div className="route-layout route-layout-with-aside">
       <section className="review-section" aria-labelledby="review-heading">
         <StepProgress
+          benchmarkEffects={benchmarkEffects}
           currentStep="review"
           stepStates={stepStates}
           onNavigate={onNavigate}
         />
 
         <div className="section-heading">
-          <h2 id="review-heading">Review appointment details</h2>
+          <h2 id="review-heading">{reviewHeading}</h2>
           <p data-testid="review-only-note">
             Review only. No appointment has been confirmed yet.
           </p>
@@ -101,6 +141,7 @@ export function ReviewPage({
               data-testid="change-service"
               to={BOOKING_ROUTES.services}
               activationTargetRoute={changeServiceTarget}
+              aria-label={changeServiceAccessibleName ?? undefined}
               onNavigate={onNavigate}
             >
               {changeServiceText}
@@ -192,7 +233,7 @@ export function ReviewPage({
               <li>
                 <WorkflowLink
                   data-testid="cancellation-policy-link"
-                  to={`${BOOKING_ROUTES.help}#cancellation`}
+                  to={cancellationLinkHref}
                   onNavigate={onNavigate}
                 >
                   Cancellation policy
@@ -215,13 +256,17 @@ export function ReviewPage({
           type="button"
           className="primary-action review-confirm-action"
           data-testid="confirm-booking"
-          onClick={onConfirmBooking}
+          onClick={handleConfirmActivation}
         >
           Confirm booking
         </button>
       </section>
 
-      <aside className="route-aside" aria-label="Current booking summary">
+      <aside
+        className="route-aside"
+        aria-label={summaryAccessibleName}
+        data-testid="review-booking-summary-aside"
+      >
         <BookingSummary
           selectedService={selectedService}
           selectedDate={selectedDate}

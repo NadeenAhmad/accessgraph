@@ -91,6 +91,489 @@
       "validation_approach": "Run focused clean and booking-bs-sem-118 Review acquisition, verify the first native h3 changes from Service to Date and time while both summary panels remain otherwise unchanged, build heading-not-descriptive candidates, and recover only the seeded Service-summary heading through stable heading identity and its Consultation-specific scoped content rather than the legitimate Date and time sibling."
     },
     {
+      "variant_id": "bs-sem-131",
+      "seeded_behavior": "On the initial Services route, keep the native h1 element, level, route, document title, service controls, progress, and behavior unchanged, but change only its visible text and natural accessible name from Select service to Enter customer details.",
+      "expected_candidate": {
+        "candidate_type": "heading-not-descriptive",
+        "selection_reason": "heading_with_section_context_evidence",
+        "type": "heading-not-descriptive",
+        "selector_hint": "h1:nth-of-type(1)",
+        "tag": "h1",
+        "level": 1,
+        "text": "Enter customer details",
+        "accessible_name": "Enter customer details"
+      },
+      "baseline_behavior": "The initial Services route exposes a native h1 with visible text and computed accessible name Select service, matching the Select service document title, current Service progress step, and service-selection controls.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-131",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_evidence": {
+        "selector_hint": "h1:nth-of-type(1)",
+        "attributes": {
+          "tag": "h1",
+          "text": "Enter customer details",
+          "level": 1,
+          "accessible_name": "Enter customer details"
+        },
+        "bucket": "headings",
+        "primary_evidence_key": "heading",
+        "candidate_evidence": {
+          "primary": {
+            "heading": {
+              "tag": "h1",
+              "selector": "h1:nth-of-type(1)",
+              "text": "Enter customer details",
+              "level": 1,
+              "accessible_name": "Enter customer details"
+            }
+          },
+          "supporting": {
+            "page": {
+              "title": "Select service | Booking Scheduler Benchmark"
+            },
+            "heading_outline": {
+              "schema_version": "heading_outline_v1",
+              "normalized_text_duplicate_count": 1,
+              "window": [
+                {
+                  "position": "current",
+                  "level": 1,
+                  "tag": "h1",
+                  "text": "Enter customer details",
+                  "accessible_name": "Enter customer details"
+                },
+                {
+                  "position": "next",
+                  "level": 2,
+                  "tag": "h2",
+                  "text": "Booking progress",
+                  "accessible_name": "Booking progress"
+                }
+              ]
+            },
+            "heading_scope": {
+              "schema_version": "heading_scope_v1",
+              "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+              "content_counts": {
+                "buttons": 1,
+                "form_controls": 3,
+                "labels": 3,
+                "legends": 1
+              },
+              "sampled_items": [
+                {
+                  "kind": "paragraph",
+                  "tag": "p",
+                  "text": "Choose one deterministic service fixture before scheduling."
+                },
+                {
+                  "kind": "list_item",
+                  "tag": "li",
+                  "text": "Service Current step"
+                },
+                {
+                  "kind": "list_item",
+                  "tag": "li",
+                  "text": "Schedule Not available"
+                },
+                {
+                  "kind": "list_item",
+                  "tag": "li",
+                  "text": "Details Not available"
+                },
+                {
+                  "kind": "list_item",
+                  "tag": "li",
+                  "text": "Review Not available"
+                },
+                {
+                  "kind": "list_item",
+                  "tag": "li",
+                  "text": "Confirmation Not available"
+                },
+                {
+                  "kind": "paragraph",
+                  "tag": "p",
+                  "text": "Select one deterministic fixture service before scheduling."
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/services",
+          "document_title": "Select service | Booking Scheduler Benchmark",
+          "page_purpose_evidence": "The Service progress item is current, Schedule and later steps are unavailable, and the page contains service radio controls plus a disabled Continue to schedule button rather than customer-details fields."
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "BS-S001 /services Select service",
+      "mutation_targets": [
+        {
+          "subject": "booking.page.services",
+          "mutation_property": "text"
+        }
+      ],
+      "candidate_type": "heading-not-descriptive",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "BS-S001"
+        ],
+        "routes": [
+          "/services"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Run equivalent clean and booking-bs-sem-131 initial Services acquisitions, verify only the h1 text and computed accessible name change while the document title, service controls, progress, and behavior remain unchanged, and recover only the seeded Services h1 from state-local evidence."
+    },
+    {
+      "variant_id": "bs-sem-132",
+      "seeded_behavior": "After selecting Consultation and opening Schedule with June 16, 2026 selected, keep the native slot-list h2 element, heading level, ID, labelled section, date input, Booking summary, time-slot controls, route, and behavior unchanged, but change only the h2 visible text and natural accessible name from Available times for June 16, 2026 to Available times for June 18, 2026.",
+      "expected_candidate": {
+        "candidate_type": "heading-not-descriptive",
+        "selection_reason": "heading_with_section_context_evidence",
+        "type": "heading-not-descriptive",
+        "selector_hint": "h2#slot-list-heading",
+        "tag": "h2",
+        "level": 2,
+        "text": "Available times for June 18, 2026",
+        "accessible_name": "Available times for June 18, 2026"
+      },
+      "baseline_behavior": "With June 16, 2026 selected on Schedule, the native slot-list h2 reads Available times for June 16, 2026 and agrees with the adjacent Booking summary date while naming the time-slot section.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-132",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_evidence": {
+        "selector_hint": "h2#slot-list-heading",
+        "attributes": {
+          "tag": "h2",
+          "text": "Available times for June 18, 2026",
+          "level": 2,
+          "accessible_name": "Available times for June 18, 2026"
+        },
+        "bucket": "headings",
+        "primary_evidence_key": "heading",
+        "candidate_evidence": {
+          "primary": {
+            "heading": {
+              "tag": "h2",
+              "selector": "h2#slot-list-heading",
+              "text": "Available times for June 18, 2026",
+              "level": 2,
+              "accessible_name": "Available times for June 18, 2026"
+            }
+          },
+          "supporting": {
+            "page": {
+              "title": "Schedule appointment | Booking Scheduler Benchmark"
+            },
+            "related_heading_context": {
+              "schema_version": "related_heading_context_v1",
+              "items": [
+                {
+                  "relation": "next_in_outline",
+                  "heading": {
+                    "tag": "h2",
+                    "selector": "h2#booking-summary-heading",
+                    "text": "Booking summary",
+                    "level": 2,
+                    "accessible_name": "Booking summary"
+                  },
+                  "scoped_content": {
+                    "schema_version": "heading_scoped_content_v1",
+                    "source": "labelledby_landmark_text_sample",
+                    "source_element_ref": {
+                      "bucket": "landmarks",
+                      "selector": "section:nth-of-type(1)",
+                      "tag": "section"
+                    },
+                    "text_excerpt": "Booking summary Service Consultation Duration 30 minutes Date June 16, 2026 Time No time selected",
+                    "truncated": false
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/schedule",
+          "document_title": "Schedule appointment | Booking Scheduler Benchmark",
+          "page_purpose_evidence": "The adjacent explicitly labelled Booking summary records Date June 16, 2026 while the slot-list h2 reports June 18, so the contradiction is available from the saved Schedule state without a graph transition."
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "BS-S002 /schedule selected date June 16, 2026",
+      "mutation_targets": [
+        {
+          "subject": "booking.schedule.slotList",
+          "mutation_property": "text"
+        }
+      ],
+      "candidate_type": "heading-not-descriptive",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "BS-S002"
+        ],
+        "routes": [
+          "/schedule"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Run equivalent clean and booking-bs-sem-132 Schedule acquisitions after selecting Consultation and June 16, verify only the slot-list h2 text and natural accessible name change, and recover only the seeded h2 through its stable identity plus the adjacent explicitly labelled Booking summary retaining Date June 16, 2026."
+    },
+    {
+      "variant_id": "bs-sem-133",
+      "seeded_behavior": "On the unconfirmed Review route, keep the native review-section h2 element, heading level, ID, labelled section, review-only notice, appointment summaries, Confirm booking action, route, and behavior unchanged, but change only the h2 visible text and natural accessible name from Review appointment details to Your appointment is confirmed.",
+      "expected_candidate": {
+        "candidate_type": "heading-not-descriptive",
+        "selection_reason": "heading_with_section_context_evidence",
+        "type": "heading-not-descriptive",
+        "selector_hint": "h2#review-heading",
+        "tag": "h2",
+        "level": 2,
+        "text": "Your appointment is confirmed",
+        "accessible_name": "Your appointment is confirmed"
+      },
+      "baseline_behavior": "Before confirmation, the Review route exposes a native h2 named Review appointment details above an explicit notice that no appointment has been confirmed and a separate Confirm booking action.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-133",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_evidence": {
+        "selector_hint": "h2#review-heading",
+        "attributes": {
+          "tag": "h2",
+          "text": "Your appointment is confirmed",
+          "level": 2,
+          "accessible_name": "Your appointment is confirmed"
+        },
+        "bucket": "headings",
+        "primary_evidence_key": "heading",
+        "candidate_evidence": {
+          "primary": {
+            "heading": {
+              "tag": "h2",
+              "selector": "h2#review-heading",
+              "text": "Your appointment is confirmed",
+              "level": 2,
+              "accessible_name": "Your appointment is confirmed"
+            }
+          },
+          "supporting": {
+            "page": {
+              "title": "Review appointment | Booking Scheduler Benchmark"
+            },
+            "heading_outline": {
+              "schema_version": "heading_outline_v1",
+              "normalized_text_duplicate_count": 1,
+              "window": [
+                {
+                  "position": "previous",
+                  "level": 2,
+                  "tag": "h2",
+                  "text": "Booking progress",
+                  "accessible_name": "Booking progress"
+                },
+                {
+                  "position": "current",
+                  "level": 2,
+                  "tag": "h2",
+                  "text": "Your appointment is confirmed",
+                  "accessible_name": "Your appointment is confirmed"
+                },
+                {
+                  "position": "next",
+                  "level": 3,
+                  "tag": "h3",
+                  "text": "Service",
+                  "accessible_name": "Service"
+                }
+              ]
+            },
+            "heading_scope": {
+              "schema_version": "heading_scope_v1",
+              "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+              "content_counts": {
+                "paragraphs": 1,
+                "buttons": 1,
+                "form_controls": 0
+              },
+              "sampled_items": [
+                {
+                  "kind": "paragraph",
+                  "tag": "p",
+                  "text": "Review only. No appointment has been confirmed yet."
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/review",
+          "document_title": "Review appointment | Booking Scheduler Benchmark",
+          "page_purpose_evidence": "The target heading's own bounded scope explicitly states that no appointment has been confirmed yet and still contains the separate confirmation action, directly contradicting the seeded completion claim."
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "BS-S004 /review unconfirmed appointment review",
+      "mutation_targets": [
+        {
+          "subject": "booking.review.heading",
+          "mutation_property": "text"
+        }
+      ],
+      "candidate_type": "heading-not-descriptive",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "BS-S004"
+        ],
+        "routes": [
+          "/review"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Run equivalent clean and booking-bs-sem-133 Review acquisitions, verify only the review-section h2 text and its naturally derived names change, retain the unconfirmed notice and Confirm booking action, and recover only the seeded h2 from its stable identity and structured unconfirmed Review scope."
+    },
+    {
+      "variant_id": "bs-sem-134",
+      "seeded_behavior": "On the Help route, keep the native Directions h2 element, heading level, parent section ID, clinic address, arrival guidance, genuine Contact sibling, route, links, and behavior unchanged, but change only the Directions h2 visible text and natural accessible name from Directions to Email and phone.",
+      "expected_candidate": {
+        "candidate_type": "heading-not-descriptive",
+        "selection_reason": "heading_with_section_context_evidence",
+        "type": "heading-not-descriptive",
+        "selector_hint": "h2:nth-of-type(1)",
+        "tag": "h2",
+        "level": 2,
+        "text": "Email and phone",
+        "accessible_name": "Email and phone"
+      },
+      "baseline_behavior": "The Help route exposes a native h2 named Directions above the clinic address and Cedar Lane arrival guidance, while the preceding genuine Contact section contains the clinic email and telephone details.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-134",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_evidence": {
+        "selector_hint": "h2:nth-of-type(1)",
+        "attributes": {
+          "tag": "h2",
+          "text": "Email and phone",
+          "level": 2,
+          "accessible_name": "Email and phone"
+        },
+        "bucket": "headings",
+        "primary_evidence_key": "heading",
+        "candidate_evidence": {
+          "primary": {
+            "heading": {
+              "tag": "h2",
+              "selector": "h2:nth-of-type(1)",
+              "text": "Email and phone",
+              "level": 2,
+              "accessible_name": "Email and phone"
+            }
+          },
+          "supporting": {
+            "page": {
+              "title": "Help & policies | Booking Scheduler Benchmark"
+            },
+            "structure": {
+              "parent_tag": "section",
+              "nearest_landmark": {
+                "tag": "section",
+                "selector": "section#directions"
+              }
+            },
+            "heading_outline": {
+              "schema_version": "heading_outline_v1",
+              "state_heading_count": 7,
+              "normalized_text_duplicate_count": 1,
+              "window": [
+                {
+                  "position": "previous",
+                  "level": 2,
+                  "tag": "h2",
+                  "text": "Contact",
+                  "accessible_name": "Contact"
+                },
+                {
+                  "position": "current",
+                  "level": 2,
+                  "tag": "h2",
+                  "text": "Email and phone",
+                  "accessible_name": "Email and phone"
+                }
+              ]
+            },
+            "heading_scope": {
+              "schema_version": "heading_scope_v1",
+              "strategy": "within_nearest_scope_root_until_next_same_or_higher_heading",
+              "content_counts": {
+                "paragraphs": 2,
+                "buttons": 0,
+                "links": 0,
+                "form_controls": 0
+              },
+              "sampled_items": [
+                {
+                  "kind": "paragraph",
+                  "tag": "p",
+                  "text": "Harbor Point Clinic 24 Cedar Lane, Northbridge"
+                },
+                {
+                  "kind": "paragraph",
+                  "tag": "p",
+                  "text": "Use the Cedar Lane entrance and check in at reception on the ground floor."
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/help",
+          "document_title": "Help & policies | Booking Scheduler Benchmark",
+          "page_purpose_evidence": "The target heading's own bounded Directions scope contains only the clinic location and arrival guidance, while the immediately preceding genuine Contact heading remains distinct."
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "/help initial Help and policies content",
+      "mutation_targets": [
+        {
+          "subject": "booking.help.directionsHeading",
+          "mutation_property": "text"
+        }
+      ],
+      "candidate_type": "heading-not-descriptive",
+      "expected_state": {
+        "routes": [
+          "/help"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Run equivalent clean and booking-bs-sem-134 direct Help acquisitions, verify only the Directions h2 text and natural accessible name change, retain the address, arrival guidance, and genuine Contact sibling, and recover only the seeded Directions-section h2 through its stable section identity and structured scoped content."
+    },
+    {
       "why_semantic": "Payment details is a meaningful checkout concept, but it identifies a different checkout state than the current Products route, whose surrounding content establishes product browsing through featured products, category controls, product cards, and the current cart summary.",
       "expected_state": {
         "benchmark_state_ids": [
@@ -361,7 +844,7 @@
       "seeded_behavior": "After normal Products to Cart navigation, keep the Cart route, native h1 element, heading level, document title, cart content, quantity controls, order totals, checkout progress, and continue-to-address action unchanged but change the Cart page h1 visible text and natural accessible name to Products.",
       "expected_candidate": {
         "candidate_type": "heading-not-descriptive",
-        "selection_reason": "heading_with_cart_state_context_evidence",
+        "selection_reason": "heading_with_section_context_evidence",
         "type": "heading-not-descriptive",
         "selector_hint": "h1:nth-of-type(1)",
         "tag": "h1",

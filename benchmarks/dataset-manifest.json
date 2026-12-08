@@ -1,14 +1,21 @@
 {
-    "version":  "0.0.0",
-    "dataset_id":  "accessgraph-controlled-local-spa-benchmark",
-    "description":  "Controlled benchmark dataset manifest for AccessGraph. Accepted dataset batches are explicitly listed here; no accepted dataset batches exist yet.",
-    "accepted_batches":  [
-
-                         ],
-    "registry_path":  "benchmarks/registry/benchmark-case-registry.json",
-    "notes":  [
-                  "Dataset membership is distinct from acquisition/profile fixtures.",
-                  "Individual cases count toward the final dataset only after researcher acceptance and inclusion in an accepted manifest batch.",
-                  "Developer pilot validation runs must not be added as accepted final batches."
-              ]
+  "version": "1.0.0",
+  "dataset_id": "accessgraph-controlled-local-spa-benchmark",
+  "description": "Controlled benchmark dataset manifest for AccessGraph. Only accepted batches listed here count as dataset membership.",
+  "accepted_batches": [
+    {
+      "batch_id": "accessgraph-controlled-local-spa-300-v1",
+      "case_count": 300,
+      "acceptance_record": {
+        "path": "benchmarks/accepted-datasets/accessgraph-300-v1.json",
+        "sha256": "3977c2c7ea5ace7837273802682d9015de33c2aa125c4cce41468e8ddae4a7c2"
+      }
+    }
+  ],
+  "registry_path": "benchmarks/registry/benchmark-case-registry.json",
+  "notes": [
+    "Dataset membership is distinct from acquisition/profile fixtures.",
+    "Individual cases count toward the final dataset only after researcher acceptance and inclusion in an accepted manifest batch.",
+    "Developer pilot validation runs must not be added as accepted final batches."
+  ]
 }

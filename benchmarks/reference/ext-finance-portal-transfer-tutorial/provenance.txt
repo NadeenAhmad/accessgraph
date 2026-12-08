@@ -1,0 +1,11 @@
+How to send a transfer narration reference provenance
+
+Source: Generated for the AccessGraph dataset extension by extension/tools/make_media.py.
+Narration: synthesized with Piper TTS, voice en_US-ljspeech-high (LJ Speech dataset, public domain).
+Transcript declaration: Exact narration transcript (the synthesized script text).
+Paired video: extension/apps/finance-portal/public/media/transfer-tutorial.mp4
+Crawler-generated: No.
+Automatic speech recognition: No.
+
+Caption timing note: cue boundaries come from the per-sentence synthesis durations.
+Benchmark scope: semantic caption content accuracy, not timing accuracy.

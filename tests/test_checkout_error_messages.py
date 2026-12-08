@@ -94,7 +94,7 @@ ADDRESS_FIELD_EXPECTATIONS = {
     "id": "address-streetAddress",
     "name": "streetAddress",
     "type": "text",
-    "autocomplete": "street-address",
+    "autocomplete": "shipping address-line1",
     "error_id": "address-streetAddress-error",
   },
   "address-postal-code": {

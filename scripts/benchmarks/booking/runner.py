@@ -108,14 +108,22 @@ async def _expect_visible(page: Page, selector: str) -> None:
   await page.locator(selector).wait_for(state="visible", timeout=ACTION_TIMEOUT_MS)
 
 
+async def _expect_nonempty_text(page: Page, selector: str) -> None:
+  locator = page.locator(selector)
+  await locator.wait_for(state="visible", timeout=ACTION_TIMEOUT_MS)
+  actual = (await locator.inner_text(timeout=ACTION_TIMEOUT_MS)).strip()
+  if not actual:
+    raise AssertionError(f"Expected {selector} to contain nonempty text")
+
+
 async def reach_services(
   page: Page,
   base_url: str,
 ) -> None:
   await _navigate(page, base_url, "/services")
   await _expect_route(page, "/services")
-  await _expect_h1(page, "Select service")
   await _expect_visible(page, '[data-testid="route-services"]')
+  await _expect_nonempty_text(page, '[data-testid="route-services"] h1')
 
   selected_services = page.locator('input[name="service"]:checked')
   if await selected_services.count() != 0:

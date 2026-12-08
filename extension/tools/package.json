@@ -1,0 +1,8 @@
+{
+  "name": "accessgraph-extension-tools",
+  "private": true,
+  "description": "Pinned axe-core for extension/tools/check_case.py",
+  "dependencies": {
+    "axe-core": "4.10.2"
+  }
+}

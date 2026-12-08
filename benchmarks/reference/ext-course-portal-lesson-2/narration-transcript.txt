@@ -1,0 +1,4 @@
+Lesson 2: Mean and median
+Exact narration transcript
+
+In this lesson, we compare the mean and the median. The median is the middle value when the data are sorted. Use the median when the data contain extreme outliers. Each quiz in this module takes about ten minutes.

@@ -1,6 +1,9 @@
 import { useRef, useState } from "react";
 import { getBookingEffect } from "../benchmark/effects.js";
-import { getBookingSubjectByTestId } from "../benchmark/subjects.js";
+import {
+  BOOKING_SUBJECTS,
+  getBookingSubjectByTestId,
+} from "../benchmark/subjects.js";
 import {
   CUSTOMER_FIELDS,
   normalizeCustomerDetails,
@@ -28,6 +31,12 @@ export function DetailsPage({
   const [errors, setErrors] = useState({});
   const [hasSubmitted, setHasSubmitted] = useState(false);
   const fieldRefs = useRef({});
+  const continueAccessibleName = getBookingEffect(
+    benchmarkEffects,
+    BOOKING_SUBJECTS.details.continueButton.id,
+    "accessibleName",
+    null,
+  );
 
   function handleChange(event) {
     const { name, value } = event.target;
@@ -204,6 +213,7 @@ export function DetailsPage({
             type="submit"
             className="primary-action details-submit"
             data-testid="details-submit"
+            aria-label={continueAccessibleName}
           >
             Continue to review
           </button>

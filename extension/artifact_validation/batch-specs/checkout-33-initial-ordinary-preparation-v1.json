@@ -1,0 +1,1566 @@
+{
+  "schema_version": "batch-spec-v1",
+  "batch_id": "checkout-33-initial-ordinary-658b6923-v1",
+  "status": "preparation-pending",
+  "source": {
+    "commit": "658b692329057a7b2b54be76cfcca276a6e3d594",
+    "tree": "b97fe0741cad849159bd80172a7ec9603439adb2"
+  },
+  "application": {
+    "name": "checkout-flow",
+    "source_root": "benchmarks/local-spas/checkout-flow",
+    "git_tree": "cd3a2dcc9c15912a3bb6c654f83a1cfa0376f4ad",
+    "tracked_file_count": 52,
+    "tracked_content_sha256": "0840940e56679baa5379126f4b997e7e57c41da6bb64a7a16a74b92f3def29be",
+    "lockfile": "benchmarks/local-spas/checkout-flow/package-lock.json",
+    "lockfile_sha256": "d8b9e7a5ee06bf0697540cb441e955bdc48c1ffb5679e8cddc2aec2315d54d67",
+    "python_requirements": [
+      {
+        "path": "requirements.txt",
+        "sha256": "5aa378079ad39badf7d96857f1e865293a73eece84175e26232e98780c77c39d"
+      },
+      {
+        "path": "requirements-dev.txt",
+        "sha256": "3df03dd40e5b88786d986b4c8c96d46a49c6527c3c55afc9f41d77757cc7684f"
+      }
+    ],
+    "registry": "benchmarks/registry/benchmark-case-registry.json",
+    "runtime": {
+      "vite": "7.3.3",
+      "react": "19.2.6",
+      "react_dom": "19.2.6",
+      "vite_plugin_react": "5.2.0"
+    }
+  },
+  "selection": {
+    "tracker": "benchmarks/case-tracker.csv",
+    "application": "checkout",
+    "status": "implemented",
+    "exclude_active_policy": true,
+    "partition": "1-initial-ordinary"
+  },
+  "smoke_cases": [
+    "co-sem-006",
+    "co-sem-097"
+  ],
+  "control_default": {
+    "recovered": 0,
+    "matched": 0
+  },
+  "shared_limitations": [
+    "Fresh paired evidence is required before this template can become executable.",
+    "No Checkout control has an independently reviewed declaration yet.",
+    "No contract, formal approval, or policy activation is created by this template."
+  ],
+  "cases": [
+    {
+      "case_id": "co-sem-006",
+      "candidate_type": "image-alt-not-descriptive",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-006",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_006]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_product_category_tabs.py::test_checkout_image_alt_cases_override_only_products_desk_lamp_image_alt"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-006.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context",
+        "visual/media-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-006-clean",
+        "seeded": "checkout-co-sem-006-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-007",
+      "candidate_type": "image-alt-not-descriptive",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-007",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_007]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_product_category_tabs.py::test_checkout_image_alt_cases_override_only_products_desk_lamp_image_alt"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-007.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context",
+        "visual/media-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-007-clean",
+        "seeded": "checkout-co-sem-007-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-008",
+      "candidate_type": "image-alt-not-descriptive",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-008",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_008]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_product_category_tabs.py::test_checkout_image_alt_cases_override_only_products_desk_lamp_image_alt"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-008.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context",
+        "visual/media-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-008-clean",
+        "seeded": "checkout-co-sem-008-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-009",
+      "candidate_type": "image-alt-not-descriptive",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-009",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_009]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_product_category_tabs.py::test_checkout_image_alt_cases_override_only_products_desk_lamp_image_alt"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-009.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context",
+        "visual/media-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-009-clean",
+        "seeded": "checkout-co-sem-009-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-010",
+      "candidate_type": "image-alt-not-descriptive",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-010",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_010]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_product_category_tabs.py::test_checkout_image_alt_cases_override_only_products_desk_lamp_image_alt"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-010.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context",
+        "visual/media-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-010-clean",
+        "seeded": "checkout-co-sem-010-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-011",
+      "candidate_type": "lang-mismatch",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-011",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_011]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_product_category_tabs.py::test_checkout_root_language_case_preserves_english_products_content",
+        "tests/test_checkout_product_category_tabs.py::test_checkout_spanish_products_content_case_keeps_english_root_lang"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-011.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-011-clean",
+        "seeded": "checkout-co-sem-011-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-016",
+      "candidate_type": "language-of-parts-mismatch",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-016",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_016]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_product_category_tabs.py::test_checkout_products_description_local_language_case_is_scoped"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-016.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-016-clean",
+        "seeded": "checkout-co-sem-016-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-017",
+      "candidate_type": "language-of-parts-mismatch",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-017",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_017]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_product_category_tabs.py::test_checkout_cart_description_local_language_case_is_scoped",
+        "tests/test_checkout_product_category_tabs.py::test_checkout_products_description_local_language_case_is_scoped"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-017.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-017-clean",
+        "seeded": "checkout-co-sem-017-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-028",
+      "candidate_type": "button-label-mismatch",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-028",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_028]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_product_category_tabs.py::test_checkout_button_label_case_updates_notebook_add_label_only",
+        "tests/test_checkout_product_category_tabs.py::test_checkout_button_label_wrong_result_case_uses_real_shipping_dialog",
+        "tests/test_checkout_runner_controlled_external.py::test_delivery_estimate_wrong_result_capture_profile_membership_is_narrow"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-028.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-028-clean",
+        "seeded": "checkout-co-sem-028-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-029",
+      "candidate_type": "button-label-mismatch",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-029",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_029]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_product_category_tabs.py::test_checkout_button_label_case_updates_notebook_add_label_only",
+        "tests/test_checkout_runner_controlled_external.py::test_delivery_estimate_wrong_result_capture_profile_membership_is_narrow"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-029.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-029-clean",
+        "seeded": "checkout-co-sem-029-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-031",
+      "candidate_type": "button-label-mismatch",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-031",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_031]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_product_category_tabs.py::test_checkout_button_label_case_updates_notebook_add_label_only",
+        "tests/test_checkout_runner_controlled_external.py::test_delivery_estimate_wrong_result_capture_profile_membership_is_narrow"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-031.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-031-clean",
+        "seeded": "checkout-co-sem-031-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-032",
+      "candidate_type": "button-label-mismatch",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-032",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_032]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_product_category_tabs.py::test_checkout_button_label_case_updates_notebook_add_label_only",
+        "tests/test_checkout_runner_controlled_external.py::test_delivery_estimate_wrong_result_capture_profile_membership_is_narrow"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-032.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-032-clean",
+        "seeded": "checkout-co-sem-032-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-035",
+      "candidate_type": "button-label-mismatch",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-035",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_035]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_product_category_tabs.py::test_checkout_button_label_case_updates_notebook_add_label_only",
+        "tests/test_checkout_runner_controlled_external.py::test_delivery_estimate_wrong_result_capture_profile_membership_is_narrow"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-035.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-035-clean",
+        "seeded": "checkout-co-sem-035-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-036",
+      "candidate_type": "widget-label-purpose-mismatch",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-036",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_036]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_product_category_tabs.py::test_checkout_widget_label_case_updates_category_tab_label_only"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-036.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context",
+        "relationships/attributes"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-036-clean",
+        "seeded": "checkout-co-sem-036-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-037",
+      "candidate_type": "widget-label-purpose-mismatch",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-037",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_037]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_product_category_tabs.py::test_checkout_widget_label_case_updates_category_tab_label_only"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-037.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context",
+        "relationships/attributes"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-037-clean",
+        "seeded": "checkout-co-sem-037-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-038",
+      "candidate_type": "widget-label-purpose-mismatch",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-038",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_038]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_product_category_tabs.py::test_checkout_widget_label_case_updates_category_tab_label_only"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-038.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context",
+        "relationships/attributes"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-038-clean",
+        "seeded": "checkout-co-sem-038-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-041",
+      "candidate_type": "heading-not-descriptive",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-041",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_041]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_headings.py::test_checkout_products_page_heading_cases_update_h1_only"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-041.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-041-clean",
+        "seeded": "checkout-co-sem-041-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-042",
+      "candidate_type": "heading-not-descriptive",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-042",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_042]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_headings.py::test_checkout_products_page_heading_cases_update_h1_only"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-042.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-042-clean",
+        "seeded": "checkout-co-sem-042-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-044",
+      "candidate_type": "heading-not-descriptive",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-044",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_044]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_headings.py::test_checkout_featured_products_heading_case_updates_h2_only"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-044.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-044-clean",
+        "seeded": "checkout-co-sem-044-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-045",
+      "candidate_type": "heading-not-descriptive",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-045",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_045]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_headings.py::test_checkout_featured_products_heading_case_updates_h2_only"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-045.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-045-clean",
+        "seeded": "checkout-co-sem-045-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-053",
+      "candidate_type": "landmark-purpose-mismatch",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-053",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_053]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_landmark_purpose.py::test_checkout_landmark_name_cases_update_only_their_target_landmark"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-053.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-053-clean",
+        "seeded": "checkout-co-sem-053-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-055",
+      "candidate_type": "landmark-purpose-mismatch",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-055",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_055]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_landmark_purpose.py::test_checkout_landmark_name_cases_update_only_their_target_landmark"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-055.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-055-clean",
+        "seeded": "checkout-co-sem-055-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-056",
+      "candidate_type": "landmark-purpose-mismatch",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-056",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_056]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_landmark_purpose.py::test_checkout_landmark_name_cases_update_only_their_target_landmark"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-056.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-056-clean",
+        "seeded": "checkout-co-sem-056-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-058",
+      "candidate_type": "page-title-not-descriptive",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-058",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_058]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_benchmark_scaffolding.py::test_registry_describes_wrong_purpose_products_page_title_case"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-058.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-058-clean",
+        "seeded": "checkout-co-sem-058-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-059",
+      "candidate_type": "page-title-not-descriptive",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-059",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_059]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_benchmark_scaffolding.py::test_registry_describes_unrelated_products_page_title_case"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-059.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-059-clean",
+        "seeded": "checkout-co-sem-059-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-066",
+      "candidate_type": "aria-state-mismatch",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-066",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_066]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_aria_state_mismatch.py::test_checkout_co_sem_066_marks_active_desk_tab_declared_unselected_only"
+      ],
+      "interaction_path": "Products page (initial state)",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-066.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context",
+        "relationships/attributes"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-066-clean",
+        "seeded": "checkout-co-sem-066-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-095",
+      "candidate_type": "image-alt-not-descriptive",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-095",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_095]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_benchmark_scaffolding.py::test_registry_describes_generic_desk_lamp_image_alt_case"
+      ],
+      "interaction_path": "Products initial state",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-095.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context",
+        "visual/media-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-095-clean",
+        "seeded": "checkout-co-sem-095-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-097",
+      "candidate_type": "image-alt-not-descriptive",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-097",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_097]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_benchmark_scaffolding.py::test_registry_describes_reciprocal_product_image_alt_swap"
+      ],
+      "interaction_path": "Products initial state",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 2,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-097.json"
+      },
+      "drafting_feasibility": "MANUAL_CONTRACT_REQUIRED",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context",
+        "visual/media-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-097-clean",
+        "seeded": "checkout-co-sem-097-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-112",
+      "candidate_type": "widget-label-purpose-mismatch",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-112",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_112]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_benchmark_scaffolding.py::test_registry_describes_reciprocal_category_tab_label_swap"
+      ],
+      "interaction_path": "Products initial state",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 2,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-112.json"
+      },
+      "drafting_feasibility": "MANUAL_CONTRACT_REQUIRED",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context",
+        "relationships/attributes"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-112-clean",
+        "seeded": "checkout-co-sem-112-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-113",
+      "candidate_type": "widget-label-purpose-mismatch",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-113",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_113]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_product_category_tabs.py::test_checkout_widget_content_binding_case_preserves_tab_semantics"
+      ],
+      "interaction_path": "Products initial state",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-113.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context",
+        "relationships/attributes"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-113-clean",
+        "seeded": "checkout-co-sem-113-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-114",
+      "candidate_type": "widget-label-purpose-mismatch",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-114",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_114]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_benchmark_scaffolding.py::test_registry_describes_tablist_with_wrong_group_purpose_name"
+      ],
+      "interaction_path": "Products initial state",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-114.json"
+      },
+      "drafting_feasibility": "NEEDS_ADDITIONAL_EVIDENCE",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context",
+        "relationships/attributes"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-114-clean",
+        "seeded": "checkout-co-sem-114-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-129",
+      "candidate_type": "aria-state-mismatch",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-129",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_129]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_aria_state_mismatch.py::test_checkout_co_sem_129_declares_spanish_pressed_while_locale_remains_english"
+      ],
+      "interaction_path": "Products initial state",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-129.json"
+      },
+      "drafting_feasibility": "MANUAL_CONTRACT_REQUIRED",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context",
+        "relationships/attributes"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-129-clean",
+        "seeded": "checkout-co-sem-129-seeded"
+      }
+    },
+    {
+      "case_id": "co-sem-139",
+      "candidate_type": "video-captions-inaccurate",
+      "clean_profile": "checkout-clean-v1",
+      "seeded_profile": "checkout-co-sem-139",
+      "focused_test_node": "tests/test_checkout_accessgraph_integration.py::test_checkout_case_clean_and_seeded_recovery[co_sem_139]",
+      "implementation_test_nodes": [
+        "tests/test_checkout_video_captions_inaccurate.py::test_co_sem_139_profile_preserves_video_and_track_metadata"
+      ],
+      "interaction_path": "Products initial state",
+      "target": {
+        "routes": [
+          "/products"
+        ],
+        "states": [
+          "CO-S001"
+        ]
+      },
+      "graph_context_needed": "not_required",
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_candidate_cardinality": 1,
+      "controls": [],
+      "contract": {
+        "status": "pending-fresh-evidence",
+        "path": "extension/artifact_validation/contracts/checkout-scaled-batch-review-pending/co-sem-139.json"
+      },
+      "drafting_feasibility": "MANUAL_CONTRACT_REQUIRED",
+      "evidence_required": [
+        "DOM",
+        "AX",
+        "screenshot",
+        "state-metadata",
+        "accessibility-context",
+        "visual/media-context"
+      ],
+      "limitations": [
+        "candidate cardinality and control outcomes require later observed-run verification"
+      ],
+      "scorer_run_ids": {
+        "clean": "checkout-co-sem-139-clean",
+        "seeded": "checkout-co-sem-139-seeded"
+      }
+    }
+  ]
+}

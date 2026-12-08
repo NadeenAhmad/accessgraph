@@ -53,10 +53,10 @@ def run_command(
   )
 
 
-def build_checkout_app() -> None:
+def build_checkout_app(*, checkout_dir: Path = CHECKOUT_DIR) -> None:
   result = run_command(
     [npm_executable(), "run", "build"],
-    cwd=CHECKOUT_DIR,
+    cwd=checkout_dir,
     timeout_seconds=120,
   )
   if result.returncode != 0:
@@ -102,12 +102,16 @@ def wait_for_url(url: str, *, timeout_seconds: int) -> None:
   raise RuntimeError(f"Timed out waiting for {url}: {last_error}")
 
 
-def start_vite_preview(*, port: int) -> subprocess.Popen[str]:
-  vite_bin = CHECKOUT_DIR / "node_modules" / "vite" / "bin" / "vite.js"
+def start_vite_preview(
+  *,
+  port: int,
+  checkout_dir: Path = CHECKOUT_DIR,
+) -> subprocess.Popen[str]:
+  vite_bin = checkout_dir / "node_modules" / "vite" / "bin" / "vite.js"
   if not vite_bin.exists():
     raise FileNotFoundError(
       f"Vite executable not found at {vite_bin}. "
-      f"Run npm install in {CHECKOUT_DIR} first."
+      f"Run npm install in {checkout_dir} first."
     )
   return subprocess.Popen(
     [
@@ -119,17 +123,20 @@ def start_vite_preview(*, port: int) -> subprocess.Popen[str]:
       "--port",
       str(port),
     ],
-    cwd=CHECKOUT_DIR,
+    cwd=checkout_dir,
     text=True,
     stdout=subprocess.PIPE,
     stderr=subprocess.PIPE,
   )
 
 
-def start_controlled_support_server() -> subprocess.Popen[str]:
+def start_controlled_support_server(
+  *,
+  public_dir: Path = CHECKOUT_PUBLIC_DIR,
+) -> subprocess.Popen[str]:
   fixtures = (
-    CHECKOUT_PUBLIC_DIR / "returns-and-refunds.html",
-    CHECKOUT_PUBLIC_DIR / "resource.html",
+    public_dir / "returns-and-refunds.html",
+    public_dir / "resource.html",
   )
   for fixture in fixtures:
     if not fixture.exists():
@@ -147,9 +154,9 @@ def start_controlled_support_server() -> subprocess.Popen[str]:
       "--bind",
       CONTROLLED_SUPPORT_HOST,
       "--directory",
-      str(CHECKOUT_PUBLIC_DIR),
+      str(public_dir),
     ],
-    cwd=CHECKOUT_PUBLIC_DIR,
+    cwd=public_dir,
     text=True,
     stdout=subprocess.PIPE,
     stderr=subprocess.PIPE,

@@ -1,0 +1,15 @@
+{
+  "schema_version": "1",
+  "media": {
+    "src": "/media/lesson-1.mp4"
+  },
+  "reference": {
+    "kind": "narration_transcript",
+    "language": "en",
+    "source": "generated_tts_script",
+    "exactness_claim": "Exact narration transcript",
+    "text": "Welcome to lesson one, reading bar charts. This chart compares sales across four regions. The tallest bar shows the North region. Do not start the vertical axis above zero. Starting above zero exaggerates the differences between bars. Submit the chart exercise by Friday.",
+    "transcript_path": "narration-transcript.txt",
+    "provenance_path": "provenance.txt"
+  }
+}

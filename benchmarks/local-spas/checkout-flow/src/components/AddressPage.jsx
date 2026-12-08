@@ -37,7 +37,7 @@ export const ADDRESS_FIELDS = [
     label: "Street address",
     testId: "address-street",
     targetId: "checkout.address.street",
-    autoComplete: "street-address",
+    autoComplete: "shipping address-line1",
     type: "text",
   },
   {

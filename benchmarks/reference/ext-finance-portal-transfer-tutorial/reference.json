@@ -1,0 +1,15 @@
+{
+  "schema_version": "1",
+  "media": {
+    "src": "/media/transfer-tutorial.mp4"
+  },
+  "reference": {
+    "kind": "narration_transcript",
+    "language": "en",
+    "source": "generated_tts_script",
+    "exactness_claim": "Exact narration transcript",
+    "text": "This video shows how to send a transfer. First choose the account you want to pay from, then enter the amount. Select Review transfer to check the details. Transfers above five thousand euros need a second confirmation in the app.",
+    "transcript_path": "narration-transcript.txt",
+    "provenance_path": "provenance.txt"
+  }
+}

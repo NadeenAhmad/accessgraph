@@ -59,7 +59,8 @@
       "mutation_targets": [
         {
           "subject": "checkout.address.email",
-          "mutation_property": "error_message_text"
+          "mutation_property": "error_message_text",
+          "validation_target_dom_path": "id:address-email-error>#text[0]"
         }
       ],
       "candidate_type": "error-message-mismatch",
@@ -141,7 +142,8 @@
       "mutation_targets": [
         {
           "subject": "checkout.address.postalCode",
-          "mutation_property": "error_message_text"
+          "mutation_property": "error_message_text",
+          "validation_target_dom_path": "id:address-postalCode-error>#text[0]"
         }
       ],
       "candidate_type": "error-message-mismatch",
@@ -223,7 +225,8 @@
       "mutation_targets": [
         {
           "subject": "checkout.address.fullName",
-          "mutation_property": "error_message_text"
+          "mutation_property": "error_message_text",
+          "validation_target_dom_path": "id:address-fullName-error>#text[0]"
         }
       ],
       "candidate_type": "error-message-mismatch",
@@ -305,7 +308,8 @@
       "mutation_targets": [
         {
           "subject": "checkout.payment.cardNumber",
-          "mutation_property": "error_message_text"
+          "mutation_property": "error_message_text",
+          "validation_target_dom_path": "id:payment-cardNumber-error>#text[0]"
         }
       ],
       "candidate_type": "error-message-mismatch",
@@ -387,7 +391,8 @@
       "mutation_targets": [
         {
           "subject": "checkout.payment.securityCode",
-          "mutation_property": "error_message_text"
+          "mutation_property": "error_message_text",
+          "validation_target_dom_path": "id:payment-securityCode-error>#text[0]"
         }
       ],
       "candidate_type": "error-message-mismatch",
@@ -469,7 +474,8 @@
       "mutation_targets": [
         {
           "subject": "checkout.payment.expiry",
-          "mutation_property": "error_message_text"
+          "mutation_property": "error_message_text",
+          "validation_target_dom_path": "id:payment-expiry-error>#text[0]"
         }
       ],
       "candidate_type": "error-message-mismatch",
@@ -567,7 +573,8 @@
       "mutation_targets": [
         {
           "subject": "checkout.address.postalCode",
-          "mutation_property": "error_message_text"
+          "mutation_property": "error_message_text",
+          "validation_target_dom_path": "id:address-postalCode-error>#text[0]"
         }
       ],
       "candidate_type": "error-message-mismatch",
@@ -665,7 +672,8 @@
       "mutation_targets": [
         {
           "subject": "checkout.address.email",
-          "mutation_property": "error_message_text"
+          "mutation_property": "error_message_text",
+          "validation_target_dom_path": "id:address-email-error>#text[0]"
         }
       ],
       "candidate_type": "error-message-mismatch",
@@ -763,7 +771,8 @@
       "mutation_targets": [
         {
           "subject": "checkout.payment.securityCode",
-          "mutation_property": "error_message_text"
+          "mutation_property": "error_message_text",
+          "validation_target_dom_path": "id:payment-securityCode-error>#text[0]"
         }
       ],
       "candidate_type": "error-message-mismatch",

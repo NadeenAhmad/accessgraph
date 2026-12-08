@@ -3,14 +3,14 @@
   "variants": [
     {
       "variant_id": "bs-sem-151",
-      "seeded_behavior": "On the Booking Details route, keep the required Email control, native label association, email type, name, value handling, presence-only application validation, error relationships, submission, navigation, and the genuine Phone control unchanged, but change only its autocomplete value from email to the syntactically valid telephone purpose tel.",
+      "seeded_behavior": "On the Booking Details route, keep the required customer-contact Email control, native label association, email type, name, value handling, presence-only application validation, error relationships, submission, and navigation unchanged, but change only its autocomplete value from email to the syntactically valid account-identity purpose username.",
       "expected_candidate": {
         "candidate_type": "autocomplete-purpose-mismatch",
         "selection_reason": "control_with_autocomplete_and_purpose_context",
         "type": "autocomplete-purpose-mismatch",
         "selector_hint": "input#details-email",
         "label": "EmailRequired",
-        "autocomplete": "tel"
+        "autocomplete": "username"
       },
       "baseline_behavior": "On the Booking Details route, the required Email field is natively labelled Email, uses type email, name email, and autocomplete email; the separate required Phone field uses type tel, name phone, and autocomplete tel.",
       "risk_subjectivity": "low",
@@ -27,7 +27,7 @@
         "attributes": {
           "tag": "input",
           "type": "email",
-          "autocomplete": "tel",
+          "autocomplete": "username",
           "required": true,
           "accessible_name": "EmailRequired",
           "label": "EmailRequired"
@@ -41,7 +41,7 @@
               "type": "email",
               "name": "email",
               "id": "details-email",
-              "autocomplete": "tel",
+              "autocomplete": "username",
               "required": true,
               "accessible_name": "EmailRequired",
               "label": "EmailRequired"
@@ -56,7 +56,7 @@
                 "type": "email",
                 "name": "email",
                 "id": "details-email",
-                "autocomplete": "tel",
+                "autocomplete": "username",
                 "required": true,
                 "value_state": "empty"
               },
@@ -87,15 +87,15 @@
                 }
               },
               "autocomplete_evidence": {
-                "raw_value": "tel",
+                "raw_value": "username",
                 "tokens": [
-                  "tel"
+                  "username"
                 ],
                 "section_tokens": [],
                 "context_tokens": [],
-                "purpose_token": "tel",
-                "recognized_purpose": "telephone number",
-                "token_category": "tel",
+                "purpose_token": "username",
+                "recognized_purpose": "username",
+                "token_category": "authentication",
                 "is_known_token": true,
                 "unknown_tokens": []
               }
@@ -105,8 +105,8 @@
         "context": {
           "route": "/details",
           "document_title": "Booking details | Booking Scheduler Benchmark",
-          "form_context": "Customer details form containing separate Email and Phone controls.",
-          "purpose_evidence": "The target keeps selector details-email, id details-email, name email, type email, and associated Email label while its autocomplete purpose says tel; the genuine Phone control remains a separate telephone field."
+          "form_context": "Customer details form in a booking workflow with no account, sign-in, or authentication controls.",
+          "purpose_evidence": "The target keeps selector details-email, id details-email, name email, type email, and associated Email label in the Customer details booking step while its autocomplete purpose says username; the entered value is carried forward as customer contact information on Review rather than account identity."
         }
       },
       "app": "booking-scheduler",
@@ -140,18 +140,18 @@
           "failure": "F107"
         }
       ],
-      "validation_approach": "Run focused clean and booking-bs-sem-151 acquisition through the canonical Booking flow to Details, verify only the Email autocomplete value changes from email to tel while its email identity, native label, accessible name, required validation, value handling, submission, and the genuine Phone field remain unchanged, build autocomplete-purpose candidates, and recover only the seeded Email input through its stable identity, associated label, email-purpose evidence, parsed tel token, route, and canonical state."
+      "validation_approach": "Run focused clean and booking-bs-sem-151 acquisition through the canonical Booking flow to Details, verify only the Email autocomplete value changes from email to username while its customer-contact identity, native label, accessible name, required validation, value handling, submission, and Review persistence remain unchanged, build autocomplete-purpose candidates, and recover only the seeded Email input through its stable identity, Customer details context, parsed username token, route, and canonical state."
     },
     {
       "variant_id": "bs-sem-152",
-      "seeded_behavior": "On the Booking Details route, keep the required Phone control, native label association, telephone type, name, value handling, presence-only application validation, error relationships, submission, navigation, and the genuine Email control unchanged, but change only its autocomplete value from tel to the syntactically valid email purpose email.",
+      "seeded_behavior": "On the Booking Details route, keep the required Phone control, native label association, telephone type, name, value handling, presence-only application validation, error relationships, submission, navigation, and Review persistence unchanged, but change only its autocomplete value from tel to the syntactically valid fax-qualified telephone purpose fax tel.",
       "expected_candidate": {
         "candidate_type": "autocomplete-purpose-mismatch",
         "selection_reason": "control_with_autocomplete_and_purpose_context",
         "type": "autocomplete-purpose-mismatch",
         "selector_hint": "input#details-phone",
         "label": "PhoneRequired",
-        "autocomplete": "email"
+        "autocomplete": "fax tel"
       },
       "baseline_behavior": "On the Booking Details route, the required Phone field is natively labelled Phone, uses type tel, name phone, and autocomplete tel; the separate required Email field uses type email, name email, and autocomplete email.",
       "risk_subjectivity": "low",
@@ -168,7 +168,7 @@
         "attributes": {
           "tag": "input",
           "type": "tel",
-          "autocomplete": "email",
+          "autocomplete": "fax tel",
           "required": true,
           "accessible_name": "PhoneRequired",
           "label": "PhoneRequired"
@@ -182,7 +182,7 @@
               "type": "tel",
               "name": "phone",
               "id": "details-phone",
-              "autocomplete": "email",
+              "autocomplete": "fax tel",
               "required": true,
               "accessible_name": "PhoneRequired",
               "label": "PhoneRequired"
@@ -197,7 +197,7 @@
                 "type": "tel",
                 "name": "phone",
                 "id": "details-phone",
-                "autocomplete": "email",
+                "autocomplete": "fax tel",
                 "required": true,
                 "value_state": "empty"
               },
@@ -228,15 +228,18 @@
                 }
               },
               "autocomplete_evidence": {
-                "raw_value": "email",
+                "raw_value": "fax tel",
                 "tokens": [
-                  "email"
+                  "fax",
+                  "tel"
                 ],
                 "section_tokens": [],
-                "context_tokens": [],
-                "purpose_token": "email",
-                "recognized_purpose": "email address",
-                "token_category": "email",
+                "context_tokens": [
+                  "fax"
+                ],
+                "purpose_token": "tel",
+                "recognized_purpose": "telephone number",
+                "token_category": "tel",
                 "is_known_token": true,
                 "unknown_tokens": []
               }
@@ -246,8 +249,8 @@
         "context": {
           "route": "/details",
           "document_title": "Booking details | Booking Scheduler Benchmark",
-          "form_context": "Customer details form containing separate Email and Phone controls.",
-          "purpose_evidence": "The target keeps selector details-phone, id details-phone, name phone, type tel, and associated Phone label while its autocomplete purpose says email; the genuine Email control remains a separate email field."
+          "form_context": "Customer details form collecting an ordinary contact phone number for the booking, with no fax workflow or fax labeling.",
+          "purpose_evidence": "The target keeps selector details-phone, id details-phone, name phone, type tel, and associated Phone label while the parsed fax context token declares fax-machine contact information; the terminal purpose remains the control-compatible tel token."
         }
       },
       "app": "booking-scheduler",
@@ -281,7 +284,7 @@
           "failure": "F107"
         }
       ],
-      "validation_approach": "Run focused clean and booking-bs-sem-152 acquisition through the canonical Booking flow to Details, verify only the Phone autocomplete value changes from tel to email while its telephone identity, native label, accessible name, required validation, value handling, submission, and the genuine Email field remain unchanged, build autocomplete-purpose candidates, and recover only the seeded Phone input through its stable identity, associated label, telephone-purpose evidence, parsed email token, route, and canonical state."
+      "validation_approach": "Run focused clean and booking-bs-sem-152 acquisition through the canonical Booking flow to Details, verify only the Phone autocomplete value changes from tel to fax tel while its ordinary telephone identity, native label, accessible name, required validation, value handling, submission, and Review persistence remain unchanged, build autocomplete-purpose candidates, and recover only the seeded Phone input through its stable identity, associated label, parsed fax context plus tel purpose tokens, route, and canonical state."
     },
     {
       "variant_id": "bs-sem-153",
@@ -591,7 +594,7 @@
         "type": "autocomplete-purpose-mismatch",
         "selection_reason": "control_with_autocomplete_and_purpose_context"
       },
-      "baseline_behavior": "Street address field is visibly labeled Street address, uses name streetAddress, and has autocomplete street-address.",
+      "baseline_behavior": "Street address field is visibly labeled Street address, uses name streetAddress, and has autocomplete shipping address-line1.",
       "risk_subjectivity": "low",
       "profile": "checkout-pilot-001",
       "expected_human_judgment": "violation",
@@ -698,7 +701,7 @@
     },
     {
       "variant_id": "co-sem-062",
-      "seeded_behavior": "On the Address route, keep the Street address control in place with unchanged label, accessible name, id, name, type, validation, value handling, and focus order, but change its autocomplete value from street-address to email.",
+      "seeded_behavior": "On the Address route, keep the Street address control in place with unchanged label, accessible name, id, name, type, validation, value handling, and focus order, but change its autocomplete value from shipping address-line1 to email.",
       "expected_candidate": {
         "candidate_type": "autocomplete-purpose-mismatch",
         "selection_reason": "control_with_autocomplete_and_purpose_context",
@@ -707,7 +710,7 @@
         "label": "Street address",
         "autocomplete": "email"
       },
-      "baseline_behavior": "On the Address route, the Street address field is labelled Street address, uses type text, name streetAddress, and autocomplete street-address.",
+      "baseline_behavior": "On the Address route, the Street address field is labelled Street address, uses type text, name streetAddress, and autocomplete shipping address-line1.",
       "risk_subjectivity": "low",
       "profile": "checkout-co-sem-062",
       "expected_human_judgment": "violation",
@@ -1124,16 +1127,16 @@
     },
     {
       "variant_id": "co-sem-124",
-      "seeded_behavior": "On the Shipping address route, keep the Street address control in place with unchanged label, accessible name, id, name, type, validation, value handling, and focus order, but change its autocomplete value from street-address to the syntactically valid compound value billing street-address.",
+      "seeded_behavior": "On the Shipping address route, keep the Street address control in place with unchanged label, accessible name, id, name, type, validation, value handling, and focus order, but change its autocomplete value from shipping address-line1 to the syntactically valid compound value billing address-line1.",
       "expected_candidate": {
         "candidate_type": "autocomplete-purpose-mismatch",
         "selection_reason": "control_with_autocomplete_and_purpose_context",
         "type": "autocomplete-purpose-mismatch",
         "selector_hint": "[data-testid=\"address-street\"]",
         "label": "Street address",
-        "autocomplete": "billing street-address"
+        "autocomplete": "billing address-line1"
       },
-      "baseline_behavior": "On the Shipping address route, the Street address field is labelled Street address, uses type text, name streetAddress, and autocomplete street-address.",
+      "baseline_behavior": "On the Shipping address route, the Street address field is labelled Street address, uses type text, name streetAddress, and autocomplete shipping address-line1.",
       "risk_subjectivity": "low",
       "profile": "checkout-co-sem-124",
       "expected_human_judgment": "violation",
@@ -1147,7 +1150,7 @@
         },
         "attributes": {
           "type": "text",
-          "autocomplete": "billing street-address"
+          "autocomplete": "billing address-line1"
         },
         "attribute_contains": {
           "label": "Street address"
@@ -1157,7 +1160,7 @@
           "route": "/checkout/address",
           "document_title": "Shipping address | Brightlane Checkout",
           "form_context": "Shipping details form.",
-          "purpose_evidence": "Street address keeps id address-streetAddress, name streetAddress, type text, and visible label Street address on the Shipping address route while its autocomplete context token says billing and its purpose token remains street-address."
+          "purpose_evidence": "Street address keeps id address-streetAddress, name streetAddress, type text, and visible label Street address on the Shipping address route while its autocomplete context token changes from shipping to billing and its purpose token remains address-line1."
         }
       },
       "app": "checkout-flow",
@@ -1191,7 +1194,7 @@
           "failure": "F107"
         }
       ],
-      "validation_approach": "Run the Checkout co-sem-124 focused acquisition to Shipping address, inspect form-control evidence on CO-S003, build autocomplete-purpose candidates, and recover exactly the Street address control with id address-streetAddress, name streetAddress, label containing Street address, and autocomplete billing street-address. Confirm parsed context token billing and purpose token street-address while route and Shipping form context remain unchanged."
+      "validation_approach": "Run the Checkout co-sem-124 focused acquisition to Shipping address, inspect form-control evidence on CO-S003, build autocomplete-purpose candidates, and recover exactly the Street address control with id address-streetAddress, name streetAddress, label containing Street address, and autocomplete billing address-line1. Confirm parsed context token billing and purpose token address-line1 while route and Shipping form context remain unchanged."
     },
     {
       "variant_id": "co-sem-125",

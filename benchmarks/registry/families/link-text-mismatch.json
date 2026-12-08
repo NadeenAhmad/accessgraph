@@ -84,7 +84,7 @@
       "validation_approach": "Run focused clean and booking-bs-sem-114 Review acquisition, verify the target remains in the Service summary with href and activation /services, build link-text-mismatch candidates, and recover only the seeded Change service subject rather than the legitimate Change appointment sibling in the Date and time summary."
     },
     {
-      "why_semantic": "The Date and time context, unchanged Change appointment text and accessible name, and unchanged /schedule href identify schedule editing, while the captured activation transition reaches Services instead.",
+      "why_semantic": "The unchanged Change service link in the Service section promises service editing. Seeded activation instead opens date and time scheduling. The service is read-only there and Back to services requires a separate navigation step.",
       "expected_state": {
         "benchmark_state_ids": [
           "BS-S004"
@@ -97,32 +97,32 @@
       "mutation_targets": [
         {
           "mutation_property": "activationTargetRoute",
-          "subject": "booking.review.changeAppointment"
+          "subject": "booking.review.changeService"
         }
       ],
       "variant_id": "bs-sem-115",
-      "seeded_behavior": "On Review, preserve the Change appointment link text, computed accessible name, and /schedule href while changing only its SPA activation destination to /services.",
+      "seeded_behavior": "On Review, preserve the Change service text, accessible name, and /services href while changing only its SPA activation destination to /schedule.",
       "expected_candidate": {
         "candidate_type": "link-text-mismatch",
         "selection_reason": "visible_link_with_text_destination_and_context",
         "type": "link-text-mismatch",
-        "selector_hint": "[data-testid=\"change-appointment\"]",
-        "text": "Change appointment",
-        "accessible_name": "Change appointment",
-        "href": "/schedule"
+        "selector_hint": "[data-testid=\"change-service\"]",
+        "text": "Change service",
+        "accessible_name": "Change service",
+        "href": "/services"
       },
-      "baseline_behavior": "The Review Date and time summary provides a Change appointment link whose visible text, accessible name, /schedule href, and ordinary activation all identify schedule editing.",
+      "baseline_behavior": "The Review Service summary offers a Change service link whose visible text, accessible name, /services href, and ordinary activation identify service editing.",
       "risk_subjectivity": "low",
       "profile": "booking-bs-sem-115",
       "expected_human_judgment": "violation",
       "graph_context_needed": "required",
       "expected_evidence": {
-        "selector_hint": "[data-testid=\"change-appointment\"]",
+        "selector_hint": "[data-testid=\"change-service\"]",
         "attributes": {
           "tag": "a",
-          "text": "Change appointment",
-          "accessible_name": "Change appointment",
-          "href": "/schedule"
+          "text": "Change service",
+          "accessible_name": "Change service",
+          "href": "/services"
         },
         "bucket": "links",
         "primary_evidence_key": "link",
@@ -130,40 +130,40 @@
           "primary": {
             "link": {
               "tag": "a",
-              "text": "Change appointment",
-              "accessible_name": "Change appointment",
-              "href": "/schedule"
+              "text": "Change service",
+              "accessible_name": "Change service",
+              "href": "/services"
             }
           },
           "supporting": {
             "context": {
-              "section_heading": "Date and time"
+              "section_heading": "Service"
             },
             "structure": {
               "nearest_heading": {
-                "selector": "h3#review-schedule-heading",
+                "selector": "h3#review-service-heading",
                 "tag": "h3",
-                "text": "Date and time"
+                "text": "Service"
               }
             },
             "link_destination_context_v1": {
               "schema_version": "link_destination_context_v1",
-              "raw_href": "/schedule",
-              "resolved_path": "/schedule"
+              "raw_href": "/services",
+              "resolved_path": "/services"
             },
             "destination_state_context_v1": {
               "schema_version": "destination_state_context_v1",
               "match_count": 1,
               "destinations": [
                 {
-                  "target_route": "/services",
-                  "target_title": "Select service | Booking Scheduler Benchmark",
+                  "target_route": "/schedule",
+                  "target_title": "Schedule appointment | Booking Scheduler Benchmark",
                   "target_primary_headings": [
                     {
                       "level": 1,
                       "tag": "h1",
-                      "text": "Select service",
-                      "accessible_name": "Select service"
+                      "text": "Schedule appointment",
+                      "accessible_name": "Schedule appointment"
                     }
                   ]
                 }
@@ -173,14 +173,257 @@
         }
       },
       "app": "booking-scheduler",
-      "workflow_state": "BS-S004 /review Review appointment -> BS-S001 /services Select service",
+      "workflow_state": "BS-S004 /review Review appointment -> /schedule Schedule appointment",
       "wcag_wai_basis": [
         {
           "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context",
           "criterion": "2.4.4 Link Purpose (In Context)"
         }
       ],
-      "validation_approach": "Run focused clean and booking-bs-sem-115 Review acquisition, capture the Change appointment trigger and destination state, verify source-only and clean Review-to-Schedule evidence do not recover, and recover only the seeded Review-to-Services transition."
+      "validation_approach": "Revision bs-sem-115-change-service-schedule-v1; inactive and awaiting fresh evidence and validation. Prior Change appointment to Services and Help evidence does not apply. Capture the Change service action in both profiles; recovery requires the seeded Review-to-Schedule transition, not the clean Review-to-Services or source-only evidence."
+    },
+    {
+      "why_semantic": "The unchanged Cancellation policy label promises cancellation guidance while the mutated rescheduling fragment identifies a different Help purpose under the same route.",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "BS-S004"
+        ],
+        "routes": [
+          "/review"
+        ]
+      },
+      "candidate_type": "link-text-mismatch",
+      "mutation_targets": [
+        {
+          "mutation_property": "href",
+          "subject": "booking.review.cancellationLink"
+        }
+      ],
+      "variant_id": "bs-sem-120",
+      "seeded_behavior": "On Review, preserve the Cancellation policy visible text and accessible name while changing only its href from /help#cancellation to /help#rescheduling; ordinary activation follows the same rescheduling destination.",
+      "expected_candidate": {
+        "candidate_type": "link-text-mismatch",
+        "selection_reason": "visible_link_with_text_destination_and_context",
+        "type": "link-text-mismatch",
+        "selector_hint": "[data-testid=\"cancellation-policy-link\"]",
+        "text": "Cancellation policy",
+        "accessible_name": "Cancellation policy",
+        "href": "/help#rescheduling"
+      },
+      "baseline_behavior": "The Review provider summary exposes a Cancellation policy link whose visible text, accessible name, /help#cancellation href, and ordinary activation all identify cancellation guidance.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-120",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "helpful_not_required",
+      "expected_evidence": {
+        "selector_hint": "[data-testid=\"cancellation-policy-link\"]",
+        "attributes": {
+          "tag": "a",
+          "text": "Cancellation policy",
+          "accessible_name": "Cancellation policy",
+          "href": "/help#rescheduling"
+        },
+        "bucket": "links",
+        "primary_evidence_key": "link",
+        "candidate_evidence": {
+          "primary": {
+            "link": {
+              "tag": "a",
+              "text": "Cancellation policy",
+              "accessible_name": "Cancellation policy",
+              "href": "/help#rescheduling"
+            }
+          },
+          "supporting": {
+            "context": {
+              "section_heading": "Clinic and location"
+            },
+            "structure": {
+              "nearest_heading": {
+                "selector": "h3#review-provider-heading",
+                "tag": "h3",
+                "text": "Clinic and location"
+              }
+            },
+            "link_destination_context_v1": {
+              "schema_version": "link_destination_context_v1",
+              "raw_href": "/help#rescheduling",
+              "resolved_path": "/help",
+              "fragment": "rescheduling"
+            }
+          }
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "BS-S004 /review Review appointment",
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context",
+          "criterion": "2.4.4 Link Purpose (In Context)"
+        }
+      ],
+      "validation_approach": "Run focused clean and booking-bs-sem-120 Review acquisition, verify the Cancellation policy text and accessible name remain unchanged while only the href fragment changes, confirm ordinary activation opens Rescheduling Help, build link-text-mismatch candidates, and recover only the seeded Cancellation policy subject rather than the genuine Rescheduling help sibling."
+    },
+    {
+      "why_semantic": "The visible Change service label and Service summary identify service editing, while the accessible name additionally promises cancellation even though the unchanged /services destination provides no cancellation action.",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "BS-S004"
+        ],
+        "routes": [
+          "/review"
+        ]
+      },
+      "candidate_type": "link-text-mismatch",
+      "mutation_targets": [
+        {
+          "mutation_property": "accessibleName",
+          "subject": "booking.review.changeService"
+        }
+      ],
+      "variant_id": "bs-sem-121",
+      "seeded_behavior": "On Review, preserve the visible Change service text, /services href, ordinary Services activation, and surrounding Service summary while changing only the accessible name to Change service and cancel booking.",
+      "expected_candidate": {
+        "candidate_type": "link-text-mismatch",
+        "selection_reason": "visible_link_with_text_destination_and_context",
+        "type": "link-text-mismatch",
+        "selector_hint": "[data-testid=\"change-service\"]",
+        "text": "Change service",
+        "accessible_name": "Change service and cancel booking",
+        "href": "/services"
+      },
+      "baseline_behavior": "The Review Service summary provides a Change service link whose visible text, accessible name, /services href, and ordinary activation all identify service editing.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-121",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_evidence": {
+        "selector_hint": "[data-testid=\"change-service\"]",
+        "attributes": {
+          "tag": "a",
+          "text": "Change service",
+          "accessible_name": "Change service and cancel booking",
+          "href": "/services"
+        },
+        "bucket": "links",
+        "primary_evidence_key": "link",
+        "candidate_evidence": {
+          "primary": {
+            "link": {
+              "tag": "a",
+              "text": "Change service",
+              "accessible_name": "Change service and cancel booking",
+              "href": "/services"
+            }
+          },
+          "supporting": {
+            "context": {
+              "nearby_text": "NameConsultationDuration30 minutes",
+              "section_heading": "Service"
+            },
+            "structure": {
+              "nearest_heading": {
+                "selector": "h3#review-service-heading",
+                "tag": "h3",
+                "text": "Service"
+              }
+            },
+            "link_destination_context_v1": {
+              "schema_version": "link_destination_context_v1",
+              "raw_href": "/services",
+              "resolved_path": "/services"
+            }
+          }
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "BS-S004 /review Review appointment",
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context",
+          "criterion": "2.4.4 Link Purpose (In Context)"
+        }
+      ],
+      "validation_approach": "Run focused clean and booking-bs-sem-121 Review acquisition, verify only the Change service accessible name adds the unavailable cancellation promise while visible text, href, activation, Service context, and sibling links remain unchanged, then recover only the seeded target."
+    },
+    {
+      "why_semantic": "The Contact clinic label promises contact information while the unchanged directions fragment and Confirmation clinic context identify address and arrival guidance; the genuine Contact clinic sibling independently shows the correct contact destination.",
+      "expected_state": {
+        "routes": [
+          "/confirmation"
+        ]
+      },
+      "candidate_type": "link-text-mismatch",
+      "mutation_targets": [
+        {
+          "mutation_property": "text",
+          "subject": "booking.confirmation.directionsLink"
+        }
+      ],
+      "variant_id": "bs-sem-122",
+      "seeded_behavior": "On Confirmation, change only the Directions link text and naturally computed accessible name to Contact clinic while preserving its /help#directions href and ordinary Directions activation; keep the genuine Contact clinic sibling unchanged.",
+      "expected_candidate": {
+        "candidate_type": "link-text-mismatch",
+        "selection_reason": "visible_link_with_text_destination_and_context",
+        "type": "link-text-mismatch",
+        "selector_hint": "[data-testid=\"directions-link\"]",
+        "text": "Contact clinic",
+        "accessible_name": "Contact clinic",
+        "href": "/help#directions"
+      },
+      "baseline_behavior": "The Confirmation provider summary exposes a Directions link whose visible text, accessible name, /help#directions href, and ordinary activation all identify clinic directions, alongside a genuine Contact clinic link to /help#contact.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-122",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "helpful_not_required",
+      "expected_evidence": {
+        "selector_hint": "[data-testid=\"directions-link\"]",
+        "attributes": {
+          "tag": "a",
+          "text": "Contact clinic",
+          "accessible_name": "Contact clinic",
+          "href": "/help#directions"
+        },
+        "bucket": "links",
+        "primary_evidence_key": "link",
+        "candidate_evidence": {
+          "primary": {
+            "link": {
+              "tag": "a",
+              "text": "Contact clinic",
+              "accessible_name": "Contact clinic",
+              "href": "/help#directions"
+            }
+          },
+          "supporting": {
+            "context": {
+              "section_heading": "Clinic and location"
+            },
+            "structure": {
+              "nearest_heading": {
+                "selector": "h3#confirmation-provider-heading",
+                "tag": "h3",
+                "text": "Clinic and location"
+              }
+            },
+            "link_destination_context_v1": {
+              "schema_version": "link_destination_context_v1",
+              "raw_href": "/help#directions",
+              "resolved_path": "/help",
+              "fragment": "directions"
+            }
+          }
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "/confirmation Booking confirmed",
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context",
+          "criterion": "2.4.4 Link Purpose (In Context)"
+        }
+      ],
+      "validation_approach": "Run focused clean and booking-bs-sem-122 Confirmation acquisition, verify only the Directions text and computed name become Contact clinic while href and activation still reach Directions, confirm the genuine Contact clinic sibling still reaches Contact, build link-text-mismatch candidates, and recover only the seeded Directions subject."
     },
     {
       "why_semantic": "The link label Weather forecast describes an unrelated weather task while the unchanged link destination is the Cart route.",
@@ -477,13 +720,51 @@
         },
         "bucket": "links",
         "primary_evidence_key": "link",
-        "destination_context": {
-          "raw_href": "http://127.0.0.1:8771/returns-and-refunds.html",
-          "match_status": "external_or_out_of_scope",
-          "target_benchmark_state_id": "CO-S008",
-          "target_route": "/returns-and-refunds.html",
-          "target_title": "Returns and refunds",
-          "target_heading": "Returns and refunds"
+        "candidate_evidence": {
+          "primary": {
+            "link": {
+              "tag": "a",
+              "text": "Shipping information",
+              "accessible_name": "Shipping information",
+              "href": "http://127.0.0.1:8771/returns-and-refunds.html"
+            }
+          },
+          "supporting": {
+            "link_destination_context_v1": {
+              "schema_version": "link_destination_context_v1",
+              "raw_href": "http://127.0.0.1:8771/returns-and-refunds.html",
+              "resolved_path": "/returns-and-refunds.html",
+              "match_status": "external_or_out_of_scope"
+            },
+            "destination_state_context_v1": {
+              "schema_version": "destination_state_context_v1",
+              "match_basis": [
+                "data_testid"
+              ],
+              "match_count": 1,
+              "destinations": [
+                {
+                  "target_route": "/returns-and-refunds.html",
+                  "target_title": "Returns and refunds",
+                  "action_type": "click",
+                  "trigger": {
+                    "data_testid": "support-returns",
+                    "href": "http://127.0.0.1:8771/returns-and-refunds.html",
+                    "text": "Shipping information",
+                    "accessible_name": "Shipping information"
+                  },
+                  "target_primary_headings": [
+                    {
+                      "level": 1,
+                      "tag": "h1",
+                      "text": "Returns and refunds",
+                      "accessible_name": "Returns and refunds"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
         }
       },
       "app": "checkout-flow",

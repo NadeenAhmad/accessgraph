@@ -1,0 +1,3330 @@
+{
+  "schema_version": "accessgraph-researcher-acceptance-v1",
+  "batch_id": "accessgraph-controlled-local-spa-300-v1",
+  "release_version": "1.0.0",
+  "researcher": "Andre Khoi Nguyen Do",
+  "decision": "ACCEPTED",
+  "recorded_at_utc": "2026-12-07T18:40:26.829336+00:00",
+  "authority_attachment_sha256": "dfcd9f99191d372302ed4b3a4bc4393118ffa4d6e4bc4674500a5d0a938a8cc1",
+  "scope": "Exact evaluated versions in the 300-case release; no media or distribution authorization.",
+  "evaluation": {
+    "checkpoint": "ag300-eval-v2",
+    "checkpoint_index_sha256": "ae7c086fa88074577ae080f078d13bd090005940e5970e2669ac95686448f3dd",
+    "evaluated_membership_sha256": "f86d41d6422ad025ca520cdb30e09c8966883ca45dfbc0729a98be4088125b21"
+  },
+  "activation": {
+    "scope": "production-activation-proposal",
+    "commit": "4b5c5f43046dc43cfbf51eb90ccb8c21477a06cc",
+    "parent": "5dcefacd4eebe7fd279026515aa3584ba968bcec",
+    "tree": "66ef2dbb88e23ef00deac37c75a6da1668fd4822",
+    "file_count": 11
+  },
+  "case_count": 300,
+  "limitations": [
+    "Selected seeded controlled cases, not real-world prevalence or unbiased detection accuracy.",
+    "Candidate evidence was retained, not rescored. AI-assisted assessments are not maintainer decisions.",
+    "Media rights and portable publication remain separate."
+  ],
+  "cases": [
+    {
+      "case_id": "bs-sem-112",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-112-reviewed/bs-sem-112.json",
+        "sha256": "2488985c67d4733b43d5754733af724eef4818707b6944944b908133b6da70ff"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-112-review.json",
+        "sha256": "fafa089557816bf06eb9daa26536c07ffa2a9099e00894e9242c5ea0d50da5cc"
+      }
+    },
+    {
+      "case_id": "bs-sem-113",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-113-reviewed/bs-sem-113.json",
+        "sha256": "f32cdb2baf7feb53c68c18910c5cae4e0ea39cf6ed33d3bc04a878256f5aa53c"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-113-review.json",
+        "sha256": "cd5d025d564cb6378d8c8c13bd43b193c613393645083a85c338b7adaec4c128"
+      }
+    },
+    {
+      "case_id": "bs-sem-114",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-114-reviewed/bs-sem-114.json",
+        "sha256": "3ca501e36f745f119b3d212dce033583f7189035fa1636f05b14575e94318958"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-114-review.json",
+        "sha256": "42f755e125a10e89604712ed6d9070ef382d6b0009ed472234c78b38b2c2487d"
+      }
+    },
+    {
+      "case_id": "bs-sem-115",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-batch-c-change-service-schedule-v1-review-pending/bs-sem-115.json",
+        "sha256": "f47f978f7d526c57e41be3dedb22856663f431c310a414910900b0e78e5b1db5"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-115-review.json",
+        "sha256": "35b5543648ecc81ea2c55be8d4ffcaa795505ba956f8a636b4906661bb506353"
+      }
+    },
+    {
+      "case_id": "bs-sem-117",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-117-reviewed/bs-sem-117.json",
+        "sha256": "c6568e0a5abdaee8019f5d8fcdaa448b1d69e83a7c29454629befc591eb35278"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-117-review.json",
+        "sha256": "d9b5c677cd409b67bb5c4990d39ff78b66c3b31c0638a52e01f8b5089942c6ca"
+      }
+    },
+    {
+      "case_id": "bs-sem-118",
+      "contract": {
+        "path": "extension/artifact_validation/review-evidence/booking-14-contract-recovery/batch-b/contracts/bs-sem-118.json",
+        "sha256": "52c3adf3b5d86ac3463c2fa672c4a824da9a9259e6dde569ce901434d246ab53"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-118-review.json",
+        "sha256": "21134a47b7ca4fa6b0e88438974a1deaf50724aecc6b4210a5e7c3231cf56800"
+      }
+    },
+    {
+      "case_id": "bs-sem-119",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-14-contract-recovery-review-pending/bs-sem-119.json",
+        "sha256": "0e8afa52828e5353541cf2de83abca64824d9223813e4dd9b8bd27964e825f80"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-119-review.json",
+        "sha256": "ae31d95b72c62a97afdf87c3e06261963ea7be2aa0d39482fba07e23881cbfe4"
+      }
+    },
+    {
+      "case_id": "bs-sem-120",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-120-reviewed/bs-sem-120.json",
+        "sha256": "628be851ab2209b7dcccf73556ac8544c6b00ab54a3a79a74bb8539da034818a"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-120-review.json",
+        "sha256": "f8a52df8f7beee746d85563e6b81738be1c751b1935ace4fdf685317febc33e9"
+      }
+    },
+    {
+      "case_id": "bs-sem-121",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-121-reviewed/bs-sem-121.json",
+        "sha256": "4ccd63391246b9955696c3be8f2e57b2f43e62cba6cad4ff36ac5ae83eef12c0"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-121-review.json",
+        "sha256": "8f3115b295d92abb064cf0d07a8c3791f58609359cf9ee80eddcd6dd171373b0"
+      }
+    },
+    {
+      "case_id": "bs-sem-122",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-122-reviewed/bs-sem-122.json",
+        "sha256": "4643a79ec581e775be36ff7855c5e71716335c5fe6b86d95d97c2b3e63b7295f"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-122-review.json",
+        "sha256": "1cebb6d1a20f3ccc266075858347d731bfc1327bf45976b83aa2a812a1029f82"
+      }
+    },
+    {
+      "case_id": "bs-sem-123",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-123-reviewed/bs-sem-123.json",
+        "sha256": "b6452415f0a3c8789010fc9a80b374204aff7a4f689d636bbc2710d8b734ab50"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-123-review.json",
+        "sha256": "8f18d3e3ac53d792ff58ca0e765f9087a496befcb0b745143aee20a23f7371f8"
+      }
+    },
+    {
+      "case_id": "bs-sem-124",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-batch-c-v2-review-pending/bs-sem-124.json",
+        "sha256": "a944174ec82d8229c438ab8621bc7b5bfdda730f2d8fde2350e1f6ef2f3a26e9"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-124-review.json",
+        "sha256": "83411150d8e5c0be2103d6e3372ef6283715feb53d6d32c601342b7d7096b0a0"
+      }
+    },
+    {
+      "case_id": "bs-sem-125",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-125-graph-v2-reviewed/bs-sem-125.json",
+        "sha256": "c944a152a38ed5658a6caf8f2656aba9e4d1784aaaf176be9c9335088b0bf5f6"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/bs-sem-125-graph-v2-artifact-contract-review.json",
+        "sha256": "acf6881f97bf592bb24218a145bd2791bb5ae0406c24a2f4a523d7d946d9b52a"
+      }
+    },
+    {
+      "case_id": "bs-sem-126",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-126-reviewed/bs-sem-126.json",
+        "sha256": "eb8d3a5fc973b035659b3d7a5a8106cfd80b3b6193c7449009f43fce03c38115"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-126-review.json",
+        "sha256": "3c70848daa50eb238f8632f0edc62a97aac5790656a252e3b78c2a3dda1538ff"
+      }
+    },
+    {
+      "case_id": "bs-sem-127",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-127-reviewed/bs-sem-127.json",
+        "sha256": "8f2b2fa3b5c9b94c4e5d295ad015831816910333c5934bd350c4539251ee87bd"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-127-review.json",
+        "sha256": "b1b694e568524d8c553275481b48c6630355fdea332d8c5539e8cb1b26fe88c8"
+      }
+    },
+    {
+      "case_id": "bs-sem-128",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-14-contract-recovery-review-pending/bs-sem-128.json",
+        "sha256": "4f2becbab043a53f65870e9c55a3e8b19c8aaf801117fc9e6f8e50ad1b15ad92"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-128-review.json",
+        "sha256": "483d785b5118c5be9e76eb2b77a5a4d3bf9a7bf0076eee5a116a50e78a5596fa"
+      }
+    },
+    {
+      "case_id": "bs-sem-129",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-14-contract-recovery-review-pending/bs-sem-129.json",
+        "sha256": "5df6b4ae1b7d1286954dd3cc727780eef6b86d2cf77b2a59f2ceaa763c6d5029"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-129-review.json",
+        "sha256": "ea1fd6fc93167b628e8f9b5f96aa721e1a0014efde34df00c284872db08468cb"
+      }
+    },
+    {
+      "case_id": "bs-sem-130",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-14-contract-recovery-review-pending/bs-sem-130.json",
+        "sha256": "25a13ed1497b377788abf7a2e308ac9c1bdd460f8c9882525d95fb2dc888d593"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-130-review.json",
+        "sha256": "afd57e745394b39728234a8a3be1e117abe97b5a1866e0e163dc36180bd8f38c"
+      }
+    },
+    {
+      "case_id": "bs-sem-131",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-131-reviewed/bs-sem-131.json",
+        "sha256": "2e68ebc50a6815a98b030887fc07c832a1c492451cebbdec4b209ecc7fdd7829"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-131-review.json",
+        "sha256": "a79fdaa59190bd42b7c4b9c253bae5ce4b2c352a80eef83435f26d4171152647"
+      }
+    },
+    {
+      "case_id": "bs-sem-132",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-132-reviewed/bs-sem-132.json",
+        "sha256": "0087d519e534459c9183c863ce225c9f3199dc2af92fbe20b6727020c696dc67"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-132-review.json",
+        "sha256": "7faf70095c6dd6cd742f098ede984c3eda2a92cf49878c024d7d8f8e90c93f2b"
+      }
+    },
+    {
+      "case_id": "bs-sem-133",
+      "contract": {
+        "path": "extension/artifact_validation/review-evidence/booking-14-contract-recovery/batch-b/contracts/bs-sem-133.json",
+        "sha256": "f3b38aefc27af5d327f01f0e402767f80940b8df1cafb08cb1951a40857b85f1"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-133-review.json",
+        "sha256": "bc9822bc9af0a417d54f637877a5464e2098952e2d5199ab24788dab6ebb90d1"
+      }
+    },
+    {
+      "case_id": "bs-sem-134",
+      "contract": {
+        "path": "extension/artifact_validation/review-evidence/booking-14-contract-recovery/batch-b/contracts/bs-sem-134.json",
+        "sha256": "1607c4d69d7726e6b1cdd1115604e7f5c6ce5424a34bfbfa45af3ddde3cc3b27"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-134-review.json",
+        "sha256": "60bce46c7a036b1bce02d8282da6d0cdad827cb315f67dc6973bcc992f04d231"
+      }
+    },
+    {
+      "case_id": "bs-sem-135",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-135-reviewed/bs-sem-135.json",
+        "sha256": "c0022db54fb48827c7ee44c4ff0b3f613d59e84cb448b3990f60ff5b98155765"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-135-review.json",
+        "sha256": "227966bbe147fd545d0c234c05ac178ea2aa54accdf0822be4e624643368245e"
+      }
+    },
+    {
+      "case_id": "bs-sem-136",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-136-reviewed/bs-sem-136.json",
+        "sha256": "929031af0b30f1311039c337da4e05580c5b44ce02c467b4ea18a2f0966b79d6"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-136-review.json",
+        "sha256": "969bc6b964bc4dda58519151eff77fd6156e26b499105a949704124ba2af77fc"
+      }
+    },
+    {
+      "case_id": "bs-sem-137",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-137-reviewed/bs-sem-137.json",
+        "sha256": "df45340a4f6a26819b69673e947230c915cc01a82d643903132d5e06c2681deb"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-137-review.json",
+        "sha256": "3aa3f8585752eff26bcbc03d0bdc8fe23545b93c621e8dac6ed6079070b4708e"
+      }
+    },
+    {
+      "case_id": "bs-sem-138",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-14-contract-recovery-review-pending/bs-sem-138.json",
+        "sha256": "055efd2bdec8877461cba4ea5979e083375e4640b7e44b1f86de9490034bae90"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-138-review.json",
+        "sha256": "26cd8e8a4d6c0784ccfc14de0a04e63e65a34a70b0ae7a3065d64913d089a609"
+      }
+    },
+    {
+      "case_id": "bs-sem-139",
+      "contract": {
+        "path": "extension/artifact_validation/review-evidence/booking-finance-replacement-preparation-v1/contracts/bs-sem-139.json",
+        "sha256": "702582395baf2f9cf618cef186d9b46df24609366cb1d44ba8dc5c71a0f9a4b1"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-139-review.json",
+        "sha256": "6483a303f3f4385de01d927f3ee2b029a8b2030ed063e3d78d1a84679bb87310"
+      }
+    },
+    {
+      "case_id": "bs-sem-140",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-14-contract-recovery-review-pending/bs-sem-140.json",
+        "sha256": "5255266f903e64e453bc88d7b85ee7e43ee69a9a98082caf7e6c308ac5aefabf"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-140-review.json",
+        "sha256": "bc72f292c79c538f6397771e3a4fb4889d76601aea5080270d9e1bf02dc08ba5"
+      }
+    },
+    {
+      "case_id": "bs-sem-141",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-141-reviewed/bs-sem-141.json",
+        "sha256": "79c14c28803d10eb203c22064a5250737caafd39e74604cb51d1ef834e209c94"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-141-review.json",
+        "sha256": "a7a6fdd36da69308572d9db07f0ec4d21a0913ca9586d7ba440e38e8a28742ba"
+      }
+    },
+    {
+      "case_id": "bs-sem-142",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-142-reviewed/bs-sem-142.json",
+        "sha256": "a50a5007e7383eef2a3d24dbcaad0657adb060602119f9d1c35615c9e6aed1f3"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-142-review.json",
+        "sha256": "3ceaaaac6408746f34e621064f2acfeef9eef310780cb345b24a9db45e3a24f9"
+      }
+    },
+    {
+      "case_id": "bs-sem-143",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-143-reviewed/bs-sem-143.json",
+        "sha256": "68e9384d4242c8cd79bbb19a19af27ca3ed2581fdbda951841b06b4b88256834"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-143-review.json",
+        "sha256": "0e632f24043f89201bbfddb17ede7dd035a589dfcd3ac2e519b5aacc800e703c"
+      }
+    },
+    {
+      "case_id": "bs-sem-144",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-144-reviewed/bs-sem-144.json",
+        "sha256": "7db9738340242b08bd9b6a8627b842d3a8c3c87bd0d9a5f85340e6ceeaf13ec6"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-144-review.json",
+        "sha256": "1bef945fccd81d69408459c7f324de00d383d5f47352266b3fd9fdd7ba5cd4c0"
+      }
+    },
+    {
+      "case_id": "bs-sem-145",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-145-reviewed/bs-sem-145.json",
+        "sha256": "28cf1c7b809d53d2bc92db9eef8b75b9934a9a0e6f4c9e94b65f4ee0c77251ae"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-145-review.json",
+        "sha256": "7f734ba9033741796434fae796092d1d1a6f479bf0b4e17dcdce4e44c59c16f3"
+      }
+    },
+    {
+      "case_id": "bs-sem-147",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-147-reviewed/bs-sem-147.json",
+        "sha256": "36260f1eb22ea8c11cf1fc39491b3f1cd50eb0f2d23ed89417d1ce04fe98e14c"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-147-review.json",
+        "sha256": "1ba8d52a27b87e0efdc8d370dfb357efb9096f7b0debf86e1182a5f3fd65005b"
+      }
+    },
+    {
+      "case_id": "bs-sem-148",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-148-reviewed/bs-sem-148.json",
+        "sha256": "b708963ca077f241a6fb9103c82512cff96df9eab65507a4f49f070291df24ed"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-148-review.json",
+        "sha256": "c2c0eb519465679010f55b247f0e4bc9cd90062bc35e3bb15283e5dfcfe9a89d"
+      }
+    },
+    {
+      "case_id": "bs-sem-149",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-149-reviewed/bs-sem-149.json",
+        "sha256": "fa2364498b9c8ac0d09d9ae0d667f2ba0dc7b3dc50ea8ff39ccdfe8370a086e7"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-149-review.json",
+        "sha256": "5d04dc0ee412636c34b5b5b2f4a27cba47d04de727c58684dbe1b348a1e1bb36"
+      }
+    },
+    {
+      "case_id": "bs-sem-150",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-150-reviewed/bs-sem-150.json",
+        "sha256": "c9e3c50152f697d517e78775118694cc9d59dbd28d518a782b869baffcae9d8f"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-150-review.json",
+        "sha256": "83c07f2c63087115117c4a135a070f56bedad4505fe345d29ba19d32e23c7e65"
+      }
+    },
+    {
+      "case_id": "bs-sem-151",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-151-reviewed/bs-sem-151.json",
+        "sha256": "e50df080a976eebfed0602ba6f8f4bd641aa4cdc32061f3e68d116034f0a7e79"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-151-review.json",
+        "sha256": "372c3b7814e9b36f40465187e8df16464f14a747426469273230bfd764032be1"
+      }
+    },
+    {
+      "case_id": "bs-sem-152",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-152-reviewed/bs-sem-152.json",
+        "sha256": "6ad4464b10e5319ee47cfce9646d4c2d8d87c9a07400a87131bb5288a8fbe608"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-152-review.json",
+        "sha256": "04b774ff1fc8bc281db74336644c185c13bd9142b3b4dc18fea284a5a7438093"
+      }
+    },
+    {
+      "case_id": "bs-sem-153",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-153-reviewed/bs-sem-153.json",
+        "sha256": "f5645a7a3b84383f4b08e1617f93c2fc8335ec11899cfca542794a294ca7386a"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-153-review.json",
+        "sha256": "4c82819d12c15bd3846c7e8352aed65bccb6b1fbb7e80b4ea2ac0b2d92841940"
+      }
+    },
+    {
+      "case_id": "bs-sem-154",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-154-reviewed/bs-sem-154.json",
+        "sha256": "34d298bf45fe889d632c8dbd91d7c7a1a688074897492f5258e66090003bf184"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-154-review.json",
+        "sha256": "a6e7d0c044fb0fc558a3e4e563b2d2fd092f77125a644360f7366a3581a2aae0"
+      }
+    },
+    {
+      "case_id": "bs-sem-155",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-155-reviewed/bs-sem-155.json",
+        "sha256": "cb198b7c77eb1685435cfd11d0ef4ce5992ef6af657a5c57074e41426339858f"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-155-review.json",
+        "sha256": "283da1a517700352c1ac4c3ed5a965ae0859b357ff5f8cd10a98bf35c034e463"
+      }
+    },
+    {
+      "case_id": "bs-sem-156",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-156-reviewed/bs-sem-156.json",
+        "sha256": "df3507b4142e8b3b3c111ee2684285d31ee748c1ad2c68d792982a222f11b370"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-156-review.json",
+        "sha256": "37c77944a0c437844654907a583a71f71acf42fb954eb9c956bbf92fc5f3d459"
+      }
+    },
+    {
+      "case_id": "bs-sem-157",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-157-reviewed/bs-sem-157.json",
+        "sha256": "ac264c492b05842c06b6606103d3d7ed37e481ae7718e700dd16d65fce638ac7"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-157-review.json",
+        "sha256": "5d4519cd6cf0f904d8175560366204337a77dbb4a21fffe23f2e15b9f930bbde"
+      }
+    },
+    {
+      "case_id": "bs-sem-158",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-bs-sem-158-reviewed/bs-sem-158.json",
+        "sha256": "3d3a6f1042cadb53b328b55f2d3c2849f80183b0974bb20c207ea68a7044bc3a"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-158-review.json",
+        "sha256": "d7b4a3759102ac8330c338439836a56f240d2173ec3609d47cf6ab6218731590"
+      }
+    },
+    {
+      "case_id": "bs-sem-159",
+      "contract": {
+        "path": "extension/artifact_validation/review-evidence/booking-14-contract-recovery/batch-b/contracts/bs-sem-159.json",
+        "sha256": "e587a7d1220e355e924b31cfa010590a28ec006e28a535845a14faff60ed72ff"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-159-review.json",
+        "sha256": "60402b5696547365a62ab091fb765f3dea671c4a07c6508a59b13b5756d8088e"
+      }
+    },
+    {
+      "case_id": "bs-sem-160",
+      "contract": {
+        "path": "extension/artifact_validation/review-evidence/booking-finance-replacement-finalization-v1/contracts/bs-sem-160.json",
+        "sha256": "8ae0d273c3728b9e7253a0445aa33e1012bf109275eda67fdcd9d39428b94e43"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-160-review.json",
+        "sha256": "d56a124168b391989ab5001999da01aed8502746f1ae431e4409d1f173ac3c67"
+      }
+    },
+    {
+      "case_id": "bs-sem-161",
+      "contract": {
+        "path": "extension/artifact_validation/review-evidence/booking-14-contract-recovery/batch-b/contracts/bs-sem-161.json",
+        "sha256": "a8857cf1182a57580af58398b1b9bf79be84e2126b0e46c08a50aa09e6578ab4"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-161-review.json",
+        "sha256": "e048c68ac9612108f6e717fbd584b5e7d4cc57029c22956f1e2d777bdc6f8e10"
+      }
+    },
+    {
+      "case_id": "bs-sem-162",
+      "contract": {
+        "path": "extension/artifact_validation/review-evidence/booking-14-contract-recovery/batch-b/contracts/bs-sem-162.json",
+        "sha256": "fa10aa5e5b17d7c5cbb713f9bdd14f887b680ec2e1ebcdea419f30b7276444f4"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/booking-bs-sem-162-review.json",
+        "sha256": "bd68018ea8521efc33b95e902b1cea23846dd11535a7576c2da6884ebf6bd88f"
+      }
+    },
+    {
+      "case_id": "co-sem-006",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-006-reviewed/co-sem-006.json",
+        "sha256": "e01388cdd1d1fe9b0d4c010c513e08278adecd6a0009cae2ca9da40f8c9129b1"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-006-review.json",
+        "sha256": "fc277deffa5d17915c3018ba7661702b384688d9f7e39ac1595fc5533c8f774f"
+      }
+    },
+    {
+      "case_id": "co-sem-007",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-007-reviewed/co-sem-007.json",
+        "sha256": "6822f4c29d2a5e4e4da99e775f20bab75f53567d995f3b02193900745fec7f09"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-007-review.json",
+        "sha256": "e75e632751663a1b854513706599a283c3e08ce4e89a62a9414398ac11b78e4a"
+      }
+    },
+    {
+      "case_id": "co-sem-008",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-008-reviewed/co-sem-008.json",
+        "sha256": "32ff9e5050ad3e9f101fdae565bc3da43055d5c1f93ccd1af794f91a2a9a520a"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-008-review.json",
+        "sha256": "1172b9b6c55074200ed881d42caa802b3ba83bfcfdb33c93f0186badde27f3a4"
+      }
+    },
+    {
+      "case_id": "co-sem-009",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-009-reviewed/co-sem-009.json",
+        "sha256": "bd0d275699f7a13fef517a33061e2e67e66be40744dff2fec24d4e5eb4bc1272"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-009-review.json",
+        "sha256": "7f9d84179ab4c44adf5aae5fadd8b4c0338b57d6e25d2b5d14a97f535ee93d43"
+      }
+    },
+    {
+      "case_id": "co-sem-010",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-010-reviewed/co-sem-010.json",
+        "sha256": "de9fb761d8e5b3c3e7611b13607dad6d1672061231c25ab7f804b642a7dd023d"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-010-review.json",
+        "sha256": "b3bca2dcc3e973a53d6eda5b14e4789d3e2ae7f44ea8355f59ec4e3f1884e876"
+      }
+    },
+    {
+      "case_id": "co-sem-011",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-011-reviewed/co-sem-011.json",
+        "sha256": "2ea50ef30e58ba19275c0731e5fd9e646dd5c8d87a4efbd4f2dd1d23eaf73156"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-011-review.json",
+        "sha256": "8d7cb271a8c5f1c8f47222a2b8b73197c46eb755e8794cbdae5bab1811034b2a"
+      }
+    },
+    {
+      "case_id": "co-sem-012",
+      "contract": {
+        "path": "extension/artifact_validation/review-evidence/final-300-production-recovery-v1/contracts/co-sem-012.json",
+        "sha256": "03bd9b60316eda7a9e27258c11cde28f232658fe8fccb4aad6468c0f3cf16b6b"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/review-evidence/final-300-encoding-approvals-v1/approvals/co-sem-012.json",
+        "sha256": "21110882964663f6d9a84cdb27a0ec24be295e0e2932a02e0b504392a0fd9303"
+      }
+    },
+    {
+      "case_id": "co-sem-013",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-013-reviewed/co-sem-013.json",
+        "sha256": "cdc9610d36d6dd685e6b4c26168e77222bb8813c6da2739b9fe584c298294d23"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-013-review.json",
+        "sha256": "3f02e07f5622c9c4048fa8115fc11638680c81c970f3e20b7bc076ac00acbdd2"
+      }
+    },
+    {
+      "case_id": "co-sem-014",
+      "contract": {
+        "path": "extension/artifact_validation/review-evidence/final-300-production-recovery-v1/contracts/co-sem-014.json",
+        "sha256": "f95d178418322a382430dc9411f7da4483acc626956abdbca7de972e8b78b19f"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/review-evidence/final-300-encoding-approvals-v1/approvals/co-sem-014.json",
+        "sha256": "553131a8305bc0a4d883586cbe583e4bf9527f1bfd01f7045fc2274baf77057a"
+      }
+    },
+    {
+      "case_id": "co-sem-015",
+      "contract": {
+        "path": "extension/artifact_validation/review-evidence/final-300-production-recovery-v1/contracts/co-sem-015.json",
+        "sha256": "13cde87c0f05f0d5259dbcffd8abbe8378029db96acb34938f288e95febc03ac"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/review-evidence/final-300-encoding-approvals-v1/approvals/co-sem-015.json",
+        "sha256": "0e24efdec195cfaa439ac0a3a7ecc2f830ce053a35480fe62af5e405f4aed2c9"
+      }
+    },
+    {
+      "case_id": "co-sem-016",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-016-reviewed/co-sem-016.json",
+        "sha256": "9e0dd4d9992e2ab2542e5941e0e29860da72f89746ba28d908b5b0e04ab60296"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-016-review.json",
+        "sha256": "6e1a87dbf77f28b77b84d16f8f256527e4ff37202574af4d94c7c088db173b45"
+      }
+    },
+    {
+      "case_id": "co-sem-017",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-017-reviewed/co-sem-017.json",
+        "sha256": "7f3d681fe5eb09a7fc44ddbdd9d5079eddb6b74ca0cfe1b4f1ea443355bfbb19"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-017-review.json",
+        "sha256": "5f0e5cf49c20a8dd9d3c857d4137534b102830788135cf2b233933a1d237f8d3"
+      }
+    },
+    {
+      "case_id": "co-sem-018",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-018-reviewed/co-sem-018.json",
+        "sha256": "6dff05f71715a82b7301199c69387f4cbdd47d49b24da407151308fa600ea8a9"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-018-review.json",
+        "sha256": "906d5fd096c0e52be13674896b4e6a54d22e21461fae78e7da0c1332d22fa25e"
+      }
+    },
+    {
+      "case_id": "co-sem-019",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-019-reviewed/co-sem-019.json",
+        "sha256": "4ee1983daa0509bedfc9479a9f31d2011ad5ae8c02adc5485b03bcb7e84b0583"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-019-review.json",
+        "sha256": "9cb593cef66f4454c85610218d251ef1ecf6a979b919032cc2cc8c43f1f0a8ad"
+      }
+    },
+    {
+      "case_id": "co-sem-020",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-020-reviewed/co-sem-020.json",
+        "sha256": "1fcef9a7ac51fd3b5734a8ec784940dda3335b187e1b3b35232f13d31e2f8556"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-020-review.json",
+        "sha256": "04d798e5f1b7511fab460975e1c07dc8543835cfe8ee21bca17bae7974407d92"
+      }
+    },
+    {
+      "case_id": "co-sem-021",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-021-reviewed/co-sem-021.json",
+        "sha256": "2e1f54db8a1b5fa9d2666cfd96cbd129e26212072d8c58c0bdb8f7213aff66ea"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-021-review.json",
+        "sha256": "9abce31369898149f9d745f35aaa49c0cd1d647a09abe6c76e495bc5551c463c"
+      }
+    },
+    {
+      "case_id": "co-sem-023",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-023-reviewed/co-sem-023.json",
+        "sha256": "00cebafd29e1d6c4d3ba4ae2ce3dc1fbe14ee1843973ac7453c643d1b9e004af"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-023-review.json",
+        "sha256": "a55c5d8a676c0bfc8743bb59014543ebafb7e5f2d83ec1b545ea72dfc05ffe30"
+      }
+    },
+    {
+      "case_id": "co-sem-024",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-024-reviewed/co-sem-024.json",
+        "sha256": "bb59ce909604ab2fd3a56fc22c79e782e0aafd5dc9f8f176fd221530bcaaee8e"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-024-review.json",
+        "sha256": "dbcd9d9a8e60b75ff4815b8a682a0c4f1cc1665bb6d962d1996373bf6e5203a7"
+      }
+    },
+    {
+      "case_id": "co-sem-027",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-027-reviewed/co-sem-027.json",
+        "sha256": "8de438b6cac5f10ba1653bba735b375d020459a2ac9796d17f1f94de8f34bc0f"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-027-review.json",
+        "sha256": "1f106127ca8b1c1e13fa4862589761ab323ffd71adde6f574eeea1bf5425d8cc"
+      }
+    },
+    {
+      "case_id": "co-sem-028",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-028-reviewed/co-sem-028.json",
+        "sha256": "49372d782b033a1c47decf1261fef91cdcd186453d80f6cb357d1ce935f92542"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-028-review.json",
+        "sha256": "83e909f4af69d4ca53cc6dda7a32ff4e26b60a0986df5697a00a5568db348de9"
+      }
+    },
+    {
+      "case_id": "co-sem-029",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-029-reviewed/co-sem-029.json",
+        "sha256": "b8d725478fad0c05b709a0de4375e04c238d275d9cfbf41a3e42ccad59c9ed93"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-029-review.json",
+        "sha256": "75bdb28f8a405503fa23aa099df30b29d346548920a6e6c7738b5e9c91932601"
+      }
+    },
+    {
+      "case_id": "co-sem-031",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-031-reviewed/co-sem-031.json",
+        "sha256": "90fd3a2bd2ac4abddc99e2e7a85c9bc9d6415a30da99434cea8cc3c6e7851486"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-031-review.json",
+        "sha256": "6c5ecbcc604fa1e87f76a962b38e5f8cebd164735088a0ffc55634d83014159e"
+      }
+    },
+    {
+      "case_id": "co-sem-032",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-032-reviewed/co-sem-032.json",
+        "sha256": "4549536f47d604ea4bec937380f242f84d420e276dbeedcd379675e55e339d2d"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-032-review.json",
+        "sha256": "d067aa8aac47985fb5f203ed9d91940b819955c8ee0fe20fe38a5a44332a7809"
+      }
+    },
+    {
+      "case_id": "co-sem-035",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-035-reviewed/co-sem-035.json",
+        "sha256": "c951c4cb7d9541da11e414bfdf66270e0c23e0ba51bfe404f7a379d43bcd3d42"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-035-review.json",
+        "sha256": "9737dc33b96b17e17926b8daa1230f53044c20e64ae0144fcb7bd6349975c63e"
+      }
+    },
+    {
+      "case_id": "co-sem-036",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-036-reviewed/co-sem-036.json",
+        "sha256": "1fa507c0e8c3e9e10616fe483897524d2791697d16741f0c1025da9490328ab4"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-036-review.json",
+        "sha256": "f6b232396f765a1f007914ecf896c89a445eec4a50988ec604081601d016c44e"
+      }
+    },
+    {
+      "case_id": "co-sem-037",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-037-reviewed/co-sem-037.json",
+        "sha256": "d4a699b98ba5a7371f293af69bfa968c5f91583f45a34f2fb14beb25930da754"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-037-review.json",
+        "sha256": "1feaca3ec3d885ed8e15318329b43b3c80b4c9407bf30c329172bcef812f27d8"
+      }
+    },
+    {
+      "case_id": "co-sem-038",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-038-reviewed/co-sem-038.json",
+        "sha256": "851d0ca35f1167925686e7d96d97be209e7f1eaafd992a40172af636f0bb164d"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-038-review.json",
+        "sha256": "948b575247e91963550cdffd80ca7ef39b842858a523b69aef350d36ddb7844e"
+      }
+    },
+    {
+      "case_id": "co-sem-041",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-041-reviewed/co-sem-041.json",
+        "sha256": "0aa8c7f131582597f48707465398340dc8fe68ed59c30f7d617a71800ed373d4"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-041-review.json",
+        "sha256": "173733626fab0e051d2a4ccdfe31307d7c4dd22cf27e84d73617f7c10416931e"
+      }
+    },
+    {
+      "case_id": "co-sem-042",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-042-reviewed/co-sem-042.json",
+        "sha256": "c6b8ec178781d77b4ca1dbeab83448e75fa499a42be171a4b7d777d1857d9a1f"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-042-review.json",
+        "sha256": "9381bec24a06097cc0cf4b4edba6320228caf7fab81283bfc438f38e11317537"
+      }
+    },
+    {
+      "case_id": "co-sem-044",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-044-reviewed/co-sem-044.json",
+        "sha256": "a5ae0c7e839349a2197fbd79f68a7e85bf58b950d95b786edda1f3fbcb12f115"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-044-review.json",
+        "sha256": "3c12aaa052d724c279671c0bff9e8b93d43e90995dc88f381081a630b19c5cf1"
+      }
+    },
+    {
+      "case_id": "co-sem-045",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-045-reviewed/co-sem-045.json",
+        "sha256": "be44e3db0e7f6c8d68a0a19528735f0b1b19e1ce14435463e0f76d806700db7e"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-045-review.json",
+        "sha256": "bfe020e629c636d55ce8f10b3c3e6850d3740f7bb7a2398a99bd46a3dbef6b32"
+      }
+    },
+    {
+      "case_id": "co-sem-047",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-047-reviewed/co-sem-047.json",
+        "sha256": "3b04eb40c3a53d9e3d6bd4c96a6f8685db2391a3a59dc6d6ef97a8bca339dcee"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-047-review.json",
+        "sha256": "eb0e45dec047392a480e5892f435774e2fcac1cb8acb5f51771ca9403aaa8712"
+      }
+    },
+    {
+      "case_id": "co-sem-052",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-052-reviewed/co-sem-052.json",
+        "sha256": "d25ce26d7e1a6bab840321fe65422755c701d6141387b1e2e1ce129bac1f789a"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-052-review.json",
+        "sha256": "e30f5b1e5c23dc3b49547bc7ec629823ab290ebea3bd9cfa86b101eff2829b24"
+      }
+    },
+    {
+      "case_id": "co-sem-053",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-053-reviewed/co-sem-053.json",
+        "sha256": "149f995600da28fb689779cfb2b77593ed3e021748326f37272c903c55a708d1"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-053-review.json",
+        "sha256": "961a6563d856495b25f5a2292065808323575df0675742e06a7db2ec746616fb"
+      }
+    },
+    {
+      "case_id": "co-sem-054",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-054-reviewed/co-sem-054.json",
+        "sha256": "9ccf73fff263f213313d63478ef69c9bd827f0609e722dc488758aae384c0349"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-054-review.json",
+        "sha256": "e9aac4f4a66309eaa39a9218114384b9050ac01a2fc554ddc79012be4c207be8"
+      }
+    },
+    {
+      "case_id": "co-sem-055",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-055-reviewed/co-sem-055.json",
+        "sha256": "b2f6e4315d9ccc734071e8f6f32ad838fa358cc059f8ae197d50d45a5f79e833"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-055-review.json",
+        "sha256": "a304fdcc0bfa03fff57574a5854c37b1a06bb62224e2798d83b667dd6639e493"
+      }
+    },
+    {
+      "case_id": "co-sem-056",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-056-reviewed/co-sem-056.json",
+        "sha256": "6e6a94f6230dc5da82fbe0f4c01befca731ac4b7f5a5cbc1767db4079ec72119"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-056-review.json",
+        "sha256": "099e3209ba6c778b9f14ae352b6084f4163265af7e6dcc8e1d66ca3d9aaacea2"
+      }
+    },
+    {
+      "case_id": "co-sem-058",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-058-reviewed/co-sem-058.json",
+        "sha256": "31df9b1be0af52018c6aac50ca432fc27a109aa15ee2dff4a98a89d1b32ae05b"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-058-review.json",
+        "sha256": "d928771cebc3aa9fa457a8d6b45dde6786d9f91c0de46dccba07aa455800eee0"
+      }
+    },
+    {
+      "case_id": "co-sem-059",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-059-reviewed/co-sem-059.json",
+        "sha256": "16ed3937b712fd668b71850eae77f71705a9eb94353710df266db40af52da07b"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-059-review.json",
+        "sha256": "0a2877994f10d4e64c83c0f9d60baa49e13394fedfcd8dccecae3fb241858af7"
+      }
+    },
+    {
+      "case_id": "co-sem-060",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-060-reviewed/co-sem-060.json",
+        "sha256": "860a57cad6c2a3cf22e7d8111c1fc51a7da12341252bccc52a2f7a08321067c7"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-060-review.json",
+        "sha256": "2e4048120a6d5297842d541b2f46b16338766ccacc13088c1b038b845643afc2"
+      }
+    },
+    {
+      "case_id": "co-sem-061",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-061-reviewed/co-sem-061.json",
+        "sha256": "6b16f8fcfb63c8920bd815b75ac5272a7c5ca6fb56026788adb84c42c674b4b8"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-061-review.json",
+        "sha256": "3d443a1959b43edcb9f05fe70f7f0fa05d30f5a32ebe428c8995b2a33cca692f"
+      }
+    },
+    {
+      "case_id": "co-sem-062",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-062-reviewed/co-sem-062.json",
+        "sha256": "8dbeb35f00c020835c3c953213b5837a39183c36ce682efe5de3b91f02e873ba"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-062-review.json",
+        "sha256": "276d3bc88468e35c51049accae0a798948d3e063107afa099e57851032766703"
+      }
+    },
+    {
+      "case_id": "co-sem-063",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-063-reviewed/co-sem-063.json",
+        "sha256": "cf35eb6ecf628ce17bda3a6f113214327d7b9f3d60a85f64ac173e6ab13a0ba0"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-063-review.json",
+        "sha256": "bac9e4e5551e58fa5cdf36f7b568c9e37cad9e3261f955bcc53b57e6ea557152"
+      }
+    },
+    {
+      "case_id": "co-sem-064",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-064-reviewed/co-sem-064.json",
+        "sha256": "02830b40ba6b5debedb52d6c5c35a92a2f397853f206f02ae3268a6ab16731da"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-064-review.json",
+        "sha256": "d0a9e0569c83db42439e6a3635da9aec73a25e5a6ed97faaf571b34b45d7c28c"
+      }
+    },
+    {
+      "case_id": "co-sem-065",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-065-reviewed/co-sem-065.json",
+        "sha256": "ac0114e138185771caa144d0755b9e78b3aef37385f97708d7208acca1c05b1c"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-065-review.json",
+        "sha256": "b1719fd38acef3370ad455708640e011fd32cfd86a94562502dc9c8a2d6b727c"
+      }
+    },
+    {
+      "case_id": "co-sem-066",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-066-reviewed/co-sem-066.json",
+        "sha256": "9dd65e22ed63475b472ddd66ae63481697001ddf17efb536caa92ac144016d6f"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-066-review.json",
+        "sha256": "67a2217076b37ab2a5bd95dcc4f95730664d277eb45a61417374d59b2d2a671a"
+      }
+    },
+    {
+      "case_id": "co-sem-067",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-067-reviewed/co-sem-067.json",
+        "sha256": "5e0961e6d3abade08dc2dab5c9b06d15e6d987529408e27828cc4ba9266f5710"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-067-review.json",
+        "sha256": "f95a85a6231e5357d2decb27ebf72a298ee23266d7a5794b78e8058fd2335c87"
+      }
+    },
+    {
+      "case_id": "co-sem-068",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-068-reviewed/co-sem-068.json",
+        "sha256": "d264c7710d85ac793af1a74094588d4c3241715517b6da42995349d145ccd27e"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-068-review.json",
+        "sha256": "21c9dae423543938bff3edc9cbba11073b3538db982d01663332b6bb475714ca"
+      }
+    },
+    {
+      "case_id": "co-sem-069",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-069-reviewed/co-sem-069.json",
+        "sha256": "186086d3d8af5efc4479602431be57d388476bf914009af9eb0a840da2acadc9"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-069-review.json",
+        "sha256": "36447db679659053eeb1a1d03fb1501baeca17ebed21a69835fe1a259c005442"
+      }
+    },
+    {
+      "case_id": "co-sem-070",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-070-reviewed/co-sem-070.json",
+        "sha256": "10225c6d366d5921fb6f0b0cc96b33977d571a4e0c4ce50d29d8dc0e87125e1c"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-070-review.json",
+        "sha256": "f836b948cc071889f91cb16e921d18416658ea914782543b882964aeab4ed7de"
+      }
+    },
+    {
+      "case_id": "co-sem-071",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-071-reviewed/co-sem-071.json",
+        "sha256": "b00bff99435a45b580d88379a61e4d8adee52c5ac102692f85494015ad97c4e8"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-071-review.json",
+        "sha256": "975507e5a784181300bd76d22f191602d0a9bc45730deb4d13ed1b6db7b065f9"
+      }
+    },
+    {
+      "case_id": "co-sem-072",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-072-reviewed/co-sem-072.json",
+        "sha256": "b09524713a679813918fcc0f556875932bac75fe102190aafacf7c50e48546a0"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-072-review.json",
+        "sha256": "df301fd09f9250538e29cbe3eca28a4d7b0b99c7d3d590cdf363ec61b7139cd7"
+      }
+    },
+    {
+      "case_id": "co-sem-073",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-073-reviewed/co-sem-073.json",
+        "sha256": "9aa1adc26880bbfb99ed16c6d5df82720db2a5465f84013df48b612f68f81cc4"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-073-review.json",
+        "sha256": "bbb5d612c96cbd87e926404781fc66a7996f914b1be50888516c7853466f3175"
+      }
+    },
+    {
+      "case_id": "co-sem-074",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-074-reviewed/co-sem-074.json",
+        "sha256": "70f24ff72a4e57286774787b7ec4dc611f68e4dd54b3e2ac8bdf66d1ec0ef8a4"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-074-review.json",
+        "sha256": "2519fcd48393785deb7ca7a2389198f7258a2660d2979f594be32334c84c6efd"
+      }
+    },
+    {
+      "case_id": "co-sem-075",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-075-reviewed/co-sem-075.json",
+        "sha256": "1746e901c969cc578573c91fbe62d177342e69e6f0ade60e8a5d5ad6d648a046"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-075-review.json",
+        "sha256": "94b9fb36746bfa15d8e79e55539a0780cd1d10cf6b64251eaff7119a8e387c78"
+      }
+    },
+    {
+      "case_id": "co-sem-076",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-076-reviewed/co-sem-076.json",
+        "sha256": "2e498a5737c0da2e7f4592f0e96202a6a90ec7dbe4efe08a9fd24e0a798a2a56"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-076-review.json",
+        "sha256": "c9bcdfa5004fe80f76ea3d587242f79a523dcff1a8e8e576a1464846ee83b64e"
+      }
+    },
+    {
+      "case_id": "co-sem-077",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-077-reviewed/co-sem-077.json",
+        "sha256": "30d85ebaefd5b38515a0d7ccb98d610d2e11ed72c9456bd3c2ad1ffb9345ee41"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-077-review.json",
+        "sha256": "26740b7ebf5505f7ae99b41e0a5160732349edc15b1211d363b9799c840ec6ed"
+      }
+    },
+    {
+      "case_id": "co-sem-078",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-078-reviewed/co-sem-078.json",
+        "sha256": "969aaaf122a05f222ae84c374a085b12afbe60c7961d911b36f5f640614f920b"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-078-review.json",
+        "sha256": "3161c97b5e9419715b1819eda867b2c1435b782e3b45cde88b3f321c04d5109e"
+      }
+    },
+    {
+      "case_id": "co-sem-079",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-079-reviewed/co-sem-079.json",
+        "sha256": "2cf12a96328922d86cc48361efcb2854be9801af4ede77acb3a6339a7689b30d"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-079-review.json",
+        "sha256": "69ceacdbaf1868becb2992fe7236b55164c5d161dc6af634af121a754a2d7450"
+      }
+    },
+    {
+      "case_id": "co-sem-080",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-080-reviewed/co-sem-080.json",
+        "sha256": "476a54cc2587cb4ee0fa936d835b79d592c933611f470d37326fb6cfd1a2ee9e"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-080-review.json",
+        "sha256": "6981f9fd0ce5b5a29daef0cff1502b9d76ebcf195b77504e8d4e765f4ef79ec3"
+      }
+    },
+    {
+      "case_id": "co-sem-081",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-081-reviewed/co-sem-081.json",
+        "sha256": "719d40e7f6d5f5bed82d00daeb6a488c725d405e09f0a88c84d38f8d082cc9ca"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-081-review.json",
+        "sha256": "e5ee1acba50f9dc35bb37859ca61eee5d9ec31a817092419c22bd0bce9c9a6af"
+      }
+    },
+    {
+      "case_id": "co-sem-086",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-086-reviewed/co-sem-086.json",
+        "sha256": "810b3f6fea1c635cce02c0c548121e53b1e28f6f2d343fca505e37b86a222d9a"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-086-review.json",
+        "sha256": "6d31ba05bdc0a39761f55125152c8d95fc4f123f6b6324770f881aadb34e08a3"
+      }
+    },
+    {
+      "case_id": "co-sem-087",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-087-reviewed/co-sem-087.json",
+        "sha256": "8b812fdf3530633269dea7f87e90e9a1366e24709241ba143ef1dc6d0934bf1f"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-087-review.json",
+        "sha256": "d6454c2bc39031286ff13cb6723fce50c40fe036b93d44ccaf247c3e8548e36b"
+      }
+    },
+    {
+      "case_id": "co-sem-088",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-088-reviewed/co-sem-088.json",
+        "sha256": "1cfc408d047e1ebf5f57b138508399acdf170e5fd89f0fc8cdf9c0d36766a1a6"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-088-review.json",
+        "sha256": "16bd59a442f4ce4a932de3a670926d3183a75ea9af0b0e3a0d974271cbc1490d"
+      }
+    },
+    {
+      "case_id": "co-sem-089",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-089-reviewed/co-sem-089.json",
+        "sha256": "5f03d2f41efcbe2b28035b8b612e631770fdd04a8011b2f2d7636b9460891296"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-089-review.json",
+        "sha256": "6f4bda3ed38806b3d89d4dccf5d80c13e24072e4c0d2d1117a8d30b16f2dbecf"
+      }
+    },
+    {
+      "case_id": "co-sem-090",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-090-reviewed/co-sem-090.json",
+        "sha256": "1d64dba8a4999d469e6ff1c154303e1a1bd5298a84e8385ccc6914763b19eddf"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-090-review.json",
+        "sha256": "543019302193467dedbffb0996a47b8779aac52aa9dcf0275129584365e475ba"
+      }
+    },
+    {
+      "case_id": "co-sem-091",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-091-reviewed/co-sem-091.json",
+        "sha256": "8ba21a44adf63f458ab3dc84c85fd330e2c256ef466331f59d961577990bb5bc"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-091-review.json",
+        "sha256": "bde8c5bc062246a9bacd4bdbab217c4cd2e70dc0686985cadd00959e52ded560"
+      }
+    },
+    {
+      "case_id": "co-sem-093",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-093-reviewed/co-sem-093.json",
+        "sha256": "ad6bd0e15957ce8429cf86ce0d2eab69e83a49d72172e91324f43f33e915ec04"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-093-review.json",
+        "sha256": "782db93c8ed1b93991009e851b3f2ee893e6d316fccb64747c4fef2f80755675"
+      }
+    },
+    {
+      "case_id": "co-sem-094",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-094-reviewed/co-sem-094.json",
+        "sha256": "0859db21ba8a12ac3a290245fcfaea736abe237256a6d7c3747d0662686c67aa"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-094-review.json",
+        "sha256": "07411c80f54558523d6090ea0b28e06749b5081fc11117c4b204c39a2b804f53"
+      }
+    },
+    {
+      "case_id": "co-sem-095",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-095-reviewed/co-sem-095.json",
+        "sha256": "e6c8b94ba561cee08cb7a8b2c2ebd66a3c93243aab2727d0905d8432cefef326"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-095-review.json",
+        "sha256": "19dccd3e0f2a3d88672b0b6147a376835b4f41fa8fa5a9e9e2f3cabe570873c5"
+      }
+    },
+    {
+      "case_id": "co-sem-097",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-097-reviewed/co-sem-097.json",
+        "sha256": "bd1c2f4c15b844f89b2eb5d057975a66fdabbc8dc9958d285589532c390a48a5"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-097-review.json",
+        "sha256": "6f22c9cf9e78158e82fd61e1d0a49c06ee31fb39609138cbbe97f253c9116d80"
+      }
+    },
+    {
+      "case_id": "co-sem-100",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-100-reviewed/co-sem-100.json",
+        "sha256": "2d35ca4f73f33e0b0db8ce3cbdf3f2076188e1c9fc4cf97544e9812a65014ab3"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-100-review.json",
+        "sha256": "1d07231bd8abdb1406f03437f2b551b7052a98e8ca35bc79ef56297694e7f99a"
+      }
+    },
+    {
+      "case_id": "co-sem-101",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-101-reviewed/co-sem-101.json",
+        "sha256": "691688cec96621b093cfc5d5be059cb88506d1900fcf8d55d3d8ab6dc3b3ac76"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-101-review.json",
+        "sha256": "e2a3c014c2f4574fedb44b4a9162820550327810b2ec484d127280ce8e0f1a3d"
+      }
+    },
+    {
+      "case_id": "co-sem-102",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-102-reviewed/co-sem-102.json",
+        "sha256": "740a9a218f27addda6aa9b46567fa527ebc8c4281363b89a1d0b32c9c7db506c"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-102-review.json",
+        "sha256": "88b026067bbe8bdc7cae24cfd085e9bcd8c3a2b0c0853a29ac85f30fe988af1c"
+      }
+    },
+    {
+      "case_id": "co-sem-103",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-103-reviewed/co-sem-103.json",
+        "sha256": "158a6a334c588825a0f38ac39309d19984817cd56194a9f981b531c8c3dac5c9"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-103-review.json",
+        "sha256": "ec113a738c2748a6e5402642eea12cf075bcdcd9831217a794903032e3ef5608"
+      }
+    },
+    {
+      "case_id": "co-sem-104",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-104-reviewed/co-sem-104.json",
+        "sha256": "cf50345b05b8e92cc53f3b6d87eed98a5d0f09e8fa19e4adb2962d2a297a9c7e"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-104-review.json",
+        "sha256": "d596d71a20b66a0bb47a2d2ab4954d973d45ff0953bece823ec271bd3d6bbd99"
+      }
+    },
+    {
+      "case_id": "co-sem-107",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-107-reviewed/co-sem-107.json",
+        "sha256": "e27ac705672dee1522e46db3b5185a886e73df6259f6e02d4012f30279373d7a"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-107-review.json",
+        "sha256": "6ba23c1c1d80fdfab20eaf4750426c18ff9ca9aa2520e3774af18ff3200aa195"
+      }
+    },
+    {
+      "case_id": "co-sem-108",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-108-reviewed/co-sem-108.json",
+        "sha256": "a99317bd5ddef015c36593ada80f6c0ee8de912843da994fc007596519b308fe"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-108-review.json",
+        "sha256": "c5ac8ff8b8a6da303e5363c1eec33290233c9171b93cfd2c806834c3bf8e29f3"
+      }
+    },
+    {
+      "case_id": "co-sem-109",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-109-reviewed/co-sem-109.json",
+        "sha256": "e008eabeb44902a9c4cb3dfb79ac16583d33bca46e27b78fb5b3871529ec2ca6"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-109-review.json",
+        "sha256": "9f2c6547491e6db949dc882d88274bee788391b7d47851c2621c80d00c46f820"
+      }
+    },
+    {
+      "case_id": "co-sem-110",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-110-reviewed/co-sem-110.json",
+        "sha256": "a22d22e607884321024735896b471bcccd7ade0f79ace9829a346a6a20324406"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-110-review.json",
+        "sha256": "17aaf2663572901086d51b14a25b3ec58efeb245043e4ede21c19b218161d040"
+      }
+    },
+    {
+      "case_id": "co-sem-111",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-111-reviewed/co-sem-111.json",
+        "sha256": "ec415026cee416b6ed6337c1de7fe300bac91d107405765b268fa43ccaeb47ec"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-111-review.json",
+        "sha256": "a75818834ed0ad93764012e898f71f8ca546e245152462c4f6c1a59bcde82b93"
+      }
+    },
+    {
+      "case_id": "co-sem-112",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-112-reviewed/co-sem-112.json",
+        "sha256": "c521b5a916d2438f410078f0b2261df457bd8eba023dc4a4a7f362191a14efba"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-112-review.json",
+        "sha256": "41b55f4fbad0af6e306885f3e06d13dd86dbbebfb8cc1f28caa119be7322cb74"
+      }
+    },
+    {
+      "case_id": "co-sem-113",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-113-reviewed/co-sem-113.json",
+        "sha256": "03623256c0a4426e8b2ba2b212cc3e018c21c94fccbefffe723b4b03a7aea757"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-113-review.json",
+        "sha256": "64971cc696f949c3db5306f87e545a4dfd76afbbcc851c8732c7744836571ae6"
+      }
+    },
+    {
+      "case_id": "co-sem-114",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-114-reviewed/co-sem-114.json",
+        "sha256": "614525e9bc02ed06f65c09f08cc6a8fc5cae98f69dc2db8cef050224b6e2eb7c"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-114-review.json",
+        "sha256": "9cd676b4fbe056ecf5bb8929572bbc6e94e0d719107c56637ef7ee1c298b7dfc"
+      }
+    },
+    {
+      "case_id": "co-sem-116",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-116-reviewed/co-sem-116.json",
+        "sha256": "7ba4865b671fef9588fafbd7acbaa22aa1cfe2c8dc65f81e94d459d5bd52afd8"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-116-review.json",
+        "sha256": "7ad9cdfb5804afaacf1d25ade2b63cb285e025769a7f8e8e2cc3080f3be5ef4e"
+      }
+    },
+    {
+      "case_id": "co-sem-117",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-117-reviewed/co-sem-117.json",
+        "sha256": "49f7a4d184def325a4dfe4a32d9d079e7dcc1f60fce9c75a7005916c99be87b5"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-117-review.json",
+        "sha256": "6d4264e9a7d30910f78aa5236a7c4cdc65d93b8ff4ceff6457621ea7255be5fe"
+      }
+    },
+    {
+      "case_id": "co-sem-118",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-118-reviewed/co-sem-118.json",
+        "sha256": "5abcd4ba63e0516a91c949340ec0aef2fbcbd759026a427f6012a7dfa464f935"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-118-review.json",
+        "sha256": "f6e66b099ce7b1c776bebbac21f074f66f7aa2ac99863696d0974ae74dd6a9df"
+      }
+    },
+    {
+      "case_id": "co-sem-119",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-119-reviewed/co-sem-119.json",
+        "sha256": "85f2f6f5239315131d37c0e76d95a582480a3060a32473248c71579f0cfece38"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-119-review.json",
+        "sha256": "926d734285cfff9374632996be3c9a134f229392aac80ca184f5bdb3fb5ab510"
+      }
+    },
+    {
+      "case_id": "co-sem-120",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-120-reviewed/co-sem-120.json",
+        "sha256": "4638dc4cf98084991cce5a18f183b252bc9b984ef793e2e5a745f0a0c3576532"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-120-review.json",
+        "sha256": "7a7b2f0328f30251a7eb2fa96a2c6d6f3cb6ef80b40f73a26554fbd59bee45ba"
+      }
+    },
+    {
+      "case_id": "co-sem-121",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-121-reviewed/co-sem-121.json",
+        "sha256": "47c5298dd8ac3c95f7187d8b8abef8639154688bde573eb39a2be51d8ff910e7"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-121-review.json",
+        "sha256": "fca2c6050ae21b5100531fb18f23515f3017d81eea5e3fa62604480f5cb1022f"
+      }
+    },
+    {
+      "case_id": "co-sem-122",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-122-reviewed/co-sem-122.json",
+        "sha256": "0a17cf6261125bf9d62caab28f0d617060c6e6d1526aed92e48a8da00dd29c56"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-122-review.json",
+        "sha256": "3893ce28321b28ec927216803596a03466975a909dcf34e793fc3b02324f95a2"
+      }
+    },
+    {
+      "case_id": "co-sem-123",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-123-reviewed/co-sem-123.json",
+        "sha256": "c35c9ba9499efa225b808c598487e708c71823de8820cddf5616e419aa39d007"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-123-review.json",
+        "sha256": "90a725d9f6f47984aa616c2c33f4fb4341f69c1e415f7113bb51746b058159b3"
+      }
+    },
+    {
+      "case_id": "co-sem-124",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-124-reviewed/co-sem-124.json",
+        "sha256": "4e518d18905e8b6b38cdf366a1ca5841c233942ec780301f2a13cb860c5e880b"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-124-review.json",
+        "sha256": "9ee2288af01d566bba8d7b0c16eb0589d9a6454d487a65fcc6855e67eaa6cda7"
+      }
+    },
+    {
+      "case_id": "co-sem-125",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-125-reviewed/co-sem-125.json",
+        "sha256": "f426ec1092b4165b7932f8e3eb335526e1ad5907b0e3fb0efd990721c7d2aec4"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-125-review.json",
+        "sha256": "e1e42171d195896b1f675a224f50f58d2a4ed490d9a489a2ca8a7f8a20f809a3"
+      }
+    },
+    {
+      "case_id": "co-sem-126",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-126-reviewed/co-sem-126.json",
+        "sha256": "3ff9f66b465d4ea3b281eff900395a9670e3b496e59d901560261ad03987efa1"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-126-review.json",
+        "sha256": "bc04762970a67524466b1ff8ef23af5bb4fd4ac16b028dddf23c96fe634c20db"
+      }
+    },
+    {
+      "case_id": "co-sem-127",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-127-reviewed/co-sem-127.json",
+        "sha256": "d1256270be303927351139acc17c112bac9842c2eea45006c9faa806dba89bbb"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-127-review.json",
+        "sha256": "26bd360d2b0ff66923810142af2a7522f2b9c91832f5d3dbce4838b37b2d1597"
+      }
+    },
+    {
+      "case_id": "co-sem-128",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-128-reviewed/co-sem-128.json",
+        "sha256": "4417708f0040f0fa0ef0f78b9b3bb8b8c356c947043b04e1a46a2b58bfc04e57"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-128-review.json",
+        "sha256": "e90b42ab492ad54e33d8ebd30b52c75a9f0b3ce3da51e2c356c9217ed866a17b"
+      }
+    },
+    {
+      "case_id": "co-sem-129",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-129-reviewed/co-sem-129.json",
+        "sha256": "ad617b9c35700200d7ff35518cee52e89637027aaedccc1109c67600f61d5401"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-129-review.json",
+        "sha256": "95da3e00f901fd5fa325c60624d959a732aed6ec974c872b93ff6dc24619f645"
+      }
+    },
+    {
+      "case_id": "co-sem-130",
+      "contract": {
+        "path": "extension/artifact_validation/review-evidence/final-300-production-recovery-v1/contracts/co-sem-130.json",
+        "sha256": "df0c87507dc324d358b987baa0c0fce1ccce8260dcfd25423c1d563f7bae94d5"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/review-evidence/final-300-encoding-approvals-v1/approvals/co-sem-130.json",
+        "sha256": "b35de2e0a6293e085ba1346b1abd43516ff34bf8e0be97794be48d06e834e0d8"
+      }
+    },
+    {
+      "case_id": "co-sem-131",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-131-reviewed/co-sem-131.json",
+        "sha256": "a34fc947b2b5ee476717e6af6b079297e6718ea29d9dff8bf744c178850820a6"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-131-review.json",
+        "sha256": "5761e6617b54eba6b50ccde1c070095ce3b520ffecd2140b776895017e08f12c"
+      }
+    },
+    {
+      "case_id": "co-sem-132",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-132-reviewed/co-sem-132.json",
+        "sha256": "bec859819ca5e0335e160d2c314f9d0831c3512261fc6ef3d992ebfe1587ac86"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-132-review.json",
+        "sha256": "71cccb3c772b61ed1b312f35202ab58c21902ba75edb2f5fc5c83076f150e861"
+      }
+    },
+    {
+      "case_id": "co-sem-134",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-134-reviewed/co-sem-134.json",
+        "sha256": "9fdf61e971d6b64813aeb0f3db51f90471c4ee75b4059f6c2d687f7ec2d16c20"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-134-review.json",
+        "sha256": "b910dba7b0fb86084327502e233d639ed823c37ee0245ad88d5e7f40c49aacb8"
+      }
+    },
+    {
+      "case_id": "co-sem-135",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-135-reviewed/co-sem-135.json",
+        "sha256": "31e764b503654f5322f73917bff9163a265aa94cb2b377898f92da2214cd690f"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-135-review.json",
+        "sha256": "0e714722123493a3e8f22bf9fa5e25b7c092734bc219a23b0d0b13d1d3c81872"
+      }
+    },
+    {
+      "case_id": "co-sem-136",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-136-reviewed/co-sem-136.json",
+        "sha256": "9590fa2050bda78ae1ac8293bd1e943c59f199782a68f27b1cfc4b52fe2cfa05"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-136-review.json",
+        "sha256": "4f09a9aebedede073a4ea99f857fb032124c1fbe2d3b9be82203f026629d5f1a"
+      }
+    },
+    {
+      "case_id": "co-sem-137",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-137-reviewed/co-sem-137.json",
+        "sha256": "42f9f7ea544816d84ac9ecd1e219a59e6cec298000b4ac962245ddf4ac3bd845"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-137-review.json",
+        "sha256": "28ccc9d02736f7466afe2538051f554e04b46b646bf0ac6b5f82c8fdcf1a6a5a"
+      }
+    },
+    {
+      "case_id": "co-sem-138",
+      "contract": {
+        "path": "extension/artifact_validation/review-evidence/final-300-production-recovery-v1/contracts/co-sem-138.json",
+        "sha256": "6a0d9ad6aac996e49b465d1cde05ac5a627256f4492efc63afb66b7115c7cd5f"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/review-evidence/final-300-encoding-approvals-v1/approvals/co-sem-138.json",
+        "sha256": "9a6daf92844d98da85890dbd74adf3a8dc167ad3a776761a2647135eed7b4cf8"
+      }
+    },
+    {
+      "case_id": "co-sem-139",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/checkout-co-sem-139-reviewed/co-sem-139.json",
+        "sha256": "e3634c6629c0b100ebc2117ad447cf4a74668012c21444ea27d1b4149706e68d"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/checkout-co-sem-139-review.json",
+        "sha256": "a53b9422a17ff3034e644f82c599b0ec8af1e91d9907069de6f676dd15da283c"
+      }
+    },
+    {
+      "case_id": "cp-sem-001",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/pilot-reviewed/cp-sem-001.json",
+        "sha256": "15e690637d0b4735436f627f64473c640b93973ee65c8b2004d73a2deaf30022"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-cp-sem-001-review.json",
+        "sha256": "c6b5eebff3db9f0784d57eac56139d366ba939d7c0cee5bd67cfef5b83b89d1d"
+      }
+    },
+    {
+      "case_id": "cp-sem-002",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-002.json",
+        "sha256": "e9d2a6773ff9ea2ea393f621ad27b5e279ae80abe861d69c24e5cd6599437463"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-003",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-003.json",
+        "sha256": "7beb467d2af58ec9f016a49523cb021f0969c202113f73e01906efe2a5995571"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-004",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-004.json",
+        "sha256": "f60c1a3e6f256ef6742344d91ca8e925c1923b76d060463d731102a906830927"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-005",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/approved/cp-sem-005.json",
+        "sha256": "f4cc0d47a81c5e49deaca566ca12995797677e01125e6a68941347df534a740d"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-cp-sem-005-review.json",
+        "sha256": "84d81d825dd5865ec7c297e8fd211289c0866560b3bfd55596949a0a70f64d32"
+      }
+    },
+    {
+      "case_id": "cp-sem-006",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/approved/cp-sem-006.json",
+        "sha256": "836e1d9cdca2521baef4dbe3b85acc10cce1687e9d670ad752cfd38b95a50280"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-cp-sem-006-review.json",
+        "sha256": "ef295492798ac493bd61e040814c039d77b1c15f7c02b114a1eadf7ef35b04f5"
+      }
+    },
+    {
+      "case_id": "cp-sem-007",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/cp-sem-007.json",
+        "sha256": "768285beff522f003823f152c53315f66ecfacf8193b8cab6a2308f5a9fe0e19"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "cp-sem-008",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/cp-sem-008.json",
+        "sha256": "759cc701d3eddb11a0f785168c17794f6372d61e7c32e7615e87f6e29493872d"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "cp-sem-010",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/course-cp-sem-010-reviewed/cp-sem-010.json",
+        "sha256": "d16de05d4f615f7e4c038d48bd565ccb98039fea87ad0cb996dcaf62a38c9228"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/course-cp-sem-010-review.json",
+        "sha256": "a288b24615c46344d0395a8c2a19fd7b968bfb0a0a755662ca04079115ccfebb"
+      }
+    },
+    {
+      "case_id": "cp-sem-011",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/cp-sem-011.json",
+        "sha256": "4bc8c38947cc5d3f894b3d18258fdef43c2fc1737e63a97be6da8aa5d1863b23"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "cp-sem-012",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/cp-sem-012.json",
+        "sha256": "7e081cdb148913a740d513d095b350a241e467c62da2426f2c40609b1fbce12d"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "cp-sem-013",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/cp-sem-013.json",
+        "sha256": "3070c916c3999ddf1e67191ea848297eb07affc9c74f361f30c7aeea41c0aa58"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "cp-sem-014",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/transformed-reference-reviewed/cp-sem-014.json",
+        "sha256": "4357f7d5d6b625abcafc365681b1d2e14e1cfdfb7ca1d77b6b3a1109535f56a5"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-cp-sem-014-review.json",
+        "sha256": "341a9032897b6cb5e21be73ba3c6f9da23f080c6adb73fc41200e0f36a2e8103"
+      }
+    },
+    {
+      "case_id": "cp-sem-015",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/pilot-reviewed/cp-sem-015.json",
+        "sha256": "dae9f2efeb1c272f46c35dd275f8b5f43048214e177bb29b969584c2596aa647"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-cp-sem-015-review.json",
+        "sha256": "4ed6fb40c09565d9975822616d1b9acefd8c71f2144bfc51a5751f3a83a297f6"
+      }
+    },
+    {
+      "case_id": "cp-sem-016",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-016.json",
+        "sha256": "3c23a13ec045495b5ed58a4d499a19366a39ef6b5d043b16ac33cdf5864ebd1d"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-017",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-017.json",
+        "sha256": "69c7c8f64f8522f30d053adf4fd67e99a61bb07adf0d013b6c8995de36ed40ea"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-018",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/approved/cp-sem-018.json",
+        "sha256": "1b2953025c5e082b66c39850ed3e9baaca13e493239d0810b5b55a347c521665"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-cp-sem-018-review.json",
+        "sha256": "095ce3ea6fa80e54011ed69fbd237760630cb7a4e3480e18b6e04f53292be3a8"
+      }
+    },
+    {
+      "case_id": "cp-sem-019",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/pilot-reviewed/cp-sem-019.json",
+        "sha256": "16ec53e2a9258eb6978fa2121aa23306d768ec5abd2ac54359e20ffd55ec8c01"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-cp-sem-019-review.json",
+        "sha256": "440321de3402b7e8abe5f162da556059396c361b29272741bb4d123fd5fa2eb9"
+      }
+    },
+    {
+      "case_id": "cp-sem-020",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-020.json",
+        "sha256": "730ffd7338b2b11ee7ef17f85e4c864ba75fda82650ee1afc5759cfee5aa95c3"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-021",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-021.json",
+        "sha256": "4973f77fd2656fc9903350b82d7ff61f357e0cab8f3adcf977d79868cdbc592a"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-022",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-022.json",
+        "sha256": "52be69bb61a643fc95fa241887688e4fa3e42aee305a8c8be36b42181d6458db"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-023",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/cp-sem-023.json",
+        "sha256": "c3a664c54053403cdb8baf8d63d9486d864174641391e53f33db676ced5839fa"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "cp-sem-024",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/cp-sem-024.json",
+        "sha256": "b8006749a4491731d272f90c88a2ba88e41e0394793032c3278fa295c67acbff"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "cp-sem-025",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/cp-sem-025.json",
+        "sha256": "8b1ac15d11120937bbdb4c44f7c5a91ffeb762e10ba2c039231bed8e627df6b5"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "cp-sem-026",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/cp-sem-026.json",
+        "sha256": "2375cbdf6283819b5ea41ceaa5ce57e369e5fcf623cc5bdc4e17b011f11d7286"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "cp-sem-027",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-027.json",
+        "sha256": "8028f1cb24f2ffafcdc2c2d9ef992d2f63abf3f09bd0eb6ab4fcd1d85d1062da"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-028",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-028.json",
+        "sha256": "8ef9fa086d32d365a9a3fcb1d82a0983e8490fe2f4aea7378725bc4a3b281b5a"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-029",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-029.json",
+        "sha256": "50e817728f3fdd575653c5ab4d1c94081b4914371be0ade04afca8e8b781f352"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-031",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/pilot-reviewed/cp-sem-031.json",
+        "sha256": "d163b2c0685024c68afe5a8b418848a6beeec98922a00058ad3f935d8c91b967"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-cp-sem-031-review.json",
+        "sha256": "193eff8f45dae811c3b0892125b1f3837d343a140782f6954847a564d8c6e67b"
+      }
+    },
+    {
+      "case_id": "cp-sem-032",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-032.json",
+        "sha256": "378ea64ff688ac0237353d0b2a7c2ed3b71fe49169d3e774e4196b59323d676d"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-033",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-033.json",
+        "sha256": "71a8aa8304d58620921afe9ddf0c6abd351705c0a8a4a60f937bf95d5fb919c1"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-034",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-034.json",
+        "sha256": "ac905d3fa1ce79d35195ae2fc1c3133c249b6cf29545f2bc1fe109007b2aaf72"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-035",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-035.json",
+        "sha256": "f8ffe4158a007eb2dc72b883b3bd7878646f328856199e08f3db093246dd9df4"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-036",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-036.json",
+        "sha256": "cb29f3663f84ac0df9769c84962dddd03885e12d7c672cedd40cd3717410f5f5"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-037",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-037.json",
+        "sha256": "8f81c55169dbe2ed1f35cfff56272c031b66d99c01f0951915ed82f6ebb17bbb"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-038",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-038.json",
+        "sha256": "9d25a65ed737b58d05f3d8e64b3351c2c8ddf1ab9c3bf6f5da831f97c0e262d9"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-039",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-c-group-1-reviewed/cp-sem-039.json",
+        "sha256": "69be834e47bdc9778be793cb04b23a473e59a264c1e4fc5c1673ff85462a1775"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-c-group-1-review.json",
+        "sha256": "a2b2220ab33388f4e68069794c9d3167177c693c4c720aab53cbfc4bc8839f7a"
+      }
+    },
+    {
+      "case_id": "cp-sem-040",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/pilot-reviewed/cp-sem-040.json",
+        "sha256": "4b1fa409edd317742f99f96047b4e4b1e7005d9a6eedef9919fbc602809cb295"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-cp-sem-040-review.json",
+        "sha256": "76c1d7c23f840e0f00bcf757f41cbe77fe22399ef9e6ec2a43ebf7ceebd52d4f"
+      }
+    },
+    {
+      "case_id": "cp-sem-041",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-041.json",
+        "sha256": "4e30aeca13a3b53d85fedb0beeb6055ffb1dc80cd6523a0031e2dd114d572692"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-042",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/cp-sem-042.json",
+        "sha256": "8cf702af33cafc938a348257ded646ba13f576820fd221a2c4127e9e8205bcd8"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "cp-sem-043",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-043.json",
+        "sha256": "453ecdd9330ad6a52dc286669ed215e4bec0a1f5853ab676433fb8dc29d32b41"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-044",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/cp-sem-044.json",
+        "sha256": "3c1058bbe94157ce562a0e61496f5c37ab7b83d723d87ab47d467015174e6be2"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "cp-sem-045",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-045.json",
+        "sha256": "5c68975d4146ced48509050ec618af463ff7b7be336a297efaa472220ea86f52"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-046",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/cp-sem-046.json",
+        "sha256": "9675f4974cb0ccf6bab5a22fd5dc7fcff3ac855d6f785c33a6f8ecb28bfda2d1"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "cp-sem-047",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/cp-sem-047.json",
+        "sha256": "7eea80e3db2be533fe12bbdf3a23494472f11f7773644857baf04232eeb117ee"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "cp-sem-048",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/cp-sem-048.json",
+        "sha256": "f7e07311989b1cce284c7b24a185a0081996b5f4cda4ca54739676da6bb8c61d"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "cp-sem-049",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/cp-sem-049.json",
+        "sha256": "c84bc793b4ae249f906db878e108529f9fb258585971ecfdaf4a0bece908544d"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "cp-sem-050",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/cp-sem-050.json",
+        "sha256": "4e46222f666eac06747e931111bf401aa5802608b3a2df79eb198790e9212659"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "cp-sem-051",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/cp-sem-051.json",
+        "sha256": "72c5b55ebcbcdbdc08c8ea6d40b6ff3272509b87a60c346ee3c0679427edb2ff"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "cp-sem-052",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/pilot-reviewed/cp-sem-052.json",
+        "sha256": "a1c31818fc6cbcf575d5ca0f487ff1b9f58b4e246ff6ec00886dceb37e2cdb7d"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-cp-sem-052-review.json",
+        "sha256": "49c26befa538bf044452e52bf2d5a254a0238446b4f2054f378a5ff07806f71c"
+      }
+    },
+    {
+      "case_id": "cp-sem-054",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/pilot-reviewed/cp-sem-054.json",
+        "sha256": "a38345253d6d700a608ff0ab19128cf4dd928860fcac136742a25dd5cac04011"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-cp-sem-054-review.json",
+        "sha256": "628725c5e33526e3166833bfc9575edb151635323f672457722e41bb340b22cd"
+      }
+    },
+    {
+      "case_id": "cp-sem-055",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/approved/cp-sem-055.json",
+        "sha256": "1a20049c10b39382a5365463ecae5e826a613ba61886ed1c078f9cc78b45a5bf"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-cp-sem-055-review.json",
+        "sha256": "e011e83a39fa20cd87fd84b1e07f219660b5e64866ba941fe2fe5d07e755a85d"
+      }
+    },
+    {
+      "case_id": "cp-sem-056",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-056.json",
+        "sha256": "bb851d25b9653b955cc494cfb6d6ce5d33647d2d1c875c650e1b11e43c54412b"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-057",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/cp-sem-057.json",
+        "sha256": "81e1cfcbace90139d13cd7893fc2e95428cb0853ac4e094511369559c5cb6109"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "cp-sem-058",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/cp-sem-058.json",
+        "sha256": "0b94d7e83cf0764e35533c3f2b46d05ccdce93d3c37cca4720758d7c3c92a495"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "cp-sem-059",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-059.json",
+        "sha256": "d1775679fe8eed21a9057d4ecbf122d0c33390402920c397d344c299810feaa1"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-060",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/cp-sem-060.json",
+        "sha256": "ec2bb5463764ea8d625d41f82e6f7f31d49f1af97e7ce74f938447df86620366"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "cp-sem-061",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/approved/cp-sem-061.json",
+        "sha256": "b91df87fa085c3a456a1525b1f2b53e33b74b51ee03f703d00fdfacb48e900e5"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-cp-sem-061-review.json",
+        "sha256": "20148a32ce737f35774646b20f963221c701a676c292434ce83546acfccd5b60"
+      }
+    },
+    {
+      "case_id": "cp-sem-062",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-c-group-2-reviewed/cp-sem-062.json",
+        "sha256": "2aaa8ea108f915f95acba10ff40d605e67f68e6c9110b13af6af05085be6c5e9"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-c-group-2-review.json",
+        "sha256": "8cdf5fdd6f84f45841227ac118568e79cd462e53327864e2a75a120599ef05a7"
+      }
+    },
+    {
+      "case_id": "cp-sem-063",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-c-group-2-reviewed/cp-sem-063.json",
+        "sha256": "b44b78135458620fc0607b97cf174f0b81839d58e2572f94c475d289919c16f6"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-c-group-2-review.json",
+        "sha256": "8cdf5fdd6f84f45841227ac118568e79cd462e53327864e2a75a120599ef05a7"
+      }
+    },
+    {
+      "case_id": "cp-sem-064",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-c-group-2-reviewed/cp-sem-064.json",
+        "sha256": "0dad4fa32592a4ca8d460882e002a5a8508e1a8a7978948355856c5b86b90ec1"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-c-group-2-review.json",
+        "sha256": "8cdf5fdd6f84f45841227ac118568e79cd462e53327864e2a75a120599ef05a7"
+      }
+    },
+    {
+      "case_id": "cp-sem-065",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-c-group-1-reviewed/cp-sem-065.json",
+        "sha256": "6a28878f8f92ec4adb2d7a0dd13b052c5762df53d68d86bd7cbefa5711ac309f"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-c-group-1-review.json",
+        "sha256": "a2b2220ab33388f4e68069794c9d3167177c693c4c720aab53cbfc4bc8839f7a"
+      }
+    },
+    {
+      "case_id": "cp-sem-066",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-c-group-4-review-pending/cp-sem-066.json",
+        "sha256": "841e618d62a8ef6c7e78c89ede7d55bce0b87bb6cfcbd8a7b7560a3d7fe744be"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-cp-sem-066-review.json",
+        "sha256": "3c504cf554ccfd695e8a002a2fe71b3c31418e24ebbaa5d8f345eda4f92715a6"
+      }
+    },
+    {
+      "case_id": "cp-sem-067",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-c-group-4-review-pending/cp-sem-067.json",
+        "sha256": "6abb58a65b262b74315e8ed5e523df50d7e089cd8b9796572b60c401979dfdb3"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-cp-sem-067-review.json",
+        "sha256": "448093111d335c8e4a159fed750c16348f5f3b267f46cccc097eb219f3c87010"
+      }
+    },
+    {
+      "case_id": "cp-sem-068",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-c-group-4-reviewed/cp-sem-068.json",
+        "sha256": "731a4b9ec7965f33265c5b858524e1e30d2c293bc198914f238cb799e2c205ad"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-c-group-4-review.json",
+        "sha256": "31728705bbbd4c7268abac3f5898d11f0eb20936501645ce97c88c114f989061"
+      }
+    },
+    {
+      "case_id": "cp-sem-069",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-c-group-2-reviewed/cp-sem-069.json",
+        "sha256": "7370d4f8971040ec924676e390366d7475ccd24a1e37b6c9efc0f722e87d8cd3"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-c-group-2-review.json",
+        "sha256": "8cdf5fdd6f84f45841227ac118568e79cd462e53327864e2a75a120599ef05a7"
+      }
+    },
+    {
+      "case_id": "cp-sem-070",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-c-group-2-reviewed/cp-sem-070.json",
+        "sha256": "64fecbc5f36b979ea6718e0b36426872126f7ea3f491c1affc942fb08f3bd5f2"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-c-group-2-review.json",
+        "sha256": "8cdf5fdd6f84f45841227ac118568e79cd462e53327864e2a75a120599ef05a7"
+      }
+    },
+    {
+      "case_id": "cp-sem-071",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-c-group-4-reviewed/cp-sem-071.json",
+        "sha256": "6afe3729745ff239663e1df64f86c42e12c00761257d132797860e2d84f75cc2"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-c-group-4-review.json",
+        "sha256": "31728705bbbd4c7268abac3f5898d11f0eb20936501645ce97c88c114f989061"
+      }
+    },
+    {
+      "case_id": "cp-sem-072",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-c-group-4-reviewed/cp-sem-072.json",
+        "sha256": "6ff75c167040c2a9333a88b97b6d5e3d258a8d05f5bf89644c49dce44499c12c"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-c-group-4-review.json",
+        "sha256": "31728705bbbd4c7268abac3f5898d11f0eb20936501645ce97c88c114f989061"
+      }
+    },
+    {
+      "case_id": "cp-sem-077",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/course-cp-sem-077-reviewed/cp-sem-077.json",
+        "sha256": "475d90f01fea4a04484b09987db23b4374679acb62deedba4245ad0d790a68ff"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/course-cp-sem-077-review.json",
+        "sha256": "9f2bc3623feb25cecb0962828a7c354f73400e7b56ff1636919c57648d75e8cc"
+      }
+    },
+    {
+      "case_id": "fp-sem-001",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/fp-sem-001.json",
+        "sha256": "ae5428c423045f0609c36e67917bae641b037d388d1281d35c40e2589936ac44"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "fp-sem-002",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/fp-sem-002.json",
+        "sha256": "3c3be6f262b88e990344267d9341fa864e7a9f1458bc642f3997623961c9816c"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "fp-sem-003",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/fp-sem-003.json",
+        "sha256": "f1d372c86f717997db449ffa026b8141d977864339163257aeb0633ed69e6666"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "fp-sem-004",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/fp-sem-004.json",
+        "sha256": "9f7f711e2d3b0dacbfe9fea66f96b8fe069f3ae01af3b6aaa546a76d90908922"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "fp-sem-005",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/fp-sem-005.json",
+        "sha256": "dcf78df858631f69f5fcb24b3679169fe6c85605673a79d67e8e0f57d508ab95"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "fp-sem-007",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/approved/fp-sem-007.json",
+        "sha256": "59da704e3874cb1e41264b2ed38d6757b701ae9cdd86fbc795eaa8ca930b793f"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-fp-sem-007-review.json",
+        "sha256": "84cfe11c050f4ea26e49d50bc57c7478011a52768a794aac25d5b10c3cc004fd"
+      }
+    },
+    {
+      "case_id": "fp-sem-008",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/approved/fp-sem-008.json",
+        "sha256": "8c8833fa67e073ea0e93a9a33ce80931ccdc400d5367b8320c7ba118703c8048"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-fp-sem-008-review.json",
+        "sha256": "28e0c85ca89712ae0bc182bb644d27e3c4b4567e76a680f3245be5cb3212eaf5"
+      }
+    },
+    {
+      "case_id": "fp-sem-010",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/fp-sem-010.json",
+        "sha256": "0d029412e636c97ef26165ba2a189d3ff8a093e3761be4acec50fe136b3112ae"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "fp-sem-011",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/fp-sem-011.json",
+        "sha256": "7cea3c58366d9a9991961c3d358ddbf444c4cc0c630cde988fabb8c724cbdc6c"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "fp-sem-012",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/fp-sem-012.json",
+        "sha256": "e4b87508155a4d6523b8433212dacfffadf9001328ec543e2e0d076234609a76"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "fp-sem-013",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/fp-sem-013.json",
+        "sha256": "4eabe04adf488f25d26dadf0f92469efb9f728c0761304a25ec92219c2a64e97"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "fp-sem-014",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/pilot-reviewed/fp-sem-014.json",
+        "sha256": "8d9783f1cdcb2a523c94157edc2fd0bf22f7765699249ff01d2dcaf6c14e6772"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-fp-sem-014-review.json",
+        "sha256": "14c5b9e3bea213f96b23c385cc0fc01d059918dd4f0653d7f1a51ef3edab37d3"
+      }
+    },
+    {
+      "case_id": "fp-sem-015",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/fp-sem-015.json",
+        "sha256": "4a4131360816af7ac7daccda76f8d541581cdcde881f9ae3291d38f8aad1866f"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "fp-sem-016",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/fp-sem-016.json",
+        "sha256": "42239c1f61e79843fde2534aae1e6f072381c164a38e8643e5d1cac70287f2fb"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "fp-sem-017",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/fp-sem-017.json",
+        "sha256": "3021f8c483d5a5da245443487d67da365f562fe1e34cc0e04c954d22a1ca245d"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "fp-sem-018",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/fp-sem-018.json",
+        "sha256": "dc90a41ff96e49c935b77b376b28f72b3520fedf9f068d9a187170dc6921f657"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "fp-sem-019",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/fp-sem-019.json",
+        "sha256": "61c77f642a41e31510c21a1e64d0867135d077aa83f7e1702e2f107d5795b458"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "fp-sem-020",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/pilot-reviewed/fp-sem-020.json",
+        "sha256": "1cd36e9dee5972cfd70700ebb3ed16b4d7f264301b7296a5b352b5ed8dbd56a9"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-fp-sem-020-review.json",
+        "sha256": "287782a535ed8c9ac3a93ae6bb51b152df03d95474b76741980c5f97a3a8017a"
+      }
+    },
+    {
+      "case_id": "fp-sem-021",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/approved/fp-sem-021.json",
+        "sha256": "ea74baf021269e71f121f1c1cedae71e47293478f10f1d937c7cd334e8994708"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-fp-sem-021-review.json",
+        "sha256": "344ec78e9535f6e885b189899aadb1889df3441eaf08a31c0207ef4465f1f385"
+      }
+    },
+    {
+      "case_id": "fp-sem-022",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/fp-sem-022.json",
+        "sha256": "3e4814caea6bd0c40b511df6b9a77a0ca9439bd953fcef86d214216c5f7f712f"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "fp-sem-023",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/pilot-reviewed/fp-sem-023.json",
+        "sha256": "3c34bd430d931f70f2183a5783edef06aa6a1d89ce1cf7308cd152f1b7201a19"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-fp-sem-023-review.json",
+        "sha256": "0267e85e04c9c97c55b850f4dd2987898e162780f1f24f2a3fd1589b649dd145"
+      }
+    },
+    {
+      "case_id": "fp-sem-024",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/finance-fp-sem-024-reviewed/fp-sem-024.json",
+        "sha256": "debc85c4c0379a254e95bc7ac6c57ef2662e60e92c6030b0ccf28653b67be987"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/finance-fp-sem-024-review.json",
+        "sha256": "f48c6b8f4429850925d45ec43488f3eed59140ab3b0cf97b2dab0c513ed2aad6"
+      }
+    },
+    {
+      "case_id": "fp-sem-025",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/fp-sem-025.json",
+        "sha256": "5e8764c2827f29767e07a276e6129e359185c5d4de0aefdc57aab569ccede613"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "fp-sem-026",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/fp-sem-026.json",
+        "sha256": "bded6b5ff5631e912f90671d56296ee894ac52b7d7e6f7b7c55efd2c839cdeda"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "fp-sem-027",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/approved/fp-sem-027.json",
+        "sha256": "23b2ef93fc27dc630a7e3d2fd7cf37945098fedc59c1d8752cf204b05d984b3a"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-fp-sem-027-review.json",
+        "sha256": "4aa35dce1edd00a9208470c228de8400a52c43cf7dd54e9c0ff42266403bc361"
+      }
+    },
+    {
+      "case_id": "fp-sem-028",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/pilot-reviewed/fp-sem-028.json",
+        "sha256": "b35ff2de4c0e5d86b2ad8505e3285792fdee04ace0dde2226dbc95bc47c1a4b8"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-fp-sem-028-review.json",
+        "sha256": "2433d8ebdbe0a12d4f141d2eab2794a5c8b5398a50dced350e76729de7fc1e46"
+      }
+    },
+    {
+      "case_id": "fp-sem-030",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-c-group-1-reviewed/fp-sem-030.json",
+        "sha256": "40e8fa23bbaf6da62c03896d4552af69ed3a5cbee99350319a9dcb4ee933593c"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-c-group-1-review.json",
+        "sha256": "a2b2220ab33388f4e68069794c9d3167177c693c4c720aab53cbfc4bc8839f7a"
+      }
+    },
+    {
+      "case_id": "fp-sem-031",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/approved/fp-sem-031.json",
+        "sha256": "b95fbca67e1fd5ae9398f859207376bfef344f97e31f1825756f5e069496c0d3"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-fp-sem-031-review.json",
+        "sha256": "fd43ddb92fb4d32c3bd68e539c28ba5c3a862dd482bd5704333f044873eed4c8"
+      }
+    },
+    {
+      "case_id": "fp-sem-032",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/pilot-reviewed/fp-sem-032.json",
+        "sha256": "21fe599ee6cc2d490ec878afddbf3499fa0a926204a2618754ce214809c450c6"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-fp-sem-032-review.json",
+        "sha256": "bc2d71de1c8fea8436eea0c34cfc258d6bc74ee9c0efc8c813bd94cce101f8db"
+      }
+    },
+    {
+      "case_id": "fp-sem-033",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/finance-fp-sem-033-reviewed/fp-sem-033.json",
+        "sha256": "3476a8abbbd96458abb397c761c53fd74aaab7da61397bcc7c56c3ff8222d07d"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/finance-fp-sem-033-review.json",
+        "sha256": "0c2185417e51db5f41e4b7657d8751f2ada8512ec537af5ef8310b827deb329f"
+      }
+    },
+    {
+      "case_id": "fp-sem-034",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/fp-sem-034.json",
+        "sha256": "96d60cdaef10f4cec681debdecb3681e64fb55e865f06b2493c153a1820a0ca1"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "fp-sem-035",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/fp-sem-035.json",
+        "sha256": "01afb7e1ee041d2fa4cae0b5c1c8f6b8eb6395b8a5c05ddfe1ab01f35ec165fc"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "fp-sem-036",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/finance-fp-sem-036-reviewed/fp-sem-036.json",
+        "sha256": "2fab4ca828308e9377320ff82ec3064caf05045795b086a1c83da27de858a6fe"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/finance-fp-sem-036-review.json",
+        "sha256": "e286cfe9d602cdcbcc3e8ee1b4c965d35f04f80ce8f9035c757c2920e17581c1"
+      }
+    },
+    {
+      "case_id": "fp-sem-037",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/fp-sem-037.json",
+        "sha256": "f5ace6372ead6e75d3c824d10759236a74970ca4f591883e48a3ffc2f275334a"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "fp-sem-038",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/fp-sem-038.json",
+        "sha256": "34f283580e9f3898ffd8905f21147115aafe268a6694ba7a4cf73c834dfe4c16"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "fp-sem-039",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/finance-fp-sem-039-reviewed/fp-sem-039.json",
+        "sha256": "970495abd18d226ec30c873764111350e87ebef2f6244d759a46ef6ad5674453"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/finance-fp-sem-039-review.json",
+        "sha256": "6b83d22f7d7dcf22cdfca693a30db5131ef2999b00213b73270caa74b65322d4"
+      }
+    },
+    {
+      "case_id": "fp-sem-044",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/pilot-revision-reviewed/fp-sem-044.json",
+        "sha256": "ce9d517552cb27b1a5e27d6f064c1ff0448143909ae1589a33d6988b2b08cb04"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/fp-sem-044-contract-revision-review.json",
+        "sha256": "83f1a11d0121a8529ca0c680c870e7482536bce465eb8fa8c672b45697de2641"
+      }
+    },
+    {
+      "case_id": "fp-sem-045",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/fp-sem-045.json",
+        "sha256": "47862e9d5490950602829979796bcbd2fd237eaa18224c7e50e6b1d8327ce3b4"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "fp-sem-046",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/fp-sem-046.json",
+        "sha256": "b659bda7274e30dfddd3f26f0538e8696c4455e9a168a8719a17f8aee31c13d1"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "fp-sem-047",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/fp-sem-047.json",
+        "sha256": "b0859f7bd583afcf1af2a5846cef79e3bf75d2e74ba92a34ebd1ab7d9c53f7f3"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "fp-sem-048",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/fp-sem-048.json",
+        "sha256": "751cf9f5b35612b2583f200b515338b3e05458b06cee4b6ccdaba8c08645b21f"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "fp-sem-049",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/fp-sem-049.json",
+        "sha256": "f2bdc6596e238859b5a3d1c33750fcc7f77ee581ce9f6689420f3f4bc5f87b6d"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "fp-sem-050",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/fp-sem-050.json",
+        "sha256": "a4a7f42d6edb9c54ac0f218c32b38092440d724691271e7c96874f28bc3c52a4"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "fp-sem-051",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/fp-sem-051.json",
+        "sha256": "d5ebfbc74fad0c74fe6e09961af727d97a5e48366ae0e7ff2f8873f9c1f3855d"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "fp-sem-052",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-b-reviewed/fp-sem-052.json",
+        "sha256": "4b2dad5b9ba058ae790406a743ee50d115d02a66cce1674447bce4c95968eff7"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-b-review.json",
+        "sha256": "fbc95764d192a71ced42dcea020278875ee12cd48a179710ac7ec9bd5b3bdbc4"
+      }
+    },
+    {
+      "case_id": "fp-sem-053",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-a-reviewed/fp-sem-053.json",
+        "sha256": "ad92ced0d484bb997cc116e6662be88ed8e60c7c189994cbc8093dbbd1b2d632"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-a-review.json",
+        "sha256": "620b5c8e0b863d3b4c73018b8e97bdf85fad2853fdf726b7c0623db8e71d345d"
+      }
+    },
+    {
+      "case_id": "fp-sem-054",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/pilot-reviewed/fp-sem-054.json",
+        "sha256": "f742ca201fa615eb097ce12263b8e2ed17c9af863f56178417fd20f6f7fef2d7"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-fp-sem-054-review.json",
+        "sha256": "a2823b769209e73107c579438f0fd643d03341a55c7d71c9bf78673c7be5ad03"
+      }
+    },
+    {
+      "case_id": "fp-sem-055",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-c-group-3-reviewed/fp-sem-055.json",
+        "sha256": "4410b3cb1d864294216b8b18787e24c56366448c43d5c282b0573aa5059f4538"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-c-group-3-review.json",
+        "sha256": "8e06473737824f5301d5abf7f87731b6ee59b90b3d1f9e5d7b64c48ebf8607ef"
+      }
+    },
+    {
+      "case_id": "fp-sem-056",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-c-group-3-reviewed/fp-sem-056.json",
+        "sha256": "38592b13ca8d61020d1daef72fbc0fff8a08429b0d82b0d444b5709b3ed2eb64"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-c-group-3-review.json",
+        "sha256": "8e06473737824f5301d5abf7f87731b6ee59b90b3d1f9e5d7b64c48ebf8607ef"
+      }
+    },
+    {
+      "case_id": "fp-sem-057",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-c-group-3-reviewed/fp-sem-057.json",
+        "sha256": "194ca5a7b5b28d0707fbe3f2a260cf1a6c11de958207047d4b2bcb90983221ba"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-c-group-3-review.json",
+        "sha256": "8e06473737824f5301d5abf7f87731b6ee59b90b3d1f9e5d7b64c48ebf8607ef"
+      }
+    },
+    {
+      "case_id": "fp-sem-058",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-c-group-5-review-pending/fp-sem-058.json",
+        "sha256": "def8a7190c4acea08bf8bd55f71e6a1c79697afd250c0fbe09677d2d0da1b20d"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-fp-sem-058-review.json",
+        "sha256": "decd56d68a1034c3772cf085d32b28d5cfcc28a7c40f67bce2c11dd782dceebc"
+      }
+    },
+    {
+      "case_id": "fp-sem-059",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-c-group-5-review-pending/fp-sem-059.json",
+        "sha256": "195126aaa379ceb89892551558368d47acefbc165d3ae1a0ba8ddca426ef18b9"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-fp-sem-059-review.json",
+        "sha256": "c6cbe5f0e0a27b316a0a9710073fdbadb1385c16f839a8b91d10f17675a36937"
+      }
+    },
+    {
+      "case_id": "fp-sem-060",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-c-group-3-reviewed/fp-sem-060.json",
+        "sha256": "594e92c43ced21119d41cbc6a7a549d1b5e159d56f13b1817d41e4cb4088a57d"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-c-group-3-review.json",
+        "sha256": "8e06473737824f5301d5abf7f87731b6ee59b90b3d1f9e5d7b64c48ebf8607ef"
+      }
+    },
+    {
+      "case_id": "fp-sem-061",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-c-group-5-review-pending/fp-sem-061.json",
+        "sha256": "5b35f8bfef012d900343d9649d932b052deefe1787f5626ec1858cc7eab6d52c"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/baseline-fp-sem-061-review.json",
+        "sha256": "e9952c63c822bcf9b72f98113069754dea2156ca9155f4367322b2a5b82cd348"
+      }
+    },
+    {
+      "case_id": "fp-sem-062",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/batch-c-group-5-reviewed/fp-sem-062.json",
+        "sha256": "8305fb978df92db63265a9678d08837bbfcf6e638b3059c77335ba3378f6b0f7"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/batch-c-group-5-review.json",
+        "sha256": "ee8abd4d5437e6c307406384b4fc215c741a2efa1b8154c63e0058c564e0a85b"
+      }
+    },
+    {
+      "case_id": "fp-sem-065",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/finance-fp-sem-065-reviewed/fp-sem-065.json",
+        "sha256": "8b4d883ef9534821e7d53b8e0bc8ab0e8b8f9c11ba76ccac309923155a34bad2"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/finance-fp-sem-065-review.json",
+        "sha256": "9ef8eb925684619e6d147022c8c66d2885ca4e3296ef32628791ec87b1c5ce42"
+      }
+    },
+    {
+      "case_id": "fp-sem-069",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/finance-fp-sem-069-reviewed/fp-sem-069.json",
+        "sha256": "8309856d1804df452e8a4b72551a0d83b21ae8591c594ecd00b645a473234c06"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/finance-fp-sem-069-review.json",
+        "sha256": "15970dbce4d50f607fb8649752ee64ccb2b6ce19ecf59b10f995aeec5c0fa8ae"
+      }
+    },
+    {
+      "case_id": "tm-sem-004",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-tm-sem-004-reviewed/tm-sem-004.json",
+        "sha256": "634532a9f21f6630799649299535def3f884f54d9135d618480143b6f0c5448e"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/task-manager-tm-sem-004-review.json",
+        "sha256": "ec923b69c4299ba4fd8e503c74de76305a9d0392f4cc2833d5a36d04c0c4934a"
+      }
+    },
+    {
+      "case_id": "tm-sem-005",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-tm-sem-005-reviewed/tm-sem-005.json",
+        "sha256": "3253dd8ed6691bbf4ea125343bbeb678a5090d1a00b2433971806d49a689145e"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/task-manager-tm-sem-005-review.json",
+        "sha256": "c85444270e63351c4e0f000fdb82e4c2b5b4d9b0f1aba8d0785379558dcb3956"
+      }
+    },
+    {
+      "case_id": "tm-sem-006",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-tm-sem-006-reviewed/tm-sem-006.json",
+        "sha256": "355249e5500fd26726f375e16f936dce00f90279e9d7332132c1f9cedbaf9340"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/task-manager-tm-sem-006-review.json",
+        "sha256": "ebc69d5e66a3a186bfeff72d972b7d16f7463e3bfc0aba93d843a4da08a7ac98"
+      }
+    },
+    {
+      "case_id": "tm-sem-010",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-tm-sem-010-reviewed/tm-sem-010.json",
+        "sha256": "ff940890bdfba422b916724963a2f015e4d0ce49d16a60d9e946411b0e206479"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/task-manager-tm-sem-010-review.json",
+        "sha256": "002d2ff9dbc6cc2c5b1abe734083c2808646a5e3d90e4fe76186da50c2607811"
+      }
+    },
+    {
+      "case_id": "tm-sem-014",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-tm-sem-014-reviewed/tm-sem-014.json",
+        "sha256": "47166024c17d6236c7b53aa8ea32651f2b24fae3fe41d5f259bf7bac50082c2a"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/task-manager-tm-sem-014-review.json",
+        "sha256": "407fe12ad006050e2e79b6740b689d8f352c0b6e571da9cd5deafa36b29299c6"
+      }
+    },
+    {
+      "case_id": "tm-sem-015",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-tm-sem-015-graph-v2-reviewed/tm-sem-015.json",
+        "sha256": "f85a0800eda62ba6a532b708a18101d03ac87f86924208b090d0a0595236baa7"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/tm-sem-015-graph-v2-artifact-contract-review.json",
+        "sha256": "d51dd5837a2b4e2748f7dd60275c49ac38c0aac08f1ddd5cfc68fc5601be8b8a"
+      }
+    },
+    {
+      "case_id": "tm-sem-101",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-tm-sem-101-reviewed/tm-sem-101.json",
+        "sha256": "b1b650ae12083d6d673e52100f7311743f0358f8768b7e146ba37b7105ac9f58"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/task-manager-tm-sem-101-review.json",
+        "sha256": "faba423d57840e9589d3bdd93d8b540a82f81b5d5261d50b48d89cb50320013a"
+      }
+    },
+    {
+      "case_id": "tm-sem-102",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-tm-sem-102-reviewed/tm-sem-102.json",
+        "sha256": "f78bd0cfd2415a2855c49c8d2b264e6b1488a806c5f058b3de620f9c176c5937"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/task-manager-tm-sem-102-review.json",
+        "sha256": "38e12df0f4c0ef30c8523b27304edf4415b80e4148c2614208290de377d4b0d5"
+      }
+    },
+    {
+      "case_id": "tm-sem-103",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-tm-sem-103-reviewed/tm-sem-103.json",
+        "sha256": "405bc95d0ca3d1e155621166728ca399f7f9dc66bcc4131f7773cb80fc8dea0a"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/task-manager-tm-sem-103-review.json",
+        "sha256": "192c1e6c9a1ab169109b14b65a4f4e6918385f142c2ece25f908e91002c30f05"
+      }
+    },
+    {
+      "case_id": "tm-sem-104",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-tm-sem-104-reviewed/tm-sem-104.json",
+        "sha256": "d4ccb44c5a5b4740de23e55911d5a7edd05766d929fe811e798a2862f3f7e165"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/task-manager-tm-sem-104-review.json",
+        "sha256": "eb1ca41d36aa8431dde0e23ece4206419e06d7fa2b86f4605990cbb4159f5430"
+      }
+    },
+    {
+      "case_id": "tm-sem-107",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-tm-sem-107-reviewed/tm-sem-107.json",
+        "sha256": "915008626b4c37b8ff5148549a4999bf65621b815d15c0c298c8d98e6f40aa05"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/task-manager-tm-sem-107-review.json",
+        "sha256": "8f1bc12be2d5a405c229232ddca62a07693c0dca1c0a2542db1f07b50c0a265e"
+      }
+    },
+    {
+      "case_id": "tm-sem-109",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-tm-sem-109-reviewed/tm-sem-109.json",
+        "sha256": "42916e6289d7f15554362d544785094c9b282b44704b6a79c44f47a727d20ebb"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/task-manager-tm-sem-109-review.json",
+        "sha256": "833613124b66ae7edce510b57ef20261ec6940c5751e4c3c2a5d4b563240f0fe"
+      }
+    },
+    {
+      "case_id": "tm-sem-110",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-tm-sem-110-reviewed/tm-sem-110.json",
+        "sha256": "474e1cedd551ffac490a6be99bfe6728fb89b5390bfd31d8ae68c90e35d29a40"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/task-manager-tm-sem-110-review.json",
+        "sha256": "0316ca0d4a339cc494b8d76aee82473baf5eee125d9c0ff0a52b48d0b8e1bf23"
+      }
+    },
+    {
+      "case_id": "tm-sem-111",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-tm-sem-111-reviewed/tm-sem-111.json",
+        "sha256": "4174441cde0f1c479d756ead663dea2add985c36ba33eff52c9a8a623006e875"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/task-manager-tm-sem-111-review.json",
+        "sha256": "6cdb59db7e9d7000ff801802db0b89a2d06efce77fe4178665f3c1504c2572cb"
+      }
+    },
+    {
+      "case_id": "tm-sem-112",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-tm-sem-112-reviewed/tm-sem-112.json",
+        "sha256": "4eec53ccddc69866f47ef5a27e19c04dd0a469d8934fd34583b0c99cc3fe609d"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/task-manager-tm-sem-112-review.json",
+        "sha256": "32a5c1e5a139bc88bb59e8584dddb7892d03cae277f214201e9959474270c7c4"
+      }
+    },
+    {
+      "case_id": "tm-sem-113",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-tm-sem-113-reviewed/tm-sem-113.json",
+        "sha256": "eb2edc84731e1b373ab1aaf2f89cd2d4316b703ffc102656145b6bad681e768a"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/task-manager-tm-sem-113-review.json",
+        "sha256": "2d0288449d669cbacc0c84715f02e2fe9ccce21acdfbadf11269d9d2f0c7eedd"
+      }
+    },
+    {
+      "case_id": "tm-sem-114",
+      "contract": {
+        "path": "extension/artifact_validation/contracts/task-manager-tm-sem-114-reviewed/tm-sem-114.json",
+        "sha256": "934e42e61ae54e346dcd0fc20be2f0211b38753a2b78b83b516026834827071b"
+      },
+      "approval": {
+        "path": "extension/artifact_validation/task-manager-tm-sem-114-review.json",
+        "sha256": "801be246b7ead32410b4725461033be34383fbde6fd402b5bac8c0da818bf4d2"
+      }
+    }
+  ]
+}

@@ -1,5 +1,8 @@
 import { getBookingEffect } from "../benchmark/effects.js";
-import { getBookingSubjectByTestId } from "../benchmark/subjects.js";
+import {
+  BOOKING_SUBJECTS,
+  getBookingSubjectByTestId,
+} from "../benchmark/subjects.js";
 import {
   formatFixtureDate,
   formatSlotForTestId,
@@ -13,6 +16,13 @@ export function SlotList({
   selectedSlotTime,
   onSelectSlot,
 }) {
+  const headingText = getBookingEffect(
+    benchmarkEffects,
+    BOOKING_SUBJECTS.schedule.slotList.id,
+    "text",
+    `Available times for ${formatFixtureDate(headingDate)}`,
+  );
+
   return (
     <section
       className="slot-section"
@@ -20,9 +30,7 @@ export function SlotList({
       data-testid="slot-list"
     >
       <div className="section-heading compact">
-        <h2 id="slot-list-heading">
-          Available times for {formatFixtureDate(headingDate)}
-        </h2>
+        <h2 id="slot-list-heading">{headingText}</h2>
         <p>Choose one available appointment time.</p>
       </div>
 

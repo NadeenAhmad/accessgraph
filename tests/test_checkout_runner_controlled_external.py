@@ -64,6 +64,16 @@ def test_co_sem_027_profile_captures_controlled_support_destination(tmp_path):
       )
     )
 
+    source_only_run = tmp_path / "source_only"
+    source_only_manifest = asyncio.run(
+      checkout_runner._run_capture(
+        base_url=base_url,
+        run_dir=source_only_run,
+        profile="checkout-co-sem-027",
+        capture_controlled_support_destination=False,
+      )
+    )
+
     default_run = tmp_path / "default"
     default_manifest = asyncio.run(
       checkout_runner._run_capture(
@@ -91,6 +101,7 @@ def test_co_sem_027_profile_captures_controlled_support_destination(tmp_path):
   assert opt_in_manifest["transition_count"] == 5
 
   products_state = _state_by_focused_name(opt_in_manifest, "products")
+  assert products_state["benchmark_state_id"] == "CO-S001"
   destination_state = _state_by_focused_name(
     opt_in_manifest,
     checkout_runner.CONTROLLED_SUPPORT_DESTINATION_FOCUSED_STATE,
@@ -216,6 +227,54 @@ def test_co_sem_027_profile_captures_controlled_support_destination(tmp_path):
     "evidence"
   ]["supporting"]
 
+  registry_path = REPO_ROOT / "benchmarks" / "registry" / "benchmark-case-registry.json"
+  seeded_score = score_seeded_experiment(
+    SeededScorerOptions(
+      run_dir=opt_in_run,
+      config_id="checkout-co-sem-027",
+      registry_path=registry_path,
+      score_run_id="co_sem_027_seeded_destination",
+    )
+  )
+  assert seeded_score.summary["counts"]["expected_seeds"] == 1
+  assert seeded_score.summary["counts"]["recovered_seeds"] == 1
+  assert len(seeded_score.summary["results"][0]["matched_candidates"]) == 1
+  assert seeded_score.summary["results"][0]["matched_candidates"][0][
+    "candidate_id"
+  ] == support_candidate["candidate_id"]
+
+  assert source_only_manifest["state_count"] == 5
+  assert source_only_manifest["transition_count"] == 4
+  source_only_summary = build_semantic_candidates(
+    source_only_run,
+    candidate_types=["link-text-mismatch"],
+  )
+  source_only_records = _read_jsonl(
+    source_only_summary.output_dir / "candidates.jsonl"
+  )
+  source_only_candidate = _single(
+    record
+    for record in source_only_records
+    if record["evidence"]["primary"]["link"]["href"]
+    == checkout_runner.CONTROLLED_SUPPORT_RETURNS_URL
+  )
+  assert source_only_candidate["evidence"]["primary"]["link"]["text"] == (
+    "Shipping information"
+  )
+  assert "destination_state_context_v1" not in source_only_candidate[
+    "evidence"
+  ]["supporting"]
+  source_only_score = score_seeded_experiment(
+    SeededScorerOptions(
+      run_dir=source_only_run,
+      config_id="checkout-co-sem-027",
+      registry_path=registry_path,
+      score_run_id="co_sem_027_source_only",
+    )
+  )
+  assert source_only_score.summary["counts"]["expected_seeds"] == 1
+  assert source_only_score.summary["counts"]["recovered_seeds"] == 0
+
   assert [
     state["focused_state_name"]
     for state in default_manifest["states"]
@@ -228,6 +287,30 @@ def test_co_sem_027_profile_captures_controlled_support_destination(tmp_path):
     == "support-returns"
     for edge in default_transitions
   )
+  default_summary = build_semantic_candidates(
+    default_run,
+    candidate_types=["link-text-mismatch"],
+  )
+  default_records = _read_jsonl(default_summary.output_dir / "candidates.jsonl")
+  clean_candidate = _single(
+    record
+    for record in default_records
+    if record["evidence"]["primary"]["link"]["href"]
+    == checkout_runner.CONTROLLED_SUPPORT_RETURNS_URL
+  )
+  assert clean_candidate["evidence"]["primary"]["link"]["text"] == (
+    "Returns and refunds"
+  )
+  clean_score = score_seeded_experiment(
+    SeededScorerOptions(
+      run_dir=default_run,
+      config_id="checkout-co-sem-027",
+      registry_path=registry_path,
+      score_run_id="co_sem_027_clean",
+    )
+  )
+  assert clean_score.summary["counts"]["expected_seeds"] == 1
+  assert clean_score.summary["counts"]["recovered_seeds"] == 0
 
 
 def test_co_sem_102_requires_opaque_shipping_activation_context(tmp_path):

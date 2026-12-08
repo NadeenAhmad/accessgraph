@@ -1,0 +1,2050 @@
+{
+  "schema_version": "batch-spec-v1",
+  "batch_id": "booking-50-scaled-evidence-ce5a0a10-v1",
+  "status": "evidence-pilot",
+  "source": {
+    "commit": "ce5a0a10a221a57d6103241a1137f28445239f32",
+    "tree": "efd73a9830c46631ba7657664767d54032a94099"
+  },
+  "application": {
+    "name": "booking-scheduler",
+    "source_root": "benchmarks/local-spas/booking-scheduler",
+    "git_tree": "517a65aadffcd65ae9a2f4e2197d657a3368db5c",
+    "tracked_file_count": 29,
+    "tracked_content_sha256": "c3162c2095bede551dfd79eb81496ebbf8f20f0dd892f9ac98ba9c73ddbbb541",
+    "lockfile": "benchmarks/local-spas/booking-scheduler/package-lock.json",
+    "lockfile_sha256": "8f06a3c291293d2162fa6a1b0a2c7474110958fb507bc0868ad9743b43333f06",
+    "python_requirements": [
+      {
+        "path": "requirements.txt",
+        "sha256": "5aa378079ad39badf7d96857f1e865293a73eece84175e26232e98780c77c39d"
+      },
+      {
+        "path": "requirements-dev.txt",
+        "sha256": "3df03dd40e5b88786d986b4c8c96d46a49c6527c3c55afc9f41d77757cc7684f"
+      }
+    ],
+    "registry": "benchmarks/registry/benchmark-case-registry.json"
+  },
+  "selection": {
+    "tracker": "benchmarks/case-tracker.csv",
+    "application": "booking-scheduler",
+    "status": "implemented",
+    "exclude_active_policy": true
+  },
+  "smoke_cases": [
+    "bs-sem-112",
+    "bs-sem-123"
+  ],
+  "control_default": {
+    "recovered": 0,
+    "matched": 0
+  },
+  "shared_limitations": [
+    "All contracts remain review-pending; this package creates no formal approval.",
+    "Generated contracts consulted seeded evidence and make no clean-first provenance claim.",
+    "The package is external evidence and is not selected by the active artifact policy."
+  ],
+  "cases": [
+    {
+      "case_id": "bs-sem-112",
+      "candidate_type": "button-label-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-112",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_112_clean_and_seeded_schedule_recovery",
+      "interaction_path": "BS-S002 /schedule Schedule appointment",
+      "target": {
+        "routes": [
+          "/schedule"
+        ],
+        "states": [
+          "BS-S002"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-112.json",
+        "sha256": "2488985c67d4733b43d5754733af724eef4818707b6944944b908133b6da70ff"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-113",
+      "candidate_type": "button-label-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-113",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_113_clean_and_seeded_schedule_recovery",
+      "interaction_path": "BS-S002 /schedule Schedule appointment",
+      "target": {
+        "routes": [
+          "/schedule"
+        ],
+        "states": [
+          "BS-S002"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-113.json",
+        "sha256": "f32cdb2baf7feb53c68c18910c5cae4e0ea39cf6ed33d3bc04a878256f5aa53c"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [
+        "june-16-control"
+      ],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-114",
+      "candidate_type": "link-text-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-114",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_114_clean_and_seeded_review_link_recovery",
+      "interaction_path": "BS-S004 /review Review appointment",
+      "target": {
+        "routes": [
+          "/review"
+        ],
+        "states": [
+          "BS-S004"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-114.json",
+        "sha256": "3ca501e36f745f119b3d212dce033583f7189035fa1636f05b14575e94318958"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-115",
+      "candidate_type": "link-text-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-115",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_115_review_link_requires_observed_wrong_destination",
+      "interaction_path": "BS-S004 /review Review appointment -> BS-S001 /services Select service",
+      "target": {
+        "routes": [
+          "/review"
+        ],
+        "states": [
+          "BS-S004"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-115.json",
+        "sha256": "322d45cf6e4be546f213328fcc5a1fdc690776264f0d50acddf5ed6745b4d291"
+      },
+      "graph_evidence": {
+        "required": true,
+        "validation": "artifact-contract",
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [
+        "source-only"
+      ],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ],
+      "quarantine": {
+        "disposition": "INSUFFICIENT_EVIDENCE",
+        "reason": "The conservative draft is not executable under the production isolation validator: INSUFFICIENT_EVIDENCE."
+      }
+    },
+    {
+      "case_id": "bs-sem-116",
+      "candidate_type": "form-label-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-116",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_116_clean_and_seeded_services_recovery",
+      "interaction_path": "BS-S001 /services Select service",
+      "target": {
+        "routes": [
+          "/services"
+        ],
+        "states": [
+          "BS-S001"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-116.json",
+        "sha256": "7ce91afd7ac6b2f537dd102224e5c95c87df865203cb80bfb22684eb81235178"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ],
+      "quarantine": {
+        "disposition": "BLOCKED",
+        "reason": "Focused preparation did not produce complete clean/seeded evidence: expected one clean/seeded evidence root for bs-sem-116, found 0"
+      }
+    },
+    {
+      "case_id": "bs-sem-117",
+      "candidate_type": "aria-state-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-117",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_117_selected_slot_exposes_only_seeded_false_state",
+      "interaction_path": "BS-S002 /schedule Schedule appointment with June 16 09:00 selected",
+      "target": {
+        "routes": [
+          "/schedule"
+        ],
+        "states": [
+          "BS-S002"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-117.json",
+        "sha256": "c6568e0a5abdaee8019f5d8fcdaa448b1d69e83a7c29454629befc591eb35278"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-118",
+      "candidate_type": "heading-not-descriptive",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-118",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_118_review_service_heading_uses_service_scoped_content",
+      "interaction_path": "BS-S004 /review Review appointment",
+      "target": {
+        "routes": [
+          "/review"
+        ],
+        "states": [
+          "BS-S004"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-118.json",
+        "sha256": "871c1ee6c0bf461d0e11787a360385b288527033589c39e159ac189d9200ef85"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ],
+      "quarantine": {
+        "disposition": "INSUFFICIENT_EVIDENCE",
+        "reason": "The conservative draft is not executable under the production isolation validator: FAIL."
+      }
+    },
+    {
+      "case_id": "bs-sem-119",
+      "candidate_type": "error-message-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-119",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_119_phone_required_error_uses_associated_message_evidence",
+      "interaction_path": "BS-S003 /details Booking details with Phone required error",
+      "target": {
+        "routes": [
+          "/details"
+        ],
+        "states": [
+          "BS-S003"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-119.json",
+        "sha256": "cc90731d730847f48760a6de5e12a793cc6bc21c5f4087386eefe5a7948e6af5"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ],
+      "quarantine": {
+        "disposition": "INSUFFICIENT_EVIDENCE",
+        "reason": "The conservative draft is not executable under the production isolation validator: INSUFFICIENT_EVIDENCE."
+      }
+    },
+    {
+      "case_id": "bs-sem-120",
+      "candidate_type": "link-text-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-120",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_120_cancellation_link_uses_only_seeded_rescheduling_fragment",
+      "interaction_path": "BS-S004 /review Review appointment",
+      "target": {
+        "routes": [
+          "/review"
+        ],
+        "states": [
+          "BS-S004"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-120.json",
+        "sha256": "628be851ab2209b7dcccf73556ac8544c6b00ab54a3a79a74bb8539da034818a"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": true
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-121",
+      "candidate_type": "link-text-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-121",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_121_change_service_uses_only_seeded_accessible_name",
+      "interaction_path": "BS-S004 /review Review appointment",
+      "target": {
+        "routes": [
+          "/review"
+        ],
+        "states": [
+          "BS-S004"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-121.json",
+        "sha256": "4ccd63391246b9955696c3be8f2e57b2f43e62cba6cad4ff36ac5ae83eef12c0"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-122",
+      "candidate_type": "link-text-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-122",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_122_directions_link_uses_only_seeded_contact_label",
+      "interaction_path": "/confirmation Booking confirmed",
+      "target": {
+        "routes": [
+          "/confirmation"
+        ],
+        "states": null
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-122.json",
+        "sha256": "4643a79ec581e775be36ff7855c5e71716335c5fe6b86d95d97c2b3e63b7295f"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": true
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-123",
+      "candidate_type": "button-label-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-123",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_123_details_submit_name_preserves_unconfirmed_review",
+      "interaction_path": "BS-S003 /details Booking details -> BS-S004 /review Review appointment",
+      "target": {
+        "routes": [
+          "/details"
+        ],
+        "states": [
+          "BS-S003"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-123.json",
+        "sha256": "b6452415f0a3c8789010fc9a80b374204aff7a4f689d636bbc2710d8b734ab50"
+      },
+      "graph_evidence": {
+        "required": true,
+        "validation": "artifact-contract",
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-124",
+      "candidate_type": "button-label-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-124",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_124_confirm_button_routes_to_unconfirmed_details",
+      "interaction_path": "BS-S004 /review Review appointment -> BS-S003 /details Booking details",
+      "target": {
+        "routes": [
+          "/review"
+        ],
+        "states": [
+          "BS-S004"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-124.json",
+        "sha256": "03dd5dc6f902b264bfa7e8daf342cd8b3912e42111554e715abd5a586f4e67bc"
+      },
+      "graph_evidence": {
+        "required": true,
+        "validation": "artifact-contract",
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ],
+      "quarantine": {
+        "disposition": "INSUFFICIENT_EVIDENCE",
+        "reason": "The conservative draft is not executable under the production isolation validator: INSUFFICIENT_EVIDENCE."
+      }
+    },
+    {
+      "case_id": "bs-sem-125",
+      "candidate_type": "button-label-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-125",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_125_completion_button_label_misrepresents_reset_action",
+      "interaction_path": "/confirmation Booking confirmed -> BS-S001 /services Select service",
+      "target": {
+        "routes": [
+          "/confirmation"
+        ],
+        "states": null
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-125.json",
+        "sha256": "c278d91c3d77f4c88a497422f7521c51987a2eec4dc76590b32ccf916c10d724"
+      },
+      "graph_evidence": {
+        "required": true,
+        "validation": "artifact-contract",
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-126",
+      "candidate_type": "button-label-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-126",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_126_services_continue_label_skips_schedule_step",
+      "interaction_path": "BS-S001 /services Select service -> BS-S002 /schedule Schedule appointment",
+      "target": {
+        "routes": [
+          "/services"
+        ],
+        "states": [
+          "BS-S001"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-126.json",
+        "sha256": "eb8d3a5fc973b035659b3d7a5a8106cfd80b3b6193c7449009f43fce03c38115"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": true
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-127",
+      "candidate_type": "button-label-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-127",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_127_schedule_continue_label_prematurely_claims_confirmation",
+      "interaction_path": "BS-S002 /schedule Schedule appointment -> BS-S003 /details Booking details",
+      "target": {
+        "routes": [
+          "/schedule"
+        ],
+        "states": [
+          "BS-S002"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-127.json",
+        "sha256": "8f2b2fa3b5c9b94c4e5d295ad015831816910333c5934bd350c4539251ee87bd"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": true
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-128",
+      "candidate_type": "form-label-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-128",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_128_schedule_date_native_label_changes_to_time_with_date_purpose_preserved",
+      "interaction_path": "BS-S002 /schedule Schedule appointment",
+      "target": {
+        "routes": [
+          "/schedule"
+        ],
+        "states": [
+          "BS-S002"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-128.json",
+        "sha256": "3268f772da2e2aecbfe7fdc59c120ff5047c0c030152dd7e68507a5666180f6b"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ],
+      "quarantine": {
+        "disposition": "INSUFFICIENT_EVIDENCE",
+        "reason": "The conservative draft is not executable under the production isolation validator: INSUFFICIENT_EVIDENCE."
+      }
+    },
+    {
+      "case_id": "bs-sem-129",
+      "candidate_type": "form-label-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-129",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_129_phone_native_label_changes_to_email_with_telephone_purpose_preserved",
+      "interaction_path": "BS-S003 /details Booking details",
+      "target": {
+        "routes": [
+          "/details"
+        ],
+        "states": [
+          "BS-S003"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-129.json",
+        "sha256": "3a00f78857313b0f08256fcebe243a84e827c3dcba4c5f55a6dc2d1b084d358a"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ],
+      "quarantine": {
+        "disposition": "INSUFFICIENT_EVIDENCE",
+        "reason": "The conservative draft is not executable under the production isolation validator: INSUFFICIENT_EVIDENCE."
+      }
+    },
+    {
+      "case_id": "bs-sem-130",
+      "candidate_type": "form-label-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-130",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_130_accessibility_needs_native_label_changes_to_phone_with_purpose_preserved",
+      "interaction_path": "BS-S003 /details Booking details",
+      "target": {
+        "routes": [
+          "/details"
+        ],
+        "states": [
+          "BS-S003"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-130.json",
+        "sha256": "461042ea6a4f489234f8c63f5a43c7e90ff411b1134e4dbf653a341410f5dbcb"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ],
+      "quarantine": {
+        "disposition": "INSUFFICIENT_EVIDENCE",
+        "reason": "The conservative draft is not executable under the production isolation validator: INSUFFICIENT_EVIDENCE."
+      }
+    },
+    {
+      "case_id": "bs-sem-131",
+      "candidate_type": "heading-not-descriptive",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-131",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_131_services_heading_misstates_customer_details_purpose",
+      "interaction_path": "BS-S001 /services Select service",
+      "target": {
+        "routes": [
+          "/services"
+        ],
+        "states": [
+          "BS-S001"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-131.json",
+        "sha256": "2e68ebc50a6815a98b030887fc07c832a1c492451cebbdec4b209ecc7fdd7829"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-132",
+      "candidate_type": "heading-not-descriptive",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-132",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_132_slot_heading_conflicts_with_selected_date_summary",
+      "interaction_path": "BS-S002 /schedule selected date June 16, 2026",
+      "target": {
+        "routes": [
+          "/schedule"
+        ],
+        "states": [
+          "BS-S002"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-132.json",
+        "sha256": "0087d519e534459c9183c863ce225c9f3199dc2af92fbe20b6727020c696dc67"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-133",
+      "candidate_type": "heading-not-descriptive",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-133",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_133_review_heading_prematurely_claims_confirmation",
+      "interaction_path": "BS-S004 /review unconfirmed appointment review",
+      "target": {
+        "routes": [
+          "/review"
+        ],
+        "states": [
+          "BS-S004"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-133.json",
+        "sha256": "f6b6c15f4d8fd5deb7dacdb4fbb96b1d7b85adf74f3bc8ae8a7074043ee39c72"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ],
+      "quarantine": {
+        "disposition": "INSUFFICIENT_EVIDENCE",
+        "reason": "The conservative draft is not executable under the production isolation validator: FAIL."
+      }
+    },
+    {
+      "case_id": "bs-sem-134",
+      "candidate_type": "heading-not-descriptive",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-134",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_134_directions_heading_misstates_contact_information",
+      "interaction_path": "/help initial Help and policies content",
+      "target": {
+        "routes": [
+          "/help"
+        ],
+        "states": null
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-134.json",
+        "sha256": "2a51e79840f1e6643535748414c95ea92efda351e5653c72c2cb44c56289cd04"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ],
+      "quarantine": {
+        "disposition": "INSUFFICIENT_EVIDENCE",
+        "reason": "The conservative draft is not executable under the production isolation validator: FAIL."
+      }
+    },
+    {
+      "case_id": "bs-sem-135",
+      "candidate_type": "aria-state-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-135",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_135_unselected_slot_exposes_only_seeded_true_state",
+      "interaction_path": "BS-S002 /schedule Schedule appointment with June 16 09:00 selected",
+      "target": {
+        "routes": [
+          "/schedule"
+        ],
+        "states": [
+          "BS-S002"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-135.json",
+        "sha256": "c0022db54fb48827c7ee44c4ff0b3f613d59e84cb448b3990f60ff5b98155765"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-136",
+      "candidate_type": "aria-state-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-136",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_136_schedule_current_step_exposes_only_seeded_false_state",
+      "interaction_path": "BS-S002 /schedule Schedule appointment after selecting Consultation",
+      "target": {
+        "routes": [
+          "/schedule"
+        ],
+        "states": [
+          "BS-S002"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-136.json",
+        "sha256": "929031af0b30f1311039c337da4e05580c5b44ce02c467b4ea18a2f0966b79d6"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-137",
+      "candidate_type": "aria-state-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-137",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_137_unavailable_confirmation_exposes_only_seeded_current_state",
+      "interaction_path": "BS-S004 /review Review appointment before confirmation",
+      "target": {
+        "routes": [
+          "/review"
+        ],
+        "states": [
+          "BS-S004"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-137.json",
+        "sha256": "df45340a4f6a26819b69673e947230c915cc01a82d643903132d5e06c2681deb"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [
+        "cross-bs-sem-136"
+      ],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-138",
+      "candidate_type": "error-message-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-138",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_138_full_name_required_error_uses_associated_message_evidence",
+      "interaction_path": "BS-S003 /details Booking details with Full name required error",
+      "target": {
+        "routes": [
+          "/details"
+        ],
+        "states": [
+          "BS-S003"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-138.json",
+        "sha256": "52e26a81306087e0822b96771df26df8045b728a19b3c86fb1d60b4ed0073336"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ],
+      "quarantine": {
+        "disposition": "INSUFFICIENT_EVIDENCE",
+        "reason": "The conservative draft is not executable under the production isolation validator: INSUFFICIENT_EVIDENCE."
+      }
+    },
+    {
+      "case_id": "bs-sem-139",
+      "candidate_type": "error-message-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-139",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_139_empty_email_required_error_uses_associated_format_message_evidence",
+      "interaction_path": "BS-S003 /details Booking details with Email required error",
+      "target": {
+        "routes": [
+          "/details"
+        ],
+        "states": [
+          "BS-S003"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-139.json",
+        "sha256": "7f27ccf7b5ce3df7b675a91843ffea5cf6822af40a4aec12ed36aea59491a675"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ],
+      "quarantine": {
+        "disposition": "INSUFFICIENT_EVIDENCE",
+        "reason": "The conservative draft is not executable under the production isolation validator: INSUFFICIENT_EVIDENCE."
+      }
+    },
+    {
+      "case_id": "bs-sem-140",
+      "candidate_type": "error-message-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-140",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_140_empty_phone_required_error_uses_associated_optional_message_evidence",
+      "interaction_path": "BS-S003 /details Booking details with Phone required error",
+      "target": {
+        "routes": [
+          "/details"
+        ],
+        "states": [
+          "BS-S003"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-140.json",
+        "sha256": "6fd736e4b659a397cdfeb1275b9b2b6c47725f269f82c8da287d0bb4ae2abfd0"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ],
+      "quarantine": {
+        "disposition": "INSUFFICIENT_EVIDENCE",
+        "reason": "The conservative draft is not executable under the production isolation validator: INSUFFICIENT_EVIDENCE."
+      }
+    },
+    {
+      "case_id": "bs-sem-141",
+      "candidate_type": "landmark-purpose-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-141",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_141_general_navigation_copies_booking_progress_name_only",
+      "interaction_path": "BS-S001 /services Select service",
+      "target": {
+        "routes": [
+          "/services"
+        ],
+        "states": [
+          "BS-S001"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-141.json",
+        "sha256": "79c14c28803d10eb203c22064a5250737caafd39e74604cb51d1ef834e209c94"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": true
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-142",
+      "candidate_type": "landmark-purpose-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-142",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_142_progress_navigation_copies_help_name_only",
+      "interaction_path": "BS-S002 /schedule Schedule appointment",
+      "target": {
+        "routes": [
+          "/schedule"
+        ],
+        "states": [
+          "BS-S002"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-review-pending/bs-sem-142.json",
+        "sha256": "a50a5007e7383eef2a3d24dbcaad0657adb060602119f9d1c35615c9e6aed1f3"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation."
+      ]
+    },
+    {
+      "case_id": "bs-sem-143",
+      "candidate_type": "landmark-purpose-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-143",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_143_service_region_copies_summary_name_only",
+      "interaction_path": "BS-S001 /services Select service",
+      "target": {
+        "routes": [
+          "/services"
+        ],
+        "states": [
+          "BS-S001"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-review-pending/bs-sem-143.json",
+        "sha256": "68e9384d4242c8cd79bbb19a19af27ca3ed2581fdbda951841b06b4b88256834"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation."
+      ]
+    },
+    {
+      "case_id": "bs-sem-144",
+      "candidate_type": "landmark-purpose-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-144",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_144_review_summary_copies_customer_name_only",
+      "interaction_path": "BS-S004 /review Review appointment",
+      "target": {
+        "routes": [
+          "/review"
+        ],
+        "states": [
+          "BS-S004"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-review-pending/bs-sem-144.json",
+        "sha256": "7db9738340242b08bd9b6a8627b842d3a8c3c87bd0d9a5f85340e6ceeaf13ec6"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation."
+      ]
+    },
+    {
+      "case_id": "bs-sem-145",
+      "candidate_type": "landmark-purpose-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-145",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_145_confirmation_provider_copies_customer_contact_name_only",
+      "interaction_path": "/confirmation Booking confirmed (route-only acquisition)",
+      "target": {
+        "routes": [
+          "/confirmation"
+        ],
+        "states": null
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-review-pending/bs-sem-145.json",
+        "sha256": "28cf1c7b809d53d2bc92db9eef8b75b9934a9a0e6f4c9e94b65f4ee0c77251ae"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation."
+      ]
+    },
+    {
+      "case_id": "bs-sem-147",
+      "candidate_type": "page-title-not-descriptive",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-147",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_147_details_page_uses_help_title_only",
+      "interaction_path": "BS-S003 /details Booking details",
+      "target": {
+        "routes": [
+          "/details"
+        ],
+        "states": [
+          "BS-S003"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-review-pending/bs-sem-147.json",
+        "sha256": "36260f1eb22ea8c11cf1fc39491b3f1cd50eb0f2d23ed89417d1ce04fe98e14c"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation."
+      ]
+    },
+    {
+      "case_id": "bs-sem-148",
+      "candidate_type": "page-title-not-descriptive",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-148",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_148_review_page_uses_confirmation_title_only",
+      "interaction_path": "BS-S004 /review Review appointment",
+      "target": {
+        "routes": [
+          "/review"
+        ],
+        "states": [
+          "BS-S004"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-review-pending/bs-sem-148.json",
+        "sha256": "b708963ca077f241a6fb9103c82512cff96df9eab65507a4f49f070291df24ed"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation."
+      ]
+    },
+    {
+      "case_id": "bs-sem-149",
+      "candidate_type": "page-title-not-descriptive",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-149",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_149_confirmation_page_uses_pending_confirmation_title_only",
+      "interaction_path": "/confirmation Booking confirmed (route-only acquisition; no canonical state ID)",
+      "target": {
+        "routes": [
+          "/confirmation"
+        ],
+        "states": null
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-review-pending/bs-sem-149.json",
+        "sha256": "fa2364498b9c8ac0d09d9ae0d667f2ba0dc7b3dc50ea8ff39ccdfe8370a086e7"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation."
+      ]
+    },
+    {
+      "case_id": "bs-sem-150",
+      "candidate_type": "page-title-not-descriptive",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-150",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_150_help_page_uses_schedule_title_only",
+      "interaction_path": "/help Help and policies (route-only acquisition; no canonical state ID)",
+      "target": {
+        "routes": [
+          "/help"
+        ],
+        "states": null
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-review-pending/bs-sem-150.json",
+        "sha256": "c9e3c50152f697d517e78775118694cc9d59dbd28d518a782b869baffcae9d8f"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation."
+      ]
+    },
+    {
+      "case_id": "bs-sem-151",
+      "candidate_type": "autocomplete-purpose-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-151",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_151_contact_email_autocomplete_changes_to_username_only",
+      "interaction_path": "BS-S003 /details Booking details",
+      "target": {
+        "routes": [
+          "/details"
+        ],
+        "states": [
+          "BS-S003"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-151.json",
+        "sha256": "e50df080a976eebfed0602ba6f8f4bd641aa4cdc32061f3e68d116034f0a7e79"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [
+        "as-152-seeded"
+      ],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-152",
+      "candidate_type": "autocomplete-purpose-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-152",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_152_phone_autocomplete_changes_to_fax_context_only",
+      "interaction_path": "BS-S003 /details Booking details",
+      "target": {
+        "routes": [
+          "/details"
+        ],
+        "states": [
+          "BS-S003"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-152.json",
+        "sha256": "6ad4464b10e5319ee47cfce9646d4c2d8d87c9a07400a87131bb5288a8fbe608"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [
+        "as-151-seeded"
+      ],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-153",
+      "candidate_type": "autocomplete-purpose-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-153",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_153_full_name_autocomplete_changes_to_organization_title_only",
+      "interaction_path": "BS-S003 /details Booking details",
+      "target": {
+        "routes": [
+          "/details"
+        ],
+        "states": [
+          "BS-S003"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-153.json",
+        "sha256": "f5645a7a3b84383f4b08e1617f93c2fc8335ec11899cfca542794a294ca7386a"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-154",
+      "candidate_type": "autocomplete-purpose-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-154",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_154_full_name_autocomplete_changes_to_given_name_only",
+      "interaction_path": "BS-S003 /details Booking details",
+      "target": {
+        "routes": [
+          "/details"
+        ],
+        "states": [
+          "BS-S003"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-154.json",
+        "sha256": "34d298bf45fe889d632c8dbd91d7c7a1a688074897492f5258e66090003bf184"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-155",
+      "candidate_type": "language-of-parts-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-155",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_155_cancellation_policy_declares_wrong_local_language",
+      "interaction_path": "/help Help and policies",
+      "target": {
+        "routes": [
+          "/help"
+        ],
+        "states": null
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-155.json",
+        "sha256": "cb198b7c77eb1685435cfd11d0ef4ce5992ef6af657a5c57074e41426339858f"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-156",
+      "candidate_type": "language-of-parts-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-156",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_156_confirmation_message_declares_wrong_local_language",
+      "interaction_path": "/confirmation Booking confirmed",
+      "target": {
+        "routes": [
+          "/confirmation"
+        ],
+        "states": null
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-156.json",
+        "sha256": "df3507b4142e8b3b3c111ee2684285d31ee748c1ad2c68d792982a222f11b370"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-157",
+      "candidate_type": "language-of-parts-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-157",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_157_preparation_instructions_declare_wrong_local_language",
+      "interaction_path": "/help Help and policies",
+      "target": {
+        "routes": [
+          "/help"
+        ],
+        "states": null
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-157.json",
+        "sha256": "ac264c492b05842c06b6606103d3d7ed37e481ae7718e700dd16d65fce638ac7"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-158",
+      "candidate_type": "language-of-parts-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-158",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_158_arrival_instructions_declare_wrong_local_language",
+      "interaction_path": "/help Help and policies",
+      "target": {
+        "routes": [
+          "/help"
+        ],
+        "states": null
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-158.json",
+        "sha256": "3d3a6f1042cadb53b328b55f2d3c2849f80183b0974bb20c207ea68a7044bc3a"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ]
+    },
+    {
+      "case_id": "bs-sem-159",
+      "candidate_type": "lang-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-159",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_159_help_page_declares_wrong_document_language",
+      "interaction_path": "initial /help",
+      "target": {
+        "routes": [
+          "/help"
+        ],
+        "states": null
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-159.json",
+        "sha256": "803d40bbf2c637e23c4e1edf85aeed292bc532f970d7c76355d370d12c55a25d"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ],
+      "quarantine": {
+        "disposition": "INSUFFICIENT_EVIDENCE",
+        "reason": "The conservative draft is not executable under the production isolation validator: INSUFFICIENT_EVIDENCE."
+      }
+    },
+    {
+      "case_id": "bs-sem-160",
+      "candidate_type": "lang-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-160",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_160_confirmation_page_declares_wrong_document_language",
+      "interaction_path": "initial /confirmation after canonical booking confirmation",
+      "target": {
+        "routes": [
+          "/confirmation"
+        ],
+        "states": null
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-160.json",
+        "sha256": "a671c9a9b77d420334d0ad7a9dc6f7a03c60bf5fee670ddf37768d9aafc7520a"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ],
+      "quarantine": {
+        "disposition": "INSUFFICIENT_EVIDENCE",
+        "reason": "The conservative draft is not executable under the production isolation validator: INSUFFICIENT_EVIDENCE."
+      }
+    },
+    {
+      "case_id": "bs-sem-161",
+      "candidate_type": "lang-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-161",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_161_details_page_declares_wrong_document_language",
+      "interaction_path": "BS-S003 /details after canonical service, date, and time selection",
+      "target": {
+        "routes": [
+          "/details"
+        ],
+        "states": [
+          "BS-S003"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-161.json",
+        "sha256": "242122633eddf83130abf0d176cd9cb94a75309d3690b4d833a639e56854b937"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ],
+      "quarantine": {
+        "disposition": "INSUFFICIENT_EVIDENCE",
+        "reason": "The conservative draft is not executable under the production isolation validator: INSUFFICIENT_EVIDENCE."
+      }
+    },
+    {
+      "case_id": "bs-sem-162",
+      "candidate_type": "lang-mismatch",
+      "clean_profile": null,
+      "seeded_profile": "booking-bs-sem-162",
+      "focused_test_node": "tests/test_booking_accessgraph_integration.py::test_bs_sem_162_review_page_declares_wrong_document_language",
+      "interaction_path": "BS-S004 /review after canonical customer details submission",
+      "target": {
+        "routes": [
+          "/review"
+        ],
+        "states": [
+          "BS-S004"
+        ]
+      },
+      "contract": {
+        "path": "extension/artifact_validation/contracts/booking-scaled-batch-review-pending/bs-sem-162.json",
+        "sha256": "42a9c935d6f506e8dc806a10cd4f21f612c5d8f788727eec74500c4b9977006a"
+      },
+      "graph_evidence": {
+        "required": false,
+        "helpful": false
+      },
+      "expected_recovery": {
+        "clean": {
+          "recovered": 0,
+          "matched": 0
+        },
+        "seeded": {
+          "recovered": 1,
+          "matched": 1
+        }
+      },
+      "controls": [],
+      "limitations": [
+        "Candidate recovery is deterministic taxonomy-guided scoring, not LLM confirmation.",
+        "This contract was prepared from retained clean and seeded evidence and requires formal review."
+      ],
+      "quarantine": {
+        "disposition": "INSUFFICIENT_EVIDENCE",
+        "reason": "The conservative draft is not executable under the production isolation validator: INSUFFICIENT_EVIDENCE."
+      }
+    }
+  ]
+}

@@ -18,6 +18,23 @@ export function ConfirmationPage({
     BOOKING_SUBJECTS.confirmation.successMessage.id,
     "lang",
   );
+  const directionsLinkText = getBookingEffect(
+    benchmarkEffects,
+    BOOKING_SUBJECTS.confirmation.directionsLink.id,
+    "text",
+    "Directions",
+  );
+  const providerAccessibleName = getBookingEffect(
+    benchmarkEffects,
+    BOOKING_SUBJECTS.confirmation.provider.id,
+    "accessibleName",
+  );
+  const bookAnotherText = getBookingEffect(
+    benchmarkEffects,
+    BOOKING_SUBJECTS.confirmation.bookAnother.id,
+    "text",
+    "Book another appointment",
+  );
 
   return (
     <div className="route-layout">
@@ -110,7 +127,10 @@ export function ConfirmationPage({
 
           <section
             className="review-summary-panel"
-            aria-labelledby="confirmation-provider-heading"
+            aria-label={providerAccessibleName ?? undefined}
+            aria-labelledby={
+              providerAccessibleName ? undefined : "confirmation-provider-heading"
+            }
             data-testid="confirmation-provider-summary"
           >
             <h3 id="confirmation-provider-heading">Clinic and location</h3>
@@ -122,7 +142,7 @@ export function ConfirmationPage({
                   to={`${BOOKING_ROUTES.help}#directions`}
                   onNavigate={onNavigate}
                 >
-                  Directions
+                  {directionsLinkText}
                 </WorkflowLink>
               </li>
               <li>
@@ -144,7 +164,7 @@ export function ConfirmationPage({
           data-testid="book-another-appointment"
           onClick={onBookAnother}
         >
-          Book another appointment
+          {bookAnotherText}
         </button>
       </section>
     </div>

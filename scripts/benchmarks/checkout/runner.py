@@ -2,17 +2,23 @@ from __future__ import annotations
 
 import argparse
 import asyncio
+import hashlib
 import json
 import subprocess
 import sys
+from contextlib import asynccontextmanager, contextmanager
+from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
+from typing import Any, AsyncIterator, Iterator
 
 from playwright.async_api import Page, async_playwright
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 if str(REPO_ROOT) not in sys.path:
   sys.path.insert(0, str(REPO_ROOT))
+
+CHECKOUT_RUNNER_REPOSITORY_PATH = "scripts/benchmarks/checkout/runner.py"
 
 from src.crawler.state.focused_run import (
   FocusedRunRecorder,
@@ -71,14 +77,30 @@ CHECKOUT_PROFILE_GLOBAL = "__ACCESSGRAPH_CHECKOUT_PROFILE__"
 CHECKOUT_SUPPORT_ORIGIN_GLOBAL = "__ACCESSGRAPH_CHECKOUT_SUPPORT_ORIGIN__"
 CONTROLLED_SUPPORT_LINK_SELECTOR = '[data-testid="support-returns"]'
 CONTROLLED_SUPPORT_SHIPPING_LINK_SELECTOR = '[data-testid="support-shipping"]'
+CONTROLLED_SUPPORT_SHIPPING_PATH = "/shipping-information.html"
+CONTROLLED_SUPPORT_SHIPPING_URL = (
+  f"{CONTROLLED_SUPPORT_ORIGIN}{CONTROLLED_SUPPORT_SHIPPING_PATH}"
+)
 CONTROLLED_SUPPORT_CAPTURE_BY_PROFILE = {
   "checkout-co-sem-027": {
     "link_selector": CONTROLLED_SUPPORT_LINK_SELECTOR,
     "source_url": CONTROLLED_SUPPORT_RETURNS_URL,
+    "destination_url": CONTROLLED_SUPPORT_RETURNS_URL,
+    "destination_title": "Returns and refunds",
   },
   "checkout-co-sem-102": {
     "link_selector": CONTROLLED_SUPPORT_SHIPPING_LINK_SELECTOR,
     "source_url": CONTROLLED_SUPPORT_RESOURCE_URL,
+    "destination_url": CONTROLLED_SUPPORT_RETURNS_URL,
+    "destination_title": "Returns and refunds",
+  },
+}
+CONTROLLED_SUPPORT_CAPTURE_BY_WORKFLOW = {
+  "products-support-shipping": {
+    "link_selector": CONTROLLED_SUPPORT_SHIPPING_LINK_SELECTOR,
+    "source_url": CONTROLLED_SUPPORT_SHIPPING_URL,
+    "destination_url": CONTROLLED_SUPPORT_SHIPPING_URL,
+    "destination_title": "Shipping information",
   },
 }
 CONTROLLED_SUPPORT_DESTINATION_BENCHMARK_STATE_ID = "CO-S008"
@@ -313,6 +335,809 @@ VALID_PAYMENT_VALUES = {
 }
 
 
+@dataclass(frozen=True)
+class CheckoutInteractionWorkflow:
+  workflow_id: str
+  expected_benchmark_state_id: str
+  expected_route: str
+  actions: tuple[str, ...]
+  case_bindings: tuple[str, ...]
+  language_switch: bool = False
+  language_switch_back: bool = False
+  office_category: bool = False
+  delivery_estimate_expanded: bool = False
+  gift_receipt_enabled: bool = False
+  save_cart_active: bool = False
+  shipping_information_dialog: bool = False
+  empty_cart: bool = False
+  scenario_profile: str | None = None
+  clean_changed_error_text: str | None = None
+  two_item_review: bool = False
+  controlled_support_destination: bool = False
+  cart_quantity_trigger_selector: str | None = None
+  cart_quantity_expected_result: tuple[str, str] | None = None
+
+
+TARGETED_CLEAN_WORKFLOWS = {
+  "products-spanish": CheckoutInteractionWorkflow(
+    workflow_id="products-spanish",
+    expected_benchmark_state_id="CO-S007",
+    expected_route="/products",
+    actions=(
+      "goto /products",
+      "click [data-testid=products-language-es]",
+    ),
+    case_bindings=("co-sem-012", "co-sem-015", "co-sem-019", "co-sem-130"),
+    language_switch=True,
+  ),
+  "products-spanish-cart": CheckoutInteractionWorkflow(
+    workflow_id="products-spanish-cart",
+    expected_benchmark_state_id="CO-S002",
+    expected_route="/cart",
+    actions=(
+      "goto /products",
+      "click [data-testid=products-language-es]",
+      "click [data-testid=nav-cart]",
+    ),
+    case_bindings=("co-sem-014",),
+    language_switch=True,
+  ),
+  "products-office-supplies": CheckoutInteractionWorkflow(
+    workflow_id="products-office-supplies",
+    expected_benchmark_state_id="CO-S012",
+    expected_route="/products",
+    actions=(
+      "goto /products",
+      "click [data-testid=product-category-tab-office-supplies]",
+    ),
+    case_bindings=("co-sem-067",),
+    office_category=True,
+  ),
+  "products-support-shipping": CheckoutInteractionWorkflow(
+    workflow_id="products-support-shipping",
+    expected_benchmark_state_id=CONTROLLED_SUPPORT_DESTINATION_BENCHMARK_STATE_ID,
+    expected_route=CONTROLLED_SUPPORT_SHIPPING_PATH,
+    actions=(
+      "goto /products",
+      "click [data-testid=support-shipping]",
+    ),
+    case_bindings=("co-sem-102",),
+    controlled_support_destination=True,
+  ),
+  "cart-delivery-estimate": CheckoutInteractionWorkflow(
+    workflow_id="cart-delivery-estimate",
+    expected_benchmark_state_id="CO-S013",
+    expected_route="/cart",
+    actions=(
+      "goto /products",
+      "click [data-testid=nav-cart]",
+      "click [data-testid=delivery-estimate-trigger]",
+    ),
+    case_bindings=("co-sem-068",),
+    delivery_estimate_expanded=True,
+  ),
+  "cart-gift-receipt": CheckoutInteractionWorkflow(
+    workflow_id="cart-gift-receipt",
+    expected_benchmark_state_id="CO-S014",
+    expected_route="/cart",
+    actions=(
+      "goto /products",
+      "click [data-testid=nav-cart]",
+      "click [data-testid=gift-receipt-switch]",
+    ),
+    case_bindings=("co-sem-070",),
+    gift_receipt_enabled=True,
+  ),
+  "cart-save-cart": CheckoutInteractionWorkflow(
+    workflow_id="cart-save-cart",
+    expected_benchmark_state_id="CO-S015",
+    expected_route="/cart",
+    actions=(
+      "goto /products",
+      "click [data-testid=nav-cart]",
+      "click [data-testid=save-cart-toggle]",
+    ),
+    case_bindings=("co-sem-072",),
+    save_cart_active=True,
+  ),
+  "cart-empty": CheckoutInteractionWorkflow(
+    workflow_id="cart-empty",
+    expected_benchmark_state_id=EMPTY_CART_BENCHMARK_STATE_ID,
+    expected_route="/cart",
+    actions=(
+      "goto /products",
+      "click [data-testid=nav-cart]",
+      "click [data-testid=cart-decrement-prod-desk-lamp]",
+    ),
+    case_bindings=("co-sem-092",),
+    empty_cart=True,
+  ),
+  "cart-desk-lamp-increment": CheckoutInteractionWorkflow(
+    workflow_id="cart-desk-lamp-increment",
+    expected_benchmark_state_id=CART_QUANTITY_RESULT_BENCHMARK_STATE_ID,
+    expected_route="/cart",
+    actions=(
+      "goto /products",
+      "click [data-testid=product-add-prod-notebook-set]",
+      "click [data-testid=nav-cart]",
+      "click [data-testid=cart-increment-prod-desk-lamp]",
+    ),
+    case_bindings=("co-sem-104",),
+    cart_quantity_trigger_selector=DESK_LAMP_INCREMENT_SELECTOR,
+    cart_quantity_expected_result=("2", "1"),
+  ),
+  "products-spanish-english": CheckoutInteractionWorkflow(
+    workflow_id="products-spanish-english",
+    expected_benchmark_state_id="CO-S020",
+    expected_route="/products",
+    actions=(
+      "goto /products",
+      "click [data-testid=products-language-es]",
+      "click [data-testid=products-language-en]",
+    ),
+    case_bindings=("co-sem-137",),
+    language_switch=True,
+    language_switch_back=True,
+  ),
+  "products-spanish-cart-shipping-information": CheckoutInteractionWorkflow(
+    workflow_id="products-spanish-cart-shipping-information",
+    expected_benchmark_state_id="CO-S016",
+    expected_route="/cart",
+    actions=(
+      "goto /products",
+      "click [data-testid=products-language-es]",
+      "click [data-testid=nav-cart]",
+      "click [data-testid=shipping-information-trigger]",
+    ),
+    case_bindings=("co-sem-138",),
+    language_switch=True,
+    shipping_information_dialog=True,
+  ),
+  "address-email-required-error": CheckoutInteractionWorkflow(
+    workflow_id="address-email-required-error",
+    expected_benchmark_state_id="CO-S010",
+    expected_route="/checkout/address",
+    actions=(
+      "goto /products",
+      "click [data-testid=nav-cart]",
+      "click [data-testid=continue-to-address]",
+      "fill valid address fields except address-email",
+      "click [data-testid=continue-to-payment]",
+    ),
+    case_bindings=("co-sem-076",),
+    scenario_profile="checkout-co-sem-076",
+  ),
+  "address-postal-code-required-error": CheckoutInteractionWorkflow(
+    workflow_id="address-postal-code-required-error",
+    expected_benchmark_state_id="CO-S010",
+    expected_route="/checkout/address",
+    actions=(
+      "goto /products",
+      "click [data-testid=nav-cart]",
+      "click [data-testid=continue-to-address]",
+      "fill valid address fields except address-postal-code",
+      "click [data-testid=continue-to-payment]",
+    ),
+    case_bindings=("co-sem-077",),
+    scenario_profile="checkout-co-sem-077",
+  ),
+  "address-full-name-required-error": CheckoutInteractionWorkflow(
+    workflow_id="address-full-name-required-error",
+    expected_benchmark_state_id="CO-S010",
+    expected_route="/checkout/address",
+    actions=(
+      "goto /products",
+      "click [data-testid=nav-cart]",
+      "click [data-testid=continue-to-address]",
+      "fill valid address fields except address-full-name",
+      "click [data-testid=continue-to-payment]",
+    ),
+    case_bindings=("co-sem-078",),
+    scenario_profile="checkout-co-sem-078",
+  ),
+  "payment-card-number-required-error": CheckoutInteractionWorkflow(
+    workflow_id="payment-card-number-required-error",
+    expected_benchmark_state_id="CO-S011",
+    expected_route="/checkout/payment",
+    actions=(
+      "goto /products",
+      "click [data-testid=nav-cart]",
+      "click [data-testid=continue-to-address]",
+      "fill valid address fields",
+      "click [data-testid=continue-to-payment]",
+      "fill valid payment fields except payment-card-number",
+      "click [data-testid=continue-to-review]",
+    ),
+    case_bindings=("co-sem-079",),
+    scenario_profile="checkout-co-sem-079",
+  ),
+  "payment-security-code-required-error": CheckoutInteractionWorkflow(
+    workflow_id="payment-security-code-required-error",
+    expected_benchmark_state_id="CO-S011",
+    expected_route="/checkout/payment",
+    actions=(
+      "goto /products",
+      "click [data-testid=nav-cart]",
+      "click [data-testid=continue-to-address]",
+      "fill valid address fields",
+      "click [data-testid=continue-to-payment]",
+      "fill valid payment fields except payment-security-code",
+      "click [data-testid=continue-to-review]",
+    ),
+    case_bindings=("co-sem-080",),
+    scenario_profile="checkout-co-sem-080",
+  ),
+  "payment-expiry-required-error": CheckoutInteractionWorkflow(
+    workflow_id="payment-expiry-required-error",
+    expected_benchmark_state_id="CO-S011",
+    expected_route="/checkout/payment",
+    actions=(
+      "goto /products",
+      "click [data-testid=nav-cart]",
+      "click [data-testid=continue-to-address]",
+      "fill valid address fields",
+      "click [data-testid=continue-to-payment]",
+      "fill valid payment fields except payment-expiry",
+      "click [data-testid=continue-to-review]",
+    ),
+    case_bindings=("co-sem-081",),
+    scenario_profile="checkout-co-sem-081",
+  ),
+  "review-two-items": CheckoutInteractionWorkflow(
+    workflow_id="review-two-items",
+    expected_benchmark_state_id="CO-S005",
+    expected_route="/checkout/review",
+    actions=(
+      "goto /products",
+      "click [data-testid=product-add-prod-notebook-set]",
+      "click [data-testid=nav-cart]",
+      "click [data-testid=continue-to-address]",
+      "fill valid address fields",
+      "click [data-testid=continue-to-payment]",
+      "fill valid payment fields",
+      "click [data-testid=continue-to-review]",
+    ),
+    case_bindings=("co-sem-131", "co-sem-132"),
+    two_item_review=True,
+  ),
+  "address-postal-code-format-error": CheckoutInteractionWorkflow(
+    workflow_id="address-postal-code-format-error",
+    expected_benchmark_state_id=POSTAL_CODE_FORMAT_INVALID_BENCHMARK_STATE_ID,
+    expected_route="/checkout/address",
+    actions=(
+      "goto /products",
+      "click [data-testid=nav-cart]",
+      "click [data-testid=continue-to-address]",
+      "fill valid address fields except address-postal-code",
+      "click [data-testid=continue-to-payment]",
+      "fill address-postal-code with malformed value 1234",
+    ),
+    case_bindings=("co-sem-134",),
+    scenario_profile="checkout-co-sem-134",
+    clean_changed_error_text="Enter a valid 5-digit ZIP code.",
+  ),
+  "address-email-format-error": CheckoutInteractionWorkflow(
+    workflow_id="address-email-format-error",
+    expected_benchmark_state_id=EMAIL_FORMAT_INVALID_BENCHMARK_STATE_ID,
+    expected_route="/checkout/address",
+    actions=(
+      "goto /products",
+      "click [data-testid=nav-cart]",
+      "click [data-testid=continue-to-address]",
+      "fill valid address fields except address-email",
+      "click [data-testid=continue-to-payment]",
+      "fill address-email with malformed value invalid-email",
+    ),
+    case_bindings=("co-sem-135",),
+    scenario_profile="checkout-co-sem-135",
+    clean_changed_error_text="Enter a valid email address.",
+  ),
+  "payment-security-code-format-error": CheckoutInteractionWorkflow(
+    workflow_id="payment-security-code-format-error",
+    expected_benchmark_state_id=SECURITY_CODE_FORMAT_INVALID_BENCHMARK_STATE_ID,
+    expected_route="/checkout/payment",
+    actions=(
+      "goto /products",
+      "click [data-testid=nav-cart]",
+      "click [data-testid=continue-to-address]",
+      "fill valid address fields",
+      "click [data-testid=continue-to-payment]",
+      "fill valid payment fields except payment-security-code",
+      "click [data-testid=continue-to-review]",
+      "fill payment-security-code with malformed value 12",
+    ),
+    case_bindings=("co-sem-136",),
+    scenario_profile="checkout-co-sem-136",
+    clean_changed_error_text="Enter a 3 or 4 digit security code.",
+  ),
+}
+
+TARGETED_CLEAN_FROZEN_SOURCE = {
+  "commit": "658b692329057a7b2b54be76cfcca276a6e3d594",
+  "root_tree": "b97fe0741cad849159bd80172a7ec9603439adb2",
+  "checkout_subtree": "cd3a2dcc9c15912a3bb6c654f83a1cfa0376f4ad",
+  "canonical_content_sha256": (
+    "0840940e56679baa5379126f4b997e7e57c41da6bb64a7a16a74b92f3def29be"
+  ),
+  "lockfile_sha256": (
+    "d8b9e7a5ee06bf0697540cb441e955bdc48c1ffb5679e8cddc2aec2315d54d67"
+  ),
+  "tracked_file_count": 52,
+}
+
+CHECKOUT_SOURCE_RELATIVE = Path("benchmarks/local-spas/checkout-flow")
+
+
+@dataclass(frozen=True)
+class CheckoutApplicationSource:
+  repository_root: Path
+  checkout_dir: Path
+  public_dir: Path
+  explicit: bool
+  frozen_source_verified: bool
+  identities: dict[str, object]
+
+
+@dataclass(frozen=True)
+class CheckoutReferenceSpa:
+  base_url: str
+  application_source: CheckoutApplicationSource
+  controlled_support_origin: str | None
+
+
+@dataclass(frozen=True)
+class CheckoutCleanReferenceRun:
+  page: Page
+  context: Any
+  profile: str
+  target_state: str
+  reached_route: str
+  executed_actions: tuple[str, ...]
+  source_and_tooling: dict[str, object]
+  controlled_support_origin: str | None
+  verified_preview_origin: str
+  requested_initial_state: None = None
+  normalized_initial_state: None = None
+
+
+CHECKOUT_REFERENCE_SOURCE_ACTIONS = {
+  "products": ("goto /products",),
+  "cart": (
+    "goto /products",
+    "click [data-testid=nav-cart]",
+  ),
+  "cart-two-items": (
+    "goto /products",
+    "click [data-testid=product-add-prod-notebook-set]",
+    "click [data-testid=nav-cart]",
+  ),
+  "address-valid": (
+    "goto /products",
+    "click [data-testid=nav-cart]",
+    "click [data-testid=continue-to-address]",
+    "fill valid address fields",
+  ),
+}
+
+
+def checkout_reference_requires_controlled_support(recipe: dict[str, Any]) -> bool:
+  """Return whether a clean-reference recipe needs the local support origin."""
+  destination = recipe.get("destination", {})
+  trigger = recipe.get("trigger", {})
+  destination_url = destination.get("url")
+  if isinstance(destination_url, str) and destination_url.startswith(
+    f"{CONTROLLED_SUPPORT_ORIGIN}/"
+  ):
+    return True
+  if destination.get("route") in {
+    CONTROLLED_SUPPORT_RESOURCE_PATH,
+    CONTROLLED_SUPPORT_RETURNS_PATH,
+    CONTROLLED_SUPPORT_SHIPPING_PATH,
+  }:
+    return True
+  return trigger.get("data_testid") in {"support-shipping", "support-returns"}
+
+
+def _resolve_interaction_workflow(
+  profile: str | None,
+  workflow_id: str | None,
+) -> CheckoutInteractionWorkflow | None:
+  if workflow_id is None:
+    return None
+  workflow = TARGETED_CLEAN_WORKFLOWS.get(workflow_id)
+  if workflow is None:
+    supported = ", ".join(sorted(TARGETED_CLEAN_WORKFLOWS))
+    raise ValueError(
+      f"unknown Checkout interaction workflow {workflow_id!r}; expected one of: {supported}"
+    )
+  if profile != CLEAN_PROFILE:
+    raise ValueError(
+      f"interaction workflow {workflow_id!r} requires application profile "
+      f"{CLEAN_PROFILE!r}; got {profile!r}"
+    )
+  return workflow
+
+
+def _profile_init_script(profile: str) -> str:
+  return f"window[{json.dumps(CHECKOUT_PROFILE_GLOBAL)}] = {json.dumps(profile)};"
+
+
+def _workflow_targets(
+  workflow: CheckoutInteractionWorkflow | None,
+  benchmark_state_id: str,
+) -> bool:
+  return bool(
+    workflow and workflow.expected_benchmark_state_id == benchmark_state_id
+  )
+
+
+def _controlled_support_capture_spec(
+  profile: str | None,
+  workflow: CheckoutInteractionWorkflow | None = None,
+) -> dict[str, str]:
+  if workflow and workflow.controlled_support_destination:
+    capture_spec = CONTROLLED_SUPPORT_CAPTURE_BY_WORKFLOW.get(
+      workflow.workflow_id)
+    if capture_spec is None:
+      raise ValueError(
+        "controlled support destination workflow has no capture specification: "
+        f"{workflow.workflow_id!r}"
+      )
+    return capture_spec
+  return CONTROLLED_SUPPORT_CAPTURE_BY_PROFILE.get(
+    profile,
+    CONTROLLED_SUPPORT_CAPTURE_BY_PROFILE["checkout-co-sem-027"],
+  )
+
+
+def _git(
+  repository_root: Path,
+  *arguments: str,
+  binary: bool = False,
+) -> str | bytes:
+  result = subprocess.run(
+    ["git", "-C", str(repository_root), *arguments],
+    capture_output=True,
+    text=not binary,
+    check=False,
+  )
+  if result.returncode:
+    stderr = (
+      result.stderr.decode("utf-8", "replace")
+      if binary
+      else result.stderr
+    )
+    raise RuntimeError(
+      f"git {' '.join(arguments)} failed in {repository_root}: "
+      f"{stderr.strip()}"
+    )
+  return result.stdout
+
+
+def _git_identity(repository_root: Path, reference: str) -> str:
+  value = _git(repository_root, "rev-parse", reference)
+  assert isinstance(value, str)
+  return value.strip()
+
+
+def _checkout_source_status(repository_root: Path) -> str:
+  value = _git(
+    repository_root,
+    "status",
+    "--porcelain=v1",
+    "--untracked-files=no",
+    "--",
+    CHECKOUT_SOURCE_RELATIVE.as_posix(),
+  )
+  assert isinstance(value, str)
+  return value.strip()
+
+
+def _sha256_file(path: Path) -> str:
+  return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def _tracked_worktree_sha256(
+  repository_root: Path,
+  checkout_dir: Path,
+) -> tuple[int, str]:
+  raw = _git(
+    repository_root,
+    "ls-tree",
+    "-r",
+    "-z",
+    "HEAD",
+    "--",
+    CHECKOUT_SOURCE_RELATIVE.as_posix(),
+    binary=True,
+  )
+  assert isinstance(raw, bytes)
+  prefix = f"{CHECKOUT_SOURCE_RELATIVE.as_posix().rstrip('/')}/".encode("utf-8")
+  digest = hashlib.sha256()
+  count = 0
+  for item in raw.split(b"\0"):
+    if not item:
+      continue
+    metadata, path = item.split(b"\t", 1)
+    mode, object_type, object_id = metadata.split()
+    if object_type != b"blob" or not path.startswith(prefix):
+      raise RuntimeError(f"unsupported Checkout source tree entry: {item!r}")
+    relative = path[len(prefix):]
+    disk_path = checkout_dir / Path(relative.decode("utf-8"))
+    if not disk_path.is_file():
+      raise RuntimeError(f"tracked Checkout source file is missing: {disk_path}")
+    repository_relative = path.decode("utf-8")
+    observed_object = _git(
+      repository_root,
+      "hash-object",
+      f"--path={repository_relative}",
+      "--",
+      repository_relative,
+    )
+    assert isinstance(observed_object, str)
+    if observed_object.strip().encode("ascii") != object_id:
+      raise RuntimeError(
+        f"tracked Checkout source file differs from HEAD: {disk_path}"
+      )
+    data = _git(
+      repository_root,
+      "cat-file",
+      "blob",
+      object_id.decode("ascii"),
+      binary=True,
+    )
+    assert isinstance(data, bytes)
+    digest.update(mode + b"\0" + relative + b"\0")
+    digest.update(str(len(data)).encode("ascii") + b"\0" + data)
+    count += 1
+  if not count:
+    raise RuntimeError(
+      f"Checkout source has no tracked files below {CHECKOUT_SOURCE_RELATIVE}"
+    )
+  return count, digest.hexdigest()
+
+
+def _verify_application_source(
+  repository_root: Path,
+  *,
+  require_exact_repository: bool,
+) -> CheckoutApplicationSource:
+  repository_root = repository_root.resolve(strict=True)
+  top_level = Path(str(_git(repository_root, "rev-parse", "--show-toplevel")).strip())
+  if top_level.resolve() != repository_root:
+    raise RuntimeError(
+      "Checkout --source-root must be the selected repository root: "
+      f"expected {top_level.resolve()}, got {repository_root}"
+    )
+  checkout_dir = repository_root / CHECKOUT_SOURCE_RELATIVE
+  public_dir = checkout_dir / "public"
+  lockfile = checkout_dir / "package-lock.json"
+  if not checkout_dir.is_dir() or not public_dir.is_dir() or not lockfile.is_file():
+    raise RuntimeError(
+      f"selected Checkout application source is incomplete: {checkout_dir}"
+    )
+
+  commit = _git_identity(repository_root, "HEAD")
+  root_tree = _git_identity(repository_root, "HEAD^{tree}")
+  checkout_subtree = _git_identity(
+    repository_root,
+    f"HEAD:{CHECKOUT_SOURCE_RELATIVE.as_posix()}",
+  )
+  source_status = _checkout_source_status(repository_root)
+  file_count, content_sha256 = _tracked_worktree_sha256(
+    repository_root,
+    checkout_dir,
+  )
+  lockfile_sha256 = _sha256_file(lockfile)
+  actual = {
+    "checkout_subtree": checkout_subtree,
+    "canonical_content_sha256": content_sha256,
+    "lockfile_sha256": lockfile_sha256,
+    "tracked_file_count": file_count,
+  }
+  if require_exact_repository:
+    actual.update({"commit": commit, "root_tree": root_tree})
+  mismatches = {
+    key: {"expected": TARGETED_CLEAN_FROZEN_SOURCE[key], "observed": value}
+    for key, value in actual.items()
+    if value != TARGETED_CLEAN_FROZEN_SOURCE[key]
+  }
+  if mismatches:
+    raise RuntimeError(
+      "Checkout application source does not match the reviewed frozen source: "
+      f"{json.dumps(mismatches, sort_keys=True)}"
+    )
+  if source_status:
+    raise RuntimeError(
+      "Checkout source worktree has modified tracked files: "
+      f"{source_status}"
+    )
+
+  return CheckoutApplicationSource(
+    repository_root=repository_root,
+    checkout_dir=checkout_dir,
+    public_dir=public_dir,
+    explicit=require_exact_repository,
+    frozen_source_verified=True,
+    identities={
+      "repository_root": str(repository_root),
+      "repository_commit": commit,
+      "repository_tree": root_tree,
+      "checkout_subtree": checkout_subtree,
+      "checkout_source_root": str(checkout_dir),
+      "tracked_file_count": file_count,
+      "canonical_content_sha256": content_sha256,
+      "checkout_lockfile_sha256": lockfile_sha256,
+      "checkout_source_worktree_clean": True,
+      "exact_frozen_repository_match": (
+        commit == TARGETED_CLEAN_FROZEN_SOURCE["commit"]
+        and root_tree == TARGETED_CLEAN_FROZEN_SOURCE["root_tree"]
+      ),
+    },
+  )
+
+
+def _resolve_application_source(
+  source_root: Path | None,
+  *,
+  workflow_requested: bool,
+) -> CheckoutApplicationSource:
+  if source_root is not None:
+    return _verify_application_source(
+      source_root,
+      require_exact_repository=True,
+    )
+  if workflow_requested:
+    return _verify_application_source(
+      REPO_ROOT,
+      require_exact_repository=False,
+    )
+  return CheckoutApplicationSource(
+    repository_root=REPO_ROOT,
+    checkout_dir=CHECKOUT_DIR,
+    public_dir=CHECKOUT_PUBLIC_DIR,
+    explicit=False,
+    frozen_source_verified=False,
+    identities={
+      "repository_root": str(REPO_ROOT),
+      "checkout_source_root": str(CHECKOUT_DIR),
+    },
+  )
+
+
+def _assert_application_source_unchanged(
+  application_source: CheckoutApplicationSource,
+) -> None:
+  if not application_source.frozen_source_verified:
+    return
+  observed = _verify_application_source(
+    application_source.repository_root,
+    require_exact_repository=application_source.explicit,
+  )
+  if observed.identities != application_source.identities:
+    raise RuntimeError(
+      "Checkout application source identities changed during execution"
+    )
+
+
+def _targeted_workflow_provenance(
+  application_source: CheckoutApplicationSource,
+) -> dict[str, object]:
+  if not application_source.frozen_source_verified:
+    raise RuntimeError(
+      "targeted Checkout acquisition requires a verified application source"
+    )
+  return {
+    "tooling": {
+      "repository_root": str(REPO_ROOT),
+      "repository_commit": _git_identity(REPO_ROOT, "HEAD"),
+      "repository_tree": _git_identity(REPO_ROOT, "HEAD^{tree}"),
+      "runner_path": Path(__file__).resolve().relative_to(REPO_ROOT).as_posix(),
+      "runner_sha256": _sha256_file(Path(__file__)),
+    },
+    "application_source": application_source.identities,
+    "reviewed_frozen_application_source": TARGETED_CLEAN_FROZEN_SOURCE,
+    "reviewed_application_content_match": True,
+  }
+
+
+@contextmanager
+def open_checkout_reference_spa(
+  *,
+  require_controlled_support: bool = False,
+  source_root: Path | None = None,
+  skip_build: bool = False,
+) -> Iterator[CheckoutReferenceSpa]:
+  """Start the verified Checkout application for clean-reference capture."""
+  application_source = _resolve_application_source(
+    source_root,
+    workflow_requested=True,
+  )
+  preview: subprocess.Popen[str] | None = None
+  support_server: subprocess.Popen[str] | None = None
+  try:
+    if not skip_build:
+      _build_app(checkout_dir=application_source.checkout_dir)
+      _assert_application_source_unchanged(application_source)
+    if require_controlled_support:
+      support_server = _start_controlled_support_server(
+        public_dir=application_source.public_dir,
+      )
+      _wait_for_url(CONTROLLED_SUPPORT_RESOURCE_URL, timeout_seconds=20)
+
+    port = _find_free_port()
+    preview = _start_vite_preview(
+      port=port,
+      checkout_dir=application_source.checkout_dir,
+    )
+    base_url = f"http://127.0.0.1:{port}"
+    _wait_for_url(f"{base_url}/products", timeout_seconds=20)
+    yield CheckoutReferenceSpa(
+      base_url=base_url,
+      application_source=application_source,
+      controlled_support_origin=(
+        CONTROLLED_SUPPORT_ORIGIN if require_controlled_support else None
+      ),
+    )
+  finally:
+    if preview is not None:
+      _stop_process(preview)
+    if support_server is not None:
+      _stop_process(support_server)
+    _assert_application_source_unchanged(application_source)
+
+
+def _write_capture_artifacts(
+  recorder: FocusedRunRecorder,
+  *,
+  profile: str | None,
+  workflow: CheckoutInteractionWorkflow | None,
+  application_source: CheckoutApplicationSource | None = None,
+) -> dict[str, object]:
+  if workflow:
+    if not recorder.records:
+      raise AssertionError(
+        f"workflow {workflow.workflow_id!r} completed without a captured state"
+      )
+    observed = recorder.records[-1]
+    if observed.benchmark_state_id != workflow.expected_benchmark_state_id:
+      raise AssertionError(
+        f"workflow {workflow.workflow_id!r} ended at benchmark state "
+        f"{observed.benchmark_state_id!r}, expected "
+        f"{workflow.expected_benchmark_state_id!r}"
+      )
+    if observed.route != workflow.expected_route:
+      raise AssertionError(
+        f"workflow {workflow.workflow_id!r} ended on route {observed.route!r}, "
+        f"expected {workflow.expected_route!r}"
+      )
+
+  if workflow:
+    if application_source is None:
+      raise RuntimeError(
+        "targeted Checkout acquisition has no verified application source"
+      )
+    _assert_application_source_unchanged(application_source)
+
+  manifest = recorder.write_run_artifacts()
+  if workflow:
+    manifest["checkout_targeted_acquisition"] = {
+      "application_profile": profile,
+      "interaction_workflow": workflow.workflow_id,
+      "executed_actions": list(workflow.actions),
+      "case_bindings": list(workflow.case_bindings),
+      "observed_final_state_id": recorder.records[-1].state_id,
+      "observed_final_benchmark_state_id": recorder.records[-1].benchmark_state_id,
+      "observed_final_route": recorder.records[-1].route,
+      "source_and_tooling": _targeted_workflow_provenance(application_source),
+    }
+    (recorder.run_dir / "run_metadata.json").write_text(
+      json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",
+      encoding="utf-8",
+    )
+  return manifest
+
+
 def _is_clean_profile(profile: str | None) -> bool:
   return profile in (None, "", CLEAN_PROFILE)
 
@@ -337,6 +1162,38 @@ def _requires_cart_quantity_result_capture(profile: str | None) -> bool:
   return profile == CART_QUANTITY_WRONG_OBJECT_PROFILE
 
 
+def _resolve_cart_quantity_result_capture(
+  profile: str | None,
+  workflow: CheckoutInteractionWorkflow | None,
+  configured_trigger_selector: str | None,
+) -> tuple[str | None, tuple[str, str] | None]:
+  expected_trigger_selector: str | None = None
+  expected_result: tuple[str, str] | None = None
+  if workflow and workflow.cart_quantity_trigger_selector:
+    expected_trigger_selector = workflow.cart_quantity_trigger_selector
+    expected_result = workflow.cart_quantity_expected_result
+  elif _requires_cart_quantity_result_capture(profile):
+    expected_trigger_selector = DESK_LAMP_INCREMENT_SELECTOR
+    expected_result = ("1", "2")
+
+  if expected_trigger_selector is None:
+    return configured_trigger_selector, None
+  if (
+    configured_trigger_selector is not None
+    and configured_trigger_selector != expected_trigger_selector
+  ):
+    raise ValueError(
+      "configured Cart quantity trigger does not match the selected "
+      f"workflow/profile: expected {expected_trigger_selector!r}, "
+      f"got {configured_trigger_selector!r}"
+    )
+  if expected_result is None:
+    raise ValueError(
+      "Cart quantity workflow must declare its expected post-interaction result"
+    )
+  return expected_trigger_selector, expected_result
+
+
 def _requires_delivery_estimate_expanded_capture(profile: str | None) -> bool:
   return profile == DELIVERY_ESTIMATE_EXPANDED_PROFILE
 
@@ -353,24 +1210,64 @@ def _requires_shipping_information_dialog_capture(profile: str | None) -> bool:
   return profile == SHIPPING_INFORMATION_DIALOG_PROFILE
 
 
-def _requires_empty_cart_capture(profile: str | None) -> bool:
-  return profile == EMPTY_CART_CAPTURE_PROFILE
+def _requires_empty_cart_capture(
+  profile: str | None,
+  workflow: CheckoutInteractionWorkflow | None = None,
+) -> bool:
+  return profile == EMPTY_CART_CAPTURE_PROFILE or bool(workflow and workflow.empty_cart)
 
 
 def _requires_office_category_capture(profile: str | None) -> bool:
   return profile == OFFICE_CATEGORY_CAPTURE_PROFILE
 
 
-def _requires_two_item_review(profile: str | None) -> bool:
-  return profile in TWO_ITEM_REVIEW_PROFILES
+def _requires_two_item_review(
+  profile: str | None,
+  workflow: CheckoutInteractionWorkflow | None = None,
+) -> bool:
+  return profile in TWO_ITEM_REVIEW_PROFILES or bool(
+    workflow and workflow.two_item_review)
 
 
-def _invalid_address_submit_scenario(profile: str | None) -> dict[str, object] | None:
-  return INVALID_ADDRESS_SUBMIT_SCENARIOS.get(profile or "")
+def _scenario_profile(
+  profile: str | None,
+  workflow: CheckoutInteractionWorkflow | None,
+) -> str:
+  if workflow and workflow.scenario_profile:
+    return workflow.scenario_profile
+  return profile or ""
 
 
-def _invalid_payment_submit_scenario(profile: str | None) -> dict[str, object] | None:
-  return INVALID_PAYMENT_SUBMIT_SCENARIOS.get(profile or "")
+def _scenario_for_capture(
+  scenarios: dict[str, dict[str, object]],
+  profile: str | None,
+  workflow: CheckoutInteractionWorkflow | None,
+) -> dict[str, object] | None:
+  scenario = scenarios.get(_scenario_profile(profile, workflow))
+  if scenario is None:
+    return None
+  if workflow and workflow.clean_changed_error_text is not None:
+    return {
+      **scenario,
+      "changed_error_text": workflow.clean_changed_error_text,
+    }
+  return scenario
+
+
+def _invalid_address_submit_scenario(
+  profile: str | None,
+  workflow: CheckoutInteractionWorkflow | None = None,
+) -> dict[str, object] | None:
+  return _scenario_for_capture(
+    INVALID_ADDRESS_SUBMIT_SCENARIOS, profile, workflow)
+
+
+def _invalid_payment_submit_scenario(
+  profile: str | None,
+  workflow: CheckoutInteractionWorkflow | None = None,
+) -> dict[str, object] | None:
+  return _scenario_for_capture(
+    INVALID_PAYMENT_SUBMIT_SCENARIOS, profile, workflow)
 
 
 async def _assert_visible(page: Page, selector: str, message: str) -> None:
@@ -597,6 +1494,34 @@ async def _assert_cart_clean_baseline(page: Page) -> None:
   )
 
 
+async def _assert_spanish_cart_clean_baseline(page: Page) -> None:
+  actual_lang = await page.evaluate("document.documentElement.lang")
+  if actual_lang != "es":
+    raise AssertionError(
+      f"Spanish Cart workflow should retain root language 'es', got {actual_lang!r}"
+    )
+  await _assert_text(page, "h1", "Carrito", "Spanish Cart should have its localized h1")
+  await _assert_attribute(
+    page,
+    '[data-testid="cart-totals-region"]',
+    "aria-label",
+    "Totales del pedido",
+    "Spanish Cart totals should retain their localized landmark name",
+  )
+  await _assert_text(
+    page,
+    '[data-testid="cart-quantity-prod-desk-lamp"]',
+    "1",
+    "Spanish Cart should retain the deterministic initial quantity",
+  )
+  await _assert_text(
+    page,
+    '[data-testid="cart-summary-total"]',
+    "$37.00",
+    "Spanish Cart should retain the deterministic total",
+  )
+
+
 async def _assert_address_workflow_ready(page: Page) -> None:
   await _assert_visible(page, '[data-testid="route-address"]', "Address route should be loaded")
   await _assert_visible(page, '[data-testid="address-form"]', "Address form should be visible")
@@ -631,7 +1556,7 @@ async def _assert_address_clean_baseline(page: Page) -> None:
     page,
     '[data-testid="address-street"]',
     "autocomplete",
-    "street-address",
+    "shipping address-line1",
     "Street field autocomplete should match its purpose",
   )
   await _assert_attribute(
@@ -1117,13 +2042,13 @@ async def _capture_controlled_support_destination(
   *,
   base_url: str,
   profile: str | None,
+  workflow: CheckoutInteractionWorkflow | None = None,
 ) -> None:
-  capture_spec = CONTROLLED_SUPPORT_CAPTURE_BY_PROFILE.get(
-    profile,
-    CONTROLLED_SUPPORT_CAPTURE_BY_PROFILE["checkout-co-sem-027"],
-  )
+  capture_spec = _controlled_support_capture_spec(profile, workflow)
   link_selector = capture_spec["link_selector"]
   source_url = capture_spec["source_url"]
+  destination_url = capture_spec["destination_url"]
+  destination_title = capture_spec["destination_title"]
   await page.goto(f"{base_url}/products", wait_until="networkidle")
   await _assert_products_workflow_ready(page)
   await _assert_attribute(
@@ -1139,19 +2064,19 @@ async def _capture_controlled_support_destination(
     link_selector,
   )
   await page.locator(link_selector).click()
-  await page.wait_for_url(CONTROLLED_SUPPORT_RETURNS_URL)
+  await page.wait_for_url(destination_url)
   await page.wait_for_load_state("networkidle")
 
   actual_title = await page.title()
-  if actual_title != "Returns and refunds":
+  if actual_title != destination_title:
     raise AssertionError(
       "Controlled support destination title should be "
-      f"'Returns and refunds', got {actual_title!r}"
+      f"{destination_title!r}, got {actual_title!r}"
     )
   await _assert_text(
     page,
     "h1",
-    "Returns and refunds",
+    destination_title,
     "Controlled support destination should expose the expected h1",
   )
 
@@ -1249,6 +2174,7 @@ async def _capture_cart_quantity_result(
   *,
   trigger_selector: str,
   action_path: list[str],
+  expected_result: tuple[str, str] | None = None,
 ) -> None:
   await _assert_text(
     page,
@@ -1278,6 +2204,20 @@ async def _capture_cart_quantity_result(
     raise AssertionError(
       "Cart quantity result title should remain "
       f"'Cart | Brightlane Checkout', got {actual_title!r}"
+    )
+  if expected_result is not None:
+    expected_desk_lamp, expected_notebook_set = expected_result
+    await _assert_text(
+      page,
+      DESK_LAMP_CART_QUANTITY_SELECTOR,
+      expected_desk_lamp,
+      "Desk lamp quantity should match the configured post-interaction result",
+    )
+    await _assert_text(
+      page,
+      NOTEBOOK_SET_CART_QUANTITY_SELECTOR,
+      expected_notebook_set,
+      "Notebook set quantity should match the configured post-interaction result",
     )
 
   await _capture_state(
@@ -1460,6 +2400,8 @@ async def _capture_save_cart_active(
 async def _capture_shipping_information_dialog(
   page: Page,
   recorder: FocusedRunRecorder,
+  *,
+  expected_body_lang: str | None = "en",
 ) -> None:
   if await page.evaluate("document.documentElement.lang") != "es":
     raise AssertionError("Shipping information dialog capture requires Spanish root lang es")
@@ -1527,8 +2469,10 @@ async def _capture_shipping_information_dialog(
     page,
     SHIPPING_INFORMATION_BODY_SELECTOR,
     "lang",
-    "en",
-    "Shipping information body should expose the seeded local English declaration",
+    expected_body_lang,
+    (
+      "Shipping information body should expose the expected local language declaration"
+    ),
   )
   if await page.evaluate("document.documentElement.lang") != "es":
     raise AssertionError("Shipping information body override must not change root lang es")
@@ -1557,6 +2501,8 @@ async def _capture_shipping_information_dialog(
 async def _capture_empty_cart(
   page: Page,
   recorder: FocusedRunRecorder,
+  *,
+  restore_for_checkout: bool = True,
 ) -> None:
   empty_cart_trigger = await _capture_click_trigger(
     page,
@@ -1595,6 +2541,9 @@ async def _capture_empty_cart(
     transition_trigger=empty_cart_trigger,
   )
 
+  if not restore_for_checkout:
+    return
+
   await page.locator('[data-testid="empty-cart-continue"]').click()
   await page.wait_for_url("**/products")
   await page.locator('[data-testid="product-add-prod-desk-lamp"]').click()
@@ -1609,28 +2558,184 @@ async def _capture_empty_cart(
   await _assert_cart_workflow_ready(page)
 
 
+async def _prepare_checkout_reference_source(
+  page: Page,
+  *,
+  base_url: str,
+  target_state: str,
+) -> tuple[str, ...]:
+  actions = CHECKOUT_REFERENCE_SOURCE_ACTIONS.get(target_state)
+  if actions is None:
+    supported = ", ".join(sorted(CHECKOUT_REFERENCE_SOURCE_ACTIONS))
+    raise ValueError(
+      f"unsupported Checkout clean-reference source state {target_state!r}; "
+      f"expected one of: {supported}"
+    )
+
+  await page.goto(f"{base_url}/products", wait_until="networkidle")
+  await _assert_products_workflow_ready(page)
+  await _assert_products_clean_baseline(page)
+  if target_state == "products":
+    return actions
+
+  if target_state == "cart-two-items":
+    await page.locator(NOTEBOOK_SET_ADD_SELECTOR).click()
+    await _assert_text(
+      page,
+      NOTEBOOK_SET_QUANTITY_SELECTOR,
+      "In cart: 1 item",
+      "Notebook set should be added exactly once for the reference source",
+    )
+
+  await page.locator('[data-testid="nav-cart"]').click()
+  await page.wait_for_url("**/cart")
+  await _assert_cart_workflow_ready(page)
+  if target_state == "cart":
+    await _assert_cart_clean_baseline(page)
+    return actions
+  if target_state == "cart-two-items":
+    await _assert_text(
+      page,
+      DESK_LAMP_CART_QUANTITY_SELECTOR,
+      "1",
+      "Desk lamp quantity should be one at the two-item reference source",
+    )
+    await _assert_text(
+      page,
+      NOTEBOOK_SET_CART_QUANTITY_SELECTOR,
+      "1",
+      "Notebook set quantity should be one at the two-item reference source",
+    )
+    return actions
+
+  await _assert_cart_clean_baseline(page)
+  await page.locator('[data-testid="continue-to-address"]').click()
+  await page.wait_for_url("**/checkout/address")
+  await _assert_address_workflow_ready(page)
+  await _assert_address_clean_baseline(page)
+  await _fill_values(page, VALID_ADDRESS_VALUES)
+  for test_id, expected in VALID_ADDRESS_VALUES.items():
+    actual = await page.locator(f'[data-testid="{test_id}"]').input_value()
+    if actual != expected:
+      raise AssertionError(
+        f"Checkout clean-reference source field {test_id!r} is {actual!r}, "
+        f"expected {expected!r}"
+      )
+  return actions
+
+
+@asynccontextmanager
+async def open_checkout_run(
+  browser: Any,
+  *,
+  base_url: str,
+  profile: str,
+  target_state: str,
+  initial_state: dict[str, Any] | None = None,
+  application_source: CheckoutApplicationSource | None = None,
+  controlled_support_origin: str | None = None,
+) -> AsyncIterator[CheckoutCleanReferenceRun]:
+  """Open a verified clean Checkout source state for graph-reference capture."""
+  if profile != CLEAN_PROFILE:
+    raise ValueError(
+      f"Checkout clean-reference capture requires profile {CLEAN_PROFILE!r}; "
+      f"got {profile!r}"
+    )
+  if initial_state is not None:
+    raise ValueError("Checkout clean-reference capture does not permit initialized state")
+  if target_state not in CHECKOUT_REFERENCE_SOURCE_ACTIONS:
+    supported = ", ".join(sorted(CHECKOUT_REFERENCE_SOURCE_ACTIONS))
+    raise ValueError(
+      f"unsupported Checkout clean-reference source state {target_state!r}; "
+      f"expected one of: {supported}"
+    )
+  if controlled_support_origin not in {None, CONTROLLED_SUPPORT_ORIGIN}:
+    raise ValueError(
+      "Checkout clean-reference capture only permits the controlled local support origin"
+    )
+  source = application_source or _resolve_application_source(
+    None,
+    workflow_requested=True,
+  )
+  if not source.frozen_source_verified:
+    raise RuntimeError(
+      "Checkout clean-reference capture requires a verified frozen application source"
+    )
+
+  context = await browser.new_context(viewport=VIEWPORT)
+  await context.add_init_script(_profile_init_script(profile))
+  if controlled_support_origin is not None:
+    await context.add_init_script(
+      f"window[{json.dumps(CHECKOUT_SUPPORT_ORIGIN_GLOBAL)}] = "
+      f"{json.dumps(controlled_support_origin)};"
+    )
+  page = await context.new_page()
+  try:
+    actions = await _prepare_checkout_reference_source(
+      page,
+      base_url=base_url,
+      target_state=target_state,
+    )
+    observed_profile = await page.evaluate(
+      f"window[{json.dumps(CHECKOUT_PROFILE_GLOBAL)}]"
+    )
+    if observed_profile != CLEAN_PROFILE:
+      raise AssertionError(
+        f"Checkout page profile is {observed_profile!r}, expected {CLEAN_PROFILE!r}"
+      )
+    yield CheckoutCleanReferenceRun(
+      page=page,
+      context=context,
+      profile=profile,
+      target_state=target_state,
+      reached_route=page.url.removeprefix(base_url) or "/",
+      executed_actions=actions,
+      source_and_tooling=_targeted_workflow_provenance(source),
+      controlled_support_origin=controlled_support_origin,
+      verified_preview_origin=base_url,
+    )
+  finally:
+    await context.close()
+    _assert_application_source_unchanged(source)
+
+
 async def _run_capture(
   *,
   base_url: str,
   run_dir: Path,
   profile: str | None,
+  workflow_id: str | None = None,
+  application_source: CheckoutApplicationSource | None = None,
   capture_controlled_support_destination: bool = False,
   cart_quantity_result_trigger_selector: str | None = None,
 ) -> dict[str, object]:
+  workflow = _resolve_interaction_workflow(profile, workflow_id)
+  if workflow and (
+    application_source is None
+    or not application_source.frozen_source_verified
+  ):
+    raise RuntimeError(
+      "targeted Checkout acquisition requires a verified application source "
+      "before browser startup"
+    )
+  capture_controlled_support_destination = (
+    capture_controlled_support_destination
+    or bool(workflow and workflow.controlled_support_destination)
+  )
+  (
+    quantity_result_trigger_selector,
+    quantity_result_expected_result,
+  ) = _resolve_cart_quantity_result_capture(
+    profile,
+    workflow,
+    cart_quantity_result_trigger_selector,
+  )
   async with async_playwright() as playwright:
     browser = await playwright.chromium.launch()
     context = await browser.new_context(viewport=VIEWPORT)
     should_assert_clean_baseline = _is_clean_profile(profile)
-    quantity_result_trigger_selector = cart_quantity_result_trigger_selector
-    if (
-      quantity_result_trigger_selector is None
-      and _requires_cart_quantity_result_capture(profile)
-    ):
-      quantity_result_trigger_selector = DESK_LAMP_INCREMENT_SELECTOR
     if profile:
-      await context.add_init_script(
-        f"window[{json.dumps(CHECKOUT_PROFILE_GLOBAL)}] = {json.dumps(profile)};"
-      )
+      await context.add_init_script(_profile_init_script(profile))
     if capture_controlled_support_destination:
       await context.add_init_script(
         f"window[{json.dumps(CHECKOUT_SUPPORT_ORIGIN_GLOBAL)}] = "
@@ -1662,10 +2767,28 @@ async def _run_capture(
       ],
     )
 
+    if workflow and workflow.controlled_support_destination:
+      await _capture_controlled_support_destination(
+        page,
+        recorder,
+        base_url=base_url,
+        profile=profile,
+        workflow=workflow,
+      )
+      await browser.close()
+      return _write_capture_artifacts(
+        recorder,
+        profile=profile,
+        workflow=workflow,
+        application_source=application_source,
+      )
+
     cart_parent_state = "products"
     cart_action_path = ["Products", "Cart"]
     checkout_action_path = ["Products", "Cart"]
-    if _requires_office_category_capture(profile):
+    if _requires_office_category_capture(profile) or bool(
+      workflow and workflow.office_category
+    ):
       activate_office_trigger = await _capture_click_trigger(
         page,
         OFFICE_CATEGORY_TAB_SELECTOR,
@@ -1689,11 +2812,23 @@ async def _run_capture(
       )
       cart_parent_state = OFFICE_CATEGORY_FOCUSED_STATE
       cart_action_path = ["Products", "Office supplies", "Cart"]
+      if _workflow_targets(workflow, OFFICE_CATEGORY_BENCHMARK_STATE_ID):
+        await browser.close()
+        return _write_capture_artifacts(
+          recorder,
+          profile=profile,
+          workflow=workflow,
+          application_source=application_source,
+        )
 
-    if _is_language_switch_profile(profile):
-      expected_spanish_root_lang = LANGUAGE_SWITCH_SPANISH_ROOT_LANG_BY_PROFILE[
-        profile
-      ]
+    if _is_language_switch_profile(profile) or bool(
+      workflow and workflow.language_switch
+    ):
+      expected_spanish_root_lang = (
+        "es"
+        if workflow
+        else LANGUAGE_SWITCH_SPANISH_ROOT_LANG_BY_PROFILE[profile]
+      )
       await _assert_products_language_state(
         page,
         expected_root_lang="en",
@@ -1721,7 +2856,9 @@ async def _run_capture(
         ],
         selected_language_test_id="products-language-es",
         expected_selected_language_pressed=(
-          LANGUAGE_SWITCH_SPANISH_ARIA_PRESSED_BY_PROFILE.get(profile, "true")
+          "true"
+          if workflow
+          else LANGUAGE_SWITCH_SPANISH_ARIA_PRESSED_BY_PROFILE.get(profile, "true")
         ),
       )
       await _capture_state(
@@ -1741,8 +2878,18 @@ async def _run_capture(
       )
       cart_parent_state = "products_spanish"
       cart_action_path = ["Products", "Spanish language", "Cart"]
+      if _workflow_targets(workflow, "CO-S007"):
+        await browser.close()
+        return _write_capture_artifacts(
+          recorder,
+          profile=profile,
+          workflow=workflow,
+          application_source=application_source,
+        )
 
-      if _requires_language_switch_back_capture(profile):
+      if _requires_language_switch_back_capture(profile) or bool(
+        workflow and workflow.language_switch_back
+      ):
         choose_english_trigger = await _capture_click_trigger(
           page,
           '[data-testid="products-language-en"]',
@@ -1750,7 +2897,7 @@ async def _run_capture(
         await page.locator('[data-testid="products-language-en"]').click()
         await _assert_products_language_state(
           page,
-          expected_root_lang="es",
+          expected_root_lang="en" if workflow else "es",
           expected_heading="Products",
           expected_markers=[
             "Browse featured products and update the cart summary.",
@@ -1781,8 +2928,16 @@ async def _run_capture(
           "English language",
           "Cart",
         ]
+        if _workflow_targets(workflow, LANGUAGE_SWITCH_BACK_BENCHMARK_STATE_ID):
+          await browser.close()
+          return _write_capture_artifacts(
+            recorder,
+            profile=profile,
+            workflow=workflow,
+            application_source=application_source,
+          )
 
-    if _requires_two_item_review(profile) or quantity_result_trigger_selector:
+    if _requires_two_item_review(profile, workflow) or quantity_result_trigger_selector:
       await page.locator(NOTEBOOK_SET_ADD_SELECTOR).click()
       await _assert_text(
         page,
@@ -1803,8 +2958,15 @@ async def _run_capture(
     await page.locator('[data-testid="nav-cart"]').click()
     await page.wait_for_url("**/cart")
     await _assert_cart_workflow_ready(page)
-    if should_assert_clean_baseline and not quantity_result_trigger_selector:
-      await _assert_cart_clean_baseline(page)
+    if (
+      should_assert_clean_baseline
+      and not quantity_result_trigger_selector
+      and not _requires_two_item_review(profile, workflow)
+    ):
+      if workflow and workflow.language_switch:
+        await _assert_spanish_cart_clean_baseline(page)
+      else:
+        await _assert_cart_clean_baseline(page)
     await _capture_state(
       page,
       recorder,
@@ -1821,33 +2983,108 @@ async def _run_capture(
       transition_trigger=open_cart_trigger,
     )
 
+    if _workflow_targets(workflow, "CO-S002"):
+      await browser.close()
+      return _write_capture_artifacts(
+        recorder,
+        profile=profile,
+        workflow=workflow,
+        application_source=application_source,
+      )
+
     if quantity_result_trigger_selector:
       await _capture_cart_quantity_result(
         page,
         recorder,
         trigger_selector=quantity_result_trigger_selector,
         action_path=cart_action_path,
+        expected_result=quantity_result_expected_result,
       )
       await browser.close()
-      return recorder.write_run_artifacts()
+      return _write_capture_artifacts(
+        recorder,
+        profile=profile,
+        workflow=workflow,
+        application_source=application_source,
+      )
 
     if _requires_delivery_estimate_result_capture(profile):
       await _capture_delivery_estimate_wrong_result(page, recorder)
 
-    if _requires_delivery_estimate_expanded_capture(profile):
+    if _requires_delivery_estimate_expanded_capture(profile) or bool(
+      workflow and workflow.delivery_estimate_expanded
+    ):
       await _capture_delivery_estimate_expanded(page, recorder)
+      if _workflow_targets(workflow, DELIVERY_ESTIMATE_EXPANDED_BENCHMARK_STATE_ID):
+        await browser.close()
+        return _write_capture_artifacts(
+          recorder,
+          profile=profile,
+          workflow=workflow,
+          application_source=application_source,
+        )
 
-    if _requires_gift_receipt_enabled_capture(profile):
+    if _requires_gift_receipt_enabled_capture(profile) or bool(
+      workflow and workflow.gift_receipt_enabled
+    ):
       await _capture_gift_receipt_enabled(page, recorder)
+      if _workflow_targets(workflow, GIFT_RECEIPT_ENABLED_BENCHMARK_STATE_ID):
+        await browser.close()
+        return _write_capture_artifacts(
+          recorder,
+          profile=profile,
+          workflow=workflow,
+          application_source=application_source,
+        )
 
-    if _requires_save_cart_active_capture(profile):
+    if _requires_save_cart_active_capture(profile) or bool(
+      workflow and workflow.save_cart_active
+    ):
       await _capture_save_cart_active(page, recorder)
+      if _workflow_targets(workflow, SAVE_CART_ACTIVE_BENCHMARK_STATE_ID):
+        await browser.close()
+        return _write_capture_artifacts(
+          recorder,
+          profile=profile,
+          workflow=workflow,
+          application_source=application_source,
+        )
 
-    if _requires_shipping_information_dialog_capture(profile):
-      await _capture_shipping_information_dialog(page, recorder)
+    if _requires_shipping_information_dialog_capture(profile) or bool(
+      workflow and workflow.shipping_information_dialog
+    ):
+      await _capture_shipping_information_dialog(
+        page,
+        recorder,
+        expected_body_lang=None if workflow else "en",
+      )
+      if _workflow_targets(
+        workflow, SHIPPING_INFORMATION_DIALOG_BENCHMARK_STATE_ID
+      ):
+        await browser.close()
+        return _write_capture_artifacts(
+          recorder,
+          profile=profile,
+          workflow=workflow,
+          application_source=application_source,
+        )
 
-    if _requires_empty_cart_capture(profile):
-      await _capture_empty_cart(page, recorder)
+    if _requires_empty_cart_capture(profile, workflow):
+      empty_cart_is_target = _workflow_targets(
+        workflow, EMPTY_CART_BENCHMARK_STATE_ID)
+      await _capture_empty_cart(
+        page,
+        recorder,
+        restore_for_checkout=not empty_cart_is_target,
+      )
+      if empty_cart_is_target:
+        await browser.close()
+        return _write_capture_artifacts(
+          recorder,
+          profile=profile,
+          workflow=workflow,
+          application_source=application_source,
+        )
 
     continue_to_address_trigger = await _capture_click_trigger(
       page,
@@ -1874,7 +3111,7 @@ async def _run_capture(
       transition_trigger=continue_to_address_trigger,
     )
 
-    invalid_address_scenario = _invalid_address_submit_scenario(profile)
+    invalid_address_scenario = _invalid_address_submit_scenario(profile, workflow)
     if invalid_address_scenario:
       skipped_test_id = str(invalid_address_scenario["empty_test_id"])
       await _fill_values_except(
@@ -1887,6 +3124,17 @@ async def _run_capture(
         recorder,
         scenario=invalid_address_scenario,
       )
+      if (
+        workflow
+        and workflow.scenario_profile in INVALID_ADDRESS_SUBMIT_SCENARIOS
+      ):
+        await browser.close()
+        return _write_capture_artifacts(
+          recorder,
+          profile=profile,
+          workflow=workflow,
+          application_source=application_source,
+        )
       await page.locator(f'[data-testid="{skipped_test_id}"]').fill(
         VALID_ADDRESS_VALUES[skipped_test_id],
       )
@@ -1929,7 +3177,12 @@ async def _run_capture(
         transition_trigger=continue_to_payment_trigger,
       )
       await browser.close()
-      return recorder.write_run_artifacts()
+      return _write_capture_artifacts(
+        recorder,
+        profile=profile,
+        workflow=workflow,
+        application_source=application_source,
+      )
 
     await page.wait_for_url("**/checkout/payment")
     await _assert_payment_workflow_ready(page)
@@ -1951,7 +3204,7 @@ async def _run_capture(
       transition_trigger=continue_to_payment_trigger,
     )
 
-    invalid_payment_scenario = _invalid_payment_submit_scenario(profile)
+    invalid_payment_scenario = _invalid_payment_submit_scenario(profile, workflow)
     if invalid_payment_scenario:
       skipped_test_id = str(invalid_payment_scenario["empty_test_id"])
       await _fill_values_except(
@@ -1964,6 +3217,17 @@ async def _run_capture(
         recorder,
         scenario=invalid_payment_scenario,
       )
+      if (
+        workflow
+        and workflow.scenario_profile in INVALID_PAYMENT_SUBMIT_SCENARIOS
+      ):
+        await browser.close()
+        return _write_capture_artifacts(
+          recorder,
+          profile=profile,
+          workflow=workflow,
+          application_source=application_source,
+        )
       await page.locator(f'[data-testid="{skipped_test_id}"]').fill(
         VALID_PAYMENT_VALUES[skipped_test_id],
       )
@@ -1977,7 +3241,7 @@ async def _run_capture(
     await page.locator('[data-testid="continue-to-review"]').click()
     await page.wait_for_url("**/checkout/review")
     await _assert_review_workflow_ready(page)
-    if _requires_two_item_review(profile):
+    if _requires_two_item_review(profile, workflow):
       await _assert_two_item_review_ready(page)
     if should_assert_clean_baseline:
       await _assert_review_clean_baseline(page)
@@ -2003,10 +3267,16 @@ async def _run_capture(
         recorder,
         base_url=base_url,
         profile=profile,
+        workflow=workflow,
       )
 
     await browser.close()
-    return recorder.write_run_artifacts()
+    return _write_capture_artifacts(
+      recorder,
+      profile=profile,
+      workflow=workflow,
+      application_source=application_source,
+    )
 
 
 def _profile_slug(profile: str | None) -> str:
@@ -2015,9 +3285,15 @@ def _profile_slug(profile: str | None) -> str:
   return "".join(character if character.isalnum() else "_" for character in profile).strip("_")
 
 
-def _default_run_dir(profile: str | None) -> Path:
+def _default_run_dir(
+  profile: str | None,
+  workflow_id: str | None = None,
+) -> Path:
   timestamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
-  return DEFAULT_RUNS_ROOT / _profile_slug(profile) / f"run_{timestamp}"
+  run_group = _profile_slug(profile)
+  if workflow_id:
+    run_group = f"{run_group}__{_profile_slug(workflow_id)}"
+  return DEFAULT_RUNS_ROOT / run_group / f"run_{timestamp}"
 
 
 def _parse_args() -> argparse.Namespace:
@@ -2030,6 +3306,25 @@ def _parse_args() -> argparse.Namespace:
     help=(
       "Checkout benchmark profile to inject. Omit for no profile. "
       f"The explicit clean profile is {CLEAN_PROFILE!r}."
+    ),
+  )
+  parser.add_argument(
+    "--workflow",
+    choices=sorted(TARGETED_CLEAN_WORKFLOWS),
+    default=None,
+    help=(
+      "Optional reviewed browser interaction workflow. Explicit workflows require "
+      f"--profile {CLEAN_PROFILE} and never change the injected application profile."
+    ),
+  )
+  parser.add_argument(
+    "--source-root",
+    type=Path,
+    default=None,
+    help=(
+      "Repository root containing the Checkout application to build and serve. "
+      "The runner continues to execute from the tooling checkout. Omit to use "
+      "the Checkout application adjacent to this runner."
     ),
   )
   parser.add_argument(
@@ -2057,24 +3352,43 @@ def _parse_args() -> argparse.Namespace:
 
 def main() -> int:
   args = _parse_args()
-  run_dir = args.run_dir or _default_run_dir(args.profile)
+  workflow = _resolve_interaction_workflow(args.profile, args.workflow)
+  application_source = _resolve_application_source(
+    args.source_root,
+    workflow_requested=workflow is not None,
+  )
+  run_dir = args.run_dir or _default_run_dir(args.profile, args.workflow)
 
   if not args.skip_build:
-    _build_app()
+    _build_app(checkout_dir=application_source.checkout_dir)
+    _assert_application_source_unchanged(application_source)
 
   capture_controlled_support_destination = (
     args.capture_controlled_support_destination
     or _requires_controlled_support_destination_capture(args.profile)
+    or bool(workflow and workflow.controlled_support_destination)
   )
   support_server: subprocess.Popen[str] | None = None
   if capture_controlled_support_destination:
-    support_server = _start_controlled_support_server()
-    _wait_for_url(CONTROLLED_SUPPORT_RETURNS_URL, timeout_seconds=20)
+    support_server = _start_controlled_support_server(
+      public_dir=application_source.public_dir,
+    )
+    support_capture_spec = _controlled_support_capture_spec(
+      args.profile,
+      workflow,
+    )
+    _wait_for_url(
+      support_capture_spec["destination_url"],
+      timeout_seconds=20,
+    )
 
   preview: subprocess.Popen[str] | None = None
   try:
     port = _find_free_port()
-    preview = _start_vite_preview(port=port)
+    preview = _start_vite_preview(
+      port=port,
+      checkout_dir=application_source.checkout_dir,
+    )
     base_url = f"http://127.0.0.1:{port}"
     _wait_for_url(f"{base_url}/products", timeout_seconds=20)
     manifest = asyncio.run(
@@ -2082,6 +3396,8 @@ def main() -> int:
         base_url=base_url,
         run_dir=run_dir,
         profile=args.profile,
+        workflow_id=args.workflow,
+        application_source=application_source,
         capture_controlled_support_destination=capture_controlled_support_destination,
       )
     )
@@ -2090,6 +3406,7 @@ def main() -> int:
       _stop_process(preview)
     if support_server is not None:
       _stop_process(support_server)
+    _assert_application_source_unchanged(application_source)
 
   print(json.dumps(manifest, ensure_ascii=False, indent=2))
   return 0

@@ -25,10 +25,11 @@ export const BOOKING_EFFECTS = Object.freeze([
     value: "Change appointment",
   }),
   Object.freeze({
+    // Keep the original internal seed key for the stable bs-sem-115 identity.
     seedId: BOOKING_BENCHMARK_SEEDS.reviewChangeAppointmentActivationServices,
-    subjectId: BOOKING_SUBJECTS.review.changeAppointment.id,
+    subjectId: BOOKING_SUBJECTS.review.changeService.id,
     property: "activationTargetRoute",
-    value: "/services",
+    value: "/schedule",
   }),
   Object.freeze({
     seedId: BOOKING_BENCHMARK_SEEDS.consultationServiceNameRepairAssessment,
@@ -46,6 +47,7 @@ export const BOOKING_EFFECTS = Object.freeze([
     seedId: BOOKING_BENCHMARK_SEEDS.reviewServiceHeadingDateAndTime,
     subjectId: BOOKING_SUBJECTS.review.serviceHeading.id,
     property: "text",
+    validationTargetDomPathOverride: "id:review-service-heading>#text[0]",
     value: "Date and time",
   }),
   Object.freeze({
@@ -53,6 +55,55 @@ export const BOOKING_EFFECTS = Object.freeze([
     subjectId: BOOKING_SUBJECTS.details.phone.id,
     property: "validationMessage",
     value: "Choose a date and available time before entering booking details.",
+  }),
+  Object.freeze({
+    seedId: BOOKING_BENCHMARK_SEEDS.reviewCancellationLinkHrefRescheduling,
+    subjectId: BOOKING_SUBJECTS.review.cancellationLink.id,
+    property: "href",
+    value: "/help#rescheduling",
+  }),
+  Object.freeze({
+    seedId:
+      BOOKING_BENCHMARK_SEEDS.reviewChangeServiceAccessibleNameCancellation,
+    subjectId: BOOKING_SUBJECTS.review.changeService.id,
+    property: "accessibleName",
+    value: "Change service and cancel booking",
+  }),
+  Object.freeze({
+    seedId: BOOKING_BENCHMARK_SEEDS.confirmationDirectionsTextContactClinic,
+    subjectId: BOOKING_SUBJECTS.confirmation.directionsLink.id,
+    property: "text",
+    value: "Contact clinic",
+  }),
+  Object.freeze({
+    seedId: BOOKING_BENCHMARK_SEEDS.detailsContinueAccessibleNameConfirmsNow,
+    subjectId: BOOKING_SUBJECTS.details.continueButton.id,
+    property: "accessibleName",
+    value: "Continue to review; this action also confirms the booking now",
+  }),
+  Object.freeze({
+    seedId: BOOKING_BENCHMARK_SEEDS.reviewConfirmActivationDetails,
+    subjectId: BOOKING_SUBJECTS.review.confirmButton.id,
+    property: "activationTargetRoute",
+    value: "/details",
+  }),
+  Object.freeze({
+    seedId: BOOKING_BENCHMARK_SEEDS.confirmationBookAnotherTextViewAppointment,
+    subjectId: BOOKING_SUBJECTS.confirmation.bookAnother.id,
+    property: "text",
+    value: "View appointment",
+  }),
+  Object.freeze({
+    seedId: BOOKING_BENCHMARK_SEEDS.servicesContinueTextDetails,
+    subjectId: BOOKING_SUBJECTS.services.continueButton.id,
+    property: "text",
+    value: "Continue to details",
+  }),
+  Object.freeze({
+    seedId: BOOKING_BENCHMARK_SEEDS.scheduleContinueTextConfirmBooking,
+    subjectId: BOOKING_SUBJECTS.schedule.continueButton.id,
+    property: "text",
+    value: "Confirm booking",
   }),
   Object.freeze({
     seedId: BOOKING_BENCHMARK_SEEDS.appointmentDateLabelTextAppointmentTime,
@@ -73,10 +124,48 @@ export const BOOKING_EFFECTS = Object.freeze([
     value: "Phone",
   }),
   Object.freeze({
+    seedId: BOOKING_BENCHMARK_SEEDS.servicesPageHeadingCustomerDetails,
+    subjectId: BOOKING_SUBJECTS.page.services.id,
+    property: "text",
+    value: "Enter customer details",
+  }),
+  Object.freeze({
+    seedId: BOOKING_BENCHMARK_SEEDS.slotListHeadingJune18,
+    subjectId: BOOKING_SUBJECTS.schedule.slotList.id,
+    property: "text",
+    value: "Available times for June 18, 2026",
+  }),
+  Object.freeze({
+    seedId: BOOKING_BENCHMARK_SEEDS.reviewHeadingConfirmed,
+    subjectId: BOOKING_SUBJECTS.review.heading.id,
+    property: "text",
+    validationTargetDomPathOverride: "id:review-heading>#text[0]",
+    value: "Your appointment is confirmed",
+  }),
+  Object.freeze({
+    seedId: BOOKING_BENCHMARK_SEEDS.directionsHeadingEmailAndPhone,
+    subjectId: BOOKING_SUBJECTS.help.directionsHeading.id,
+    property: "text",
+    validationTargetDomPathOverride: "id:directions>h2[0]>#text[0]",
+    value: "Email and phone",
+  }),
+  Object.freeze({
     seedId: BOOKING_BENCHMARK_SEEDS.slot1300AriaPressedTrue,
     subjectId: BOOKING_SUBJECTS.schedule.slot1300.id,
     property: "ariaPressed",
     value: true,
+  }),
+  Object.freeze({
+    seedId: BOOKING_BENCHMARK_SEEDS.scheduleProgressAriaCurrentFalse,
+    subjectId: BOOKING_SUBJECTS.progress.schedule.id,
+    property: "ariaCurrent",
+    value: "false",
+  }),
+  Object.freeze({
+    seedId: BOOKING_BENCHMARK_SEEDS.confirmationProgressAriaCurrentStep,
+    subjectId: BOOKING_SUBJECTS.progress.confirmation.id,
+    property: "ariaCurrent",
+    value: "step",
   }),
   Object.freeze({
     seedId: BOOKING_BENCHMARK_SEEDS.fullNameValidationMessageEmailRequired,
@@ -97,16 +186,73 @@ export const BOOKING_EFFECTS = Object.freeze([
     value: "Phone is optional.",
   }),
   Object.freeze({
-    seedId: BOOKING_BENCHMARK_SEEDS.emailAutocompleteTel,
-    subjectId: BOOKING_SUBJECTS.details.email.id,
-    property: "autocomplete",
-    value: "tel",
+    seedId: BOOKING_BENCHMARK_SEEDS.generalNavigationAccessibleNameBookingProgress,
+    subjectId: BOOKING_SUBJECTS.navigation.general.id,
+    property: "accessibleName",
+    value: "Booking progress",
   }),
   Object.freeze({
-    seedId: BOOKING_BENCHMARK_SEEDS.phoneAutocompleteEmail,
+    seedId: BOOKING_BENCHMARK_SEEDS.progressNavigationAccessibleNameHelpPolicies,
+    subjectId: BOOKING_SUBJECTS.progress.navigation.id,
+    property: "accessibleName",
+    value: "Help & policies",
+  }),
+  Object.freeze({
+    seedId:
+      BOOKING_BENCHMARK_SEEDS.serviceSelectionAccessibleNameCurrentBookingSummary,
+    subjectId: BOOKING_SUBJECTS.services.region.id,
+    property: "accessibleName",
+    value: "Current booking summary",
+  }),
+  Object.freeze({
+    seedId: BOOKING_BENCHMARK_SEEDS.reviewSummaryAccessibleNameCustomerDetails,
+    subjectId: BOOKING_SUBJECTS.review.summaryAside.id,
+    property: "accessibleName",
+    value: "Customer details",
+  }),
+  Object.freeze({
+    seedId:
+      BOOKING_BENCHMARK_SEEDS
+        .confirmationProviderAccessibleNameCustomerContactDetails,
+    subjectId: BOOKING_SUBJECTS.confirmation.provider.id,
+    property: "accessibleName",
+    value: "Customer contact details",
+  }),
+  Object.freeze({
+    seedId: BOOKING_BENCHMARK_SEEDS.detailsDocumentTitleHelpPolicies,
+    subjectId: BOOKING_SUBJECTS.page.details.id,
+    property: "documentTitle",
+    value: "Help & policies | Booking Scheduler Benchmark",
+  }),
+  Object.freeze({
+    seedId: BOOKING_BENCHMARK_SEEDS.reviewDocumentTitleBookingConfirmed,
+    subjectId: BOOKING_SUBJECTS.page.review.id,
+    property: "documentTitle",
+    value: "Booking confirmed | Booking Scheduler Benchmark",
+  }),
+  Object.freeze({
+    seedId: BOOKING_BENCHMARK_SEEDS.confirmationDocumentTitleConfirmBooking,
+    subjectId: BOOKING_SUBJECTS.page.confirmation.id,
+    property: "documentTitle",
+    value: "Confirm booking | Booking Scheduler Benchmark",
+  }),
+  Object.freeze({
+    seedId: BOOKING_BENCHMARK_SEEDS.helpDocumentTitleScheduleAppointment,
+    subjectId: BOOKING_SUBJECTS.page.help.id,
+    property: "documentTitle",
+    value: "Schedule appointment | Booking Scheduler Benchmark",
+  }),
+  Object.freeze({
+    seedId: BOOKING_BENCHMARK_SEEDS.emailAutocompleteUsername,
+    subjectId: BOOKING_SUBJECTS.details.email.id,
+    property: "autocomplete",
+    value: "username",
+  }),
+  Object.freeze({
+    seedId: BOOKING_BENCHMARK_SEEDS.phoneAutocompleteFaxTel,
     subjectId: BOOKING_SUBJECTS.details.phone.id,
     property: "autocomplete",
-    value: "email",
+    value: "fax tel",
   }),
   Object.freeze({
     seedId: BOOKING_BENCHMARK_SEEDS.fullNameAutocompleteOrganizationTitle,
@@ -148,24 +294,28 @@ export const BOOKING_EFFECTS = Object.freeze([
     seedId: BOOKING_BENCHMARK_SEEDS.helpPageLangGerman,
     subjectId: BOOKING_SUBJECTS.page.help.id,
     property: "lang",
+    validationTargetDomPathOverride: "document>html[0]",
     value: "de",
   }),
   Object.freeze({
     seedId: BOOKING_BENCHMARK_SEEDS.confirmationPageLangSpanish,
     subjectId: BOOKING_SUBJECTS.page.confirmation.id,
     property: "lang",
+    validationTargetDomPathOverride: "document>html[0]",
     value: "es",
   }),
   Object.freeze({
     seedId: BOOKING_BENCHMARK_SEEDS.detailsPageLangGerman,
     subjectId: BOOKING_SUBJECTS.page.details.id,
     property: "lang",
+    validationTargetDomPathOverride: "document>html[0]",
     value: "de",
   }),
   Object.freeze({
     seedId: BOOKING_BENCHMARK_SEEDS.reviewPageLangFrench,
     subjectId: BOOKING_SUBJECTS.page.review.id,
     property: "lang",
+    validationTargetDomPathOverride: "document>html[0]",
     value: "fr",
   }),
 ]);

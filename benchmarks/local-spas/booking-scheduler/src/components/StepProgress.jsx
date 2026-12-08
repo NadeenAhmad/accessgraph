@@ -1,3 +1,5 @@
+import { getBookingEffect } from "../benchmark/effects.js";
+import { BOOKING_SUBJECTS } from "../benchmark/subjects.js";
 import { BOOKING_ROUTES } from "../utils/routes.js";
 import { WorkflowLink } from "./WorkflowLink.jsx";
 
@@ -30,15 +32,23 @@ const BOOKING_STEPS = [
 ];
 
 export function StepProgress({
+  benchmarkEffects = {},
   currentStep,
   stepStates,
   onNavigate,
   allowNavigation = true,
 }) {
+  const accessibleName = getBookingEffect(
+    benchmarkEffects,
+    BOOKING_SUBJECTS.progress.navigation.id,
+    "accessibleName",
+    "Booking progress",
+  );
+
   return (
     <nav
       className="step-progress"
-      aria-label="Booking progress"
+      aria-label={accessibleName}
       data-testid="booking-progress"
     >
       <h2>Booking progress</h2>
@@ -50,12 +60,18 @@ export function StepProgress({
           const isReachable =
             allowNavigation &&
             (stepState === "completed" || stepState === "available");
+          const ariaCurrent = getBookingEffect(
+            benchmarkEffects,
+            BOOKING_SUBJECTS.progress[step.id].id,
+            "ariaCurrent",
+            isCurrent ? "step" : undefined,
+          );
 
           return (
             <li
               key={step.id}
               className={`progress-step is-${stepState}`}
-              aria-current={isCurrent ? "step" : undefined}
+              aria-current={ariaCurrent}
               data-state={stepState}
               data-testid={`booking-progress-${step.id}`}
             >

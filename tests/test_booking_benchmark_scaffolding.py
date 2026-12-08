@@ -20,9 +20,13 @@ def test_booking_subject_catalogue_is_unique_and_app_local():
   assert runtime["subjectCount"] == runtime["uniqueSubjectCount"]
   assert runtime["allSubjectsBookingLocal"] is True
   assert runtime["subjectLookups"] == {
+    "confirmationProvider": "booking.confirmation.provider",
     "detailsEmail": "booking.details.email",
+    "generalNavigation": "booking.navigation.general",
     "reviewCancellation": "booking.review.cancellationLink",
     "reviewServiceHeading": "booking.review.serviceHeading",
+    "reviewSummaryAside": "booking.review.summaryAside",
+    "serviceRegion": "booking.services.region",
     "helpCancellationPolicy": "booking.help.cancellationPolicy",
     "helpPreparationInstructions": "booking.help.preparationInstructions",
     "helpArrivalInstructions": "booking.help.arrivalInstructions",
@@ -45,13 +49,36 @@ def test_booking_production_catalogues_contain_implemented_profiles():
       "booking-bs-sem-117",
       "booking-bs-sem-118",
       "booking-bs-sem-119",
+      "booking-bs-sem-120",
+      "booking-bs-sem-121",
+      "booking-bs-sem-122",
+      "booking-bs-sem-123",
+      "booking-bs-sem-124",
+      "booking-bs-sem-125",
+      "booking-bs-sem-126",
+      "booking-bs-sem-127",
       "booking-bs-sem-128",
       "booking-bs-sem-129",
       "booking-bs-sem-130",
+      "booking-bs-sem-131",
+      "booking-bs-sem-132",
+      "booking-bs-sem-133",
+      "booking-bs-sem-134",
       "booking-bs-sem-135",
+      "booking-bs-sem-136",
+      "booking-bs-sem-137",
       "booking-bs-sem-138",
       "booking-bs-sem-139",
       "booking-bs-sem-140",
+      "booking-bs-sem-141",
+      "booking-bs-sem-142",
+      "booking-bs-sem-143",
+      "booking-bs-sem-144",
+      "booking-bs-sem-145",
+      "booking-bs-sem-147",
+      "booking-bs-sem-148",
+      "booking-bs-sem-149",
+      "booking-bs-sem-150",
       "booking-bs-sem-151",
       "booking-bs-sem-152",
       "booking-bs-sem-153",
@@ -66,10 +93,10 @@ def test_booking_production_catalogues_contain_implemented_profiles():
       "booking-bs-sem-162",
     ],
     "cleanProfile": "booking-clean",
-    "effectCount": 27,
-    "mutationProfileCount": 27,
-    "profileCount": 28,
-    "seedCount": 27,
+    "effectCount": 50,
+    "mutationProfileCount": 50,
+    "profileCount": 51,
+    "seedCount": 50,
   }
 
 
@@ -123,13 +150,13 @@ def test_booking_bs_sem_114_profile_targets_only_change_service_text():
   }
 
 
-def test_booking_bs_sem_115_profile_targets_only_change_appointment_activation():
+def test_booking_bs_sem_115_profile_targets_only_change_service_activation():
   runtime = _scaffolding_runtime()
 
   assert runtime["bsSem115"] == {
     "effects": {
-      "booking.review.changeAppointment": {
-        "activationTargetRoute": "/services",
+      "booking.review.changeService": {
+        "activationTargetRoute": "/schedule",
       },
     },
     "seedIds": ["bs-sem-115"],
@@ -190,6 +217,112 @@ def test_booking_bs_sem_119_profile_targets_only_phone_validation_message():
   }
 
 
+def test_booking_bs_sem_120_profile_targets_only_cancellation_link_href():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem120"] == {
+    "effects": {
+      "booking.review.cancellationLink": {
+        "href": "/help#rescheduling",
+      },
+    },
+    "seedIds": ["bs-sem-120"],
+  }
+
+
+def test_booking_bs_sem_121_profile_targets_only_change_service_accessible_name():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem121"] == {
+    "effects": {
+      "booking.review.changeService": {
+        "accessibleName": "Change service and cancel booking",
+      },
+    },
+    "seedIds": ["bs-sem-121"],
+  }
+
+
+def test_booking_bs_sem_122_profile_targets_only_directions_link_text():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem122"] == {
+    "effects": {
+      "booking.confirmation.directionsLink": {
+        "text": "Contact clinic",
+      },
+    },
+    "seedIds": ["bs-sem-122"],
+  }
+
+
+def test_booking_bs_sem_123_profile_targets_only_details_submit_accessible_name():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem123"] == {
+    "effects": {
+      "booking.details.continueButton": {
+        "accessibleName": (
+          "Continue to review; this action also confirms the booking now"
+        ),
+      },
+    },
+    "seedIds": ["bs-sem-123"],
+  }
+
+
+def test_booking_bs_sem_124_profile_targets_only_review_confirm_activation():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem124"] == {
+    "effects": {
+      "booking.review.confirmButton": {
+        "activationTargetRoute": "/details",
+      },
+    },
+    "seedIds": ["bs-sem-124"],
+  }
+
+
+def test_booking_bs_sem_125_profile_targets_only_completion_button_text():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem125"] == {
+    "effects": {
+      "booking.confirmation.bookAnother": {
+        "text": "View appointment",
+      },
+    },
+    "seedIds": ["bs-sem-125"],
+  }
+
+
+def test_booking_bs_sem_126_profile_targets_only_services_continue_text():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem126"] == {
+    "effects": {
+      "booking.services.continueButton": {
+        "text": "Continue to details",
+      },
+    },
+    "seedIds": ["bs-sem-126"],
+  }
+
+
+def test_booking_bs_sem_127_profile_targets_only_schedule_continue_text():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem127"] == {
+    "effects": {
+      "booking.schedule.continueButton": {
+        "text": "Confirm booking",
+      },
+    },
+    "seedIds": ["bs-sem-127"],
+  }
+
+
 def test_booking_bs_sem_128_profile_targets_only_appointment_date_label_text():
   runtime = _scaffolding_runtime()
 
@@ -229,6 +362,58 @@ def test_booking_bs_sem_130_profile_targets_only_accessibility_needs_label_text(
   }
 
 
+def test_booking_bs_sem_131_profile_targets_only_services_page_heading_text():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem131"] == {
+    "effects": {
+      "booking.page.services": {
+        "text": "Enter customer details",
+      },
+    },
+    "seedIds": ["bs-sem-131"],
+  }
+
+
+def test_booking_bs_sem_132_profile_targets_only_slot_list_heading_text():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem132"] == {
+    "effects": {
+      "booking.schedule.slotList": {
+        "text": "Available times for June 18, 2026",
+      },
+    },
+    "seedIds": ["bs-sem-132"],
+  }
+
+
+def test_booking_bs_sem_133_profile_targets_only_review_heading_text():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem133"] == {
+    "effects": {
+      "booking.review.heading": {
+        "text": "Your appointment is confirmed",
+      },
+    },
+    "seedIds": ["bs-sem-133"],
+  }
+
+
+def test_booking_bs_sem_134_profile_targets_only_directions_heading_text():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem134"] == {
+    "effects": {
+      "booking.help.directionsHeading": {
+        "text": "Email and phone",
+      },
+    },
+    "seedIds": ["bs-sem-134"],
+  }
+
+
 def test_booking_bs_sem_135_profile_targets_only_1300_pressed_state():
   runtime = _scaffolding_runtime()
 
@@ -239,6 +424,32 @@ def test_booking_bs_sem_135_profile_targets_only_1300_pressed_state():
       },
     },
     "seedIds": ["bs-sem-135"],
+  }
+
+
+def test_booking_bs_sem_136_profile_targets_only_schedule_current_state():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem136"] == {
+    "effects": {
+      "booking.progress.schedule": {
+        "ariaCurrent": "false",
+      },
+    },
+    "seedIds": ["bs-sem-136"],
+  }
+
+
+def test_booking_bs_sem_137_profile_targets_only_confirmation_current_state():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem137"] == {
+    "effects": {
+      "booking.progress.confirmation": {
+        "ariaCurrent": "step",
+      },
+    },
+    "seedIds": ["bs-sem-137"],
   }
 
 
@@ -281,13 +492,132 @@ def test_booking_bs_sem_140_profile_targets_only_phone_validation_message():
   }
 
 
+def test_booking_bs_sem_141_profile_targets_only_general_navigation_name():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem141"] == {
+    "effects": {
+      "booking.navigation.general": {
+        "accessibleName": "Booking progress",
+      },
+    },
+    "seedIds": ["bs-sem-141"],
+  }
+
+
+def test_booking_bs_sem_142_profile_targets_only_progress_navigation_name():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem142"] == {
+    "effects": {
+      "booking.progress.navigation": {
+        "accessibleName": "Help & policies",
+      },
+    },
+    "seedIds": ["bs-sem-142"],
+  }
+
+
+def test_booking_bs_sem_143_profile_targets_only_service_region_name():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem143"] == {
+    "effects": {
+      "booking.services.region": {
+        "accessibleName": "Current booking summary",
+      },
+    },
+    "seedIds": ["bs-sem-143"],
+  }
+
+
+def test_booking_bs_sem_144_profile_targets_only_review_summary_name():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem144"] == {
+    "effects": {
+      "booking.review.summaryAside": {
+        "accessibleName": "Customer details",
+      },
+    },
+    "seedIds": ["bs-sem-144"],
+  }
+
+
+def test_booking_bs_sem_145_profile_targets_only_confirmation_provider_name():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem145"] == {
+    "effects": {
+      "booking.confirmation.provider": {
+        "accessibleName": "Customer contact details",
+      },
+    },
+    "seedIds": ["bs-sem-145"],
+  }
+
+
+def test_booking_bs_sem_147_profile_targets_only_details_document_title():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem147"] == {
+    "effects": {
+      "booking.page.details": {
+        "documentTitle": "Help & policies | Booking Scheduler Benchmark",
+      },
+    },
+    "seedIds": ["bs-sem-147"],
+  }
+
+
+def test_booking_bs_sem_148_profile_targets_only_review_document_title():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem148"] == {
+    "effects": {
+      "booking.page.review": {
+        "documentTitle": "Booking confirmed | Booking Scheduler Benchmark",
+      },
+    },
+    "seedIds": ["bs-sem-148"],
+  }
+
+
+def test_booking_bs_sem_149_profile_targets_only_confirmation_document_title():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem149"] == {
+    "effects": {
+      "booking.page.confirmation": {
+        "documentTitle": "Confirm booking | Booking Scheduler Benchmark",
+      },
+    },
+    "seedIds": ["bs-sem-149"],
+  }
+
+
+def test_booking_bs_sem_150_profile_targets_only_help_document_title():
+  runtime = _scaffolding_runtime()
+
+  assert runtime["bsSem150"] == {
+    "effects": {
+      "booking.page.help": {
+        "documentTitle": (
+          "Schedule appointment | Booking Scheduler Benchmark"
+        ),
+      },
+    },
+    "seedIds": ["bs-sem-150"],
+  }
+
+
 def test_booking_bs_sem_151_profile_targets_only_email_autocomplete():
   runtime = _scaffolding_runtime()
 
   assert runtime["bsSem151"] == {
     "effects": {
       "booking.details.email": {
-        "autocomplete": "tel",
+        "autocomplete": "username",
       },
     },
     "seedIds": ["bs-sem-151"],
@@ -300,7 +630,7 @@ def test_booking_bs_sem_152_profile_targets_only_phone_autocomplete():
   assert runtime["bsSem152"] == {
     "effects": {
       "booking.details.phone": {
-        "autocomplete": "email",
+        "autocomplete": "fax tel",
       },
     },
     "seedIds": ["bs-sem-152"],
@@ -594,13 +924,36 @@ def _scaffolding_runtime() -> dict[str, object]:
       BOOKING_BS_SEM_117_PROFILE,
       BOOKING_BS_SEM_118_PROFILE,
       BOOKING_BS_SEM_119_PROFILE,
+      BOOKING_BS_SEM_120_PROFILE,
+      BOOKING_BS_SEM_121_PROFILE,
+      BOOKING_BS_SEM_122_PROFILE,
+      BOOKING_BS_SEM_123_PROFILE,
+      BOOKING_BS_SEM_124_PROFILE,
+      BOOKING_BS_SEM_125_PROFILE,
+      BOOKING_BS_SEM_126_PROFILE,
+      BOOKING_BS_SEM_127_PROFILE,
       BOOKING_BS_SEM_128_PROFILE,
       BOOKING_BS_SEM_129_PROFILE,
       BOOKING_BS_SEM_130_PROFILE,
+      BOOKING_BS_SEM_131_PROFILE,
+      BOOKING_BS_SEM_132_PROFILE,
+      BOOKING_BS_SEM_133_PROFILE,
+      BOOKING_BS_SEM_134_PROFILE,
       BOOKING_BS_SEM_135_PROFILE,
+      BOOKING_BS_SEM_136_PROFILE,
+      BOOKING_BS_SEM_137_PROFILE,
       BOOKING_BS_SEM_138_PROFILE,
       BOOKING_BS_SEM_139_PROFILE,
       BOOKING_BS_SEM_140_PROFILE,
+      BOOKING_BS_SEM_141_PROFILE,
+      BOOKING_BS_SEM_142_PROFILE,
+      BOOKING_BS_SEM_143_PROFILE,
+      BOOKING_BS_SEM_144_PROFILE,
+      BOOKING_BS_SEM_145_PROFILE,
+      BOOKING_BS_SEM_147_PROFILE,
+      BOOKING_BS_SEM_148_PROFILE,
+      BOOKING_BS_SEM_149_PROFILE,
+      BOOKING_BS_SEM_150_PROFILE,
       BOOKING_BS_SEM_151_PROFILE,
       BOOKING_BS_SEM_152_PROFILE,
       BOOKING_BS_SEM_153_PROFILE,
@@ -730,11 +1083,19 @@ def _scaffolding_runtime() -> dict[str, object]:
         subject.id.startsWith("booking.")
       ),
       subjectLookups: {
+        confirmationProvider:
+          getBookingSubjectByTestId("confirmation-provider-summary")?.id ?? null,
         detailsEmail: getBookingSubject("booking.details.email")?.id ?? null,
+        generalNavigation:
+          getBookingSubjectByTestId("general-navigation")?.id ?? null,
         reviewCancellation:
           getBookingSubject("booking.review.cancellationLink")?.id ?? null,
         reviewServiceHeading:
           getBookingSubject("booking.review.serviceHeading")?.id ?? null,
+        reviewSummaryAside:
+          getBookingSubjectByTestId("review-booking-summary-aside")?.id ?? null,
+        serviceRegion:
+          getBookingSubjectByTestId("service-selection-region")?.id ?? null,
         helpCancellationPolicy:
           getBookingSubject("booking.help.cancellationPolicy")?.id ?? null,
         helpPreparationInstructions:
@@ -757,13 +1118,36 @@ def _scaffolding_runtime() -> dict[str, object]:
           BOOKING_BS_SEM_117_PROFILE,
           BOOKING_BS_SEM_118_PROFILE,
           BOOKING_BS_SEM_119_PROFILE,
+          BOOKING_BS_SEM_120_PROFILE,
+          BOOKING_BS_SEM_121_PROFILE,
+          BOOKING_BS_SEM_122_PROFILE,
+          BOOKING_BS_SEM_123_PROFILE,
+          BOOKING_BS_SEM_124_PROFILE,
+          BOOKING_BS_SEM_125_PROFILE,
+          BOOKING_BS_SEM_126_PROFILE,
+          BOOKING_BS_SEM_127_PROFILE,
           BOOKING_BS_SEM_128_PROFILE,
           BOOKING_BS_SEM_129_PROFILE,
           BOOKING_BS_SEM_130_PROFILE,
+          BOOKING_BS_SEM_131_PROFILE,
+          BOOKING_BS_SEM_132_PROFILE,
+          BOOKING_BS_SEM_133_PROFILE,
+          BOOKING_BS_SEM_134_PROFILE,
           BOOKING_BS_SEM_135_PROFILE,
+          BOOKING_BS_SEM_136_PROFILE,
+          BOOKING_BS_SEM_137_PROFILE,
           BOOKING_BS_SEM_138_PROFILE,
           BOOKING_BS_SEM_139_PROFILE,
           BOOKING_BS_SEM_140_PROFILE,
+          BOOKING_BS_SEM_141_PROFILE,
+          BOOKING_BS_SEM_142_PROFILE,
+          BOOKING_BS_SEM_143_PROFILE,
+          BOOKING_BS_SEM_144_PROFILE,
+          BOOKING_BS_SEM_145_PROFILE,
+          BOOKING_BS_SEM_147_PROFILE,
+          BOOKING_BS_SEM_148_PROFILE,
+          BOOKING_BS_SEM_149_PROFILE,
+          BOOKING_BS_SEM_150_PROFILE,
           BOOKING_BS_SEM_151_PROFILE,
           BOOKING_BS_SEM_152_PROFILE,
           BOOKING_BS_SEM_153_PROFILE,
@@ -793,13 +1177,36 @@ def _scaffolding_runtime() -> dict[str, object]:
       bsSem117: resolveProduction(BOOKING_BS_SEM_117_PROFILE),
       bsSem118: resolveProduction(BOOKING_BS_SEM_118_PROFILE),
       bsSem119: resolveProduction(BOOKING_BS_SEM_119_PROFILE),
+      bsSem120: resolveProduction(BOOKING_BS_SEM_120_PROFILE),
+      bsSem121: resolveProduction(BOOKING_BS_SEM_121_PROFILE),
+      bsSem122: resolveProduction(BOOKING_BS_SEM_122_PROFILE),
+      bsSem123: resolveProduction(BOOKING_BS_SEM_123_PROFILE),
+      bsSem124: resolveProduction(BOOKING_BS_SEM_124_PROFILE),
+      bsSem125: resolveProduction(BOOKING_BS_SEM_125_PROFILE),
+      bsSem126: resolveProduction(BOOKING_BS_SEM_126_PROFILE),
+      bsSem127: resolveProduction(BOOKING_BS_SEM_127_PROFILE),
       bsSem128: resolveProduction(BOOKING_BS_SEM_128_PROFILE),
       bsSem129: resolveProduction(BOOKING_BS_SEM_129_PROFILE),
       bsSem130: resolveProduction(BOOKING_BS_SEM_130_PROFILE),
+      bsSem131: resolveProduction(BOOKING_BS_SEM_131_PROFILE),
+      bsSem132: resolveProduction(BOOKING_BS_SEM_132_PROFILE),
+      bsSem133: resolveProduction(BOOKING_BS_SEM_133_PROFILE),
+      bsSem134: resolveProduction(BOOKING_BS_SEM_134_PROFILE),
       bsSem135: resolveProduction(BOOKING_BS_SEM_135_PROFILE),
+      bsSem136: resolveProduction(BOOKING_BS_SEM_136_PROFILE),
+      bsSem137: resolveProduction(BOOKING_BS_SEM_137_PROFILE),
       bsSem138: resolveProduction(BOOKING_BS_SEM_138_PROFILE),
       bsSem139: resolveProduction(BOOKING_BS_SEM_139_PROFILE),
       bsSem140: resolveProduction(BOOKING_BS_SEM_140_PROFILE),
+      bsSem141: resolveProduction(BOOKING_BS_SEM_141_PROFILE),
+      bsSem142: resolveProduction(BOOKING_BS_SEM_142_PROFILE),
+      bsSem143: resolveProduction(BOOKING_BS_SEM_143_PROFILE),
+      bsSem144: resolveProduction(BOOKING_BS_SEM_144_PROFILE),
+      bsSem145: resolveProduction(BOOKING_BS_SEM_145_PROFILE),
+      bsSem147: resolveProduction(BOOKING_BS_SEM_147_PROFILE),
+      bsSem148: resolveProduction(BOOKING_BS_SEM_148_PROFILE),
+      bsSem149: resolveProduction(BOOKING_BS_SEM_149_PROFILE),
+      bsSem150: resolveProduction(BOOKING_BS_SEM_150_PROFILE),
       bsSem151: resolveProduction(BOOKING_BS_SEM_151_PROFILE),
       bsSem152: resolveProduction(BOOKING_BS_SEM_152_PROFILE),
       bsSem153: resolveProduction(BOOKING_BS_SEM_153_PROFILE),
