@@ -1,0 +1,354 @@
+:root {
+  --ink: #1b2430;
+  --muted: #4a5563;
+  --brand: #0b5c4a;
+  --brand-dark: #08453a;
+  --line: #c9d1da;
+  --surface: #ffffff;
+  --page: #f3f6f8;
+  --error: #b42318;
+  --success: #116b2f;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--ink);
+  background: var(--page);
+  line-height: 1.5;
+}
+
+body {
+  margin: 0;
+  background: var(--page);
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  background: var(--surface);
+  padding: 0.5rem;
+}
+
+.app-header {
+  background: var(--brand);
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.app-header a {
+  color: #fff;
+}
+
+.brand {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1.25rem;
+}
+
+.nav-list,
+.sub-nav ul,
+.breadcrumb ol,
+.pagination ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.nav-list a[aria-current="page"] {
+  font-weight: 700;
+  text-decoration-thickness: 3px;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+main a {
+  color: var(--brand-dark);
+}
+
+.page section,
+.panel,
+.error-summary,
+.success-panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+  margin: 1rem 0;
+}
+
+.sub-nav {
+  margin: 0.5rem 0 1rem;
+}
+
+.breadcrumb li + li::before {
+  content: "›";
+  margin-right: 0.75rem;
+}
+
+.account-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.account-card {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+}
+
+.account-card h3 {
+  margin: 0;
+}
+
+.balance {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.chart {
+  margin: 0.5rem 0;
+}
+
+.chart figcaption {
+  font-weight: 600;
+}
+
+.view-switch {
+  border: 0;
+  padding: 0;
+  display: flex;
+  gap: 1rem;
+}
+
+.progress {
+  width: 100%;
+  max-width: 360px;
+  height: 1rem;
+  border: 1px solid var(--brand-dark);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  display: block;
+  height: 100%;
+  background: var(--brand);
+}
+
+button {
+  font: inherit;
+  padding: 0.4rem 0.9rem;
+  border: 1px solid var(--brand-dark);
+  border-radius: 4px;
+  background: var(--surface);
+  color: var(--brand-dark);
+  cursor: pointer;
+}
+
+button.primary {
+  background: var(--brand);
+  color: #fff;
+}
+
+.sort-button {
+  border: 0;
+  padding: 0;
+  font-weight: 700;
+  background: transparent;
+  color: var(--ink);
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background: var(--surface);
+}
+
+caption {
+  text-align: left;
+  font-weight: 600;
+  padding: 0.5rem 0;
+}
+
+th,
+td {
+  border-bottom: 1px solid var(--line);
+  padding: 0.4rem 0.5rem;
+  text-align: left;
+}
+
+.amount {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.status-list {
+  list-style: none;
+  padding: 0;
+}
+
+.status-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0;
+}
+
+.failed-row {
+  background: #fdecea;
+  border-left: 4px solid var(--error);
+  padding-left: 0.5rem !important;
+}
+
+.status-note {
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--error);
+}
+
+.field {
+  margin: 0 0 1rem;
+}
+
+.field label,
+.field legend {
+  display: block;
+  font-weight: 600;
+}
+
+.radios {
+  border: 0;
+  padding: 0;
+}
+
+.radios label {
+  font-weight: 400;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.hint {
+  color: var(--muted);
+  margin: 0.1rem 0 0.3rem;
+}
+
+.error-message {
+  color: var(--error);
+  font-weight: 600;
+  margin: 0.1rem 0 0.3rem;
+}
+
+input[aria-invalid="true"] {
+  border: 2px solid var(--error);
+}
+
+.error-summary {
+  border: 3px solid var(--error);
+}
+
+.amount-row,
+.stepper,
+.actions,
+.toolbar,
+.search-form,
+.disclosures {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin: 0.5rem 0;
+}
+
+.summary div {
+  display: flex;
+  gap: 1rem;
+}
+
+.summary dt {
+  font-weight: 600;
+  min-width: 10rem;
+}
+
+.success-panel {
+  border-left: 6px solid var(--success);
+}
+
+.strength-meter {
+  width: 200px;
+  height: 0.5rem;
+  background: #e4e7eb;
+  margin-top: 0.4rem;
+}
+
+.strength-fill {
+  display: block;
+  height: 100%;
+  background: var(--brand);
+}
+
+[role="menu"] {
+  list-style: none;
+  margin: 0.25rem 0 0;
+  padding: 0.25rem 0;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  max-width: 220px;
+}
+
+[role="menuitem"] {
+  padding: 0.3rem 0.75rem;
+  cursor: pointer;
+}
+
+[role="menuitem"]:focus {
+  background: var(--brand);
+  color: #fff;
+  outline: none;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.app-footer {
+  text-align: center;
+  color: var(--muted);
+  padding: 1rem;
+}
+
+.segmented {
+  display: inline-flex;
+  gap: 0;
+}
+
+.segmented [role="radio"] {
+  border-radius: 0;
+}
+
+.segmented .is-selected {
+  background: var(--brand);
+  color: #fff;
+}

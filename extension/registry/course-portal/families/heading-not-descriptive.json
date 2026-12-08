@@ -1,0 +1,259 @@
+{
+ "candidate_type": "heading-not-descriptive",
+ "variants": [
+  {
+   "variant_id": "cp-sem-040",
+   "candidate_type": "heading-not-descriptive",
+   "seeded_behavior": "The Leave course dialog heading reads Course completed.",
+   "expected_candidate": {
+    "candidate_type": "heading-not-descriptive",
+    "type": "heading-not-descriptive"
+   },
+   "baseline_behavior": "The Leave course dialog heading reads Leave this course?",
+   "why_semantic": "The dialog asks to confirm leaving the course and offers Leave and Cancel.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-040",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.dataAnalysis.leaveDialog.heading",
+     "mutation_property": "text"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "headings",
+    "primary_evidence_key": "heading",
+    "selector_hint": "[data-testid=\"leave-dialog-heading\"]",
+    "attributes": {
+     "tag": "h2",
+     "level": 2,
+     "text": "Course completed"
+    },
+    "context": {
+     "route": "/course/data-analysis",
+     "interaction": "activate Leave course"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis Data Analysis Basics course page with the Leave course dialog open",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+     "criterion": "2.4.6 Headings and Labels"
+    }
+   ],
+   "validation_approach": "Acquire the Data Analysis Basics course page with the Leave course dialog open through real UI actions with the clean and cp-sem-040 profiles, compare the artifacts, build the heading-not-descriptive candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-041",
+   "candidate_type": "heading-not-descriptive",
+   "seeded_behavior": "The heading of the Statistics for Research card reads Visual Design Foundations.",
+   "expected_candidate": {
+    "candidate_type": "heading-not-descriptive",
+    "type": "heading-not-descriptive"
+   },
+   "baseline_behavior": "The card heading Statistics for Research sits above that course's image, description, facts and link.",
+   "why_semantic": "All other card content is Statistics for Research (Daniel Weber, 17 August 2026); Visual Design Foundations has its own card.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-041",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/catalog"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.catalog.card.statistics.heading",
+     "mutation_property": "text"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "headings",
+    "primary_evidence_key": "heading",
+    "selector_hint": "[data-testid=\"course-card-heading-statistics\"]",
+    "attributes": {
+     "tag": "h3",
+     "level": 3,
+     "text": "Visual Design Foundations"
+    },
+    "context": {
+     "route": "/catalog",
+     "card_link": "View Statistics for Research"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/catalog Catalogue page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+     "criterion": "2.4.6 Headings and Labels"
+    }
+   ],
+   "validation_approach": "Acquire the Catalogue page (initial state) through real UI actions with the clean and cp-sem-041 profiles, compare the artifacts, build the heading-not-descriptive candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-042",
+   "candidate_type": "heading-not-descriptive",
+   "seeded_behavior": "After Mark lesson complete the progress heading still reads 3 lessons remaining.",
+   "expected_candidate": {
+    "candidate_type": "heading-not-descriptive",
+    "type": "heading-not-descriptive"
+   },
+   "baseline_behavior": "After Mark lesson complete the heading changes from 3 lessons remaining to 2 lessons remaining.",
+   "why_semantic": "The list under the heading shows two remaining lessons.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-042",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis/lesson-1"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.lesson.progressHeading",
+     "mutation_property": "tracks_completion"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "headings",
+    "primary_evidence_key": "heading",
+    "selector_hint": "[data-testid=\"progress-heading\"]",
+    "attributes": {
+     "tag": "h2",
+     "level": 2,
+     "text": "3 lessons remaining"
+    },
+    "context": {
+     "route": "/course/data-analysis/lesson-1",
+     "interaction": "activate Mark lesson complete"
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "heading_scope": {
+       "content_counts": {
+        "list_items": 2
+       }
+      }
+     }
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis/lesson-1 Lesson 1 page after activating Mark lesson complete",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+     "criterion": "2.4.6 Headings and Labels"
+    }
+   ],
+   "validation_approach": "Acquire the Lesson 1 page after activating Mark lesson complete through real UI actions with the clean and cp-sem-042 profiles, compare the artifacts, build the heading-not-descriptive candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-043",
+   "candidate_type": "heading-not-descriptive",
+   "seeded_behavior": "The FAQ heading above the enrollment-deadline answer reads How do I reset my password?",
+   "expected_candidate": {
+    "candidate_type": "heading-not-descriptive",
+    "type": "heading-not-descriptive"
+   },
+   "baseline_behavior": "The FAQ heading When is the enrollment deadline? sits above the deadline answer.",
+   "why_semantic": "The answer is about the enrollment deadline; the site has no passwords.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-043",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/help"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.help.faq.deadline.heading",
+     "mutation_property": "text"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "headings",
+    "primary_evidence_key": "heading",
+    "selector_hint": "[data-testid=\"faq-deadline-heading\"]",
+    "attributes": {
+     "tag": "h3",
+     "level": 3,
+     "text": "How do I reset my password?"
+    },
+    "context": {
+     "route": "/help",
+     "answer": "Enrollment for the autumn term closes on 31 August 2026."
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/help Help page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+     "criterion": "2.4.6 Headings and Labels"
+    }
+   ],
+   "validation_approach": "Acquire the Help page (initial state) through real UI actions with the clean and cp-sem-043 profiles, compare the artifacts, build the heading-not-descriptive candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-059",
+   "candidate_type": "heading-not-descriptive",
+   "seeded_behavior": "The heading of the section containing the weekly Live sessions table reads Assignment deadlines; the table is unchanged.",
+   "expected_candidate": {
+    "candidate_type": "heading-not-descriptive",
+    "type": "heading-not-descriptive"
+   },
+   "baseline_behavior": "The section with the weekly Live sessions table is headed Live sessions.",
+   "why_semantic": "The section lists session times per weekday; the deadlines are in the gradebook above.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-059",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/grades"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.grades.sessionsHeading",
+     "mutation_property": "text"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "headings",
+    "primary_evidence_key": "heading",
+    "selector_hint": "[data-testid=\"sessions-heading\"]",
+    "attributes": {
+     "tag": "h2",
+     "level": 2,
+     "text": "Assignment deadlines"
+    },
+    "context": {
+     "route": "/grades",
+     "table_caption": "Weekly live sessions for Data Analysis Basics"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/grades Grades page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+     "criterion": "2.4.6 Headings and Labels"
+    }
+   ],
+   "validation_approach": "Acquire the Grades page (initial state) through real UI actions with the clean and cp-sem-059 profiles, compare the artifacts, build the heading-not-descriptive candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  }
+ ]
+}

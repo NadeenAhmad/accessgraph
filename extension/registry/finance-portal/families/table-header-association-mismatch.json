@@ -1,0 +1,583 @@
+{
+  "candidate_type": "table-header-association-mismatch",
+  "variants": [
+    {
+      "variant_id": "fp-sem-004",
+      "candidate_type": "table-header-association-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-004",
+      "workflow_state": "FP-S006 /statements Statements",
+      "baseline_behavior": "On Statements, the Savings account February Money out cell (40.00) is associated with Savings account, February and Money out.",
+      "seeded_behavior": "Keep the table, captions, headers, values and all other cells unchanged, but make only the Savings / February / Money out cell reference the January month header instead of February.",
+      "expected_candidate": {
+        "candidate_type": "table-header-association-mismatch",
+        "selection_reason": "table_with_structural_header_associations",
+        "type": "table-header-association-mismatch",
+        "selector_hint": "[data-testid=\"summary-savings-feb-out\"]",
+        "target_text": "40.00",
+        "header_ids": [
+          "h-savings",
+          "h-jan",
+          "h-feb-out"
+        ]
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S006"
+        ],
+        "routes": [
+          "/statements"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.statements.savingsFebruaryOut",
+          "mutation_property": "table_header_association"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "tables",
+        "primary_evidence_key": "table",
+        "selector_hint": "[data-testid=\"statement-summary-table\"]",
+        "attributes": {
+          "caption": "Money in and money out per account, January to March 2026, in euros",
+          "header_count": 12,
+          "data_cell_count": 13
+        },
+        "data_cell": {
+          "text": "40.00",
+          "header_ids": [
+            "h-savings",
+            "h-jan",
+            "h-feb-out"
+          ],
+          "headers_all_resolved": true,
+          "row_index": 3,
+          "column_index": 4
+        },
+        "candidate_evidence": {
+          "primary": {
+            "table": {
+              "caption": "Money in and money out per account, January to March 2026, in euros",
+              "associated_data_cell_count": 12
+            }
+          },
+          "supporting": {
+            "table_header_association_context_v1": {
+              "associated_data_cells": [
+                {
+                  "text": "40.00",
+                  "header_ids": [
+                    "h-savings",
+                    "h-jan",
+                    "h-feb-out"
+                  ],
+                  "row_index": 3,
+                  "column_index": 4
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/statements",
+          "document_title": "Statements | Fennick Bank",
+          "table_caption": "Money in and money out per account, January to March 2026, in euros",
+          "target_cell": "summary-savings-feb-out",
+          "clean_header_ids": [
+            "h-savings",
+            "h-feb",
+            "h-feb-out"
+          ],
+          "seeded_header_ids": [
+            "h-savings",
+            "h-jan",
+            "h-feb-out"
+          ],
+          "purpose_evidence": "The 40.00 cell sits in the February Money out column, yet its declared month header is January."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+          "criterion": "1.3.1 Info and Relationships"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Techniques/html/H43",
+          "technique": "H43"
+        }
+      ],
+      "validation_approach": "Capture Statements (FP-S006) for clean and finance-portal-fp-sem-004, build table-header-association candidates, and require the 40.00 cell at row 3, column 4 with exactly the seeded header IDs."
+    },
+    {
+      "variant_id": "fp-sem-005",
+      "candidate_type": "table-header-association-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-005",
+      "workflow_state": "FP-S006 /statements Statements",
+      "baseline_behavior": "On Statements, the Everyday account March Money in cell (2,831.20) is associated with Everyday account, March and Money in.",
+      "seeded_behavior": "Keep the table, headers, values and all other cells unchanged, but make only the Everyday / March / Money in cell reference the March Money out sub-header instead of Money in.",
+      "expected_candidate": {
+        "candidate_type": "table-header-association-mismatch",
+        "selection_reason": "table_with_structural_header_associations",
+        "type": "table-header-association-mismatch",
+        "selector_hint": "[data-testid=\"summary-everyday-mar-in\"]",
+        "target_text": "2,831.20",
+        "header_ids": [
+          "h-everyday",
+          "h-mar",
+          "h-mar-out"
+        ]
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S006"
+        ],
+        "routes": [
+          "/statements"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.statements.everydayMarchIn",
+          "mutation_property": "table_header_association"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "tables",
+        "primary_evidence_key": "table",
+        "selector_hint": "[data-testid=\"statement-summary-table\"]",
+        "attributes": {
+          "caption": "Money in and money out per account, January to March 2026, in euros",
+          "header_count": 12,
+          "data_cell_count": 13
+        },
+        "data_cell": {
+          "text": "2,831.20",
+          "header_ids": [
+            "h-everyday",
+            "h-mar",
+            "h-mar-out"
+          ],
+          "headers_all_resolved": true,
+          "row_index": 2,
+          "column_index": 5
+        },
+        "candidate_evidence": {
+          "primary": {
+            "table": {
+              "caption": "Money in and money out per account, January to March 2026, in euros",
+              "associated_data_cell_count": 12
+            }
+          },
+          "supporting": {
+            "table_header_association_context_v1": {
+              "associated_data_cells": [
+                {
+                  "text": "2,831.20",
+                  "header_ids": [
+                    "h-everyday",
+                    "h-mar",
+                    "h-mar-out"
+                  ],
+                  "row_index": 2,
+                  "column_index": 5
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/statements",
+          "document_title": "Statements | Fennick Bank",
+          "table_caption": "Money in and money out per account, January to March 2026, in euros",
+          "target_cell": "summary-everyday-mar-in",
+          "clean_header_ids": [
+            "h-everyday",
+            "h-mar",
+            "h-mar-in"
+          ],
+          "seeded_header_ids": [
+            "h-everyday",
+            "h-mar",
+            "h-mar-out"
+          ],
+          "purpose_evidence": "The 2,831.20 credit sits in the March Money in column, yet its declared sub-header is Money out."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+          "criterion": "1.3.1 Info and Relationships"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Techniques/html/H43",
+          "technique": "H43"
+        }
+      ],
+      "validation_approach": "Capture Statements (FP-S006) for clean and finance-portal-fp-sem-005, build table-header-association candidates, and require the 2,831.20 cell at row 2, column 5 with exactly the seeded header IDs."
+    },
+    {
+      "variant_id": "fp-sem-007",
+      "candidate_type": "table-header-association-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-007",
+      "workflow_state": "FP-S002 /transactions Everyday account transactions",
+      "baseline_behavior": "After sorting by Amount, the first row is Rent Lindenhof (-820.00) and each Amount cell references its own row header (row-e22 col-amount).",
+      "seeded_behavior": "Keep sorting, row order, values, captions and all other cells unchanged, but after sorting let each Amount cell reference the Description row header of the row that held its position in the previous date order (the -820.00 Rent cell references Supermarket Krone, row-e29).",
+      "expected_candidate": {
+        "candidate_type": "table-header-association-mismatch",
+        "selection_reason": "table_with_structural_header_associations",
+        "type": "table-header-association-mismatch",
+        "selector_hint": "[data-testid=\"transactions-table\"]",
+        "target_text": "-820.00",
+        "header_ids": [
+          "row-e29",
+          "col-amount"
+        ]
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S002"
+        ],
+        "routes": [
+          "/transactions"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.transactions.amountCells",
+          "mutation_property": "table_header_association"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "tables",
+        "primary_evidence_key": "table",
+        "selector_hint": "[data-testid=\"transactions-table\"]",
+        "attributes": {
+          "caption": "Everyday account, completed transactions 1 to 10 of 30",
+          "header_count": 15,
+          "data_cell_count": 40
+        },
+        "data_cell": {
+          "text": "-820.00",
+          "header_ids": [
+            "row-e29",
+            "col-amount"
+          ],
+          "headers_all_resolved": true,
+          "row_index": 1,
+          "column_index": 3
+        },
+        "candidate_evidence": {
+          "primary": {
+            "table": {
+              "caption": "Everyday account, completed transactions 1 to 10 of 30"
+            }
+          },
+          "supporting": {
+            "table_header_association_context_v1": {
+              "headers": [
+                {
+                  "id": "col-amount",
+                  "text": "Amount ▲"
+                },
+                {
+                  "id": "row-e22",
+                  "text": "Rent Lindenhof",
+                  "row_index": 1
+                },
+                {
+                  "id": "row-e29",
+                  "text": "Supermarket Krone",
+                  "row_index": 5
+                }
+              ],
+              "associated_data_cells": [
+                {
+                  "text": "-820.00",
+                  "header_ids": [
+                    "row-e29",
+                    "col-amount"
+                  ],
+                  "row_index": 1,
+                  "column_index": 3
+                },
+                {
+                  "text": "-72.40",
+                  "header_ids": [
+                    "row-e27",
+                    "col-amount"
+                  ],
+                  "row_index": 2,
+                  "column_index": 3
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/transactions",
+          "interaction": "activate the Amount column sort button",
+          "focused_state": "transactions-sorted-by-amount",
+          "document_title": "Everyday account transactions | Fennick Bank",
+          "seeded_header_ids": [
+            "row-e29",
+            "col-amount"
+          ],
+          "purpose_evidence": "The -820.00 rent payment in the Rent Lindenhof row is declared to belong to the Supermarket Krone transaction."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+          "criterion": "1.3.1 Info and Relationships"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Techniques/html/H43",
+          "technique": "H43"
+        }
+      ],
+      "validation_approach": "Open Transactions for the everyday account (activate the Amount column sort button), capture FP-S002 for clean and finance-portal-fp-sem-007, build table-header-association candidates and require the -820.00 Amount cell at row 1 with exactly the seeded header IDs."
+    },
+    {
+      "variant_id": "fp-sem-008",
+      "candidate_type": "table-header-association-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-008",
+      "workflow_state": "FP-S002 /transactions Everyday account transactions",
+      "baseline_behavior": "On the everyday account Transactions page, every Amount cell references its row header and the Amount column header (row-e30 col-amount for -3.80).",
+      "seeded_behavior": "Keep the table, sorting, values, captions and the Category cells unchanged, but make every Amount cell reference the Category column header instead of Amount.",
+      "expected_candidate": {
+        "candidate_type": "table-header-association-mismatch",
+        "selection_reason": "table_with_structural_header_associations",
+        "type": "table-header-association-mismatch",
+        "selector_hint": "[data-testid=\"transactions-table\"]",
+        "target_text": "-3.80",
+        "header_ids": [
+          "row-e30",
+          "col-category"
+        ]
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S002"
+        ],
+        "routes": [
+          "/transactions"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.transactions.amountCells",
+          "mutation_property": "table_header_association"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "tables",
+        "primary_evidence_key": "table",
+        "selector_hint": "[data-testid=\"transactions-table\"]",
+        "attributes": {
+          "caption": "Everyday account, completed transactions 1 to 10 of 30",
+          "header_count": 15,
+          "data_cell_count": 40
+        },
+        "data_cell": {
+          "text": "-3.80",
+          "header_ids": [
+            "row-e30",
+            "col-category"
+          ],
+          "headers_all_resolved": true,
+          "row_index": 1,
+          "column_index": 3
+        },
+        "candidate_evidence": {
+          "primary": {
+            "table": {
+              "caption": "Everyday account, completed transactions 1 to 10 of 30"
+            }
+          },
+          "supporting": {
+            "table_header_association_context_v1": {
+              "headers": [
+                {
+                  "id": "col-category",
+                  "text": "Category"
+                },
+                {
+                  "id": "col-amount",
+                  "text": "Amount"
+                },
+                {
+                  "id": "row-e30",
+                  "text": "Coffee at Bean There",
+                  "row_index": 1
+                }
+              ],
+              "associated_data_cells": [
+                {
+                  "text": "-3.80",
+                  "header_ids": [
+                    "row-e30",
+                    "col-category"
+                  ],
+                  "row_index": 1,
+                  "column_index": 3
+                },
+                {
+                  "text": "-54.20",
+                  "header_ids": [
+                    "row-e29",
+                    "col-category"
+                  ],
+                  "row_index": 2,
+                  "column_index": 3
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/transactions",
+          "interaction": "initial state after the transactions load",
+          "focused_state": "transactions",
+          "document_title": "Everyday account transactions | Fennick Bank",
+          "seeded_header_ids": [
+            "row-e30",
+            "col-category"
+          ],
+          "purpose_evidence": "Monetary values such as -3.80 in the Amount column are declared to be categories for the whole column."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+          "criterion": "1.3.1 Info and Relationships"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Techniques/html/H43",
+          "technique": "H43"
+        }
+      ],
+      "validation_approach": "Open Transactions for the everyday account (initial state after the transactions load), capture FP-S002 for clean and finance-portal-fp-sem-008, build table-header-association candidates and require the -3.80 Amount cell at row 1 with exactly the seeded header IDs."
+    },
+    {
+      "variant_id": "fp-sem-049",
+      "candidate_type": "table-header-association-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-049",
+      "workflow_state": "FP-S006 /statements Statements",
+      "baseline_behavior": "On Statements, the Everyday account January Money in cell (2,400.00) is associated with Everyday account, January and Money in.",
+      "seeded_behavior": "Keep the table, headers, values and all other cells unchanged, but make only the Everyday / January / Money in cell reference the corner header Account instead of Money in.",
+      "expected_candidate": {
+        "candidate_type": "table-header-association-mismatch",
+        "type": "table-header-association-mismatch",
+        "selection_reason": "table_with_structural_header_associations",
+        "selector_hint": "[data-testid=\"summary-everyday-jan-in\"]",
+        "target_text": "2,400.00",
+        "header_ids": [
+          "h-everyday",
+          "h-jan",
+          "h-account"
+        ]
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S006"
+        ],
+        "routes": [
+          "/statements"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.statements.everydayJanuaryIn",
+          "mutation_property": "table_header_association"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "tables",
+        "primary_evidence_key": "table",
+        "selector_hint": "[data-testid=\"statement-summary-table\"]",
+        "attributes": {
+          "caption": "Money in and money out per account, January to March 2026, in euros",
+          "header_count": 12,
+          "data_cell_count": 13
+        },
+        "data_cell": {
+          "text": "2,400.00",
+          "header_ids": [
+            "h-everyday",
+            "h-jan",
+            "h-account"
+          ],
+          "headers_all_resolved": true,
+          "row_index": 2,
+          "column_index": 1
+        },
+        "candidate_evidence": {
+          "primary": {
+            "table": {
+              "caption": "Money in and money out per account, January to March 2026, in euros"
+            }
+          },
+          "supporting": {
+            "table_header_association_context_v1": {
+              "headers": [
+                {
+                  "id": "h-account",
+                  "text": "Account",
+                  "row_index": 1,
+                  "column_index": 0
+                }
+              ],
+              "associated_data_cells": [
+                {
+                  "text": "2,400.00",
+                  "header_ids": [
+                    "h-everyday",
+                    "h-jan",
+                    "h-account"
+                  ],
+                  "row_index": 2,
+                  "column_index": 1
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/statements",
+          "purpose_evidence": "The 2,400.00 amount sits in the January Money in column; Account labels the row-header column."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+          "criterion": "1.3.1 Info and Relationships"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Techniques/html/H43",
+          "technique": "H43"
+        }
+      ],
+      "validation_approach": "Reach /statements (open Statements) for clean and finance-portal-fp-sem-049, build table-header-association-mismatch candidates and require the target with the seeded evidence."
+    }
+  ]
+}

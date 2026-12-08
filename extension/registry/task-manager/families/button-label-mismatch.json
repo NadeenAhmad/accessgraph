@@ -1,0 +1,219 @@
+{
+  "candidate_type": "button-label-mismatch",
+  "variants": [
+    {
+      "variant_id": "tm-sem-101",
+      "candidate_type": "button-label-mismatch",
+      "app": "task-manager",
+      "profile": "task-manager-tm-sem-101",
+      "workflow_state": "TM-S4 /tasks Create task validation",
+      "baseline_behavior": "In the Create task dialog, the submit button visibly says Save, has the accessible name Save, and creates a task after valid details are entered.",
+      "seeded_behavior": "Keep the visible Save text, submit type, dialog, and task-creation behavior unchanged, but expose the accessible name Delete task.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"create-task-dialog-save\"]",
+        "selection_reason": "visible_button_with_label_and_context_evidence",
+        "visible_text": "Save",
+        "accessible_name": "Delete task"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": ["TM-S4"],
+        "routes": ["/tasks"]
+      },
+      "mutation_targets": [
+        {
+          "subject": "taskManager.createDialog.saveButton",
+          "mutation_property": "accessibleName"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "buttons",
+        "primary_evidence_key": "button",
+        "selector_hint": "[data-testid=\"create-task-dialog-save\"]",
+        "attributes": {
+          "text": "Save",
+          "accessible_name": "Delete task",
+          "aria_label": "Delete task",
+          "type": "submit",
+          "disabled": false
+        },
+        "candidate_evidence": {
+          "primary": {
+            "button": {
+              "tag": "button",
+              "text": "Save",
+              "accessible_name": "Delete task",
+              "aria_label": "Delete task",
+              "type": "submit",
+              "disabled": false
+            }
+          },
+          "supporting": {
+            "button_action_context_v1": {
+              "schema_version": "button_action_context_v1",
+              "button": {
+                "tag": "button",
+                "type": "submit",
+                "disabled": false
+              },
+              "labeling": {
+                "visible_text": "Save",
+                "computed_accessible_name": "Delete task",
+                "aria_label": "Delete task"
+              },
+              "action_evidence": {
+                "button_type": "submit",
+                "data_testid": "create-task-dialog-save",
+                "dialog_context": {
+                  "scope_type": "dialog",
+                  "heading": {
+                    "tag": "h2",
+                    "text": "Create task"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/tasks",
+          "canonical_state": "TM-S4",
+          "purpose_evidence": "The control submits the Create task form; its visible text and unchanged behavior say Save, while its accessible name says Delete task."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        }
+      ],
+      "validation_approach": "Capture clean and task-manager-tm-sem-101 at TM-S4, verify the same visible Save submit button and Create task context, build production button-label candidates, and recover only the seeded accessible-name mismatch."
+    },
+    {
+      "variant_id": "tm-sem-015",
+      "candidate_type": "button-label-mismatch",
+      "app": "task-manager",
+      "profile": "task-manager-tm-sem-015",
+      "workflow_state": "TM-S11 /tasks/completed Delete Archive crawl notes confirmation",
+      "baseline_behavior": "The Archive crawl notes Delete dialog has a confirmation button visibly and accessibly named Delete; activating it deletes that task.",
+      "seeded_behavior": "Keep the dialog, selected task, button identity and type, Cancel control, route, and destructive action unchanged, but change the confirmation button's visible and derived accessible name to Save changes.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"delete-task-dialog-confirm\"]",
+        "selection_reason": "visible_button_with_label_and_context_evidence",
+        "visible_text": "Save changes",
+        "accessible_name": "Save changes"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "expected_state": {
+        "benchmark_state_ids": ["TM-S11"],
+        "routes": ["/tasks/completed"]
+      },
+      "mutation_targets": [
+        {
+          "subject": "taskManager.deleteDialog.confirmButton",
+          "mutation_property": "labelText"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "buttons",
+        "primary_evidence_key": "button",
+        "selector_hint": "[data-testid=\"delete-task-dialog-confirm\"]",
+        "attributes": {
+          "text": "Save changes",
+          "accessible_name": "Save changes",
+          "type": "button",
+          "disabled": false
+        },
+        "candidate_evidence": {
+          "primary": {
+            "button": {
+              "tag": "button",
+              "text": "Save changes",
+              "accessible_name": "Save changes",
+              "aria_label": null,
+              "type": "button",
+              "disabled": false
+            }
+          },
+          "supporting": {
+            "button_action_context_v1": {
+              "schema_version": "button_action_context_v1",
+              "button": {
+                "tag": "button",
+                "type": "button",
+                "disabled": false
+              },
+              "labeling": {
+                "visible_text": "Save changes",
+                "computed_accessible_name": "Save changes"
+              },
+              "local_context": {
+                "nearby_text": "Cancel",
+                "section_heading": "Delete Archive crawl notes?"
+              },
+              "action_evidence": {
+                "button_type": "button",
+                "data_testid": "delete-task-dialog-confirm",
+                "dialog_context": {
+                  "scope_type": "dialog",
+                  "heading": {
+                    "tag": "h2",
+                    "text": "Delete Archive crawl notes?"
+                  }
+                },
+                "matched_outgoing_transition": {
+                  "from_state": "state_0000",
+                  "to_state": "state_0001",
+                  "match_basis": ["data_testid"],
+                  "trigger": {
+                    "data_testid": "delete-task-dialog-confirm"
+                  }
+                },
+                "result_state_context": {
+                  "state_id": "state_0001",
+                  "route": "/tasks/completed",
+                  "headings": ["No completed tasks"],
+                  "status_texts": ["Archive crawl notes deleted."]
+                }
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/tasks/completed",
+          "canonical_state": "TM-S11",
+          "selected_task": "Archive crawl notes",
+          "observed_result": "Archive crawl notes is deleted and the Completed view becomes empty.",
+          "purpose_evidence": "The exact task-specific Delete dialog and captured confirmation transition establish a destructive action, while the button says Save changes."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Techniques/general/G208",
+          "technique": "G208"
+        }
+      ],
+      "validation_approach": "Capture equivalent clean and task-manager-tm-sem-015 runs through the TM-S11 to TM-S13 deletion transition, require the exact confirmation button, task-specific Delete dialog, route, canonical state, and matched destructive transition, then recover only the seeded Save changes label. Browser checks independently verify Cancel, task deletion, dialog closure, visual-label and accessible-name agreement, and sibling-profile isolation."
+    }
+  ]
+}

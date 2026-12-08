@@ -1,0 +1,261 @@
+{
+ "candidate_type": "page-title-not-descriptive",
+ "variants": [
+  {
+   "variant_id": "cp-sem-023",
+   "candidate_type": "page-title-not-descriptive",
+   "seeded_behavior": "The Statistics for Research course page sets the document title Data Analysis Basics | Halden Academy; content unchanged.",
+   "expected_candidate": {
+    "candidate_type": "page-title-not-descriptive",
+    "type": "page-title-not-descriptive",
+    "selection_reason": "page_title_with_route_and_content_context"
+   },
+   "baseline_behavior": "The Statistics for Research course page title is Statistics for Research | Halden Academy.",
+   "why_semantic": "The route, h1 and content are Statistics for Research; Data Analysis Basics is a different course.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-023",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/statistics"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.page.statistics",
+     "mutation_property": "document_title"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "page",
+    "primary_evidence_key": "page",
+    "attributes": {
+     "title": "Data Analysis Basics | Halden Academy"
+    },
+    "candidate_evidence": {
+     "primary": {
+      "page": {
+       "title": "Data Analysis Basics | Halden Academy"
+      }
+     },
+     "supporting": {
+      "route": "/course/statistics",
+      "headings": [
+       {
+        "level": 1,
+        "text": "Statistics for Research"
+       }
+      ]
+     }
+    },
+    "context": {
+     "route": "/course/statistics",
+     "h1": "Statistics for Research",
+     "clean_title": "Statistics for Research | Halden Academy"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/statistics Statistics for Research course page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/page-titled",
+     "criterion": "2.4.2 Page Titled"
+    }
+   ],
+   "validation_approach": "Acquire the Statistics for Research course page (initial state) through real UI actions with the clean and cp-sem-023 profiles, compare the artifacts, build the page-title-not-descriptive candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-024",
+   "candidate_type": "page-title-not-descriptive",
+   "seeded_behavior": "The Lesson 2 route does not update the document title, so after Next lesson the title stays Lesson 1: Reading bar charts | Halden Academy.",
+   "expected_candidate": {
+    "candidate_type": "page-title-not-descriptive",
+    "type": "page-title-not-descriptive",
+    "selection_reason": "page_title_with_route_and_content_context"
+   },
+   "baseline_behavior": "Moving to Lesson 2 updates the title to Lesson 2: Mean and median | Halden Academy.",
+   "why_semantic": "The page content, route and h1 are Lesson 2.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-024",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis/lesson-2"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.page.lesson2",
+     "mutation_property": "declares_document_title"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "page",
+    "primary_evidence_key": "page",
+    "attributes": {
+     "title": "Lesson 1: Reading bar charts | Halden Academy"
+    },
+    "candidate_evidence": {
+     "primary": {
+      "page": {
+       "title": "Lesson 1: Reading bar charts | Halden Academy"
+      }
+     },
+     "supporting": {
+      "route": "/course/data-analysis/lesson-2",
+      "headings": [
+       {
+        "level": 1,
+        "text": "Lesson 2: Mean and median"
+       }
+      ]
+     }
+    },
+    "context": {
+     "route": "/course/data-analysis/lesson-2",
+     "h1": "Lesson 2: Mean and median",
+     "clean_title": "Lesson 2: Mean and median | Halden Academy"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis/lesson-2 Lesson 2 reached from Lesson 1 through Next lesson",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/page-titled",
+     "criterion": "2.4.2 Page Titled"
+    }
+   ],
+   "validation_approach": "Acquire the Lesson 2 reached from Lesson 1 through Next lesson through real UI actions with the clean and cp-sem-024 profiles, compare the artifacts, build the page-title-not-descriptive candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-025",
+   "candidate_type": "page-title-not-descriptive",
+   "seeded_behavior": "After selecting the Spring term tab the document title becomes Grades - Autumn term | Halden Academy.",
+   "expected_candidate": {
+    "candidate_type": "page-title-not-descriptive",
+    "type": "page-title-not-descriptive",
+    "selection_reason": "page_title_with_route_and_content_context"
+   },
+   "baseline_behavior": "Selecting the Spring term tab updates the title to Grades - Spring term | Halden Academy.",
+   "why_semantic": "The selected tab, the gradebook heading and the gradebook show Spring term.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-025",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/grades"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.grades.term.spring",
+     "mutation_property": "document_title"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "page",
+    "primary_evidence_key": "page",
+    "attributes": {
+     "title": "Grades - Autumn term | Halden Academy"
+    },
+    "candidate_evidence": {
+     "primary": {
+      "page": {
+       "title": "Grades - Autumn term | Halden Academy"
+      }
+     },
+     "supporting": {
+      "route": "/grades",
+      "headings": [
+       {
+        "level": 2,
+        "text": "Spring term grades"
+       }
+      ]
+     }
+    },
+    "context": {
+     "route": "/grades",
+     "selected_tab": "Spring term",
+     "clean_title": "Grades - Spring term | Halden Academy"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/grades Grades page after selecting the Spring term tab",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/page-titled",
+     "criterion": "2.4.2 Page Titled"
+    }
+   ],
+   "validation_approach": "Acquire the Grades page after selecting the Spring term tab through real UI actions with the clean and cp-sem-025 profiles, compare the artifacts, build the page-title-not-descriptive candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-026",
+   "candidate_type": "page-title-not-descriptive",
+   "seeded_behavior": "The Help page sets the document title Page not found | Halden Academy while help content renders normally.",
+   "expected_candidate": {
+    "candidate_type": "page-title-not-descriptive",
+    "type": "page-title-not-descriptive",
+    "selection_reason": "page_title_with_route_and_content_context"
+   },
+   "baseline_behavior": "The Help page title is Help | Halden Academy.",
+   "why_semantic": "The page is a working help page, not an error page.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-026",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/help"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.page.help",
+     "mutation_property": "document_title"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "page",
+    "primary_evidence_key": "page",
+    "attributes": {
+     "title": "Page not found | Halden Academy"
+    },
+    "candidate_evidence": {
+     "primary": {
+      "page": {
+       "title": "Page not found | Halden Academy"
+      }
+     },
+     "supporting": {
+      "route": "/help",
+      "headings": [
+       {
+        "level": 1,
+        "text": "Help"
+       }
+      ]
+     }
+    },
+    "context": {
+     "route": "/help",
+     "h1": "Help",
+     "clean_title": "Help | Halden Academy"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/help Help page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/page-titled",
+     "criterion": "2.4.2 Page Titled"
+    }
+   ],
+   "validation_approach": "Acquire the Help page (initial state) through real UI actions with the clean and cp-sem-026 profiles, compare the artifacts, build the page-title-not-descriptive candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  }
+ ]
+}

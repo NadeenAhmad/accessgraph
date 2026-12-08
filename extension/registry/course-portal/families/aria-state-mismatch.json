@@ -1,0 +1,245 @@
+{
+ "candidate_type": "aria-state-mismatch",
+ "variants": [
+  {
+   "variant_id": "cp-sem-052",
+   "candidate_type": "aria-state-mismatch",
+   "seeded_behavior": "With 2 of 4 lessons selected for offline download, the Select all checkbox declares aria-checked true; its visual mixed state is unchanged.",
+   "expected_candidate": {
+    "candidate_type": "aria-state-mismatch",
+    "type": "aria-state-mismatch",
+    "selection_reason": "element_with_observable_aria_state_attribute"
+   },
+   "baseline_behavior": "With 2 of 4 lessons selected, Select all shows the mixed state and declares aria-checked mixed.",
+   "why_semantic": "Only 2 of the 4 lesson checkboxes are checked, as the visible summary also says.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-052",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.dataAnalysis.downloads.selectAll",
+     "mutation_property": "aria_checked"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "form_controls",
+    "primary_evidence_key": "aria_state",
+    "selector_hint": "[data-testid=\"download-select-all\"]",
+    "attributes": {
+     "role": "checkbox",
+     "text": "Select all lessons"
+    },
+    "state_attributes": {
+     "aria_checked": "true"
+    },
+    "context": {
+     "route": "/course/data-analysis",
+     "summary": "2 of 4 lessons selected for download."
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis Data Analysis Basics course page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+     "criterion": "4.1.2 Name, Role, Value"
+    }
+   ],
+   "validation_approach": "Acquire the Data Analysis Basics course page (initial state) through real UI actions with the clean and cp-sem-052 profiles, compare the artifacts, build the aria-state-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-055",
+   "candidate_type": "aria-state-mismatch",
+   "seeded_behavior": "On the Lesson 1 page the course outline tree declares aria-selected true on the Lesson 3 item (and false on Lesson 1); current-lesson styling, focus order and page content are unchanged.",
+   "expected_candidate": {
+    "candidate_type": "aria-state-mismatch",
+    "type": "aria-state-mismatch",
+    "selection_reason": "element_with_observable_aria_state_attribute"
+   },
+   "baseline_behavior": "On the Lesson 1 page the course outline tree item Lesson 1 has aria-selected true and current-lesson styling; the others are false.",
+   "why_semantic": "The page, h1, breadcrumb and highlighted outline item are Lesson 1; Lesson 3 is not open.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-055",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis/lesson-1"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.lesson.outline",
+     "mutation_property": "selected_item"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "visual_cues",
+    "primary_evidence_key": "aria_state",
+    "selector_hint": "[data-testid=\"outline-item-3\"]",
+    "attributes": {
+     "role": "treeitem",
+     "text": "Lesson 3: Building charts"
+    },
+    "state_attributes": {
+     "aria_selected": "true"
+    },
+    "context": {
+     "route": "/course/data-analysis/lesson-1",
+     "h1": "Lesson 1: Reading bar charts",
+     "highlighted_item": "Lesson 1: Reading bar charts"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis/lesson-1 Lesson 1 page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+     "criterion": "4.1.2 Name, Role, Value"
+    }
+   ],
+   "validation_approach": "Acquire the Lesson 1 page (initial state) through real UI actions with the clean and cp-sem-055 profiles, compare the artifacts, build the aria-state-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-056",
+   "candidate_type": "aria-state-mismatch",
+   "seeded_behavior": "After activating Sort courses the menu is open and focused but the button keeps aria-expanded false.",
+   "expected_candidate": {
+    "candidate_type": "aria-state-mismatch",
+    "type": "aria-state-mismatch",
+    "selection_reason": "element_with_observable_aria_state_attribute"
+   },
+   "baseline_behavior": "Activating the catalogue Sort courses menu button opens the menu and sets aria-expanded true.",
+   "why_semantic": "The controlled menu with its three items is visible and focus is inside it.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-056",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/catalog"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.catalog.sortButton",
+     "mutation_property": "aria_expanded"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "buttons",
+    "primary_evidence_key": "aria_state",
+    "selector_hint": "[data-testid=\"sort-menu-button\"]",
+    "attributes": {
+     "tag": "button",
+     "text": "Sort courses"
+    },
+    "state_attributes": {
+     "aria_expanded": "false"
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "aria_state_context_v1": {
+       "controlled_targets": [
+        {
+         "selector": "ul#sort-menu",
+         "role": "menu",
+         "visible": true,
+         "text_excerpt": "Newest first Highest rated A–Z"
+        }
+       ]
+      }
+     }
+    },
+    "context": {
+     "route": "/catalog",
+     "interaction": "activate Sort courses"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/catalog Catalogue after activating the Sort courses menu button",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+     "criterion": "4.1.2 Name, Role, Value"
+    }
+   ],
+   "validation_approach": "Acquire the Catalogue after activating the Sort courses menu button through real UI actions with the clean and cp-sem-056 profiles, compare the artifacts, build the aria-state-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-057",
+   "candidate_type": "aria-state-mismatch",
+   "seeded_behavior": "After choosing German the button and the checkmark show German but aria-selected true stays on the English option.",
+   "expected_candidate": {
+    "candidate_type": "aria-state-mismatch",
+    "type": "aria-state-mismatch",
+    "selection_reason": "element_with_observable_aria_state_attribute"
+   },
+   "baseline_behavior": "Choosing German in Preferred course language moves aria-selected true to German and the button shows German.",
+   "why_semantic": "The visible selection (button text and checkmark) and the submitted value are German.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-057",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/enroll"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.enroll.languageListbox",
+     "mutation_property": "selection_follows_choice"
+    }
+   ],
+   "expected_evidence": {
+    "all_of": [
+     {
+      "bucket": "visual_cues",
+      "primary_evidence_key": "aria_state",
+      "selector_hint": "[data-testid=\"language-option-en\"]",
+      "attributes": {
+       "role": "option",
+       "text": "English"
+      },
+      "state_attributes": {
+       "aria_selected": "true"
+      }
+     },
+     {
+      "bucket": "buttons",
+      "primary_evidence_key": "aria_state",
+      "selector_hint": "[data-testid=\"course-language-button\"]",
+      "attributes": {
+       "tag": "button",
+       "text": "German"
+      },
+      "state_attributes": {
+       "aria_expanded": "true"
+      }
+     }
+    ],
+    "context": {
+     "route": "/enroll",
+     "interaction": "open Preferred course language, choose German, reopen",
+     "purpose_evidence": "The listbox button shows German while the English option declares aria-selected true."
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/enroll Enroll page after choosing German in Preferred course language and reopening the listbox",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+     "criterion": "4.1.2 Name, Role, Value"
+    }
+   ],
+   "validation_approach": "Acquire the Enroll page after choosing German in Preferred course language and reopening the listbox through real UI actions with the clean and cp-sem-057 profiles, compare the artifacts, build the aria-state-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  }
+ ]
+}

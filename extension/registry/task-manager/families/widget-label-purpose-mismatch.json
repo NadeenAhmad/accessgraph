@@ -1,0 +1,112 @@
+{
+  "candidate_type": "widget-label-purpose-mismatch",
+  "variants": [
+    {
+      "variant_id": "tm-sem-113",
+      "candidate_type": "widget-label-purpose-mismatch",
+      "app": "task-manager",
+      "profile": "task-manager-tm-sem-113",
+      "workflow_state": "TM-S0 /tasks All tasks initial state",
+      "baseline_behavior": "The unchecked native checkbox for Prepare slide outline is named Mark Prepare slide outline complete and activating it marks the task complete.",
+      "seeded_behavior": "Keep the native checkbox, unchecked state, task identity, completion behavior, and genuine Delete button unchanged, but replace only its accessible name with Delete Prepare slide outline.",
+      "why_semantic": "The control remains the completion checkbox for Prepare slide outline and marks the task complete, while its accessible name incorrectly describes a destructive delete action.",
+      "expected_candidate": {
+        "candidate_type": "widget-label-purpose-mismatch",
+        "type": "widget-label-purpose-mismatch",
+        "selection_reason": "interactive_widget_with_label_role_or_state_evidence"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": ["TM-S0"],
+        "routes": ["/tasks"]
+      },
+      "mutation_targets": [
+        {
+          "subject": "taskManager.tasks.outlineSlidesCompletionCheckbox",
+          "mutation_property": "accessibleName"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "form_controls",
+        "primary_evidence_key": "widget",
+        "selector_hint": "[data-testid=\"task-complete-task-outline-slides\"]",
+        "attributes": {
+          "tag": "input",
+          "type": "checkbox",
+          "checked": false,
+          "accessible_name": "Delete Prepare slide outline",
+          "aria_label": "Delete Prepare slide outline"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "widget": {
+              "bucket": "form_controls",
+              "tag": "input",
+              "role": "checkbox",
+              "type": "checkbox",
+              "checked": false,
+              "accessible_name": "Delete Prepare slide outline",
+              "aria_label": "Delete Prepare slide outline",
+              "aria_labelledby": ""
+            }
+          },
+          "supporting": {
+            "page": {
+              "title": "All tasks | Task Manager Benchmark"
+            },
+            "widget_label_purpose_context_v1": {
+              "schema_version": "widget_label_purpose_context_v1",
+              "widget": {
+                "bucket": "form_controls",
+                "tag": "input",
+                "role": "checkbox",
+                "type": "checkbox",
+                "checked": false,
+                "accessible_name": "Delete Prepare slide outline",
+                "aria_label": "Delete Prepare slide outline",
+                "aria_labelledby": ""
+              },
+              "labeling": {
+                "computed_accessible_name": "Delete Prepare slide outline",
+                "aria_label": "Delete Prepare slide outline",
+                "aria_labelledby": ""
+              },
+              "local_context": {
+                "section_heading": "All tasks"
+              },
+              "structure": {
+                "parent_tag": "label",
+                "nearest_landmark": {
+                  "tag": "section",
+                  "accessible_name": "All tasks"
+                },
+                "nearest_heading": {
+                  "tag": "h2",
+                  "text": "All tasks"
+                }
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/tasks",
+          "canonical_state": "TM-S0",
+          "purpose_evidence": "The exact unchecked native checkbox belongs to the Prepare slide outline task in All tasks and its established behavior toggles completion; the sibling Delete button remains a separate control."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        }
+      ],
+      "validation_approach": "Acquire clean and task-manager-tm-sem-113 at TM-S0, verify only the target checkbox aria-label and computed AX name change, build production widget-label-purpose candidates, and recover only the seeded unchecked native checkbox through its exact data-testid, effective checkbox role, input type, aria-label source, task name, All tasks context, route, and canonical state; separately activate the checkbox and genuine Delete button to verify their distinct behaviors."
+    }
+  ]
+}

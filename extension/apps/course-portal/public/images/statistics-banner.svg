@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="200" viewBox="0 0 960 200">
+<rect width="960" height="200" fill="#123b5c"/>
+<g fill="#2f6f9e"><rect x="700" y="110" width="40" height="70"/><rect x="760" y="70" width="40" height="110"/><rect x="820" y="40" width="40" height="140"/><rect x="880" y="90" width="40" height="90"/></g>
+<text x="48" y="112" font-size="54" font-weight="bold" fill="#ffffff" font-family="Helvetica, Arial, sans-serif">Statistics for Research</text>
+<text x="48" y="156" font-size="24" fill="#d6e6f3" font-family="Helvetica, Arial, sans-serif">Halden Academy</text>
+</svg>

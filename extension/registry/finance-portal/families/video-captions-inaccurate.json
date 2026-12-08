@@ -1,0 +1,278 @@
+{
+  "candidate_type": "video-captions-inaccurate",
+  "variants": [
+    {
+      "variant_id": "fp-sem-001",
+      "candidate_type": "video-captions-inaccurate",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-001",
+      "workflow_state": "FP-S008 /help Help and support",
+      "baseline_behavior": "On Help, the transfer tutorial English captions cue 4 reads 'Transfers above five thousand euros need a second confirmation in the app.', matching the authoritative narration.",
+      "seeded_behavior": "Keep the tutorial video, track label, language, timings and the other cues unchanged, but change only cue 4 to 'Transfers above five thousand euros are sent immediately.'.",
+      "why_semantic": "The seeded caption is valid WebVTT and grammatical but states a different consequence for large transfers (sent immediately instead of needing a second confirmation); the narration reference keeps 'Transfers above five thousand euros need a second confirmation in the app.'.",
+      "expected_candidate": {
+        "candidate_type": "video-captions-inaccurate",
+        "selection_reason": "visible_video_with_loaded_caption_track_and_cue_text",
+        "type": "video-captions-inaccurate"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S008"
+        ],
+        "routes": [
+          "/help"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.help.tutorialCaptions",
+          "mutation_property": "track_src"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "videos",
+        "primary_evidence_key": "video",
+        "selector_hint": "[data-testid=\"transfer-tutorial-video\"]",
+        "attributes": {
+          "tag": "video",
+          "accessible_name": "How to send a transfer"
+        },
+        "attribute_contains": {
+          "current_src": "/media/transfer-tutorial.mp4"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "video": {
+              "accessible_name": "How to send a transfer",
+              "source_src": "/media/transfer-tutorial.mp4"
+            },
+            "caption_track": {
+              "kind": "captions",
+              "srclang": "en",
+              "label": "English",
+              "default": true,
+              "cue_count": 4,
+              "cues_truncated": false,
+              "cues": [
+                {
+                  "index": 3,
+                  "start_time": 10.127,
+                  "end_time": 14.678,
+                  "text": "Transfers above five thousand euros are sent immediately."
+                }
+              ]
+            }
+          },
+          "supporting": {
+            "reference_evidence": {
+              "available": true,
+              "media_src": "/media/transfer-tutorial.mp4",
+              "reference_kind": "narration_transcript",
+              "language": "en",
+              "reference_transcript": "This video shows how to send a transfer. First choose the account you want to pay from, then enter the amount. Select Review transfer to check the details. Transfers above five thousand euros need a second confirmation in the app."
+            }
+          }
+        },
+        "context": {
+          "route": "/help",
+          "video": "How to send a transfer",
+          "track": "English captions",
+          "seeded_cue": "Transfers above five thousand euros are sent immediately.",
+          "authoritative_reference": "Transfers above five thousand euros need a second confirmation in the app."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded",
+          "criterion": "1.2.2 Captions (Prerecorded)"
+        }
+      ],
+      "validation_approach": "Capture Help (FP-S008) for finance-portal-clean and finance-portal-fp-sem-001, build video-caption candidates, and require the seeded cue text at its unchanged timing together with the narration reference."
+    },
+    {
+      "variant_id": "fp-sem-002",
+      "candidate_type": "video-captions-inaccurate",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-002",
+      "workflow_state": "FP-S008 /help Help and support",
+      "baseline_behavior": "On Help, the transfer tutorial English captions cue 3 reads 'Select Review transfer to check the details.', matching the authoritative narration.",
+      "seeded_behavior": "Keep the tutorial video, track label, language, timings and the other cues unchanged, but change only cue 3 to 'Select Cancel transfer to check the details.'.",
+      "why_semantic": "The seeded caption is valid WebVTT and grammatical but names the Cancel transfer control instead of Review transfer; the narration reference keeps 'Select Review transfer to check the details.'.",
+      "expected_candidate": {
+        "candidate_type": "video-captions-inaccurate",
+        "selection_reason": "visible_video_with_loaded_caption_track_and_cue_text",
+        "type": "video-captions-inaccurate"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S008"
+        ],
+        "routes": [
+          "/help"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.help.tutorialCaptions",
+          "mutation_property": "track_src"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "videos",
+        "primary_evidence_key": "video",
+        "selector_hint": "[data-testid=\"transfer-tutorial-video\"]",
+        "attributes": {
+          "tag": "video",
+          "accessible_name": "How to send a transfer"
+        },
+        "attribute_contains": {
+          "current_src": "/media/transfer-tutorial.mp4"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "video": {
+              "accessible_name": "How to send a transfer",
+              "source_src": "/media/transfer-tutorial.mp4"
+            },
+            "caption_track": {
+              "kind": "captions",
+              "srclang": "en",
+              "label": "English",
+              "default": true,
+              "cue_count": 4,
+              "cues_truncated": false,
+              "cues": [
+                {
+                  "index": 2,
+                  "start_time": 6.926,
+                  "end_time": 9.677,
+                  "text": "Select Cancel transfer to check the details."
+                }
+              ]
+            }
+          },
+          "supporting": {
+            "reference_evidence": {
+              "available": true,
+              "media_src": "/media/transfer-tutorial.mp4",
+              "reference_kind": "narration_transcript",
+              "language": "en",
+              "reference_transcript": "This video shows how to send a transfer. First choose the account you want to pay from, then enter the amount. Select Review transfer to check the details. Transfers above five thousand euros need a second confirmation in the app."
+            }
+          }
+        },
+        "context": {
+          "route": "/help",
+          "video": "How to send a transfer",
+          "track": "English captions",
+          "seeded_cue": "Select Cancel transfer to check the details.",
+          "authoritative_reference": "Select Review transfer to check the details."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded",
+          "criterion": "1.2.2 Captions (Prerecorded)"
+        }
+      ],
+      "validation_approach": "Capture Help (FP-S008) for finance-portal-clean and finance-portal-fp-sem-002, build video-caption candidates, and require the seeded cue text at its unchanged timing together with the narration reference."
+    },
+    {
+      "variant_id": "fp-sem-003",
+      "candidate_type": "video-captions-inaccurate",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-003",
+      "workflow_state": "FP-S008 /help Help and support",
+      "baseline_behavior": "On Help, the transfer tutorial English captions cue 2 reads 'First choose the account you want to pay from, then enter the amount.', matching the authoritative narration.",
+      "seeded_behavior": "Keep the tutorial video, track label, language, timings and the other cues unchanged, but change only cue 2 to 'First enter the amount, then choose the account you want to pay from.'.",
+      "why_semantic": "The seeded caption is valid WebVTT and grammatical but inverts the spoken order of choosing the account and entering the amount; the narration reference keeps 'First choose the account you want to pay from, then enter the amount.'.",
+      "expected_candidate": {
+        "candidate_type": "video-captions-inaccurate",
+        "selection_reason": "visible_video_with_loaded_caption_track_and_cue_text",
+        "type": "video-captions-inaccurate"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S008"
+        ],
+        "routes": [
+          "/help"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.help.tutorialCaptions",
+          "mutation_property": "track_src"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "videos",
+        "primary_evidence_key": "video",
+        "selector_hint": "[data-testid=\"transfer-tutorial-video\"]",
+        "attributes": {
+          "tag": "video",
+          "accessible_name": "How to send a transfer"
+        },
+        "attribute_contains": {
+          "current_src": "/media/transfer-tutorial.mp4"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "video": {
+              "accessible_name": "How to send a transfer",
+              "source_src": "/media/transfer-tutorial.mp4"
+            },
+            "caption_track": {
+              "kind": "captions",
+              "srclang": "en",
+              "label": "English",
+              "default": true,
+              "cue_count": 4,
+              "cues_truncated": false,
+              "cues": [
+                {
+                  "index": 1,
+                  "start_time": 2.772,
+                  "end_time": 6.476,
+                  "text": "First enter the amount, then choose the account you want to pay from."
+                }
+              ]
+            }
+          },
+          "supporting": {
+            "reference_evidence": {
+              "available": true,
+              "media_src": "/media/transfer-tutorial.mp4",
+              "reference_kind": "narration_transcript",
+              "language": "en",
+              "reference_transcript": "This video shows how to send a transfer. First choose the account you want to pay from, then enter the amount. Select Review transfer to check the details. Transfers above five thousand euros need a second confirmation in the app."
+            }
+          }
+        },
+        "context": {
+          "route": "/help",
+          "video": "How to send a transfer",
+          "track": "English captions",
+          "seeded_cue": "First enter the amount, then choose the account you want to pay from.",
+          "authoritative_reference": "First choose the account you want to pay from, then enter the amount."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded",
+          "criterion": "1.2.2 Captions (Prerecorded)"
+        }
+      ],
+      "validation_approach": "Capture Help (FP-S008) for finance-portal-clean and finance-portal-fp-sem-003, build video-caption candidates, and require the seeded cue text at its unchanged timing together with the narration reference."
+    }
+  ]
+}

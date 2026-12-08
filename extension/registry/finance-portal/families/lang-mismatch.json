@@ -1,0 +1,79 @@
+{
+  "candidate_type": "lang-mismatch",
+  "variants": [
+    {
+      "variant_id": "fp-sem-035",
+      "candidate_type": "lang-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-035",
+      "workflow_state": "FP-S007 /profile Profile and settings",
+      "baseline_behavior": "On Profile, saving English as the display language keeps the content English and the document language en.",
+      "seeded_behavior": "Keep all content English and the saved preference English, but after saving the document language becomes de.",
+      "expected_candidate": {
+        "candidate_type": "lang-mismatch",
+        "type": "lang-mismatch"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S007"
+        ],
+        "routes": [
+          "/profile"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.profile.displayLanguage",
+          "mutation_property": "document_lang_after_save"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "page",
+        "primary_evidence_key": "page",
+        "attributes": {
+          "html_lang": "de",
+          "document_lang": "de",
+          "title": "Profile and settings | Fennick Bank"
+        },
+        "attribute_contains": {
+          "body_text_sample": "Display language saved: English."
+        },
+        "candidate_evidence": {
+          "supporting": {
+            "lang_mismatch_context_v1": {
+              "declared_page_language": {
+                "html_lang": "de",
+                "document_lang": "de",
+                "route": "/profile"
+              },
+              "page_text_evidence": {
+                "strongest_marker_language_hint": "en"
+              }
+            }
+          }
+        },
+        "content_markers": {
+          "english": [
+            "Profile and settings",
+            "Display language saved: English.",
+            "Daily transfer limit"
+          ]
+        },
+        "context": {
+          "route": "/profile",
+          "interaction": "keep English selected and select Save display language"
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/language-of-page",
+          "criterion": "3.1.1 Language of Page"
+        }
+      ],
+      "validation_approach": "On Profile (FP-S007) save the English display language for clean and finance-portal-fp-sem-035, build lang-mismatch candidates and require html lang de with English page text and the saved-English status."
+    }
+  ]
+}

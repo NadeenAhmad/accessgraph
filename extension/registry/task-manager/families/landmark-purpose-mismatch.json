@@ -1,0 +1,376 @@
+{
+  "candidate_type": "landmark-purpose-mismatch",
+  "variants": [
+    {
+      "variant_id": "tm-sem-109",
+      "candidate_type": "landmark-purpose-mismatch",
+      "app": "task-manager",
+      "profile": "task-manager-tm-sem-109",
+      "workflow_state": "TM-S10-PRE /tasks/active after activating the Active filter",
+      "baseline_behavior": "The Active tasks section is a named region labelled by its visible Active tasks heading and contains the two active tasks.",
+      "seeded_behavior": "Keep the section, visible heading, active-task contents, route, and behavior unchanged, but replace the labelledby relationship with the accessible name Completed tasks.",
+      "why_semantic": "The region is visibly headed Active tasks and contains two active task records, while its computed accessible name identifies completed tasks.",
+      "expected_candidate": {
+        "candidate_type": "landmark-purpose-mismatch",
+        "type": "landmark-purpose-mismatch",
+        "selection_reason": "visible_landmark_with_role_and_context_evidence"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": ["TM-S10-PRE"],
+        "routes": ["/tasks/active"]
+      },
+      "mutation_targets": [
+        {
+          "subject": "taskManager.tasks.activePanel",
+          "mutation_property": "accessibleName"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "landmarks",
+        "primary_evidence_key": "landmark",
+        "selector_hint": "[data-testid=\"task-view-active\"]",
+        "attributes": {
+          "tag": "section",
+          "accessible_name": "Completed tasks",
+          "aria_label": "Completed tasks"
+        },
+        "attribute_contains": {
+          "text": "Active tasks 2 active tasks visible Create task Prepare slide outline Active"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "landmark": {
+              "tag": "section",
+              "accessible_name": "Completed tasks",
+              "aria_label": "Completed tasks",
+              "aria_labelledby": null
+            }
+          },
+          "supporting": {
+            "page": {
+              "title": "Active tasks | Task Manager Benchmark"
+            },
+            "state_current_navigation_v1": {
+              "schema_version": "state_current_navigation_v1",
+              "source_bucket": "links",
+              "items": [
+                {
+                  "kind": "link",
+                  "tag": "a",
+                  "text": "Active",
+                  "accessible_name": "Active",
+                  "href": "/tasks/active",
+                  "aria_current": "page",
+                  "visible": true,
+                  "navigation_landmark": {
+                    "tag": "nav",
+                    "accessible_name": "Task filters"
+                  }
+                }
+              ]
+            },
+            "landmark_identity_v1": {
+              "tag": "section",
+              "possible_exposed_role": "region",
+              "accessible_name": "Completed tasks",
+              "label_source": "aria-label",
+              "aria_label": "Completed tasks",
+              "aria_labelledby": "",
+              "exposure_reason": "named section/region evidence"
+            },
+            "landmark_scoped_content_v1": {
+              "source_element_ref": {
+                "bucket": "landmarks",
+                "tag": "section"
+              },
+              "label_text": "Completed tasks",
+              "contained_headings": [
+                {
+                  "kind": "heading",
+                  "text": "Active tasks"
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/tasks/active",
+          "purpose_evidence": "The visible Active tasks heading, active-task count, and active task records identify the region's actual purpose."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+          "criterion": "1.3.1 Info and Relationships"
+        },
+        {
+          "url": "https://www.w3.org/WAI/ARIA/apg/practices/landmark-regions/",
+          "technique": "ARIA landmark regions"
+        }
+      ],
+      "validation_approach": "Acquire TM-S10-PRE through real Active-filter navigation for clean and task-manager-tm-sem-109, verify only the section naming source and computed region name change, build production landmark-purpose candidates, and recover only the seeded Active tasks region through its stable identity, region semantics, conflicting name, heading, active-task contents, route, and canonical state."
+    },
+    {
+      "variant_id": "tm-sem-014",
+      "candidate_type": "landmark-purpose-mismatch",
+      "app": "task-manager",
+      "profile": "task-manager-tm-sem-014",
+      "workflow_state": "TM-S1 /tasks/active Active task filter",
+      "baseline_behavior": "The Task filters navigation is named Task filters, contains All, Active, and Completed links, and marks Active as the current page.",
+      "seeded_behavior": "Keep the navigation, three links, destinations, current Active state, and behavior unchanged, but replace its accessible name with Completed tasks.",
+      "why_semantic": "The navigation provides all task-filter choices and currently exposes the Active view, while its name incorrectly identifies the landmark as Completed tasks.",
+      "expected_candidate": {
+        "candidate_type": "landmark-purpose-mismatch",
+        "type": "landmark-purpose-mismatch",
+        "selection_reason": "visible_landmark_with_role_and_context_evidence"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": ["TM-S1"],
+        "routes": ["/tasks/active"]
+      },
+      "mutation_targets": [
+        {
+          "subject": "taskManager.filters.navigation",
+          "mutation_property": "accessibleName"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "landmarks",
+        "primary_evidence_key": "landmark",
+        "selector_hint": "[data-testid=\"filter-nav\"]",
+        "attributes": {
+          "tag": "nav",
+          "text": "All Active Completed",
+          "accessible_name": "Completed tasks",
+          "aria_label": "Completed tasks"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "landmark": {
+              "tag": "nav",
+              "role": null,
+              "text": "All Active Completed",
+              "accessible_name": "Completed tasks",
+              "aria_label": "Completed tasks",
+              "aria_labelledby": null
+            }
+          },
+          "supporting": {
+            "page": {
+              "title": "Active tasks | Task Manager Benchmark",
+              "document_lang": "en"
+            },
+            "landmark_identity_v1": {
+              "schema_version": "landmark_identity_v1",
+              "tag": "nav",
+              "explicit_role": null,
+              "possible_exposed_role": "navigation",
+              "accessible_name": "Completed tasks",
+              "label_source": "aria-label",
+              "aria_label": "Completed tasks",
+              "aria_labelledby": "",
+              "exposure_reason": "structural landmark evidence"
+            },
+            "landmark_scoped_content_v1": {
+              "schema_version": "landmark_scoped_content_v1",
+              "source_element_ref": {
+                "bucket": "landmarks",
+                "tag": "nav",
+                "role": null
+              },
+              "label_text": "Completed tasks",
+              "contained_links": [
+                {"kind": "link", "tag": "a", "text": "All"},
+                {"kind": "link", "tag": "a", "text": "Active"},
+                {"kind": "link", "tag": "a", "text": "Completed"}
+              ],
+              "content_counts": {
+                "links": 3
+              }
+            },
+            "state_current_navigation_v1": {
+              "schema_version": "state_current_navigation_v1",
+              "source_bucket": "links",
+              "items": [
+                {
+                  "kind": "link",
+                  "tag": "a",
+                  "text": "Active",
+                  "accessible_name": "Active",
+                  "href": "/tasks/active",
+                  "aria_current": "page",
+                  "visible": true,
+                  "navigation_landmark": {
+                    "tag": "nav",
+                    "accessible_name": "Completed tasks"
+                  }
+                }
+              ]
+            },
+            "context": {
+              "section_heading": "Task Manager"
+            },
+            "structure": {
+              "nearest_heading": {
+                "tag": "h1",
+                "text": "Task Manager"
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/tasks/active",
+          "canonical_state": "TM-S1",
+          "purpose_evidence": "The landmark contains all three task-filter destinations and the Active link is current, so Completed tasks does not describe the navigation's purpose."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+          "criterion": "1.3.1 Info and Relationships"
+        },
+        {
+          "url": "https://www.w3.org/WAI/ARIA/apg/practices/landmark-regions/",
+          "technique": "ARIA landmark regions"
+        }
+      ],
+      "validation_approach": "Acquire clean and task-manager-tm-sem-014 at TM-S1, verify the same three filter links with Active current, build production landmark-purpose candidates, and recover only the seeded navigation through its exact identity, aria-label source, scoped links, current-state context, route, and canonical state."
+    },
+    {
+      "variant_id": "tm-sem-114",
+      "candidate_type": "landmark-purpose-mismatch",
+      "app": "task-manager",
+      "profile": "task-manager-tm-sem-114",
+      "workflow_state": "TM-S6 /tasks after creating Draft benchmark note",
+      "baseline_behavior": "The existing named All tasks section is exposed as a region labelled by its visible All tasks heading and contains the task list and Create task action.",
+      "seeded_behavior": "Keep the section, accessible name, heading, task content, controls, navigation, route, and behavior unchanged, but assign the ARIA-conforming explicit role search.",
+      "why_semantic": "The section presents and manages the All tasks collection without offering search functionality, while its explicit landmark role identifies it as a search facility.",
+      "expected_candidate": {
+        "candidate_type": "landmark-purpose-mismatch",
+        "type": "landmark-purpose-mismatch",
+        "selection_reason": "visible_landmark_with_role_and_context_evidence"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": ["TM-S6"],
+        "routes": ["/tasks"]
+      },
+      "mutation_targets": [
+        {
+          "subject": "taskManager.tasks.allPanel",
+          "mutation_property": "role"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "landmarks",
+        "primary_evidence_key": "landmark",
+        "selector_hint": "[data-testid=\"task-view-all\"]",
+        "attributes": {
+          "tag": "section",
+          "role": "search",
+          "accessible_name": "All tasks",
+          "aria_labelledby": "task-view-heading"
+        },
+        "attribute_contains": {
+          "text": "All tasks 4 total tasks visible Create task Prepare slide outline"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "landmark": {
+              "tag": "section",
+              "role": "search",
+              "accessible_name": "All tasks",
+              "aria_label": null,
+              "aria_labelledby": "task-view-heading"
+            }
+          },
+          "supporting": {
+            "page": {
+              "title": "All tasks | Task Manager Benchmark",
+              "document_lang": "en"
+            },
+            "landmark_identity_v1": {
+              "schema_version": "landmark_identity_v1",
+              "tag": "section",
+              "explicit_role": "search",
+              "possible_exposed_role": "search",
+              "accessible_name": "All tasks",
+              "label_source": "aria-labelledby",
+              "aria_label": "",
+              "aria_labelledby": "task-view-heading",
+              "labelledby_text": "All tasks",
+              "exposure_reason": "explicit role evidence"
+            },
+            "landmark_scoped_content_v1": {
+              "schema_version": "landmark_scoped_content_v1",
+              "source_element_ref": {
+                "bucket": "landmarks",
+                "tag": "section",
+                "role": "search"
+              },
+              "label_text": "All tasks",
+              "contained_headings": [
+                {"kind": "heading", "text": "All tasks"}
+              ],
+              "contained_controls": [
+                {"kind": "button", "tag": "button", "text": "Create task"}
+              ]
+            },
+            "state_current_navigation_v1": {
+              "schema_version": "state_current_navigation_v1",
+              "source_bucket": "links",
+              "items": [
+                {
+                  "kind": "link",
+                  "tag": "a",
+                  "text": "All",
+                  "accessible_name": "All",
+                  "href": "/tasks",
+                  "aria_current": "page",
+                  "visible": true,
+                  "navigation_landmark": {
+                    "tag": "nav",
+                    "accessible_name": "Task filters"
+                  }
+                }
+              ]
+            },
+            "context": {
+              "section_heading": "All tasks"
+            },
+            "structure": {
+              "nearest_heading": {
+                "tag": "h1",
+                "text": "Task Manager"
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/tasks",
+          "canonical_state": "TM-S6",
+          "purpose_evidence": "The scoped All tasks heading, four-task count, task records, and Create task action establish a task collection rather than a search facility. Absence of search functionality is verified independently in source and browser checks, not as a production matcher negative predicate."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+          "criterion": "1.3.1 Info and Relationships"
+        },
+        {
+          "url": "https://www.w3.org/TR/html-aria/",
+          "technique": "ARIA in HTML permits role=search on section, making the semantic-purpose mismatch authoring-conforming rather than an element-role validity error."
+        }
+      ],
+      "validation_approach": "Acquire the natural create-success transition for clean and task-manager-tm-sem-114, verify the same named section changes from region to search in Chromium's accessibility tree, build production landmark-purpose candidates, and recover only the seeded All tasks section through its exact identity, role, name, heading, scoped task content, Create task action, route, and canonical state."
+    }
+  ]
+}

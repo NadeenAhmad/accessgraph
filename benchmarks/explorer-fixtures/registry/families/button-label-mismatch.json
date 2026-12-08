@@ -1,0 +1,1327 @@
+{
+  "candidate_type": "button-label-mismatch",
+  "variants": [
+    {
+      "variant_id": "bs-sem-112",
+      "seeded_behavior": "On the June 16 Schedule state, keep the available 09:00 slot's visible text, stable identity, activation, selection result, and pressed state unchanged, but set its accessible name to the real sibling slot name 13:00 Available.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "selection_reason": "visible_button_with_label_and_context_evidence",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"slot-button-0900\"]",
+        "visible_text": "09:00 Available",
+        "accessible_name": "13:00 Available",
+        "aria_label": "13:00 Available"
+      },
+      "baseline_behavior": "On the June 16 Schedule state, the available 09:00 slot has visible text and computed accessible name 09:00 Available, and activation selects 09:00.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-112",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_evidence": {
+        "bucket": "buttons",
+        "selector_hint": "[data-testid=\"slot-button-0900\"]",
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "text": "09:00 Available",
+          "accessible_name": "13:00 Available",
+          "aria_label": "13:00 Available"
+        },
+        "primary_evidence_key": "button",
+        "candidate_evidence": {
+          "supporting": {
+            "button_action_context_v1": {
+              "schema_version": "button_action_context_v1",
+              "button": {
+                "type": "button",
+                "disabled": false
+              },
+              "labeling": {
+                "visible_text": "09:00 Available",
+                "computed_accessible_name": "13:00 Available",
+                "aria_label": "13:00 Available"
+              },
+              "local_context": {
+                "section_heading": "Available times for June 16, 2026"
+              },
+              "action_evidence": {
+                "button_type": "button",
+                "data_testid": "slot-button-0900"
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/schedule",
+          "document_title": "Schedule appointment | Booking Scheduler Benchmark",
+          "section_heading": "Available times for June 16, 2026",
+          "purpose_evidence": "The target remains the visible 09:00 Available control and activation still selects 09:00, while only its computed accessible name identifies the separate available 13:00 sibling slot."
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "BS-S002 /schedule Schedule appointment",
+      "mutation_targets": [
+        {
+          "subject": "booking.schedule.slot.0900",
+          "mutation_property": "accessibleName"
+        }
+      ],
+      "candidate_type": "button-label-mismatch",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "BS-S002"
+        ],
+        "routes": [
+          "/schedule"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name",
+          "criterion": "2.5.3 Label in Name"
+        }
+      ],
+      "validation_approach": "Run focused clean and booking-bs-sem-112 acquisition through Consultation to the June 16 Schedule state, build neutral button-label-mismatch candidates, and recover only the stable 09:00 slot whose visible text remains 09:00 Available while its aria-label and computed accessible name say 13:00 Available; verify activation still selects 09:00 and the real 13:00 sibling remains unchanged."
+    },
+    {
+      "variant_id": "bs-sem-113",
+      "seeded_behavior": "On the June 18 Schedule state, keep the available 14:00 slot's visible text, stable identity, activation, selection result, and pressed state unchanged, but set its accessible name to 14:00 Available on June 16, 2026.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "selection_reason": "visible_button_with_label_and_context_evidence",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"slot-button-1400\"]",
+        "visible_text": "14:00 Available",
+        "accessible_name": "14:00 Available on June 16, 2026",
+        "aria_label": "14:00 Available on June 16, 2026"
+      },
+      "baseline_behavior": "On the June 18 Schedule state, the available 14:00 slot has visible text and computed accessible name 14:00 Available, and activation selects 14:00.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-113",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_evidence": {
+        "bucket": "buttons",
+        "selector_hint": "[data-testid=\"slot-button-1400\"]",
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "text": "14:00 Available",
+          "accessible_name": "14:00 Available on June 16, 2026",
+          "aria_label": "14:00 Available on June 16, 2026"
+        },
+        "primary_evidence_key": "button",
+        "candidate_evidence": {
+          "supporting": {
+            "button_action_context_v1": {
+              "schema_version": "button_action_context_v1",
+              "button": {
+                "type": "button",
+                "disabled": false
+              },
+              "labeling": {
+                "visible_text": "14:00 Available",
+                "computed_accessible_name": "14:00 Available on June 16, 2026",
+                "aria_label": "14:00 Available on June 16, 2026"
+              },
+              "local_context": {
+                "section_heading": "Available times for June 18, 2026"
+              },
+              "action_evidence": {
+                "button_type": "button",
+                "data_testid": "slot-button-1400"
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/schedule",
+          "document_title": "Schedule appointment | Booking Scheduler Benchmark",
+          "section_heading": "Available times for June 18, 2026",
+          "purpose_evidence": "The target remains the visible 14:00 Available control and activation still selects 14:00 in the current June 18 schedule, while only its computed accessible name refers to June 16."
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "BS-S002 /schedule Schedule appointment",
+      "mutation_targets": [
+        {
+          "subject": "booking.schedule.slot.1400",
+          "mutation_property": "accessibleName"
+        }
+      ],
+      "candidate_type": "button-label-mismatch",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "BS-S002"
+        ],
+        "routes": [
+          "/schedule"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name",
+          "criterion": "2.5.3 Label in Name"
+        }
+      ],
+      "validation_approach": "Run focused clean and booking-bs-sem-113 acquisition through Consultation to the June 18 Schedule state, build neutral button-label-mismatch candidates, and recover only the stable 14:00 slot whose visible time and activation remain 14:00 while its aria-label and computed accessible name refer to June 16; verify the June 18 heading and surrounding slots remain unchanged and a clean June 16 state does not match."
+    },
+    {
+      "variant_id": "bs-sem-123",
+      "seeded_behavior": "On Details, keep the visible Continue to review text, valid form submission, and Review destination unchanged, but set the button's accessible name to Continue to review; this action also confirms the booking now.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "selection_reason": "visible_button_with_label_and_context_evidence",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"details-submit\"]",
+        "visible_text": "Continue to review",
+        "accessible_name": "Continue to review; this action also confirms the booking now",
+        "aria_label": "Continue to review; this action also confirms the booking now",
+        "destination_route": "/review",
+        "destination_heading": "Review appointment",
+        "destination_elements": [
+          {
+            "bucket": "visual_cues",
+            "text": "Confirmation Not available"
+          },
+          {
+            "bucket": "buttons",
+            "text": "Confirm booking",
+            "accessible_name": "Confirm booking"
+          }
+        ]
+      },
+      "baseline_behavior": "The Details submit button has visible text and computed accessible name Continue to review; valid submission opens Review, where the appointment remains explicitly unconfirmed until Confirm booking is activated.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-123",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "expected_evidence": {
+        "bucket": "buttons",
+        "selector_hint": "[data-testid=\"details-submit\"]",
+        "attributes": {
+          "tag": "button",
+          "type": "submit",
+          "text": "Continue to review",
+          "accessible_name": "Continue to review; this action also confirms the booking now",
+          "aria_label": "Continue to review; this action also confirms the booking now"
+        },
+        "primary_evidence_key": "button",
+        "candidate_evidence": {
+          "primary": {
+            "button": {
+              "tag": "button",
+              "type": "submit",
+              "text": "Continue to review",
+              "accessible_name": "Continue to review; this action also confirms the booking now",
+              "aria_label": "Continue to review; this action also confirms the booking now",
+              "disabled": false
+            }
+          },
+          "supporting": {
+            "button_action_context_v1": {
+              "schema_version": "button_action_context_v1",
+              "button": {
+                "type": "submit",
+                "disabled": false
+              },
+              "labeling": {
+                "visible_text": "Continue to review",
+                "computed_accessible_name": "Continue to review; this action also confirms the booking now",
+                "aria_label": "Continue to review; this action also confirms the booking now"
+              },
+              "local_context": {
+                "section_heading": "Customer details"
+              },
+              "action_evidence": {
+                "button_type": "submit",
+                "data_testid": "details-submit"
+              }
+            },
+            "destination_state_context_v1": {
+              "schema_version": "destination_state_context_v1",
+              "match_count": 1,
+              "destinations": [
+                {
+                  "target_route": "/review",
+                  "target_title": "Review appointment | Booking Scheduler Benchmark",
+                  "target_primary_headings": [
+                    {
+                      "level": 1,
+                      "tag": "h1",
+                      "text": "Review appointment",
+                      "accessible_name": "Review appointment"
+                    }
+                  ],
+                  "target_elements": [
+                    {
+                      "bucket": "visual_cues",
+                      "text": "Confirmation Not available"
+                    },
+                    {
+                      "bucket": "buttons",
+                      "text": "Confirm booking",
+                      "accessible_name": "Confirm booking"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/details",
+          "document_title": "Booking details | Booking Scheduler Benchmark",
+          "section_heading": "Customer details",
+          "purpose_evidence": "The accessible name promises immediate confirmation, while the matched Review destination explicitly says that no appointment has been confirmed yet."
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "BS-S003 /details Booking details -> BS-S004 /review Review appointment",
+      "mutation_targets": [
+        {
+          "subject": "booking.details.continueButton",
+          "mutation_property": "accessibleName"
+        }
+      ],
+      "candidate_type": "button-label-mismatch",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "BS-S003"
+        ],
+        "routes": [
+          "/details"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Run focused clean and booking-bs-sem-123 Details acquisition with valid customer data, capture the Continue to review trigger and Review destination state, verify only the accessible name adds the false confirmation promise, and recover only the seeded candidate whose matched destination still says no appointment has been confirmed yet."
+    },
+    {
+      "variant_id": "bs-sem-124",
+      "seeded_behavior": "On Review, keep the Confirm booking button's visible text, accessible name, type, and surrounding summary unchanged, but route activation to Details before confirmation so no confirmed-booking snapshot is created.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "selection_reason": "visible_button_with_label_and_context_evidence",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"confirm-booking\"]",
+        "visible_text": "Confirm booking",
+        "accessible_name": "Confirm booking",
+        "destination_route": "/details",
+        "destination_heading": "Booking details",
+        "destination_elements": [
+          {
+            "bucket": "visual_cues",
+            "text": "Confirmation Not available"
+          },
+          {
+            "bucket": "buttons",
+            "text": "Continue to review",
+            "accessible_name": "Continue to review"
+          }
+        ]
+      },
+      "baseline_behavior": "The Review button has visible text and computed accessible name Confirm booking; activation creates the confirmed-booking snapshot and opens Confirmation.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-124",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "expected_evidence": {
+        "bucket": "buttons",
+        "selector_hint": "[data-testid=\"confirm-booking\"]",
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "text": "Confirm booking",
+          "accessible_name": "Confirm booking"
+        },
+        "primary_evidence_key": "button",
+        "candidate_evidence": {
+          "primary": {
+            "button": {
+              "tag": "button",
+              "type": "button",
+              "text": "Confirm booking",
+              "accessible_name": "Confirm booking",
+              "disabled": false
+            }
+          },
+          "supporting": {
+            "button_action_context_v1": {
+              "schema_version": "button_action_context_v1",
+              "button": {
+                "type": "button",
+                "disabled": false
+              },
+              "labeling": {
+                "visible_text": "Confirm booking",
+                "computed_accessible_name": "Confirm booking"
+              },
+              "action_evidence": {
+                "button_type": "button",
+                "data_testid": "confirm-booking"
+              }
+            },
+            "destination_state_context_v1": {
+              "schema_version": "destination_state_context_v1",
+              "match_count": 1,
+              "destinations": [
+                {
+                  "target_route": "/details",
+                  "target_title": "Booking details | Booking Scheduler Benchmark",
+                  "target_primary_headings": [
+                    {
+                      "level": 1,
+                      "tag": "h1",
+                      "text": "Booking details",
+                      "accessible_name": "Booking details"
+                    }
+                  ],
+                  "target_elements": [
+                    {
+                      "bucket": "visual_cues",
+                      "text": "Confirmation Not available"
+                    },
+                    {
+                      "bucket": "buttons",
+                      "text": "Continue to review",
+                      "accessible_name": "Continue to review"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/review",
+          "document_title": "Review appointment | Booking Scheduler Benchmark",
+          "purpose_evidence": "The source button promises confirmation, while the matched Details destination still exposes Continue to review and marks Confirmation unavailable."
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "BS-S004 /review Review appointment -> BS-S003 /details Booking details",
+      "mutation_targets": [
+        {
+          "subject": "booking.review.confirmButton",
+          "mutation_property": "activationTargetRoute"
+        }
+      ],
+      "candidate_type": "button-label-mismatch",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "BS-S004"
+        ],
+        "routes": [
+          "/review"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Run equivalent clean and booking-bs-sem-124 Review acquisitions, capture activation of Confirm booking, verify clean activation creates a confirmation reference and opens Confirmation, verify seeded activation instead opens Details with Confirmation unavailable and no confirmation reference, and recover only the seeded source candidate through its observed destination."
+    },
+    {
+      "variant_id": "bs-sem-125",
+      "seeded_behavior": "On Confirmation, keep the Book another appointment button's type, reset behavior, and surrounding confirmed-booking content unchanged, but change its visible text and computed accessible name to View appointment.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "selection_reason": "visible_button_with_label_and_context_evidence",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"book-another-appointment\"]",
+        "visible_text": "View appointment",
+        "accessible_name": "View appointment",
+        "destination_route": "/services",
+        "destination_heading": "Select service",
+        "destination_elements": [
+          {
+            "bucket": "visual_cues",
+            "text": "Service Current step"
+          },
+          {
+            "bucket": "visual_cues",
+            "text": "Confirmation Not available"
+          },
+          {
+            "bucket": "landmarks",
+            "text": "Booking summary Service No service selected Duration Not selected Date No date selected Time No time selected",
+            "accessible_name": "Booking summary"
+          }
+        ]
+      },
+      "baseline_behavior": "The Confirmation button has visible text and computed accessible name Book another appointment; activation clears the completed booking draft and returns to an empty Services workflow.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-125",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "expected_evidence": {
+        "bucket": "buttons",
+        "selector_hint": "[data-testid=\"book-another-appointment\"]",
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "text": "View appointment",
+          "accessible_name": "View appointment"
+        },
+        "primary_evidence_key": "button",
+        "candidate_evidence": {
+          "primary": {
+            "button": {
+              "tag": "button",
+              "type": "button",
+              "text": "View appointment",
+              "accessible_name": "View appointment",
+              "disabled": false
+            }
+          },
+          "supporting": {
+            "button_action_context_v1": {
+              "schema_version": "button_action_context_v1",
+              "button": {
+                "type": "button",
+                "disabled": false
+              },
+              "labeling": {
+                "visible_text": "View appointment",
+                "computed_accessible_name": "View appointment"
+              },
+              "local_context": {
+                "nearest_landmark": {
+                  "tag": "section",
+                  "accessible_name": "Your appointment is confirmed"
+                }
+              },
+              "action_evidence": {
+                "button_type": "button",
+                "data_testid": "book-another-appointment"
+              }
+            },
+            "destination_state_context_v1": {
+              "schema_version": "destination_state_context_v1",
+              "match_count": 1,
+              "destinations": [
+                {
+                  "target_route": "/services",
+                  "target_title": "Select service | Booking Scheduler Benchmark",
+                  "target_primary_headings": [
+                    {
+                      "level": 1,
+                      "tag": "h1",
+                      "text": "Select service",
+                      "accessible_name": "Select service"
+                    }
+                  ],
+                  "target_elements": [
+                    {
+                      "bucket": "visual_cues",
+                      "text": "Service Current step"
+                    },
+                    {
+                      "bucket": "visual_cues",
+                      "text": "Confirmation Not available"
+                    },
+                    {
+                      "bucket": "landmarks",
+                      "text": "Booking summary Service No service selected Duration Not selected Date No date selected Time No time selected",
+                      "accessible_name": "Booking summary"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/confirmation",
+          "document_title": "Booking confirmed | Booking Scheduler Benchmark",
+          "purpose_evidence": "The source is a completed appointment, while the matched Services destination is a reset workflow with no selected service, date, or time."
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "/confirmation Booking confirmed -> BS-S001 /services Select service",
+      "mutation_targets": [
+        {
+          "subject": "booking.confirmation.bookAnother",
+          "mutation_property": "text"
+        }
+      ],
+      "candidate_type": "button-label-mismatch",
+      "expected_state": {
+        "routes": [
+          "/confirmation"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Run equivalent clean and booking-bs-sem-125 Confirmation acquisitions, capture activation of the completion button, verify only its text and computed accessible name change to View appointment, verify both activations reset the booking and open empty Services, and recover only the seeded source candidate through the observed reset destination."
+    },
+    {
+      "variant_id": "bs-sem-126",
+      "seeded_behavior": "After selecting Consultation on Services, keep the enabled continuation button's type, identity, and activation unchanged, but change its visible text and computed accessible name from Continue to schedule to Continue to details.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "selection_reason": "visible_button_with_label_and_context_evidence",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"continue-to-schedule\"]",
+        "visible_text": "Continue to details",
+        "accessible_name": "Continue to details"
+      },
+      "baseline_behavior": "After selecting Consultation on Services, the enabled continuation button has visible text and computed accessible name Continue to schedule, and activation opens the Schedule step.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-126",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "helpful_not_required",
+      "expected_evidence": {
+        "bucket": "buttons",
+        "selector_hint": "[data-testid=\"continue-to-schedule\"]",
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "text": "Continue to details",
+          "accessible_name": "Continue to details"
+        },
+        "primary_evidence_key": "button",
+        "candidate_evidence": {
+          "primary": {
+            "button": {
+              "tag": "button",
+              "type": "button",
+              "text": "Continue to details",
+              "accessible_name": "Continue to details",
+              "disabled": false
+            }
+          },
+          "supporting": {
+            "button_action_context_v1": {
+              "schema_version": "button_action_context_v1",
+              "button": {
+                "type": "button",
+                "disabled": false
+              },
+              "labeling": {
+                "visible_text": "Continue to details",
+                "computed_accessible_name": "Continue to details"
+              },
+              "local_context": {
+                "section_heading": "Booking progress",
+                "parent_text": "Booking progressServiceCurrent stepScheduleAvailableDetailsNot availableReviewNot availableConfirmationNot availableChoose a serviceSelect one deterministic fixture service before scheduling.Appointment locationClinicHarbor Point ClinicLocation24 Cedar Lane, NorthbridgePreparation informationAvailable servicesConsultation30 minutesInitial planning appointment for the benchmark fixture.Repair assessment45 minutesAssessment appointment with a longer fixed duration.Follow-up call15 minutesShort fol",
+                "nearest_landmark": {
+                  "tag": "section",
+                  "accessible_name": "Choose a service"
+                }
+              },
+              "action_evidence": {
+                "button_type": "button",
+                "data_testid": "continue-to-schedule"
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/services",
+          "document_title": "Select service | Booking Scheduler Benchmark",
+          "purpose_evidence": "Consultation is selected, the ordered progress identifies Schedule as the immediate next step, and activation opens the saved Schedule state rather than Details."
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "BS-S001 /services Select service -> BS-S002 /schedule Schedule appointment",
+      "mutation_targets": [
+        {
+          "subject": "booking.services.continueButton",
+          "mutation_property": "text"
+        }
+      ],
+      "candidate_type": "button-label-mismatch",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "BS-S001"
+        ],
+        "routes": [
+          "/services"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Run equivalent clean and booking-bs-sem-126 Services acquisitions after selecting Consultation, verify only the continuation button text and computed accessible name change, capture its unchanged transition to BS-S002 /schedule, and recover only the seeded source candidate from state-local evidence."
+    },
+    {
+      "variant_id": "bs-sem-127",
+      "seeded_behavior": "After selecting Consultation, June 16 2026, and the 09:00 slot on Schedule, keep the continuation button's identity, type, and activation unchanged, but change its visible text and computed accessible name from Continue to details to Confirm booking.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "selection_reason": "visible_button_with_label_and_context_evidence",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"continue-to-details\"]",
+        "visible_text": "Confirm booking",
+        "accessible_name": "Confirm booking"
+      },
+      "baseline_behavior": "After selecting Consultation, June 16 2026, and the 09:00 slot on Schedule, the continuation button has visible text and computed accessible name Continue to details, and activation opens the unconfirmed customer Details step.",
+      "risk_subjectivity": "low",
+      "profile": "booking-bs-sem-127",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "helpful_not_required",
+      "expected_evidence": {
+        "bucket": "buttons",
+        "selector_hint": "[data-testid=\"continue-to-details\"]",
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "text": "Confirm booking",
+          "accessible_name": "Confirm booking"
+        },
+        "primary_evidence_key": "button",
+        "candidate_evidence": {
+          "primary": {
+            "button": {
+              "tag": "button",
+              "type": "button",
+              "text": "Confirm booking",
+              "accessible_name": "Confirm booking",
+              "disabled": false
+            }
+          },
+          "supporting": {
+            "button_action_context_v1": {
+              "schema_version": "button_action_context_v1",
+              "button": {
+                "type": "button",
+                "disabled": false
+              },
+              "labeling": {
+                "visible_text": "Confirm booking",
+                "computed_accessible_name": "Confirm booking"
+              },
+              "local_context": {
+                "section_heading": "Booking progress",
+                "parent_text": "Booking progressServiceCompletedScheduleCurrent stepDetailsAvailableReviewNot availableConfirmationNot availableBack to servicesChoose a date and timeThis baseline slice exposes deterministic fixture dates with mixed slot availability.Appointment dateSupported fixture dates: June 16, 2026 and June 18, 2026.Available times for June 16, 2026Choose one available appointment time.09:00Selected10:30Unavailable13:00Available15:30AvailableConfirm booking",
+                "nearest_landmark": {
+                  "tag": "section",
+                  "accessible_name": "Choose a date and time"
+                }
+              },
+              "action_evidence": {
+                "button_type": "button",
+                "data_testid": "continue-to-details"
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/schedule",
+          "document_title": "Schedule appointment | Booking Scheduler Benchmark",
+          "purpose_evidence": "The selected Consultation appointment is June 16, 2026 at 09:00, Schedule is current, Details is the available next step, and Review and Confirmation remain unavailable."
+        }
+      },
+      "app": "booking-scheduler",
+      "workflow_state": "BS-S002 /schedule Schedule appointment -> BS-S003 /details Booking details",
+      "mutation_targets": [
+        {
+          "subject": "booking.schedule.continueButton",
+          "mutation_property": "text"
+        }
+      ],
+      "candidate_type": "button-label-mismatch",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "BS-S002"
+        ],
+        "routes": [
+          "/schedule"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Run equivalent clean and booking-bs-sem-127 Schedule acquisitions after selecting the canonical date and 09:00 slot, verify only the continuation button text and computed accessible name change, capture its unchanged transition to unconfirmed BS-S003 /details, and recover only the seeded source candidate from state-local evidence."
+    },
+    {
+      "why_semantic": "The visible button text offers to add a product while the accessible name communicates a remove action.",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "CO-S001"
+        ],
+        "routes": [
+          "/products"
+        ]
+      },
+      "candidate_type": "button-label-mismatch",
+      "mutation_targets": [
+        {
+          "mutation_property": "accessible_name",
+          "subject": "checkout.products.deskLamp.addButton"
+        }
+      ],
+      "variant_id": "co-sem-002",
+      "seeded_behavior": "Keep the visible Add Desk lamp button but override its accessible name to Remove Desk lamp.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "selection_reason": "visible_button_with_label_and_context_evidence",
+        "selector_hint": "[data-testid=\"product-add-prod-desk-lamp\"]",
+        "type": "button-label-mismatch",
+        "visible_text": "Add Desk lamp",
+        "accessible_name": "Remove Desk lamp"
+      },
+      "baseline_behavior": "Desk lamp product card has a visible Add Desk lamp button whose accessible name matches the visible text.",
+      "risk_subjectivity": "low",
+      "profile": "checkout-pilot-001",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "helpful_not_required",
+      "expected_evidence": {
+        "selector_hint": "[data-testid=\"product-add-prod-desk-lamp\"]",
+        "attributes": {
+          "accessible_name": "Remove Desk lamp",
+          "aria_label": "Remove Desk lamp",
+          "type": "button",
+          "text": "Add Desk lamp"
+        },
+        "bucket": "buttons"
+      },
+      "app": "checkout-flow",
+      "workflow_state": "CO-S001 /products",
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name",
+          "criterion": "2.5.3 Label in Name"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Techniques/general/G208",
+          "technique": "G208"
+        }
+      ],
+      "validation_approach": "Run the Checkout pilot profile focused acquisition, inspect button evidence on the products route, build candidates, and match the Desk lamp add button candidate."
+    },
+    {
+      "why_semantic": "The button label Weather forecast describes an unrelated weather task while the unchanged button action adds the Notebook set product to the cart.",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "CO-S001"
+        ],
+        "routes": [
+          "/products"
+        ]
+      },
+      "candidate_type": "button-label-mismatch",
+      "mutation_targets": [
+        {
+          "mutation_property": "visible_text",
+          "subject": "checkout.products.notebookSet.addButton"
+        }
+      ],
+      "variant_id": "co-sem-028",
+      "seeded_behavior": "On the Products route, keep the Notebook set product-card button action unchanged but change its visible and computed accessible name to Weather forecast.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "selection_reason": "visible_button_with_label_and_context_evidence",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"product-add-prod-notebook-set\"]",
+        "visible_text": "Weather forecast",
+        "accessible_name": "Weather forecast"
+      },
+      "baseline_behavior": "Notebook set product card has a visible Add Notebook set button whose accessible name matches the visible text and adds Notebook set to the cart.",
+      "risk_subjectivity": "low",
+      "profile": "checkout-co-sem-028",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_evidence": {
+        "selector_hint": "[data-testid=\"product-add-prod-notebook-set\"]",
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "text": "Weather forecast",
+          "accessible_name": "Weather forecast"
+        },
+        "bucket": "buttons",
+        "primary_evidence_key": "button",
+        "context": {
+          "nearest_heading": "Notebook set",
+          "section_heading": "Featured products",
+          "data_testid": "product-add-prod-notebook-set"
+        }
+      },
+      "app": "checkout-flow",
+      "workflow_state": "CO-S001 /products Products",
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Run the Checkout co-sem-028 focused acquisition, inspect button evidence on the Products state, build button-label-mismatch candidates, and match the Notebook set add button candidate."
+    },
+    {
+      "why_semantic": "The button's visible text and action still add Notebook set, but its accessible name exposes the unrelated purpose Weather forecast.",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "CO-S001"
+        ],
+        "routes": [
+          "/products"
+        ]
+      },
+      "candidate_type": "button-label-mismatch",
+      "mutation_targets": [
+        {
+          "mutation_property": "accessible_name",
+          "subject": "checkout.products.notebookSet.addButton"
+        }
+      ],
+      "variant_id": "co-sem-029",
+      "seeded_behavior": "On the Products route, keep the Notebook set product-card button visible text and action as Add Notebook set, but set its accessible name to Weather forecast with aria-label.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "selection_reason": "visible_button_with_label_and_context_evidence",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"product-add-prod-notebook-set\"]",
+        "visible_text": "Add Notebook set",
+        "accessible_name": "Weather forecast",
+        "aria_label": "Weather forecast"
+      },
+      "baseline_behavior": "Notebook set product card has a visible Add Notebook set button whose accessible name matches the visible text and adds Notebook set to the cart.",
+      "risk_subjectivity": "low",
+      "profile": "checkout-co-sem-029",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_evidence": {
+        "selector_hint": "[data-testid=\"product-add-prod-notebook-set\"]",
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "text": "Add Notebook set",
+          "accessible_name": "Weather forecast",
+          "aria_label": "Weather forecast"
+        },
+        "bucket": "buttons",
+        "primary_evidence_key": "button",
+        "context": {
+          "nearest_heading": "Notebook set",
+          "section_heading": "Featured products",
+          "data_testid": "product-add-prod-notebook-set"
+        }
+      },
+      "app": "checkout-flow",
+      "workflow_state": "CO-S001 /products Products",
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name",
+          "criterion": "2.5.3 Label in Name"
+        }
+      ],
+      "validation_approach": "Run the Checkout co-sem-029 focused acquisition, inspect button evidence on the Products state, build button-label-mismatch candidates, and match the Notebook set add button candidate with visible text Add Notebook set and accessible name Weather forecast."
+    },
+    {
+      "why_semantic": "The button label Remove Notebook set states the opposite product action while the unchanged button action still adds Notebook set to the cart.",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "CO-S001"
+        ],
+        "routes": [
+          "/products"
+        ]
+      },
+      "candidate_type": "button-label-mismatch",
+      "mutation_targets": [
+        {
+          "mutation_property": "visible_text",
+          "subject": "checkout.products.notebookSet.addButton"
+        }
+      ],
+      "variant_id": "co-sem-031",
+      "seeded_behavior": "On the Products route, keep the Notebook set product-card button action unchanged but change its visible and computed accessible name to Remove Notebook set with no aria-label override.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "selection_reason": "visible_button_with_label_and_context_evidence",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"product-add-prod-notebook-set\"]",
+        "visible_text": "Remove Notebook set",
+        "accessible_name": "Remove Notebook set"
+      },
+      "baseline_behavior": "Notebook set product card has a visible Add Notebook set button whose accessible name matches the visible text and adds Notebook set to the cart.",
+      "risk_subjectivity": "low",
+      "profile": "checkout-co-sem-031",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_evidence": {
+        "selector_hint": "[data-testid=\"product-add-prod-notebook-set\"]",
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "text": "Remove Notebook set",
+          "accessible_name": "Remove Notebook set"
+        },
+        "bucket": "buttons",
+        "primary_evidence_key": "button",
+        "context": {
+          "nearest_heading": "Notebook set",
+          "section_heading": "Featured products",
+          "data_testid": "product-add-prod-notebook-set"
+        }
+      },
+      "app": "checkout-flow",
+      "workflow_state": "CO-S001 /products Products",
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name",
+          "criterion": "2.5.3 Label in Name"
+        }
+      ],
+      "validation_approach": "Run the Checkout co-sem-031 focused acquisition, inspect button evidence on the Products state, build button-label-mismatch candidates, and match the Notebook set add button candidate with visible and accessible name Remove Notebook set."
+    },
+    {
+      "why_semantic": "The accessible name Remove Notebook set states the opposite product action while the visible label and unchanged button action still add Notebook set to the cart.",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "CO-S001"
+        ],
+        "routes": [
+          "/products"
+        ]
+      },
+      "candidate_type": "button-label-mismatch",
+      "mutation_targets": [
+        {
+          "mutation_property": "accessible_name",
+          "subject": "checkout.products.notebookSet.addButton"
+        }
+      ],
+      "variant_id": "co-sem-032",
+      "seeded_behavior": "On the Products route, keep the Notebook set product-card button visible text and action unchanged but set aria-label to Remove Notebook set so the computed accessible name contradicts the add action.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "selection_reason": "visible_button_with_label_and_context_evidence",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"product-add-prod-notebook-set\"]",
+        "visible_text": "Add Notebook set",
+        "accessible_name": "Remove Notebook set",
+        "aria_label": "Remove Notebook set"
+      },
+      "baseline_behavior": "Notebook set product card has a visible Add Notebook set button whose accessible name matches the visible text and adds Notebook set to the cart.",
+      "risk_subjectivity": "low",
+      "profile": "checkout-co-sem-032",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_evidence": {
+        "selector_hint": "[data-testid=\"product-add-prod-notebook-set\"]",
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "text": "Add Notebook set",
+          "accessible_name": "Remove Notebook set",
+          "aria_label": "Remove Notebook set"
+        },
+        "bucket": "buttons",
+        "primary_evidence_key": "button",
+        "context": {
+          "nearest_heading": "Notebook set",
+          "section_heading": "Featured products",
+          "data_testid": "product-add-prod-notebook-set"
+        }
+      },
+      "app": "checkout-flow",
+      "workflow_state": "CO-S001 /products Products",
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name",
+          "criterion": "2.5.3 Label in Name"
+        }
+      ],
+      "validation_approach": "Run the Checkout co-sem-032 focused acquisition, inspect button evidence on the Products state, build button-label-mismatch candidates, and match the Notebook set add button candidate with visible text Add Notebook set and accessible name Remove Notebook set."
+    },
+    {
+      "why_semantic": "The button label Add Cable organizer uses the correct Add action verb but names the wrong product object while the unchanged button action still adds Notebook set to the cart.",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "CO-S001"
+        ],
+        "routes": [
+          "/products"
+        ]
+      },
+      "candidate_type": "button-label-mismatch",
+      "mutation_targets": [
+        {
+          "mutation_property": "visible_text",
+          "subject": "checkout.products.notebookSet.addButton"
+        }
+      ],
+      "variant_id": "co-sem-035",
+      "seeded_behavior": "On the Products route, keep the Notebook set product-card button action unchanged but change its visible and computed accessible name to Add Cable organizer with no aria-label override.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "selection_reason": "visible_button_with_label_and_context_evidence",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"product-add-prod-notebook-set\"]",
+        "visible_text": "Add Cable organizer",
+        "accessible_name": "Add Cable organizer"
+      },
+      "baseline_behavior": "Notebook set product card has a visible Add Notebook set button whose accessible name matches the visible text and adds Notebook set to the cart.",
+      "risk_subjectivity": "low",
+      "profile": "checkout-co-sem-035",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_evidence": {
+        "selector_hint": "[data-testid=\"product-add-prod-notebook-set\"]",
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "text": "Add Cable organizer",
+          "accessible_name": "Add Cable organizer"
+        },
+        "bucket": "buttons",
+        "primary_evidence_key": "button",
+        "context": {
+          "nearest_heading": "Notebook set",
+          "section_heading": "Featured products",
+          "data_testid": "product-add-prod-notebook-set"
+        }
+      },
+      "app": "checkout-flow",
+      "workflow_state": "CO-S001 /products Products",
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/label-in-name",
+          "criterion": "2.5.3 Label in Name"
+        }
+      ],
+      "validation_approach": "Run the Checkout co-sem-035 focused acquisition, inspect button evidence on the Products state, build button-label-mismatch candidates, and match the Notebook set add button candidate with visible and accessible name Add Cable organizer."
+    },
+    {
+      "variant_id": "co-sem-089",
+      "seeded_behavior": "On the Cart route, keep the Delivery estimate button labelled Delivery estimate with valid button semantics, but route its activation to the existing Shipping information dialog instead of the delivery-estimate panel.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "selection_reason": "visible_button_with_label_and_context_evidence",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"delivery-estimate-trigger\"]",
+        "visible_text": "Delivery estimate",
+        "accessible_name": "Delivery estimate",
+        "destination_heading": "Shipping information"
+      },
+      "baseline_behavior": "On the Cart route, Delivery estimate expands the delivery-estimate panel with timing text, while Shipping information separately opens its own dialog.",
+      "risk_subjectivity": "medium",
+      "profile": "checkout-co-sem-089",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "expected_evidence": {
+        "bucket": "buttons",
+        "selector_hint": "[data-testid=\"delivery-estimate-trigger\"]",
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "text": "Delivery estimate",
+          "accessible_name": "Delivery estimate"
+        },
+        "primary_evidence_key": "button",
+        "context": {
+          "route": "/cart",
+          "document_title": "Cart | Brightlane Checkout",
+          "source_purpose": "Delivery estimate is the source control.",
+          "destination_state_context_v1": "The matched outgoing transition destination is a saved Cart state with the Shipping information dialog title and body visible."
+        }
+      },
+      "app": "checkout-flow",
+      "workflow_state": "CO-S002 /cart Cart",
+      "mutation_targets": [
+        {
+          "subject": "checkout.cart.deliveryEstimate",
+          "mutation_property": "activation_result"
+        }
+      ],
+      "candidate_type": "button-label-mismatch",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "CO-S002"
+        ],
+        "routes": [
+          "/cart"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Run the Checkout co-sem-089 focused acquisition, inspect the Delivery estimate button candidate on the source Cart state, and confirm its neutral matched transition and destination-state context point to the saved Shipping information dialog result."
+    },
+    {
+      "variant_id": "co-sem-103",
+      "seeded_behavior": "On the Shipping address route, keep the Continue to payment submit button and valid address form unchanged, but route a valid submission to the existing Cart page instead of Payment.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "selection_reason": "visible_button_with_label_and_context_evidence",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"continue-to-payment\"]",
+        "visible_text": "Continue to payment",
+        "accessible_name": "Continue to payment",
+        "destination_route": "/cart",
+        "destination_heading": "Cart"
+      },
+      "baseline_behavior": "After a valid Shipping address submission, Continue to payment advances to the Payment route with the Payment page title, heading, form, and checkout step.",
+      "risk_subjectivity": "low",
+      "profile": "checkout-co-sem-103",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "expected_evidence": {
+        "bucket": "buttons",
+        "selector_hint": "[data-testid=\"continue-to-payment\"]",
+        "attributes": {
+          "tag": "button",
+          "type": "submit",
+          "text": "Continue to payment",
+          "accessible_name": "Continue to payment"
+        },
+        "primary_evidence_key": "button",
+        "context": {
+          "route": "/checkout/address",
+          "document_title": "Shipping address | Brightlane Checkout",
+          "source_purpose": "Continue to payment is the Shipping address form submit control.",
+          "destination_state_context_v1": "The uniquely matched outgoing transition leads to a saved /cart state with title Cart | Brightlane Checkout and h1 Cart."
+        }
+      },
+      "app": "checkout-flow",
+      "workflow_state": "CO-S003 /checkout/address Shipping address",
+      "mutation_targets": [
+        {
+          "subject": "checkout.address.continueToPayment",
+          "mutation_property": "activation_destination"
+        }
+      ],
+      "candidate_type": "button-label-mismatch",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "CO-S003"
+        ],
+        "routes": [
+          "/checkout/address"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Run the Checkout co-sem-103 focused acquisition through a valid Shipping address submission, inspect the Continue to payment source-button candidate, and confirm its uniquely matched outgoing transition and destination-state context identify the saved Cart result."
+    },
+    {
+      "variant_id": "co-sem-104",
+      "seeded_behavior": "In a two-item Cart, keep the Desk lamp increment button's visible label, accessible name, native semantics, and row placement unchanged, but bind its activation to the Notebook set so Desk lamp remains at quantity 1 and Notebook set increases to quantity 2.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "selection_reason": "visible_button_with_label_and_context_evidence",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"cart-increment-prod-desk-lamp\"]",
+        "visible_text": "+",
+        "accessible_name": "Increase Desk lamp quantity",
+        "destination_route": "/cart",
+        "destination_heading": "Cart",
+        "destination_elements": [
+          {
+            "bucket": "visual_cues",
+            "accessible_name": "Desk lamp quantity controls",
+            "text": "- 1 +"
+          },
+          {
+            "bucket": "visual_cues",
+            "accessible_name": "Notebook set quantity controls",
+            "text": "- 2 +"
+          }
+        ]
+      },
+      "baseline_behavior": "In a two-item Cart starting at quantity 1 for both products, Increase Desk lamp quantity increases Desk lamp to quantity 2 and leaves Notebook set at quantity 1.",
+      "risk_subjectivity": "low",
+      "profile": "checkout-co-sem-104",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "expected_evidence": {
+        "bucket": "buttons",
+        "selector_hint": "[data-testid=\"cart-increment-prod-desk-lamp\"]",
+        "attributes": {
+          "tag": "button",
+          "type": "button",
+          "text": "+",
+          "accessible_name": "Increase Desk lamp quantity"
+        },
+        "primary_evidence_key": "button",
+        "context": {
+          "route": "/cart",
+          "document_title": "Cart | Brightlane Checkout",
+          "nearest_heading": "Desk lamp",
+          "source_purpose": "Increase Desk lamp quantity is the increment control in the Desk lamp row.",
+          "destination_state_context_v1": "The uniquely matched outgoing transition stays on Cart and exposes Desk lamp quantity controls at 1 and Notebook set quantity controls at 2."
+        }
+      },
+      "app": "checkout-flow",
+      "workflow_state": "CO-S002 /cart Cart",
+      "mutation_targets": [
+        {
+          "subject": "checkout.cart.deskLamp.increment",
+          "mutation_property": "activation_target"
+        }
+      ],
+      "candidate_type": "button-label-mismatch",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "CO-S002"
+        ],
+        "routes": [
+          "/cart"
+        ]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Run the Checkout co-sem-104 focused acquisition through the two-item Cart, inspect the Desk lamp increment source-button candidate, and require its uniquely matched same-page destination to contain both the unchanged Desk lamp quantity 1 controls and the incremented Notebook set quantity 2 controls."
+    }
+  ]
+}

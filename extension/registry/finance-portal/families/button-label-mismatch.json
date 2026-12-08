@@ -1,0 +1,830 @@
+{
+  "candidate_type": "button-label-mismatch",
+  "variants": [
+    {
+      "variant_id": "fp-sem-029",
+      "candidate_type": "button-label-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-029",
+      "workflow_state": "FP-S001 /accounts Accounts overview",
+      "baseline_behavior": "On Accounts, Freeze card temporarily freezes the debit card: the result shows Card frozen with Unfreeze card available.",
+      "seeded_behavior": "Keep the Freeze card label unchanged, but activating it shows Card cancelled and that a replacement card has been ordered.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"freeze-card\"]",
+        "destination_route": "/accounts"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S001"
+        ],
+        "routes": [
+          "/accounts"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.accounts.freezeCard",
+          "mutation_property": "activation_result"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "buttons",
+        "primary_evidence_key": "button",
+        "selector_hint": "[data-testid=\"freeze-card\"]",
+        "attributes": {
+          "text": "Freeze card",
+          "accessible_name": "Freeze card"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "button": {
+              "text": "Freeze card",
+              "accessible_name": "Freeze card"
+            }
+          },
+          "supporting": {
+            "button_action_context_v1": {
+              "action_evidence": {
+                "matched_outgoing_transition": {
+                  "match_basis": [
+                    "data_testid"
+                  ],
+                  "trigger": {
+                    "data_testid": "freeze-card"
+                  }
+                },
+                "result_state_context": {
+                  "route": "/accounts",
+                  "status_texts": [
+                    "Card cancelled"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/accounts",
+          "observed_result": "Card cancelled, a replacement card has been ordered.",
+          "purpose_evidence": "Freezing is reversible; the observed result is an irreversible cancellation."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Reach /accounts (FP-S001) for clean and finance-portal-fp-sem-029, activate the button and capture the result state as a transition, build button-label candidates and require the seeded button evidence."
+    },
+    {
+      "variant_id": "fp-sem-030",
+      "candidate_type": "button-label-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-030",
+      "workflow_state": "FP-S003 /transfer Send a transfer",
+      "baseline_behavior": "On Transfer with amount 50, Increase amount by 10 euros raises the amount to 60 and announces 'Amount changed from 50.00 to 60.00 euros.'",
+      "seeded_behavior": "Keep the button label unchanged, but activating it lowers the amount from 50 to 40 (announced as 'Amount changed from 50.00 to 40.00 euros.').",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"increase-amount\"]",
+        "destination_route": "/transfer"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S003"
+        ],
+        "routes": [
+          "/transfer"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.transfer.increaseAmount",
+          "mutation_property": "activation_result"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "buttons",
+        "primary_evidence_key": "button",
+        "selector_hint": "[data-testid=\"increase-amount\"]",
+        "attributes": {
+          "text": "Increase amount by 10 euros",
+          "accessible_name": "Increase amount by 10 euros"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "button": {
+              "text": "Increase amount by 10 euros"
+            }
+          },
+          "supporting": {
+            "button_action_context_v1": {
+              "action_evidence": {
+                "matched_outgoing_transition": {
+                  "match_basis": [
+                    "data_testid"
+                  ],
+                  "trigger": {
+                    "data_testid": "increase-amount"
+                  }
+                },
+                "result_state_context": {
+                  "route": "/transfer",
+                  "status_texts": [
+                    "Amount changed from 50.00 to 40.00 euros."
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/transfer",
+          "interaction": "enter amount 50, activate Increase amount by 10 euros",
+          "purpose_evidence": "The observed result lowers the amount from 50.00 to 40.00 euros."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Reach /transfer (FP-S003) for clean and finance-portal-fp-sem-030, activate the button and capture the result state as a transition, build button-label candidates and require the seeded button evidence."
+    },
+    {
+      "variant_id": "fp-sem-031",
+      "candidate_type": "button-label-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-031",
+      "workflow_state": "FP-S004 /transfer/review Review your transfer",
+      "baseline_behavior": "After entering 500 and selecting Review transfer, the review step shows Amount 500.00 euros, Total to pay: 500.00 euros and the button Pay 500.00 euros.",
+      "seeded_behavior": "Keep the review summary and total unchanged, but the button text becomes Pay 50.00 euros.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"pay-button\"]"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S004"
+        ],
+        "routes": [
+          "/transfer/review"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.transfer.payButton",
+          "mutation_property": "text"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "buttons",
+        "primary_evidence_key": "button",
+        "selector_hint": "[data-testid=\"pay-button\"]",
+        "attributes": {
+          "text": "Pay 50.00 euros",
+          "accessible_name": "Pay 50.00 euros"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "button": {
+              "text": "Pay 50.00 euros",
+              "accessible_name": "Pay 50.00 euros"
+            }
+          },
+          "supporting": {
+            "context": {
+              "nearby_text": "Total to pay: 500.00 euros Change details",
+              "section_heading": "Review your transfer"
+            }
+          }
+        },
+        "context": {
+          "route": "/transfer/review",
+          "interaction": "enter recipient Jordan Weber, account 12345678, amount 500, Review transfer",
+          "purpose_evidence": "The review summary and the total right next to the button say 500.00 euros."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Reach /transfer/review (FP-S004) for clean and finance-portal-fp-sem-031, build button-label candidates and require the seeded button evidence."
+    },
+    {
+      "variant_id": "fp-sem-058",
+      "candidate_type": "button-label-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-058",
+      "workflow_state": "FP-S007 /profile Profile and settings",
+      "baseline_behavior": "In Two-step verification, Send code by SMS shows: Code sent by SMS to the phone ending 21.",
+      "seeded_behavior": "Keep the Send code by SMS label unchanged, but activating it shows: Code sent to your email address.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"send-code-sms\"]",
+        "destination_route": "/profile"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S007"
+        ],
+        "routes": [
+          "/profile"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.profile.sendCodeSms",
+          "mutation_property": "activation_result"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "buttons",
+        "primary_evidence_key": "button",
+        "selector_hint": "[data-testid=\"send-code-sms\"]",
+        "attributes": {
+          "text": "Send code by SMS",
+          "accessible_name": "Send code by SMS"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "button": {
+              "text": "Send code by SMS",
+              "accessible_name": "Send code by SMS"
+            }
+          },
+          "supporting": {
+            "button_action_context_v1": {
+              "action_evidence": {
+                "matched_outgoing_transition": {
+                  "match_basis": [
+                    "data_testid"
+                  ],
+                  "trigger": {
+                    "data_testid": "send-code-sms"
+                  }
+                },
+                "result_state_context": {
+                  "route": "/profile",
+                  "status_texts": [
+                    "Code sent to your email address."
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/profile",
+          "purpose_evidence": "Only the observed result shows the code went to email, a different channel than the label names."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        }
+      ],
+      "validation_approach": "Capture the /profile source state for clean and finance-portal-fp-sem-058, activate Send code by SMS, capture the observed result as a transition, build candidates and require the source element together with the observed result; a source-only run must not match."
+    },
+    {
+      "variant_id": "fp-sem-059",
+      "candidate_type": "button-label-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-059",
+      "workflow_state": "FP-S002 /transactions Everyday account transactions",
+      "baseline_behavior": "With search coffee and category Groceries set, Reset filters clears both and shows all transactions (Filters reset. Showing 30 transactions.).",
+      "seeded_behavior": "Keep the Reset filters label unchanged, but activating it clears only the search text and keeps the Groceries filter (Filters reset. Showing 6 transactions.).",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"reset-filters\"]",
+        "destination_route": "/transactions"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S002"
+        ],
+        "routes": [
+          "/transactions"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.transactions.resetFilters",
+          "mutation_property": "activation_result"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "buttons",
+        "primary_evidence_key": "button",
+        "selector_hint": "[data-testid=\"reset-filters\"]",
+        "attributes": {
+          "text": "Reset filters",
+          "accessible_name": "Reset filters"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "button": {
+              "text": "Reset filters",
+              "accessible_name": "Reset filters"
+            }
+          },
+          "supporting": {
+            "button_action_context_v1": {
+              "action_evidence": {
+                "matched_outgoing_transition": {
+                  "match_basis": [
+                    "data_testid"
+                  ],
+                  "trigger": {
+                    "data_testid": "reset-filters"
+                  }
+                },
+                "result_state_context": {
+                  "route": "/transactions",
+                  "status_texts": [
+                    "Filters reset. Showing 6 transactions."
+                  ]
+                }
+              }
+            },
+            "source_state_context_v1": {
+              "route": "/transactions",
+              "source_elements": [
+                {
+                  "bucket": "visual_cues",
+                  "role": "status",
+                  "text": "Filters applied. Showing 6 transactions."
+                },
+                {
+                  "bucket": "tables",
+                  "data_testid": "transactions-table",
+                  "caption": "Everyday account, completed transactions 1 to 6 of 6",
+                  "data_cell_count": 24,
+                  "row_count": 6,
+                  "data_cells": [
+                    {
+                      "text": "Groceries",
+                      "row_index": 1,
+                      "column_index": 2,
+                      "associated_headers": [
+                        {
+                          "id": "col-category",
+                          "text": "Category",
+                          "scope": "col"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "Groceries",
+                      "row_index": 2,
+                      "column_index": 2,
+                      "associated_headers": [
+                        {
+                          "id": "col-category",
+                          "text": "Category",
+                          "scope": "col"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "Groceries",
+                      "row_index": 3,
+                      "column_index": 2,
+                      "associated_headers": [
+                        {
+                          "id": "col-category",
+                          "text": "Category",
+                          "scope": "col"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "Groceries",
+                      "row_index": 4,
+                      "column_index": 2,
+                      "associated_headers": [
+                        {
+                          "id": "col-category",
+                          "text": "Category",
+                          "scope": "col"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "Groceries",
+                      "row_index": 5,
+                      "column_index": 2,
+                      "associated_headers": [
+                        {
+                          "id": "col-category",
+                          "text": "Category",
+                          "scope": "col"
+                        }
+                      ]
+                    },
+                    {
+                      "text": "Groceries",
+                      "row_index": 6,
+                      "column_index": 2,
+                      "associated_headers": [
+                        {
+                          "id": "col-category",
+                          "text": "Category",
+                          "scope": "col"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            "destination_state_context_v1": {
+              "match_basis": [
+                "data_testid"
+              ],
+              "destinations": [
+                {
+                  "target_route": "/transactions",
+                  "action_type": "click",
+                  "trigger": {
+                    "data_testid": "reset-filters"
+                  },
+                  "target_status_texts": [
+                    "Filters reset. Showing 6 transactions."
+                  ],
+                  "target_elements": [
+                    {
+                      "bucket": "tables",
+                      "data_testid": "transactions-table",
+                      "caption": "Everyday account, completed transactions 1 to 6 of 6",
+                      "data_cell_count": 24,
+                      "row_count": 6,
+                      "data_cells": [
+                        {
+                          "text": "Groceries",
+                          "row_index": 1,
+                          "column_index": 2,
+                          "associated_headers": [
+                            {
+                              "id": "col-category",
+                              "text": "Category",
+                              "scope": "col"
+                            }
+                          ]
+                        },
+                        {
+                          "text": "Groceries",
+                          "row_index": 2,
+                          "column_index": 2,
+                          "associated_headers": [
+                            {
+                              "id": "col-category",
+                              "text": "Category",
+                              "scope": "col"
+                            }
+                          ]
+                        },
+                        {
+                          "text": "Groceries",
+                          "row_index": 3,
+                          "column_index": 2,
+                          "associated_headers": [
+                            {
+                              "id": "col-category",
+                              "text": "Category",
+                              "scope": "col"
+                            }
+                          ]
+                        },
+                        {
+                          "text": "Groceries",
+                          "row_index": 4,
+                          "column_index": 2,
+                          "associated_headers": [
+                            {
+                              "id": "col-category",
+                              "text": "Category",
+                              "scope": "col"
+                            }
+                          ]
+                        },
+                        {
+                          "text": "Groceries",
+                          "row_index": 5,
+                          "column_index": 2,
+                          "associated_headers": [
+                            {
+                              "id": "col-category",
+                              "text": "Category",
+                              "scope": "col"
+                            }
+                          ]
+                        },
+                        {
+                          "text": "Groceries",
+                          "row_index": 6,
+                          "column_index": 2,
+                          "associated_headers": [
+                            {
+                              "id": "col-category",
+                              "text": "Category",
+                              "scope": "col"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/transactions",
+          "source_filters": "search coffee; category Groceries (Filters applied. Showing 6 transactions.)",
+          "purpose_evidence": "Only the observed result shows the list still filtered to the 6 Groceries transactions after a reset."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        }
+      ],
+      "validation_approach": "Capture the /transactions source state for clean and finance-portal-fp-sem-059, search coffee, apply the Groceries category filter, then activate Reset filters, capture the observed result as a transition, build candidates and require the source element together with the observed result; a source-only run must not match."
+    },
+    {
+      "variant_id": "fp-sem-060",
+      "candidate_type": "button-label-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-060",
+      "workflow_state": "FP-S002 /transactions Everyday account transactions",
+      "baseline_behavior": "Repeat this transfer on the Rent row (Rent: Lindenhof, 820.00 euros) opens the transfer form prefilled with the Rent payee and amount.",
+      "seeded_behavior": "Keep the button and the Rent row unchanged, but activating it prefills the form with the Gym membership payee and amount.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"repeat-rent\"]",
+        "destination_route": "/transfer"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S002"
+        ],
+        "routes": [
+          "/transactions"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.transactions.repeatRent",
+          "mutation_property": "activation_result"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "buttons",
+        "primary_evidence_key": "button",
+        "selector_hint": "[data-testid=\"repeat-rent\"]",
+        "attributes": {
+          "text": "Repeat this transfer",
+          "accessible_name": "Repeat this transfer"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "button": {
+              "text": "Repeat this transfer",
+              "accessible_name": "Repeat this transfer"
+            }
+          },
+          "supporting": {
+            "button_action_context_v1": {
+              "action_evidence": {
+                "matched_outgoing_transition": {
+                  "match_basis": [
+                    "data_testid"
+                  ],
+                  "trigger": {
+                    "data_testid": "repeat-rent"
+                  }
+                },
+                "result_state_context": {
+                  "route": "/transfer",
+                  "status_texts": [
+                    "Repeating your transfer to Kraftwerk (Gym membership): 29.00 euros."
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/transactions",
+          "row": "Rent: Lindenhof, 820.00 euros",
+          "purpose_evidence": "The activated row is Rent; only the resulting form shows it repeats the Gym membership transfer."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        }
+      ],
+      "validation_approach": "Capture the /transactions source state for clean and finance-portal-fp-sem-060, activate Repeat this transfer on the Rent regular payment, capture the observed result as a transition, build candidates and require the source element together with the observed result; a source-only run must not match."
+    },
+    {
+      "variant_id": "fp-sem-061",
+      "candidate_type": "button-label-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-061",
+      "workflow_state": "FP-S006 /statements Statements",
+      "baseline_behavior": "Savings account statements shows January to March 2026; Show more statements appends October to December 2025 below them (6 statements).",
+      "seeded_behavior": "Keep the button label unchanged, but activating it replaces the three shown statements with October to December 2025.",
+      "expected_candidate": {
+        "candidate_type": "button-label-mismatch",
+        "type": "button-label-mismatch",
+        "selector_hint": "[data-testid=\"show-more-statements\"]",
+        "destination_route": "/statements"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S006"
+        ],
+        "routes": [
+          "/statements"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.statements.showMoreStatements",
+          "mutation_property": "activation_result"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "buttons",
+        "primary_evidence_key": "button",
+        "selector_hint": "[data-testid=\"show-more-statements\"]",
+        "attributes": {
+          "text": "Show more statements",
+          "accessible_name": "Show more statements"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "button": {
+              "text": "Show more statements",
+              "accessible_name": "Show more statements"
+            }
+          },
+          "supporting": {
+            "button_action_context_v1": {
+              "action_evidence": {
+                "matched_outgoing_transition": {
+                  "match_basis": [
+                    "data_testid"
+                  ],
+                  "trigger": {
+                    "data_testid": "show-more-statements"
+                  }
+                },
+                "result_state_context": {
+                  "route": "/statements",
+                  "status_texts": [
+                    "Showing 3 savings statements, October 2025 to December 2025."
+                  ]
+                }
+              }
+            },
+            "source_state_context_v1": {
+              "route": "/statements",
+              "source_elements": [
+                {
+                  "bucket": "landmarks",
+                  "tag": "section",
+                  "text": "Savings account statements Download January 2026 savings statement (PDF) Download February 2026 savings statement (PDF) Download March 2026 savings statement (P",
+                  "accessible_name": "Savings account statements"
+                },
+                {
+                  "bucket": "links",
+                  "tag": "a",
+                  "text": "Download January 2026 savings statement (PDF)",
+                  "accessible_name": "Download January 2026 savings statement (PDF)"
+                },
+                {
+                  "bucket": "links",
+                  "tag": "a",
+                  "text": "Download February 2026 savings statement (PDF)",
+                  "accessible_name": "Download February 2026 savings statement (PDF)"
+                },
+                {
+                  "bucket": "links",
+                  "tag": "a",
+                  "text": "Download March 2026 savings statement (PDF)",
+                  "accessible_name": "Download March 2026 savings statement (PDF)"
+                }
+              ]
+            },
+            "destination_state_context_v1": {
+              "match_basis": [
+                "data_testid"
+              ],
+              "destinations": [
+                {
+                  "target_route": "/statements",
+                  "action_type": "click",
+                  "trigger": {
+                    "data_testid": "show-more-statements"
+                  },
+                  "target_status_texts": [
+                    "Showing 3 savings statements, October 2025 to December 2025."
+                  ],
+                  "target_elements": [
+                    {
+                      "bucket": "landmarks",
+                      "tag": "section",
+                      "text": "Savings account statements Download October 2025 savings statement (PDF) Download November 2025 savings statement (PDF) Download December 2025 savings statement",
+                      "accessible_name": "Savings account statements"
+                    },
+                    {
+                      "bucket": "links",
+                      "tag": "a",
+                      "text": "Download October 2025 savings statement (PDF)",
+                      "accessible_name": "Download October 2025 savings statement (PDF)"
+                    },
+                    {
+                      "bucket": "links",
+                      "tag": "a",
+                      "text": "Download November 2025 savings statement (PDF)",
+                      "accessible_name": "Download November 2025 savings statement (PDF)"
+                    },
+                    {
+                      "bucket": "links",
+                      "tag": "a",
+                      "text": "Download December 2025 savings statement (PDF)",
+                      "accessible_name": "Download December 2025 savings statement (PDF)"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/statements",
+          "before": "January to March 2026 shown",
+          "purpose_evidence": "Only the observed result shows that nothing was added: the three statements were replaced."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        }
+      ],
+      "validation_approach": "Capture the /statements source state for clean and finance-portal-fp-sem-061, activate Show more statements, capture the observed result as a transition, build candidates and require the source element together with the observed result; a source-only run must not match."
+    }
+  ]
+}

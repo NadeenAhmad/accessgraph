@@ -1,0 +1,515 @@
+{
+ "candidate_type": "link-text-mismatch",
+ "variants": [
+  {
+   "variant_id": "cp-sem-034",
+   "candidate_type": "link-text-mismatch",
+   "seeded_behavior": "The Skip to main content link points to #site-footer; its text is unchanged.",
+   "expected_candidate": {
+    "candidate_type": "link-text-mismatch",
+    "type": "link-text-mismatch",
+    "selection_reason": "visible_link_with_text_destination_and_context"
+   },
+   "baseline_behavior": "The Skip to main content link points to #main-content.",
+   "why_semantic": "The target is the site footer, not the main content.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-034",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/catalog"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.shell.skipLink",
+     "mutation_property": "href"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "links",
+    "primary_evidence_key": "link",
+    "selector_hint": "[data-testid=\"skip-link\"]",
+    "attributes": {
+     "tag": "a",
+     "text": "Skip to main content",
+     "accessible_name": "Skip to main content",
+     "href": "#site-footer"
+    },
+    "context": {
+     "route": "/catalog",
+     "target": "footer#site-footer"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/catalog Catalogue page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context",
+     "criterion": "2.4.4 Link Purpose (In Context)"
+    }
+   ],
+   "validation_approach": "Acquire the Catalogue page (initial state) through real UI actions with the clean and cp-sem-034 profiles, compare the artifacts, build the link-text-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-035",
+   "candidate_type": "link-text-mismatch",
+   "seeded_behavior": "The Email support link uses tel:+497115550100; its text is unchanged.",
+   "expected_candidate": {
+    "candidate_type": "link-text-mismatch",
+    "type": "link-text-mismatch",
+    "selection_reason": "visible_link_with_text_destination_and_context"
+   },
+   "baseline_behavior": "The Email support link uses mailto:support@halden.example.",
+   "why_semantic": "The link text promises email while the destination starts a phone call.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-035",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/help"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.help.emailSupport",
+     "mutation_property": "href"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "links",
+    "primary_evidence_key": "link",
+    "selector_hint": "[data-testid=\"email-support\"]",
+    "attributes": {
+     "tag": "a",
+     "text": "Email support",
+     "accessible_name": "Email support",
+     "href": "tel:+497115550100"
+    },
+    "context": {
+     "route": "/help",
+     "section": "Contact support"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/help Help page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context",
+     "criterion": "2.4.4 Link Purpose (In Context)"
+    }
+   ],
+   "validation_approach": "Acquire the Help page (initial state) through real UI actions with the clean and cp-sem-035 profiles, compare the artifacts, build the link-text-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-036",
+   "candidate_type": "link-text-mismatch",
+   "seeded_behavior": "The on-page contents link Assessment criteria points to #schedule.",
+   "expected_candidate": {
+    "candidate_type": "link-text-mismatch",
+    "type": "link-text-mismatch",
+    "selection_reason": "visible_link_with_text_destination_and_context"
+   },
+   "baseline_behavior": "The on-page contents link Assessment criteria points to #assessment.",
+   "why_semantic": "The target section's heading is Course schedule.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-036",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.dataAnalysis.toc.assessment",
+     "mutation_property": "href"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "links",
+    "primary_evidence_key": "link",
+    "selector_hint": "[data-testid=\"toc-assessment\"]",
+    "attributes": {
+     "tag": "a",
+     "text": "Assessment criteria",
+     "accessible_name": "Assessment criteria",
+     "href": "#schedule"
+    },
+    "context": {
+     "route": "/course/data-analysis",
+     "target_heading": "Course schedule"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis Data Analysis Basics course page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context",
+     "criterion": "2.4.4 Link Purpose (In Context)"
+    }
+   ],
+   "validation_approach": "Acquire the Data Analysis Basics course page (initial state) through real UI actions with the clean and cp-sem-036 profiles, compare the artifacts, build the link-text-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-061",
+   "candidate_type": "link-text-mismatch",
+   "seeded_behavior": "Activating View Statistics for Research on the Statistics card opens the Visual Design Foundations course page; text, accessible name and href are unchanged.",
+   "expected_candidate": {
+    "candidate_type": "link-text-mismatch",
+    "type": "link-text-mismatch",
+    "selection_reason": "visible_link_with_text_destination_and_context",
+    "destination_route": "/course/visual-design",
+    "destination_heading": "Visual Design Foundations"
+   },
+   "baseline_behavior": "View Statistics for Research on the Statistics for Research card opens /course/statistics.",
+   "why_semantic": "The source card is Statistics for Research; the resulting page is another course.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-061",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "required",
+   "expected_state": {
+    "routes": [
+     "/catalog"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.catalog.card.statistics.link",
+     "mutation_property": "activation_target"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "links",
+    "primary_evidence_key": "link",
+    "selector_hint": "[data-testid=\"course-link-statistics\"]",
+    "attributes": {
+     "tag": "a",
+     "text": "View Statistics for Research",
+     "href": "/course/statistics"
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "destination_state_context_v1": {
+       "match_basis": [
+        "data_testid"
+       ],
+       "destinations": [
+        {
+         "target_route": "/course/visual-design",
+         "trigger": {
+          "data_testid": "course-link-statistics"
+         }
+        }
+       ]
+      }
+     }
+    },
+    "context": {
+     "route": "/catalog",
+     "interaction": "activate View Statistics for Research"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/catalog Catalogue, then View Statistics for Research activated",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context",
+     "criterion": "2.4.4 Link Purpose (In Context)"
+    }
+   ],
+   "validation_approach": "Acquire the Catalogue, then View Statistics for Research activated through real UI actions with the clean and cp-sem-061 profiles, compare the artifacts, build the link-text-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-062",
+   "candidate_type": "link-text-mismatch",
+   "seeded_behavior": "Activating Previous lesson on Lesson 2 opens Lesson 3; text and href are unchanged.",
+   "expected_candidate": {
+    "candidate_type": "link-text-mismatch",
+    "type": "link-text-mismatch",
+    "selection_reason": "visible_link_with_text_destination_and_context",
+    "destination_route": "/course/data-analysis/lesson-3",
+    "destination_heading": "Lesson 3: Building charts"
+   },
+   "baseline_behavior": "Previous lesson on the Lesson 2 page opens Lesson 1.",
+   "why_semantic": "Previous from Lesson 2 must be Lesson 1; the result is the following lesson.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-062",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis/lesson-2"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.lesson.previousLink",
+     "mutation_property": "activation_target"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "links",
+    "primary_evidence_key": "link",
+    "selector_hint": "[data-testid=\"previous-lesson\"]",
+    "attributes": {
+     "tag": "a",
+     "text": "Previous lesson",
+     "href": "/course/data-analysis/lesson-1"
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "destination_state_context_v1": {
+       "match_basis": [
+        "data_testid"
+       ],
+       "destinations": [
+        {
+         "target_route": "/course/data-analysis/lesson-3",
+         "trigger": {
+          "data_testid": "previous-lesson"
+         }
+        }
+       ]
+      }
+     }
+    },
+    "context": {
+     "route": "/course/data-analysis/lesson-2",
+     "interaction": "activate Previous lesson"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis/lesson-2 Lesson 2, then Previous lesson activated",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context",
+     "criterion": "2.4.4 Link Purpose (In Context)"
+    }
+   ],
+   "validation_approach": "Acquire the Lesson 2, then Previous lesson activated through real UI actions with the clean and cp-sem-062 profiles, compare the artifacts, build the link-text-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-063",
+   "candidate_type": "link-text-mismatch",
+   "seeded_behavior": "Activating the same-page link Jump to fees (href #fees) navigates to the Help page; text and href are unchanged.",
+   "expected_candidate": {
+    "candidate_type": "link-text-mismatch",
+    "type": "link-text-mismatch",
+    "selection_reason": "visible_link_with_text_destination_and_context",
+    "destination_route": "/help",
+    "destination_heading": "Help"
+   },
+   "baseline_behavior": "Jump to fees (href #fees) on the course page moves to the Fees section on the same page.",
+   "why_semantic": "A same-page anchor link leaves the page instead of reaching the Fees section.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-063",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.dataAnalysis.jumpToFees",
+     "mutation_property": "activation_target"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "links",
+    "primary_evidence_key": "link",
+    "selector_hint": "[data-testid=\"jump-to-fees\"]",
+    "attributes": {
+     "tag": "a",
+     "text": "Jump to fees",
+     "href": "#fees"
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "destination_state_context_v1": {
+       "match_basis": [
+        "data_testid"
+       ],
+       "destinations": [
+        {
+         "target_route": "/help",
+         "trigger": {
+          "data_testid": "jump-to-fees"
+         }
+        }
+       ]
+      }
+     }
+    },
+    "context": {
+     "route": "/course/data-analysis",
+     "interaction": "activate Jump to fees"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis Data Analysis Basics course page, then Jump to fees activated",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context",
+     "criterion": "2.4.4 Link Purpose (In Context)"
+    }
+   ],
+   "validation_approach": "Acquire the Data Analysis Basics course page, then Jump to fees activated through real UI actions with the clean and cp-sem-063 profiles, compare the artifacts, build the link-text-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-064",
+   "candidate_type": "link-text-mismatch",
+   "seeded_behavior": "Activating the category link Design courses lists the Data courses (Data Analysis Basics, Statistics for Research); text and href are unchanged and the list has no category heading.",
+   "expected_candidate": {
+    "candidate_type": "link-text-mismatch",
+    "type": "link-text-mismatch",
+    "selection_reason": "visible_link_with_text_destination_and_context",
+    "destination_route": "/catalog",
+    "destination_elements": [
+     {
+      "bucket": "links",
+      "text": "View Statistics for Research"
+     }
+    ]
+   },
+   "baseline_behavior": "The category link Design courses filters the catalogue list to Design courses.",
+   "why_semantic": "The resulting list contains only Data courses, contradicting the activated filter.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-064",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "required",
+   "expected_state": {
+    "routes": [
+     "/catalog"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.catalog.category.design",
+     "mutation_property": "activation_target"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "links",
+    "primary_evidence_key": "link",
+    "selector_hint": "[data-testid=\"category-link-design\"]",
+    "attributes": {
+     "tag": "a",
+     "text": "Design courses",
+     "href": "/catalog?category=design"
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "destination_state_context_v1": {
+       "match_basis": [
+        "data_testid"
+       ],
+       "destinations": [
+        {
+         "target_route": "/catalog",
+         "trigger": {
+          "data_testid": "category-link-design"
+         },
+         "target_elements": [
+          {
+           "bucket": "links",
+           "text": "View Statistics for Research"
+          }
+         ]
+        }
+       ]
+      }
+     }
+    },
+    "context": {
+     "route": "/catalog",
+     "interaction": "activate Design courses"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/catalog Catalogue, then the Design courses category link activated",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context",
+     "criterion": "2.4.4 Link Purpose (In Context)"
+    }
+   ],
+   "validation_approach": "Acquire the Catalogue, then the Design courses category link activated through real UI actions with the clean and cp-sem-064 profiles, compare the artifacts, build the link-text-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-065",
+   "candidate_type": "link-text-mismatch",
+   "seeded_behavior": "Activating the logo link Halden Academy home opens the Help page; accessible name and href are unchanged.",
+   "expected_candidate": {
+    "candidate_type": "link-text-mismatch",
+    "type": "link-text-mismatch",
+    "selection_reason": "visible_link_with_text_destination_and_context",
+    "destination_route": "/help",
+    "destination_heading": "Help"
+   },
+   "baseline_behavior": "The logo link Halden Academy home opens the catalogue (home).",
+   "why_semantic": "Home is the catalogue; the result is the Help page.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-065",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.shell.homeLink",
+     "mutation_property": "activation_target"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "links",
+    "primary_evidence_key": "link",
+    "selector_hint": "[data-testid=\"home-link\"]",
+    "attributes": {
+     "tag": "a",
+     "text": "Halden Academy",
+     "accessible_name": "Halden Academy home",
+     "href": "/catalog"
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "destination_state_context_v1": {
+       "match_basis": [
+        "data_testid"
+       ],
+       "destinations": [
+        {
+         "target_route": "/help",
+         "trigger": {
+          "data_testid": "home-link"
+         }
+        }
+       ]
+      }
+     }
+    },
+    "context": {
+     "route": "/course/data-analysis",
+     "interaction": "activate Halden Academy home"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis Data Analysis Basics course page, then the logo link activated",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context",
+     "criterion": "2.4.4 Link Purpose (In Context)"
+    }
+   ],
+   "validation_approach": "Acquire the Data Analysis Basics course page, then the logo link activated through real UI actions with the clean and cp-sem-065 profiles, compare the artifacts, build the link-text-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  }
+ ]
+}

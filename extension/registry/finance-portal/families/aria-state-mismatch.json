@@ -1,0 +1,167 @@
+{
+  "candidate_type": "aria-state-mismatch",
+  "variants": [
+    {
+      "variant_id": "fp-sem-047",
+      "candidate_type": "aria-state-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-047",
+      "workflow_state": "FP-S001 /accounts Accounts overview",
+      "baseline_behavior": "Choosing Yearly in the View segmented control moves aria-checked true to Yearly and shows the yearly chart (This year).",
+      "seeded_behavior": "After choosing Yearly, the yearly chart and the Yearly selected styling show, but aria-checked true stays on Monthly (Yearly is false).",
+      "expected_candidate": {
+        "candidate_type": "aria-state-mismatch",
+        "type": "aria-state-mismatch"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S001"
+        ],
+        "routes": [
+          "/accounts"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.accounts.viewSwitch",
+          "mutation_property": "aria_checked"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "buttons",
+        "primary_evidence_key": "aria_state",
+        "selector_hint": "[data-testid=\"view-monthly\"]",
+        "attributes": {
+          "tag": "button",
+          "role": "radio",
+          "text": "Monthly"
+        },
+        "state_attributes": {
+          "aria_checked": "true"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "aria_state": {
+              "role": "radio",
+              "text": "Monthly",
+              "state_attributes": {
+                "aria_checked": "true"
+              }
+            }
+          },
+          "supporting": {
+            "aria_state_context_v1": {
+              "controlled_targets": [
+                {
+                  "selector": "figure#spending-chart",
+                  "text_excerpt": "This year Groceries: 35 percent Transport: 20 percent Travel: 20 percent Utilities: 15 percent Eating out: 10 percent"
+                }
+              ],
+              "peer_state_context": [
+                {
+                  "text": "Yearly",
+                  "state_attributes": {
+                    "aria_checked": "false"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/accounts",
+          "purpose_evidence": "The controlled chart shows This year data and Yearly carries the selected styling, yet Monthly is declared checked."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        }
+      ],
+      "validation_approach": "Reach /accounts (select Yearly in the View segmented control) for clean and finance-portal-fp-sem-047, build aria-state-mismatch candidates and require the target with the seeded evidence."
+    },
+    {
+      "variant_id": "fp-sem-048",
+      "candidate_type": "aria-state-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-048",
+      "workflow_state": "FP-S010 /transactions Everyday account transactions",
+      "baseline_behavior": "Activating Page 2 shows transactions 11 to 20 and moves aria-current page to the Page 2 link.",
+      "seeded_behavior": "After activating Page 2 the results are 11 to 20 of 30 (URL ?page=2), but aria-current page stays on the Page 1 link.",
+      "expected_candidate": {
+        "candidate_type": "aria-state-mismatch",
+        "type": "aria-state-mismatch"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S010"
+        ],
+        "routes": [
+          "/transactions"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.transactions.pagination",
+          "mutation_property": "aria_current"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "visual_cues",
+        "primary_evidence_key": "aria_state",
+        "selector_hint": "[data-testid=\"pagination-page-1\"]",
+        "attributes": {
+          "tag": "a",
+          "text": "Page 1"
+        },
+        "state_attributes": {
+          "aria_current": "page"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "aria_state": {
+              "text": "Page 1",
+              "state_attributes": {
+                "aria_current": "page"
+              }
+            }
+          },
+          "supporting": {
+            "aria_state_context_v1": {
+              "current_item_context": {
+                "peer_items": [
+                  {
+                    "text": "Page 2",
+                    "href": "/transactions?account=everyday&page=2"
+                  }
+                ]
+              },
+              "local_context": {
+                "section_heading": "Completed transactions"
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/transactions?account=everyday&page=2",
+          "shown_range": "Showing transactions 11 to 20 of 30",
+          "purpose_evidence": "The page shows results 11 to 20 (page 2), yet Page 1 is declared the current page."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        }
+      ],
+      "validation_approach": "Reach /transactions (activate pagination link Page 2 (FP-S010 is the ?page=2 view)) for clean and finance-portal-fp-sem-048, build aria-state-mismatch candidates and require the target with the seeded evidence."
+    }
+  ]
+}

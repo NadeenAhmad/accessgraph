@@ -1,0 +1,216 @@
+{
+  "candidate_type": "image-alt-not-descriptive",
+  "variants": [
+    {
+      "variant_id": "tm-sem-010",
+      "candidate_type": "image-alt-not-descriptive",
+      "app": "task-manager",
+      "profile": "task-manager-tm-sem-010",
+      "workflow_state": "TM-S13 /tasks/completed Completed tasks empty after deleting Archive crawl notes",
+      "baseline_behavior": "The completed-empty illustration has the alternative text Completed tasks illustration.",
+      "seeded_behavior": "Keep the same illustration and completed-empty state but change only its alternative text to No active tasks illustration.",
+      "expected_candidate": {
+        "candidate_type": "image-alt-not-descriptive",
+        "type": "image-alt-not-descriptive",
+        "selection_reason": "image_with_nonempty_alt_and_context",
+        "accessible_name": "No active tasks illustration"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": ["TM-S13"],
+        "routes": ["/tasks/completed"]
+      },
+      "mutation_targets": [
+        {
+          "subject": "taskManager.completed.emptyIllustration",
+          "mutation_property": "alt"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "images",
+        "primary_evidence_key": "image",
+        "attributes": {
+          "tag": "img",
+          "data_testid": "empty-state-illustration",
+          "alt": "No active tasks illustration",
+          "accessible_name": "No active tasks illustration"
+        },
+        "attribute_contains": {
+          "src": "M34 36l8 8 20-22"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "image": {
+              "tag": "img",
+              "data_testid": "empty-state-illustration",
+              "alt": "No active tasks illustration",
+              "accessible_name": "No active tasks illustration",
+              "text_alternative_present": true
+            }
+          },
+          "supporting": {
+            "context": {
+              "nearby_text": "No completed tasks",
+              "parent_text": "No completed tasksCompleted tasks will appear here after they are marked done.",
+              "section_heading": "Completed tasks"
+            },
+            "structure": {
+              "parent_tag": "div",
+              "nearest_landmark": {
+                "tag": "section",
+                "accessible_name": "Completed tasks"
+              },
+              "nearest_heading": {
+                "tag": "h2",
+                "text": "Completed tasks"
+              }
+            },
+            "image_alt_context_v1": {
+              "schema_version": "image_alt_context_v1",
+              "target_image": {
+                "tag": "img",
+                "data_testid": "empty-state-illustration",
+                "alt": "No active tasks illustration",
+                "accessible_name": "No active tasks illustration",
+                "is_visible": true,
+                "text_alternative_present": true
+              },
+              "local_context": {
+                "nearby_text": "No completed tasks",
+                "parent_text": "No completed tasksCompleted tasks will appear here after they are marked done.",
+                "section_heading": "Completed tasks",
+                "nearest_heading": "Completed tasks",
+                "nearest_landmark": "Completed tasks"
+              },
+              "state_context": {
+                "route": "/tasks/completed",
+                "title": "Completed tasks | Task Manager Benchmark",
+                "benchmark_state": "TM-S13"
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/tasks/completed",
+          "canonical_state": "TM-S13",
+          "purpose_evidence": "The same completed-empty illustration sits beneath the Completed tasks heading and No completed tasks message, while its alternative text incorrectly says No active tasks illustration."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-content",
+          "criterion": "1.1.1 Non-text Content"
+        }
+      ],
+      "validation_approach": "Capture the clean and task-manager-tm-sem-010 completed-empty destination reached by deleting Archive crawl notes, verify the same image source and completed-task context, build production image-alt candidates, and recover only the seeded alternative-text contradiction."
+    },
+    {
+      "variant_id": "tm-sem-103",
+      "candidate_type": "image-alt-not-descriptive",
+      "app": "task-manager",
+      "profile": "task-manager-tm-sem-103",
+      "workflow_state": "TM-S6 /tasks after creating Draft benchmark note",
+      "baseline_behavior": "The High-priority Prepare slide outline task has no priority illustration.",
+      "seeded_behavior": "Insert the historical plus-in-circle priority illustration beside Prepare slide outline with alternative text Shopping cart illustration.",
+      "expected_candidate": {
+        "candidate_type": "image-alt-not-descriptive",
+        "type": "image-alt-not-descriptive",
+        "selection_reason": "visible_image_with_text_alternative_and_context",
+        "accessible_name": "Shopping cart illustration"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": ["TM-S6"],
+        "routes": ["/tasks"]
+      },
+      "mutation_targets": [
+        {
+          "subject": "taskManager.tasks.outlineSlidesPriorityIcon",
+          "mutation_property": "alt"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "images",
+        "primary_evidence_key": "image",
+        "attributes": {
+          "tag": "img",
+          "data_testid": "task-priority-icon-task-outline-slides",
+          "alt": "Shopping cart illustration",
+          "accessible_name": "Shopping cart illustration"
+        },
+        "attribute_contains": {
+          "src": "M10 17h12M16 9v14"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "image": {
+              "tag": "img",
+              "data_testid": "task-priority-icon-task-outline-slides",
+              "alt": "Shopping cart illustration",
+              "accessible_name": "Shopping cart illustration",
+              "text_alternative_present": true
+            }
+          },
+          "supporting": {
+            "context": {
+              "nearby_text": "Active Priority: High",
+              "parent_text": "ActivePriority: HighDue: 2026-06-03",
+              "section_heading": "All tasks"
+            },
+            "structure": {
+              "parent_tag": "p",
+              "nearest_landmark": {
+                "tag": "section",
+                "accessible_name": "All tasks"
+              },
+              "nearest_heading": {
+                "tag": "h3",
+                "text": "Prepare slide outline",
+                "selector": "h3#task-title-task-outline-slides"
+              }
+            },
+            "image_alt_context_v1": {
+              "schema_version": "image_alt_context_v1",
+              "target_image": {
+                "tag": "img",
+                "data_testid": "task-priority-icon-task-outline-slides",
+                "alt": "Shopping cart illustration",
+                "accessible_name": "Shopping cart illustration",
+                "is_visible": true,
+                "text_alternative_present": true
+              },
+              "local_context": {
+                "nearby_text": "Active Priority: High",
+                "parent_text": "ActivePriority: HighDue: 2026-06-03",
+                "section_heading": "All tasks",
+                "nearest_heading": "Prepare slide outline",
+                "nearest_landmark": "All tasks"
+              },
+              "state_context": {
+                "route": "/tasks",
+                "title": "All tasks | Task Manager Benchmark",
+                "benchmark_state": "TM-S6"
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/tasks",
+          "canonical_state": "TM-S6",
+          "purpose_evidence": "The historical plus-in-circle image is inserted in the High-priority metadata of Prepare slide outline, but its alternative text describes an unrelated shopping cart."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-content",
+          "criterion": "1.1.1 Non-text Content"
+        }
+      ],
+      "validation_approach": "Reach TM-S6 through the real create-task transition in clean and task-manager-tm-sem-103 runs, verify the clean target has no image and the seeded target has the sole historical plus-in-circle image, then require the exact task title, High-priority context, source, accessible name, route, and canonical state in production recovery."
+    }
+  ]
+}

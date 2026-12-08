@@ -1,0 +1,307 @@
+{
+ "candidate_type": "image-alt-not-descriptive",
+ "variants": [
+  {
+   "variant_id": "cp-sem-018",
+   "candidate_type": "image-alt-not-descriptive",
+   "seeded_behavior": "The study-hours line chart keeps its image but its alt says hours fall from 8 to 2.",
+   "expected_candidate": {
+    "candidate_type": "image-alt-not-descriptive",
+    "type": "image-alt-not-descriptive",
+    "selection_reason": "visible_image_with_text_alternative_and_context"
+   },
+   "baseline_behavior": "Line chart alt: Weekly study hours rise from 2 to 8 over six weeks.",
+   "why_semantic": "The chart line and its caption show study hours rising from 2 to 8.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-018",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis/lesson-1"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.lesson.studyHoursChart",
+     "mutation_property": "alt"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "images",
+    "primary_evidence_key": "image",
+    "selector_hint": "[data-testid=\"study-hours-chart\"]",
+    "attributes": {
+     "tag": "img",
+     "alt": "Weekly study hours fall from 8 to 2 over six weeks."
+    },
+    "attribute_contains": {
+     "src": "/images/study-hours-chart.svg"
+    },
+    "candidate_evidence": {
+     "primary": {
+      "image": {
+       "alt": "Weekly study hours fall from 8 to 2 over six weeks.",
+       "text_alternative_present": true
+      }
+     }
+    },
+    "context": {
+     "route": "/course/data-analysis/lesson-1",
+     "figcaption": "Figure 1. Weekly study hours of last year's learners rose steadily over the first six weeks.",
+     "depicted": "Rising line from 2 hours in week 1 to 8 hours in week 6."
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis/lesson-1 Lesson 1 page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-content",
+     "criterion": "1.1.1 Non-text Content"
+    }
+   ],
+   "validation_approach": "Acquire the Lesson 1 page (initial state) through real UI actions with the clean and cp-sem-018 profiles, compare the artifacts, build the image-alt-not-descriptive candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-019",
+   "candidate_type": "image-alt-not-descriptive",
+   "seeded_behavior": "The lead-instructor portrait alt names Daniel Weber, another instructor on the site.",
+   "expected_candidate": {
+    "candidate_type": "image-alt-not-descriptive",
+    "type": "image-alt-not-descriptive",
+    "selection_reason": "visible_image_with_text_alternative_and_context"
+   },
+   "baseline_behavior": "The portrait with visible caption Maya Ortiz, Lead instructor has alt Portrait of Maya Ortiz.",
+   "why_semantic": "The visible caption and course information identify the person as Maya Ortiz; Daniel Weber teaches Statistics for Research.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-019",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.dataAnalysis.portrait",
+     "mutation_property": "alt"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "images",
+    "primary_evidence_key": "image",
+    "selector_hint": "[data-testid=\"instructor-portrait\"]",
+    "attributes": {
+     "tag": "img",
+     "alt": "Portrait of Daniel Weber"
+    },
+    "attribute_contains": {
+     "src": "/images/instructor-maya-ortiz.svg"
+    },
+    "candidate_evidence": {
+     "primary": {
+      "image": {
+       "alt": "Portrait of Daniel Weber",
+       "text_alternative_present": true
+      }
+     }
+    },
+    "context": {
+     "route": "/course/data-analysis",
+     "figcaption": "Maya Ortiz, Lead instructor"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis Data Analysis Basics course page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-content",
+     "criterion": "1.1.1 Non-text Content"
+    }
+   ],
+   "validation_approach": "Acquire the Data Analysis Basics course page (initial state) through real UI actions with the clean and cp-sem-019 profiles, compare the artifacts, build the image-alt-not-descriptive candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-020",
+   "candidate_type": "image-alt-not-descriptive",
+   "seeded_behavior": "The course banner alt names Data Analysis Basics.",
+   "expected_candidate": {
+    "candidate_type": "image-alt-not-descriptive",
+    "type": "image-alt-not-descriptive",
+    "selection_reason": "visible_image_with_text_alternative_and_context"
+   },
+   "baseline_behavior": "The banner showing the text Statistics for Research has alt Statistics for Research course banner.",
+   "why_semantic": "The text rendered in the banner and the page heading both say Statistics for Research.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-020",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/statistics"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.statistics.banner",
+     "mutation_property": "alt"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "images",
+    "primary_evidence_key": "image",
+    "selector_hint": "[data-testid=\"statistics-banner\"]",
+    "attributes": {
+     "tag": "img",
+     "alt": "Data Analysis Basics course banner"
+    },
+    "attribute_contains": {
+     "src": "/images/statistics-banner.svg"
+    },
+    "candidate_evidence": {
+     "primary": {
+      "image": {
+       "alt": "Data Analysis Basics course banner",
+       "text_alternative_present": true
+      }
+     }
+    },
+    "context": {
+     "route": "/course/statistics",
+     "text_in_image": "Statistics for Research",
+     "h1": "Statistics for Research"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/statistics Statistics for Research course page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-content",
+     "criterion": "1.1.1 Non-text Content"
+    }
+   ],
+   "validation_approach": "Acquire the Statistics for Research course page (initial state) through real UI actions with the clean and cp-sem-020 profiles, compare the artifacts, build the image-alt-not-descriptive candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-021",
+   "candidate_type": "image-alt-not-descriptive",
+   "seeded_behavior": "The process diagram alt lists the three steps in reverse order.",
+   "expected_candidate": {
+    "candidate_type": "image-alt-not-descriptive",
+    "type": "image-alt-not-descriptive",
+    "selection_reason": "visible_image_with_text_alternative_and_context"
+   },
+   "baseline_behavior": "Diagram alt: Process: Collect, then Clean, then Analyze.",
+   "why_semantic": "The diagram arrows and the lesson text give Collect first and Analyze last.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-021",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis/lesson-1"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.lesson.processDiagram",
+     "mutation_property": "alt"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "images",
+    "primary_evidence_key": "image",
+    "selector_hint": "[data-testid=\"process-diagram\"]",
+    "attributes": {
+     "tag": "img",
+     "alt": "Process: Analyze, then Clean, then Collect."
+    },
+    "attribute_contains": {
+     "src": "/images/process-diagram.svg"
+    },
+    "candidate_evidence": {
+     "primary": {
+      "image": {
+       "alt": "Process: Analyze, then Clean, then Collect.",
+       "text_alternative_present": true
+      }
+     }
+    },
+    "context": {
+     "route": "/course/data-analysis/lesson-1",
+     "lesson_text": "Every analysis follows the same process: first collect the data, then clean it, then analyze it."
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis/lesson-1 Lesson 1 page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-content",
+     "criterion": "1.1.1 Non-text Content"
+    }
+   ],
+   "validation_approach": "Acquire the Lesson 1 page (initial state) through real UI actions with the clean and cp-sem-021 profiles, compare the artifacts, build the image-alt-not-descriptive candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-022",
+   "candidate_type": "image-alt-not-descriptive",
+   "seeded_behavior": "The How to enroll screenshot alt says it shows the gradebook.",
+   "expected_candidate": {
+    "candidate_type": "image-alt-not-descriptive",
+    "type": "image-alt-not-descriptive",
+    "selection_reason": "visible_image_with_text_alternative_and_context"
+   },
+   "baseline_behavior": "The help screenshot of the enrollment form has alt Screenshot of the enrollment form.",
+   "why_semantic": "The image shows the enrollment form fields under the heading How to enroll.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-022",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/help"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.help.screenshot",
+     "mutation_property": "alt"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "images",
+    "primary_evidence_key": "image",
+    "selector_hint": "[data-testid=\"enroll-screenshot\"]",
+    "attributes": {
+     "tag": "img",
+     "alt": "Screenshot of the gradebook"
+    },
+    "attribute_contains": {
+     "src": "/images/enrollment-form-screenshot.svg"
+    },
+    "candidate_evidence": {
+     "primary": {
+      "image": {
+       "alt": "Screenshot of the gradebook",
+       "text_alternative_present": true
+      }
+     }
+    },
+    "context": {
+     "route": "/help",
+     "section_heading": "How to enroll"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/help Help page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-content",
+     "criterion": "1.1.1 Non-text Content"
+    }
+   ],
+   "validation_approach": "Acquire the Help page (initial state) through real UI actions with the clean and cp-sem-022 profiles, compare the artifacts, build the image-alt-not-descriptive candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  }
+ ]
+}

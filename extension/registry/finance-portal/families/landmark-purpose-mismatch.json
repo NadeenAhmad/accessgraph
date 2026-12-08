@@ -1,0 +1,298 @@
+{
+  "candidate_type": "landmark-purpose-mismatch",
+  "variants": [
+    {
+      "variant_id": "fp-sem-020",
+      "candidate_type": "landmark-purpose-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-020",
+      "workflow_state": "FP-S001 /accounts Accounts overview",
+      "baseline_behavior": "On Accounts, the primary navigation is named Main and the account sub-navigation is named Account sections.",
+      "seeded_behavior": "Keep both navigations and their links unchanged, but swap their names: the primary navigation is named Account sections and the account sub-navigation is named Main.",
+      "expected_candidate": {
+        "candidate_type": "landmark-purpose-mismatch",
+        "type": "landmark-purpose-mismatch"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S001"
+        ],
+        "routes": [
+          "/accounts"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.navigation.primary",
+          "mutation_property": "accessible_name"
+        },
+        {
+          "subject": "finance.navigation.accountSections",
+          "mutation_property": "accessible_name"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "landmarks",
+        "primary_evidence_key": "landmark",
+        "all_of": [
+          {
+            "bucket": "landmarks",
+            "primary_evidence_key": "landmark",
+            "selector_hint": "[data-testid=\"primary-navigation\"]",
+            "attributes": {
+              "tag": "nav",
+              "text": "Accounts Transactions Transfer Statements Profile Help",
+              "accessible_name": "Account sections",
+              "aria_label": "Account sections"
+            },
+            "candidate_evidence": {
+              "primary": {
+                "landmark": {
+                  "tag": "nav",
+                  "text": "Accounts Transactions Transfer Statements Profile Help",
+                  "accessible_name": "Account sections"
+                }
+              }
+            }
+          },
+          {
+            "bucket": "landmarks",
+            "primary_evidence_key": "landmark",
+            "selector_hint": "[data-testid=\"account-sections-navigation\"]",
+            "attributes": {
+              "tag": "nav",
+              "text": "Your accounts Spending Income Savings goal Card Statements",
+              "accessible_name": "Main",
+              "aria_label": "Main"
+            },
+            "candidate_evidence": {
+              "primary": {
+                "landmark": {
+                  "tag": "nav",
+                  "text": "Your accounts Spending Income Savings goal Card Statements",
+                  "accessible_name": "Main"
+                }
+              }
+            }
+          }
+        ],
+        "context": {
+          "route": "/accounts",
+          "document_title": "Accounts overview | Fennick Bank",
+          "primary_links": "Accounts Transactions Transfer Statements Profile Help",
+          "section_links": "Your accounts Spending Income Savings goal Card Statements",
+          "purpose_evidence": "Each navigation name describes the other navigation's links."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+          "criterion": "1.3.1 Info and Relationships"
+        },
+        {
+          "url": "https://www.w3.org/WAI/ARIA/apg/practices/landmark-regions/",
+          "technique": "ARIA landmark regions"
+        }
+      ],
+      "validation_approach": "Capture /accounts (FP-S001) for clean and finance-portal-fp-sem-020, build landmark candidates and require the seeded landmark name on the landmark whose contained content is unchanged."
+    },
+    {
+      "variant_id": "fp-sem-021",
+      "candidate_type": "landmark-purpose-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-021",
+      "workflow_state": "FP-S002 /transactions Everyday account transactions",
+      "baseline_behavior": "On the Transactions page, the main landmark is named Transactions.",
+      "seeded_behavior": "Keep the main content (transaction list, search and filters) unchanged, but name the main landmark Account settings.",
+      "expected_candidate": {
+        "candidate_type": "landmark-purpose-mismatch",
+        "type": "landmark-purpose-mismatch"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S002"
+        ],
+        "routes": [
+          "/transactions"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.transactions.main",
+          "mutation_property": "accessible_name"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "landmarks",
+        "primary_evidence_key": "landmark",
+        "selector_hint": "[data-testid=\"transactions-main\"]",
+        "attributes": {
+          "tag": "main",
+          "accessible_name": "Account settings",
+          "aria_label": "Account settings"
+        },
+        "attribute_contains": {
+          "text": "Everyday account transactions"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "landmark": {
+              "tag": "main",
+              "accessible_name": "Account settings"
+            }
+          }
+        },
+        "context": {
+          "route": "/transactions",
+          "document_title": "Everyday account transactions | Fennick Bank",
+          "purpose_evidence": "The main content is the transaction list, search and filters, not account settings."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+          "criterion": "1.3.1 Info and Relationships"
+        },
+        {
+          "url": "https://www.w3.org/WAI/ARIA/apg/practices/landmark-regions/",
+          "technique": "ARIA landmark regions"
+        }
+      ],
+      "validation_approach": "Capture /transactions (FP-S002) for clean and finance-portal-fp-sem-021, build landmark candidates and require the seeded landmark name on the landmark whose contained content is unchanged."
+    },
+    {
+      "variant_id": "fp-sem-022",
+      "candidate_type": "landmark-purpose-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-022",
+      "workflow_state": "FP-S001 /accounts Accounts overview",
+      "baseline_behavior": "On Accounts, the region containing the cashback and savings offers is named Offers.",
+      "seeded_behavior": "Keep the offers content unchanged, but name the region Security notices.",
+      "expected_candidate": {
+        "candidate_type": "landmark-purpose-mismatch",
+        "type": "landmark-purpose-mismatch"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S001"
+        ],
+        "routes": [
+          "/accounts"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.accounts.offersRegion",
+          "mutation_property": "accessible_name"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "landmarks",
+        "primary_evidence_key": "landmark",
+        "selector_hint": "[data-testid=\"offers-region\"]",
+        "attributes": {
+          "tag": "section",
+          "accessible_name": "Security notices",
+          "aria_label": "Security notices"
+        },
+        "attribute_contains": {
+          "text": "Cashback and savings offers"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "landmark": {
+              "tag": "section",
+              "accessible_name": "Security notices"
+            }
+          }
+        },
+        "context": {
+          "route": "/accounts",
+          "document_title": "Accounts overview | Fennick Bank",
+          "purpose_evidence": "The region only contains promotional cashback and bonus-interest offers."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+          "criterion": "1.3.1 Info and Relationships"
+        },
+        {
+          "url": "https://www.w3.org/WAI/ARIA/apg/practices/landmark-regions/",
+          "technique": "ARIA landmark regions"
+        }
+      ],
+      "validation_approach": "Capture /accounts (FP-S001) for clean and finance-portal-fp-sem-022, build landmark candidates and require the seeded landmark name on the landmark whose contained content is unchanged."
+    },
+    {
+      "variant_id": "fp-sem-050",
+      "candidate_type": "landmark-purpose-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-050",
+      "workflow_state": "FP-S002 /transactions Everyday account transactions",
+      "baseline_behavior": "The navigation with the Page 1-3 links under the transactions table is named Pagination.",
+      "seeded_behavior": "Keep the page links unchanged, but name the navigation Statement months (a name no other landmark on the page uses).",
+      "expected_candidate": {
+        "candidate_type": "landmark-purpose-mismatch",
+        "type": "landmark-purpose-mismatch"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S002"
+        ],
+        "routes": [
+          "/transactions"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.transactions.pagination",
+          "mutation_property": "accessible_name"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "landmarks",
+        "primary_evidence_key": "landmark",
+        "selector_hint": "[data-testid=\"pagination\"]",
+        "attributes": {
+          "tag": "nav",
+          "text": "Page 1 Page 2 Page 3",
+          "accessible_name": "Statement months",
+          "aria_label": "Statement months"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "landmark": {
+              "tag": "nav",
+              "text": "Page 1 Page 2 Page 3",
+              "accessible_name": "Statement months"
+            }
+          }
+        },
+        "context": {
+          "route": "/transactions",
+          "purpose_evidence": "The navigation contains page-number links for the transactions list, not statement months."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/info-and-relationships",
+          "criterion": "1.3.1 Info and Relationships"
+        }
+      ],
+      "validation_approach": "Reach /transactions (open Transactions) for clean and finance-portal-fp-sem-050, build landmark-purpose-mismatch candidates and require the target with the seeded evidence."
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+ "candidate_type": "button-label-mismatch",
+ "variants": [
+  {
+   "variant_id": "cp-sem-037",
+   "candidate_type": "button-label-mismatch",
+   "seeded_behavior": "The speaker-icon button that mutes the video is named Fullscreen; its icon and behavior are unchanged.",
+   "expected_candidate": {
+    "candidate_type": "button-label-mismatch",
+    "type": "button-label-mismatch",
+    "selection_reason": "visible_button_with_label_and_context_evidence"
+   },
+   "baseline_behavior": "The speaker-icon button that mutes the video is named Mute.",
+   "why_semantic": "The icon and behavior are mute; a separate fullscreen button exists next to it.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-037",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis/lesson-1"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.lesson.muteButton",
+     "mutation_property": "accessible_name"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "buttons",
+    "primary_evidence_key": "button",
+    "selector_hint": "[data-testid=\"video-mute\"]",
+    "attributes": {
+     "tag": "button",
+     "text": "",
+     "aria_label": "Fullscreen",
+     "accessible_name": "Fullscreen"
+    },
+    "context": {
+     "route": "/course/data-analysis/lesson-1",
+     "icon": "speaker"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis/lesson-1 Lesson 1 page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+     "criterion": "4.1.2 Name, Role, Value"
+    }
+   ],
+   "validation_approach": "Acquire the Lesson 1 page (initial state) through real UI actions with the clean and cp-sem-037 profiles, compare the artifacts, build the button-label-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-038",
+   "candidate_type": "button-label-mismatch",
+   "seeded_behavior": "The accessible names of the carousel's left-arrow and right-arrow buttons are swapped; icons and behavior are unchanged.",
+   "expected_candidate": {
+    "candidate_type": "button-label-mismatch",
+    "type": "button-label-mismatch",
+    "selection_reason": "visible_button_with_label_and_context_evidence"
+   },
+   "baseline_behavior": "The left-arrow button Previous slide goes back; the right-arrow button Next slide goes forward.",
+   "why_semantic": "The arrow direction and the behavior contradict each name.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-038",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/catalog"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.catalog.carouselPrevious",
+     "mutation_property": "accessible_name"
+    },
+    {
+     "subject": "course.catalog.carouselNext",
+     "mutation_property": "accessible_name"
+    }
+   ],
+   "expected_evidence": {
+    "all_of": [
+     {
+      "bucket": "buttons",
+      "primary_evidence_key": "button",
+      "selector_hint": "[data-testid=\"carousel-previous\"]",
+      "attributes": {
+       "tag": "button",
+       "text": "",
+       "aria_label": "Next slide",
+       "accessible_name": "Next slide"
+      },
+      "context": {
+       "route": "/catalog",
+       "icon": "left arrow"
+      }
+     },
+     {
+      "bucket": "buttons",
+      "primary_evidence_key": "button",
+      "selector_hint": "[data-testid=\"carousel-next\"]",
+      "attributes": {
+       "tag": "button",
+       "text": "",
+       "aria_label": "Previous slide",
+       "accessible_name": "Previous slide"
+      },
+      "context": {
+       "route": "/catalog",
+       "icon": "right arrow"
+      }
+     }
+    ],
+    "context": {
+     "route": "/catalog"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/catalog Catalogue page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+     "criterion": "4.1.2 Name, Role, Value"
+    }
+   ],
+   "validation_approach": "Acquire the Catalogue page (initial state) through real UI actions with the clean and cp-sem-038 profiles, compare the artifacts, build the button-label-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-039",
+   "candidate_type": "button-label-mismatch",
+   "seeded_behavior": "Cancel in the Leave course dialog removes the enrollment and goes to My courses; its label is unchanged.",
+   "expected_candidate": {
+    "candidate_type": "button-label-mismatch",
+    "type": "button-label-mismatch",
+    "selection_reason": "visible_button_with_label_and_context_evidence",
+    "destination_route": "/my-courses",
+    "destination_heading": "My courses"
+   },
+   "baseline_behavior": "In the Leave course dialog, Cancel closes the dialog and keeps the enrollment.",
+   "why_semantic": "The resulting state shows the course removed from My courses, the opposite of Cancel.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-039",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.dataAnalysis.leaveDialog.cancel",
+     "mutation_property": "activation_action"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "buttons",
+    "primary_evidence_key": "button",
+    "selector_hint": "[data-testid=\"leave-dialog-cancel\"]",
+    "attributes": {
+     "tag": "button",
+     "text": "Cancel",
+     "accessible_name": "Cancel"
+    },
+    "context": {
+     "route": "/course/data-analysis",
+     "interaction": "activate Leave course, then Cancel",
+     "observed_result": "My courses without Data Analysis Basics"
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "destination_state_context_v1": {
+       "match_basis": [
+        "data_testid"
+       ],
+       "destinations": [
+        {
+         "target_route": "/my-courses",
+         "trigger": {
+          "data_testid": "leave-dialog-cancel",
+          "text": "Cancel"
+         },
+         "target_status_texts": [
+          "You left Data Analysis Basics."
+         ]
+        }
+       ]
+      }
+     }
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis Data Analysis Basics course page with the Leave course dialog open, then Cancel activated",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+     "criterion": "4.1.2 Name, Role, Value"
+    }
+   ],
+   "validation_approach": "Acquire the Data Analysis Basics course page with the Leave course dialog open, then Cancel activated through real UI actions with the clean and cp-sem-039 profiles, compare the artifacts, build the button-label-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-066",
+   "candidate_type": "button-label-mismatch",
+   "seeded_behavior": "Activating Save and continue on enrollment step 1 shows Details saved but stays on step 1; the label is unchanged.",
+   "expected_candidate": {
+    "candidate_type": "button-label-mismatch",
+    "type": "button-label-mismatch",
+    "selection_reason": "visible_button_with_label_and_context_evidence",
+    "destination_route": "/enroll",
+    "destination_heading": "Step 1 of 2: Your details"
+   },
+   "baseline_behavior": "Save and continue on enrollment step 1 saves the details and moves to step 2 (Course choice).",
+   "why_semantic": "The label promises two actions; the resulting state performed only the first.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-066",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "required",
+   "expected_state": {
+    "routes": [
+     "/enroll"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.enroll.saveAndContinue",
+     "mutation_property": "activation_action"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "buttons",
+    "primary_evidence_key": "button",
+    "selector_hint": "[data-testid=\"enroll-submit\"]",
+    "attributes": {
+     "tag": "button",
+     "text": "Save and continue"
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "destination_state_context_v1": {
+       "match_basis": [
+        "data_testid"
+       ],
+       "destinations": [
+        {
+         "target_route": "/enroll",
+         "trigger": {
+          "data_testid": "enroll-submit"
+         },
+         "target_status_texts": [
+          "Details saved."
+         ]
+        }
+       ]
+      }
+     }
+    },
+    "context": {
+     "route": "/enroll",
+     "interaction": "activate Save and continue"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/enroll Enroll step 1 with valid details, then Save and continue activated",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+     "criterion": "4.1.2 Name, Role, Value"
+    }
+   ],
+   "validation_approach": "Acquire the Enroll step 1 with valid details, then Save and continue activated through real UI actions with the clean and cp-sem-066 profiles, compare the artifacts, build the button-label-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-067",
+   "candidate_type": "button-label-mismatch",
+   "seeded_behavior": "With Module 1 open, activating Expand all closes all syllabus modules; the label is unchanged.",
+   "expected_candidate": {
+    "candidate_type": "button-label-mismatch",
+    "type": "button-label-mismatch",
+    "selection_reason": "visible_button_with_label_and_context_evidence",
+    "destination_route": "/course/data-analysis/lesson-1"
+   },
+   "baseline_behavior": "With Module 1 open, Expand all opens all three syllabus modules.",
+   "why_semantic": "Before: one module open; after: none open and the result is announced as collapsed, the opposite of the label.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-067",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis/lesson-1"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.lesson.syllabus.expandAll",
+     "mutation_property": "activation_action"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "buttons",
+    "primary_evidence_key": "button",
+    "selector_hint": "[data-testid=\"syllabus-expand-all\"]",
+    "attributes": {
+     "tag": "button",
+     "text": "Expand all"
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "destination_state_context_v1": {
+       "match_basis": [
+        "data_testid"
+       ],
+       "destinations": [
+        {
+         "target_route": "/course/data-analysis/lesson-1",
+         "trigger": {
+          "data_testid": "syllabus-expand-all"
+         },
+         "target_status_texts": [
+          "All syllabus modules collapsed."
+         ]
+        }
+       ]
+      }
+     }
+    },
+    "context": {
+     "route": "/course/data-analysis/lesson-1",
+     "interaction": "activate Expand all"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis/lesson-1 Lesson 1 with Module 1 expanded, then Expand all activated",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+     "criterion": "4.1.2 Name, Role, Value"
+    }
+   ],
+   "validation_approach": "Acquire the Lesson 1 with Module 1 expanded, then Expand all activated through real UI actions with the clean and cp-sem-067 profiles, compare the artifacts, build the button-label-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-068",
+   "candidate_type": "button-label-mismatch",
+   "seeded_behavior": "Activating Add Wednesday session to calendar confirms: Friday session added to your calendar; the button is unchanged.",
+   "expected_candidate": {
+    "candidate_type": "button-label-mismatch",
+    "type": "button-label-mismatch",
+    "selection_reason": "visible_button_with_label_and_context_evidence",
+    "destination_route": "/grades"
+   },
+   "baseline_behavior": "Add Wednesday session to calendar confirms: Wednesday office hours added to your calendar.",
+   "why_semantic": "The activated button belongs to Wednesday; the result names Friday.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-068",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "required",
+   "expected_state": {
+    "routes": [
+     "/grades"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.grades.calendar.wednesday",
+     "mutation_property": "activation_action"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "buttons",
+    "primary_evidence_key": "button",
+    "selector_hint": "[data-testid=\"calendar-add-wednesday\"]",
+    "attributes": {
+     "tag": "button",
+     "text": "Add Wednesday session to calendar"
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "destination_state_context_v1": {
+       "match_basis": [
+        "data_testid"
+       ],
+       "destinations": [
+        {
+         "target_route": "/grades",
+         "trigger": {
+          "data_testid": "calendar-add-wednesday"
+         },
+         "target_status_texts": [
+          "Friday session added to your calendar."
+         ]
+        }
+       ]
+      }
+     }
+    },
+    "context": {
+     "route": "/grades",
+     "interaction": "activate Add Wednesday session to calendar"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/grades Grades page, then Add Wednesday session to calendar activated",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+     "criterion": "4.1.2 Name, Role, Value"
+    }
+   ],
+   "validation_approach": "Acquire the Grades page, then Add Wednesday session to calendar activated through real UI actions with the clean and cp-sem-068 profiles, compare the artifacts, build the button-label-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-069",
+   "candidate_type": "button-label-mismatch",
+   "seeded_behavior": "Activating Start quiz on the course page opens the Lesson 2 video page; the label is unchanged.",
+   "expected_candidate": {
+    "candidate_type": "button-label-mismatch",
+    "type": "button-label-mismatch",
+    "selection_reason": "visible_button_with_label_and_context_evidence",
+    "destination_route": "/course/data-analysis/lesson-2",
+    "destination_heading": "Lesson 2: Mean and median"
+   },
+   "baseline_behavior": "Start quiz on the course page opens the Module 1 quiz.",
+   "why_semantic": "The result is a lesson video page, not a quiz.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-069",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.dataAnalysis.startQuiz",
+     "mutation_property": "activation_target"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "buttons",
+    "primary_evidence_key": "button",
+    "selector_hint": "[data-testid=\"start-quiz\"]",
+    "attributes": {
+     "tag": "button",
+     "text": "Start quiz"
+    },
+    "candidate_evidence": {
+     "supporting": {
+      "destination_state_context_v1": {
+       "match_basis": [
+        "data_testid"
+       ],
+       "destinations": [
+        {
+         "target_route": "/course/data-analysis/lesson-2",
+         "trigger": {
+          "data_testid": "start-quiz"
+         }
+        }
+       ]
+      }
+     }
+    },
+    "context": {
+     "route": "/course/data-analysis",
+     "interaction": "activate Start quiz"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis Data Analysis Basics course page, then Start quiz activated",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+     "criterion": "4.1.2 Name, Role, Value"
+    }
+   ],
+   "validation_approach": "Acquire the Data Analysis Basics course page, then Start quiz activated through real UI actions with the clean and cp-sem-069 profiles, compare the artifacts, build the button-label-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  }
+ ]
+}

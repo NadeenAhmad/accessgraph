@@ -1,0 +1,146 @@
+{
+  "candidate_type": "aria-state-mismatch",
+  "variants": [
+    {
+      "variant_id": "tm-sem-110",
+      "candidate_type": "aria-state-mismatch",
+      "app": "task-manager",
+      "profile": "task-manager-tm-sem-110",
+      "workflow_state": "TM-S1 /tasks/active Active task filter",
+      "baseline_behavior": "On the Active tasks view, the Active filter link has aria-current=page and the Completed filter link is not current.",
+      "seeded_behavior": "Keep the /tasks/active route, Active heading and tasks, link destinations, navigation behavior, and visible Active styling unchanged, but move aria-current=page from Active to Completed.",
+      "why_semantic": "The route, heading, active-task content, and visible selection establish Active as the current page while assistive current-page semantics identify Completed.",
+      "expected_candidate": {
+        "candidate_type": "aria-state-mismatch",
+        "type": "aria-state-mismatch",
+        "selection_reason": "element_with_observable_aria_state_attribute",
+        "selector_hint": "[data-testid=\"filter-completed\"]",
+        "text": "Completed",
+        "href": "/tasks/completed",
+        "declared_state": {
+          "aria_current": "page"
+        },
+        "peer_state": {
+          "selector_hint": "[data-testid=\"filter-active\"]",
+          "absent_state_attributes": ["aria_current"]
+        }
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": ["TM-S1"],
+        "routes": ["/tasks/active"]
+      },
+      "mutation_targets": [
+        {
+          "subject": "taskManager.filters.currentPageIndicator",
+          "mutation_property": "ariaCurrentFilterId"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "links",
+        "primary_evidence_key": "aria_state",
+        "selector_hint": "[data-testid=\"filter-completed\"]",
+        "attributes": {
+          "tag": "a",
+          "text": "Completed",
+          "accessible_name": "Completed",
+          "href": "/tasks/completed"
+        },
+        "state_attributes": {
+          "aria_current": "page"
+        },
+        "peer_state": {
+          "selector_hint": "[data-testid=\"filter-active\"]",
+          "attributes": {
+            "tag": "a",
+            "text": "Active",
+            "accessible_name": "Active",
+            "href": "/tasks/active"
+          },
+          "attribute_contains": {
+            "raw_html": "class=\"filter-link active\""
+          },
+          "absent_state_attributes": ["aria_current"]
+        },
+        "candidate_evidence": {
+          "primary": {
+            "aria_state": {
+              "bucket": "links",
+              "tag": "a",
+              "text": "Completed",
+              "accessible_name": "Completed",
+              "href": "/tasks/completed",
+              "state_attributes": {
+                "aria_current": "page"
+              }
+            }
+          },
+          "supporting": {
+            "page": {
+              "title": "Active tasks | Task Manager Benchmark"
+            },
+            "aria_state_context_v1": {
+              "schema_version": "aria_state_context_v1",
+              "current_item_context": {
+                "page": {
+                  "title": "Active tasks | Task Manager Benchmark"
+                },
+                "headings": [
+                  {
+                    "tag": "h2",
+                    "text": "Active tasks"
+                  },
+                  {
+                    "tag": "h3",
+                    "text": "Prepare slide outline"
+                  },
+                  {
+                    "tag": "h3",
+                    "text": "Review consent wording"
+                  }
+                ],
+                "current_item": {
+                  "tag": "a",
+                  "text": "Completed",
+                  "accessible_name": "Completed",
+                  "href": "/tasks/completed",
+                  "state_attributes": {
+                    "aria_current": "page"
+                  }
+                },
+                "peer_items": [
+                  {
+                    "tag": "a",
+                    "text": "Active",
+                    "accessible_name": "Active",
+                    "href": "/tasks/active",
+                    "state_attributes": {}
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/tasks/active",
+          "canonical_state": "TM-S1",
+          "declared_state": "Completed carries aria-current page while Active has no current declaration.",
+          "actual_state_evidence": "The Active route, heading, visible task count, task records, and unchanged Active styling identify Active as the actual page."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
+          "criterion": "4.1.2 Name, Role, Value"
+        },
+        {
+          "url": "https://www.w3.org/TR/wai-aria-1.2/#aria-current",
+          "technique": "ARIA current-state semantics"
+        }
+      ],
+      "validation_approach": "Acquire clean and task-manager-tm-sem-110 at TM-S1, verify only the Active and Completed aria-current attributes change while route, content, behavior, and Active styling remain stable, then recover only the seeded Completed link through its exact identity, declared state, non-current Active peer, Active-page context, route, and canonical state."
+    }
+  ]
+}

@@ -1,0 +1,533 @@
+{
+  "candidate_type": "link-text-mismatch",
+  "variants": [
+    {
+      "variant_id": "fp-sem-026",
+      "candidate_type": "link-text-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-026",
+      "workflow_state": "FP-S006 /statements Statements",
+      "baseline_behavior": "On Statements, 'Download March 2026 statement (PDF)' links to /statements/2026-03.pdf.",
+      "seeded_behavior": "Keep the link text and the other download links unchanged, but point the March link to /statements/2026-04.pdf.",
+      "expected_candidate": {
+        "candidate_type": "link-text-mismatch",
+        "selection_reason": "visible_link_with_text_destination_and_context",
+        "type": "link-text-mismatch"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S006"
+        ],
+        "routes": [
+          "/statements"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.statements.marchDownload",
+          "mutation_property": "href"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "links",
+        "primary_evidence_key": "link",
+        "selector_hint": "[data-testid=\"download-2026-03\"]",
+        "attributes": {
+          "text": "Download March 2026 statement (PDF)",
+          "href": "/statements/2026-04.pdf"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "link": {
+              "text": "Download March 2026 statement (PDF)",
+              "accessible_name": "Download March 2026 statement (PDF)",
+              "href": "/statements/2026-04.pdf"
+            }
+          },
+          "supporting": {
+            "link_destination_context_v1": {
+              "resolved_path": "/statements/2026-04.pdf"
+            }
+          }
+        },
+        "context": {
+          "route": "/statements",
+          "purpose_evidence": "The file name names April 2026; April has its own download link pointing to the same file."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context",
+          "criterion": "2.4.4 Link Purpose (In Context)"
+        }
+      ],
+      "validation_approach": "Capture /statements (FP-S006) for clean and finance-portal-fp-sem-026, build link-text candidates and require the seeded link evidence."
+    },
+    {
+      "variant_id": "fp-sem-027",
+      "candidate_type": "link-text-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-027",
+      "workflow_state": "FP-S002 /transactions Everyday account transactions",
+      "baseline_behavior": "On Transactions, the breadcrumb Accounts > Transactions starts with an Accounts link (href /accounts) that opens the accounts overview.",
+      "seeded_behavior": "Keep the breadcrumb text and href /accounts unchanged, but activating Accounts opens the Statements page.",
+      "expected_candidate": {
+        "candidate_type": "link-text-mismatch",
+        "selection_reason": "visible_link_with_text_destination_and_context",
+        "type": "link-text-mismatch",
+        "selector_hint": "[data-testid=\"breadcrumb-accounts\"]",
+        "destination_route": "/statements",
+        "destination_heading": "Statements"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S002"
+        ],
+        "routes": [
+          "/transactions"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.transactions.breadcrumbAccounts",
+          "mutation_property": "activation_destination"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "links",
+        "primary_evidence_key": "link",
+        "selector_hint": "[data-testid=\"breadcrumb-accounts\"]",
+        "attributes": {
+          "text": "Accounts",
+          "href": "/accounts"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "link": {
+              "text": "Accounts",
+              "href": "/accounts"
+            }
+          },
+          "supporting": {
+            "link_destination_context_v1": {
+              "resolved_path": "/accounts"
+            },
+            "destination_state_context_v1": {
+              "match_basis": [
+                "data_testid"
+              ],
+              "destinations": [
+                {
+                  "target_route": "/statements",
+                  "target_title": "Statements | Fennick Bank",
+                  "trigger": {
+                    "data_testid": "breadcrumb-accounts",
+                    "href": "/accounts",
+                    "text": "Accounts"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/transactions",
+          "breadcrumb": "Accounts > Transactions",
+          "observed_destination": "/statements (Statements)",
+          "purpose_evidence": "Only the observed transition shows that the Accounts ancestor link opens Statements; text and href say Accounts."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context",
+          "criterion": "2.4.4 Link Purpose (In Context)"
+        }
+      ],
+      "validation_approach": "Capture /transactions (FP-S002) for clean and finance-portal-fp-sem-027, activate the link, capture the observed destination as a transition, build link-text candidates and require the seeded link evidence."
+    },
+    {
+      "variant_id": "fp-sem-028",
+      "candidate_type": "link-text-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-028",
+      "workflow_state": "FP-S002 /transactions Everyday account transactions",
+      "baseline_behavior": "On Transactions, activating pagination link Page 3 (href ?page=3) shows transactions 21 to 30 and marks Page 3 as current.",
+      "seeded_behavior": "Keep the link text and href unchanged, but activating Page 3 shows transactions 11 to 20 and marks Page 2 as current.",
+      "expected_candidate": {
+        "candidate_type": "link-text-mismatch",
+        "selection_reason": "visible_link_with_text_destination_and_context",
+        "type": "link-text-mismatch",
+        "selector_hint": "[data-testid=\"pagination-page-3\"]",
+        "destination_route": "/transactions",
+        "destination_heading": "Everyday account transactions",
+        "destination_elements": [
+          {
+            "bucket": "visual_cues",
+            "tag": "a",
+            "text": "Page 2"
+          },
+          {
+            "bucket": "tables",
+            "tag": "table",
+            "text": "Everyday account, completed transactions 11 to 20 of 30 Date ▼ Description Category Amount Status 20 March 2026 Train ticket Stuttgart to Ulm Travel -24.90 Comp"
+          }
+        ]
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S002"
+        ],
+        "routes": [
+          "/transactions"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.transactions.pageThreeLink",
+          "mutation_property": "activation_destination"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "links",
+        "primary_evidence_key": "link",
+        "selector_hint": "[data-testid=\"pagination-page-3\"]",
+        "attributes": {
+          "text": "Page 3",
+          "href": "/transactions?account=everyday&page=3"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "link": {
+              "text": "Page 3",
+              "href": "/transactions?account=everyday&page=3"
+            }
+          },
+          "supporting": {
+            "destination_state_context_v1": {
+              "match_basis": [
+                "data_testid"
+              ],
+              "destinations": [
+                {
+                  "target_route": "/transactions",
+                  "trigger": {
+                    "data_testid": "pagination-page-3",
+                    "href": "/transactions?account=everyday&page=3",
+                    "text": "Page 3"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/transactions",
+          "observed_destination": "transactions 11 to 20 of 30 with Page 2 current",
+          "purpose_evidence": "Only the observed result state shows that Page 3 loads page 2."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context",
+          "criterion": "2.4.4 Link Purpose (In Context)"
+        }
+      ],
+      "validation_approach": "Capture /transactions (FP-S002) for clean and finance-portal-fp-sem-028, activate the link, capture the observed destination as a transition, build link-text candidates and require the seeded link evidence."
+    },
+    {
+      "variant_id": "fp-sem-055",
+      "candidate_type": "link-text-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-055",
+      "workflow_state": "FP-S001 /accounts Accounts overview",
+      "baseline_behavior": "The Account sections navigation link Statements (href /statements) opens the Statements page.",
+      "seeded_behavior": "Keep the link text and href unchanged, but activating it opens the Profile and settings page.",
+      "expected_candidate": {
+        "candidate_type": "link-text-mismatch",
+        "type": "link-text-mismatch",
+        "selection_reason": "visible_link_with_text_destination_and_context",
+        "selector_hint": "[data-testid=\"sections-statements\"]",
+        "destination_route": "/profile",
+        "destination_heading": "Profile and settings"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S001"
+        ],
+        "routes": [
+          "/accounts"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.accounts.sectionsStatementsLink",
+          "mutation_property": "activation_result"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "links",
+        "primary_evidence_key": "link",
+        "selector_hint": "[data-testid=\"sections-statements\"]",
+        "attributes": {
+          "text": "Statements",
+          "href": "/statements"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "link": {
+              "text": "Statements",
+              "href": "/statements"
+            }
+          },
+          "supporting": {
+            "link_destination_context_v1": {
+              "resolved_path": "/statements"
+            },
+            "destination_state_context_v1": {
+              "match_basis": [
+                "data_testid"
+              ],
+              "destinations": [
+                {
+                  "target_route": "/profile",
+                  "target_title": "Profile and settings | Fennick Bank",
+                  "trigger": {
+                    "data_testid": "sections-statements",
+                    "href": "/statements",
+                    "text": "Statements"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/accounts",
+          "purpose_evidence": "Only the observed destination shows that Statements opens profile settings."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context",
+          "criterion": "2.4.4 Link Purpose (In Context)"
+        }
+      ],
+      "validation_approach": "Capture the /accounts source state for clean and finance-portal-fp-sem-055, activate Statements in the Account sections navigation, capture the observed result as a transition, build candidates and require the source element together with the observed result; a source-only run must not match."
+    },
+    {
+      "variant_id": "fp-sem-056",
+      "candidate_type": "link-text-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-056",
+      "workflow_state": "FP-S002 /transactions Everyday account transactions",
+      "baseline_behavior": "In Pending transactions, the row link View details for Coffee Corner (href ?id=p02) opens the Coffee Corner transaction's detail view.",
+      "seeded_behavior": "Keep the link text, description and href unchanged, but activating it opens the Bakery Lane transaction's detail view.",
+      "expected_candidate": {
+        "candidate_type": "link-text-mismatch",
+        "type": "link-text-mismatch",
+        "selection_reason": "visible_link_with_text_destination_and_context",
+        "selector_hint": "[data-testid=\"details-p02\"]",
+        "destination_route": "/transaction-details",
+        "destination_heading": "Bakery Lane"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S002"
+        ],
+        "routes": [
+          "/transactions"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.transactions.coffeeCornerDetails",
+          "mutation_property": "activation_result"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "links",
+        "primary_evidence_key": "link",
+        "selector_hint": "[data-testid=\"details-p02\"]",
+        "attributes": {
+          "text": "View details",
+          "href": "/transaction-details?id=p02"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "link": {
+              "tag": "a",
+              "text": "View details",
+              "accessible_name": "View details",
+              "aria_describedby": "pending-p02",
+              "href": "/transaction-details?id=p02"
+            }
+          },
+          "supporting": {
+            "context": {
+              "nearby_text": "31 March 2026 Coffee Corner -4.50",
+              "parent_text": "31 March 2026 Coffee Corner -4.50View details",
+              "section_heading": "Pending transactions"
+            },
+            "structure": {
+              "parent_tag": "li",
+              "nearest_landmark": {
+                "tag": "section",
+                "accessible_name": "Pending transactions"
+              },
+              "nearest_heading": {
+                "tag": "h2",
+                "text": "Pending transactions"
+              }
+            },
+            "link_destination_context_v1": {
+              "schema_version": "link_destination_context_v1",
+              "raw_href": "/transaction-details?id=p02",
+              "resolved_path": "/transaction-details?id=p02"
+            },
+            "destination_state_context_v1": {
+              "schema_version": "destination_state_context_v1",
+              "match_basis": [
+                "data_testid"
+              ],
+              "match_count": 1,
+              "destinations": [
+                {
+                  "target_route": "/transaction-details",
+                  "target_title": "Bakery Lane, transaction details | Fennick Bank",
+                  "action_type": "click",
+                  "trigger": {
+                    "data_testid": "details-p02",
+                    "href": "/transaction-details?id=p02",
+                    "text": "View details",
+                    "accessible_name": "View details"
+                  },
+                  "target_primary_headings": [
+                    {
+                      "level": 1,
+                      "tag": "h1",
+                      "text": "Bakery Lane",
+                      "accessible_name": "Bakery Lane"
+                    }
+                  ],
+                  "target_landmarks": [
+                    {
+                      "tag": "main",
+                      "text": "Bakery Lane Date 30 March 2026 Amount -6.20 euros Category Groceries Status Pending Back to transactions",
+                      "accessible_name": "Transactions"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/transactions",
+          "row": "31 March 2026 Coffee Corner -4.50",
+          "purpose_evidence": "Only the observed detail view shows another merchant (Bakery Lane), amount and date."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context",
+          "criterion": "2.4.4 Link Purpose (In Context)"
+        }
+      ],
+      "validation_approach": "Capture the /transactions source state for clean and finance-portal-fp-sem-056, activate View details for the Coffee Corner transaction, capture the observed result as a transition, build candidates and require the source element together with the observed result; a source-only run must not match."
+    },
+    {
+      "variant_id": "fp-sem-057",
+      "candidate_type": "link-text-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-057",
+      "workflow_state": "FP-S008 /help Help and support",
+      "baseline_behavior": "On Help, the link Visit our insurance partner (opens partner site) points to the partner's external site https://insurance.fennick-partner.example/.",
+      "seeded_behavior": "Keep the link text and external href unchanged, but activating it opens the in-app Accounts overview.",
+      "expected_candidate": {
+        "candidate_type": "link-text-mismatch",
+        "type": "link-text-mismatch",
+        "selection_reason": "visible_link_with_text_destination_and_context",
+        "selector_hint": "[data-testid=\"insurance-partner-link\"]",
+        "destination_route": "/accounts",
+        "destination_heading": "Accounts overview"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S008"
+        ],
+        "routes": [
+          "/help"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.help.insurancePartnerLink",
+          "mutation_property": "activation_result"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "links",
+        "primary_evidence_key": "link",
+        "selector_hint": "[data-testid=\"insurance-partner-link\"]",
+        "attributes": {
+          "text": "Visit our insurance partner (opens partner site)",
+          "href": "https://insurance.fennick-partner.example/"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "link": {
+              "text": "Visit our insurance partner (opens partner site)",
+              "href": "https://insurance.fennick-partner.example/"
+            }
+          },
+          "supporting": {
+            "destination_state_context_v1": {
+              "match_basis": [
+                "data_testid"
+              ],
+              "destinations": [
+                {
+                  "target_route": "/accounts",
+                  "target_title": "Accounts overview | Fennick Bank",
+                  "trigger": {
+                    "data_testid": "insurance-partner-link",
+                    "href": "https://insurance.fennick-partner.example/"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "context": {
+          "route": "/help",
+          "purpose_evidence": "Text and href promise the external partner site; the observed result is an internal bank page."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context",
+          "criterion": "2.4.4 Link Purpose (In Context)"
+        }
+      ],
+      "validation_approach": "Capture the /help source state for clean and finance-portal-fp-sem-057, activate Visit our insurance partner (opens partner site), capture the observed result as a transition, build candidates and require the source element together with the observed result; a source-only run must not match."
+    }
+  ]
+}

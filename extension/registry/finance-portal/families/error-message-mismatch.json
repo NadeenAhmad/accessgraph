@@ -1,0 +1,351 @@
+{
+  "candidate_type": "error-message-mismatch",
+  "variants": [
+    {
+      "variant_id": "fp-sem-038",
+      "candidate_type": "error-message-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-038",
+      "workflow_state": "FP-S003 /transfer Send a transfer",
+      "baseline_behavior": "Amount 900 with 600.00 euros available shows: Amount cannot be more than your available balance (600.00 euros).",
+      "seeded_behavior": "Keep the invalid state, the error placement and association unchanged, but the message reads: Amount must be at least 1.00 euro.",
+      "expected_candidate": {
+        "candidate_type": "error-message-mismatch",
+        "selection_reason": "invalid_form_control_with_associated_message_evidence",
+        "type": "error-message-mismatch"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S003"
+        ],
+        "routes": [
+          "/transfer"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.transfer.amount.validationMessage",
+          "mutation_property": "validation_message"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "form_controls",
+        "primary_evidence_key": "form_control",
+        "selector_hint": "[data-testid=\"amount\"]",
+        "control": {
+          "id": "amount"
+        },
+        "attributes": {
+          "aria_invalid": "true",
+          "aria_describedby": "amount-hint amount-error",
+          "accessible_name": "Amount"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "form_control": {
+              "id": "amount",
+              "aria_invalid": "true",
+              "accessible_name": "Amount"
+            }
+          },
+          "supporting": {
+            "error_message_context_v1": {
+              "associated_error_messages": [
+                {
+                  "selector": "p#amount-hint",
+                  "text": "In euros, up to your available balance"
+                },
+                {
+                  "selector": "p#amount-error",
+                  "text": "Error: Amount must be at least 1.00 euro."
+                }
+              ],
+              "validation_state_observations": {
+                "aria_invalid": "true",
+                "has_value": true,
+                "native_validity": {
+                  "valid": false,
+                  "range_overflow": true,
+                  "range_underflow": false
+                }
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/transfer",
+          "entered_amount": "900",
+          "available_balance": "600.00 euros (shown in the From account option)",
+          "purpose_evidence": "900 is above the maximum (the available balance), not below the 1.00 euro minimum."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-identification",
+          "criterion": "3.3.1 Error Identification"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-suggestion",
+          "criterion": "3.3.3 Error Suggestion"
+        }
+      ],
+      "validation_approach": "On Transfer (FP-S003), enter recipient Jordan Weber, account 12345678 and amount 900, then select Review transfer for clean and finance-portal-fp-sem-038, build error-message candidates and require the invalid control with the seeded associated message."
+    },
+    {
+      "variant_id": "fp-sem-039",
+      "candidate_type": "error-message-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-039",
+      "workflow_state": "FP-S003 /transfer Send a transfer after recipient-name validation",
+      "baseline_behavior": "The error-summary link Enter the recipient name targets #recipient-name, the invalid field whose associated message has the same text.",
+      "seeded_behavior": "The summary text, invalid recipient-name field and associated message stay unchanged, but the link targets the existing #amount control in the same form.",
+      "expected_candidate": {
+        "candidate_type": "error-message-mismatch",
+        "selection_reason": "error_summary_link_with_resolved_form_control_evidence",
+        "type": "error-message-mismatch"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S003"
+        ],
+        "routes": [
+          "/transfer"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.transfer.recipientNameSummaryLink",
+          "mutation_property": "href"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "links",
+        "primary_evidence_key": "link",
+        "selector_hint": "[data-testid=\"error-summary-recipient-name\"]",
+        "attributes": {
+          "text": "Enter the recipient name",
+          "accessible_name": "Enter the recipient name",
+          "href": "#amount"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "link": {
+              "tag": "a",
+              "text": "Enter the recipient name",
+              "accessible_name": "Enter the recipient name",
+              "href": "#amount"
+            }
+          },
+          "supporting": {
+            "error_summary_link_context_v1": {
+              "schema_version": "error_summary_link_context_v1",
+              "summary_context": {
+                "ancestor_roles": [
+                  "alert"
+                ],
+                "nearest_heading": {
+                  "selector": "h2#error-summary-title",
+                  "text": "There is a problem"
+                }
+              },
+              "source": {
+                "form_control": {
+                  "selector": "input#recipient-name",
+                  "id": "recipient-name",
+                  "type": "text",
+                  "label": "Recipient name",
+                  "accessible_name": "Recipient name",
+                  "aria_invalid": "true",
+                  "invalid": true,
+                  "has_value": false
+                },
+                "associated_error_message": {
+                  "selector": "p#recipient-name-error",
+                  "text": "Error: Enter the recipient name",
+                  "relationship_type": "describes",
+                  "method": "aria-describedby"
+                },
+                "parent_form": {
+                  "selector": "form:nth-of-type(1)"
+                }
+              },
+              "destination": {
+                "fragment_id": "amount",
+                "fragment_resolution": {
+                  "schema_version": "fragment_resolution_v1",
+                  "status": "unique",
+                  "raw_href": "#amount",
+                  "fragment_id": "amount",
+                  "match_count": 1,
+                  "target": {
+                    "selector": "input#amount",
+                    "tag": "input",
+                    "id": "amount",
+                    "visible": true
+                  }
+                },
+                "form_control": {
+                  "selector": "input#amount",
+                  "id": "amount",
+                  "type": "number",
+                  "label": "Amount",
+                  "accessible_name": "Amount",
+                  "has_value": true
+                },
+                "parent_form": {
+                  "selector": "form:nth-of-type(1)"
+                }
+              },
+              "relationship_observations": {
+                "summary_message_matches_associated_error": true,
+                "summary_link_in_alert_context": true,
+                "source_and_destination_share_form": true,
+                "document_unique_fragment_target": true,
+                "fragment_matches_destination_control_id": true,
+                "resolved_target_matches_destination_control": true,
+                "source_and_destination_differ": true
+              }
+            }
+          }
+        },
+        "candidate_field_equalities": [
+          {
+            "left_path": [
+              "evidence",
+              "supporting",
+              "error_summary_link_context_v1",
+              "destination",
+              "fragment_resolution",
+              "target",
+              "element_id"
+            ],
+            "right_path": [
+              "evidence",
+              "supporting",
+              "error_summary_link_context_v1",
+              "destination",
+              "form_control",
+              "element_id"
+            ]
+          }
+        ],
+        "context": {
+          "route": "/transfer",
+          "source_field": "Recipient name",
+          "destination_field": "Amount",
+          "purpose_evidence": "The unchanged summary message and associated inline error identify the empty recipient-name field, while the seeded fragment resolves to the unrelated amount control."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context",
+          "criterion": "2.4.4 Link Purpose (In Context)"
+        },
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-identification",
+          "criterion": "3.3.1 Error Identification"
+        }
+      ],
+      "wcag_rationale": "The misleading destination directly concerns link purpose in context under 2.4.4. Error Identification 3.3.1 is relevant workflow background, but the inline recipient-name error remains correctly identified and associated and is not asserted as an independent 3.3.1 failure.",
+      "validation_approach": "On Transfer (FP-S003), keep Recipient name empty, enter valid recipient-account and amount values, select Review transfer, build production error-message candidates, and require the summary link, associated invalid recipient-name control, and document-unique same-form #amount destination in one candidate."
+    },
+    {
+      "variant_id": "fp-sem-052",
+      "candidate_type": "error-message-mismatch",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-052",
+      "workflow_state": "FP-S007 /profile Profile and settings",
+      "baseline_behavior": "New password abc1 (hint: Use at least 12 characters, including a number.) shows the associated error: Use at least 12 characters.",
+      "seeded_behavior": "Keep the invalid state, hint, strength text and error association unchanged, but the message reads: Include at least one number.",
+      "expected_candidate": {
+        "candidate_type": "error-message-mismatch",
+        "type": "error-message-mismatch",
+        "selection_reason": "invalid_form_control_with_associated_message_evidence"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S007"
+        ],
+        "routes": [
+          "/profile"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.profile.newPassword",
+          "mutation_property": "validation_message"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "form_controls",
+        "primary_evidence_key": "form_control",
+        "selector_hint": "[data-testid=\"new-password\"]",
+        "control": {
+          "id": "new-password"
+        },
+        "attributes": {
+          "type": "password",
+          "aria_invalid": "true",
+          "accessible_name": "New password"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "form_control": {
+              "id": "new-password",
+              "aria_invalid": "true",
+              "accessible_name": "New password"
+            }
+          },
+          "supporting": {
+            "error_message_context_v1": {
+              "associated_error_messages": [
+                {
+                  "selector": "p#new-password-hint",
+                  "text": "Use at least 12 characters, including a number."
+                },
+                {
+                  "selector": "p#new-password-error",
+                  "text": "Error: Include at least one number."
+                },
+                {
+                  "selector": "p#new-password-strength",
+                  "text": "Password strength: weak"
+                }
+              ],
+              "validation_state_observations": {
+                "aria_invalid": "true",
+                "has_value": true,
+                "native_validity": {
+                  "valid": false,
+                  "too_short": true,
+                  "pattern_mismatch": false
+                }
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/profile",
+          "entered_value": "abc1",
+          "purpose_evidence": "abc1 already contains a number (no pattern mismatch) and fails only the 12-character minimum (too short)."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-suggestion",
+          "criterion": "3.3.3 Error Suggestion"
+        }
+      ],
+      "validation_approach": "Reach /profile (enter new password abc1 and select Change password) for clean and finance-portal-fp-sem-052, build error-message-mismatch candidates and require the target with the seeded evidence."
+    }
+  ]
+}

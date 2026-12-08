@@ -7,7 +7,7 @@ from collections import Counter
 import pytest
 
 from scripts.benchmarks import case_metadata
-from scripts.benchmarks.explorer import server
+from scripts.benchmarks.explorer.session import SUPPORTED_EXPLORER_APPS
 
 
 def test_resolve_implemented_checkout_case_uses_registry_profile():
@@ -63,7 +63,7 @@ def test_resolve_planned_case_is_not_launchable(
   assert not benchmark_case.is_launchable
 
 
-def test_current_tracker_catalogue_matches_registry_and_explorer_capabilities():
+def test_current_tracker_catalogue_matches_registry_and_legacy_session_capabilities():
   tracker_cases = case_metadata.load_tracker_cases()
   cases = {
     case_id: case_metadata.resolve_case(case_id)
@@ -86,19 +86,10 @@ def test_current_tracker_catalogue_matches_registry_and_explorer_capabilities():
     case_id for case_id, case in cases.items() if case.is_launchable
   } == expected_executable_ids
 
-  expected_explorer_ids = {
-    case_id
-    for case_id in expected_executable_ids
-    if tracker_cases[case_id]["app"] in server.SUPPORTED_EXPLORER_APPS
-  }
-  actual_explorer_ids = {
-    case_id
-    for case_id, case in cases.items()
-    if server._launchability_payload(case)["launchable"]
-  }
-  assert actual_explorer_ids == expected_explorer_ids
-
-  assert Counter(cases[case_id].app for case_id in actual_explorer_ids) == Counter(
+  assert Counter(
+    case.app for case in cases.values()
+    if case.is_launchable and case.app in SUPPORTED_EXPLORER_APPS
+  ) == Counter(
     {"checkout": 108, "booking-scheduler": 27}
   )
   assert set(configurations).difference(tracker_cases) == {
@@ -115,11 +106,11 @@ def test_current_tracker_catalogue_matches_registry_and_explorer_capabilities():
     ("co-sem-098", "rejected"),
   ],
 )
-def test_non_implemented_statuses_are_not_explorer_launchable(case_id, status):
+def test_non_implemented_statuses_are_not_launchable(case_id, status):
   benchmark_case = case_metadata.resolve_case(case_id)
 
   assert benchmark_case.status == status
-  assert server._launchability_payload(benchmark_case)["launchable"] is False
+  assert not benchmark_case.is_launchable
 
 
 def test_unknown_case_reports_available_ids():

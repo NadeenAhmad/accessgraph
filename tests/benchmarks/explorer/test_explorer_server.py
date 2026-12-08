@@ -1,295 +1,131 @@
-from __future__ import annotations
-
+from dataclasses import replace
 import json
-import threading
+from pathlib import Path
+import subprocess
+import sys
+from threading import Thread
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 import pytest
 
-from scripts.benchmarks.case_metadata import (
-  BenchmarkCase,
-  CaseConfigurationError,
-  ExecutableConfiguration,
-)
-from scripts.benchmarks.explorer import server
-from scripts.benchmarks.explorer.session import SessionStatus
-
-
-class FakeSession:
-  def __init__(self):
-    self.current = SessionStatus(state="idle")
-    self.opened_cases: list[str] = []
-    self.stop_count = 0
-    self.shutdown_count = 0
-
-  def status(self):
-    return self.current
-
-  def open_case(self, benchmark_case):
-    self.opened_cases.append(benchmark_case.case_id)
-    self.current = SessionStatus(
-      state="running",
-      case_id=benchmark_case.case_id,
-      profile=benchmark_case.executable_profile,
-      url=f"http://127.0.0.1:4000/{benchmark_case.case_id}",
-    )
-    return self.current
-
-  def stop(self):
-    self.stop_count += 1
-    self.current = SessionStatus(state="idle")
-    return self.current
-
-  def shutdown(self):
-    self.shutdown_count += 1
-    return self.stop()
+from scripts.benchmarks.explorer.dataset import Artifact, Dataset
+from scripts.benchmarks.explorer.server import create_server
 
 
 @pytest.fixture
-def explorer_server(monkeypatch, planned_benchmark_case, planned_tracker_row):
-  load_tracker_cases = server.load_tracker_cases
-  resolve_case = server.resolve_case
+def explorer():
+  dataset = Dataset()
+  with create_server(dataset=dataset) as server:
+    thread = Thread(target=server.serve_forever)
+    thread.start()
+    try:
+      yield f"http://127.0.0.1:{server.server_port}", dataset
+    finally:
+      server.shutdown()
+      thread.join()
 
-  def load_tracker_cases_with_planned_fixture():
-    return {
-      **load_tracker_cases(),
-      planned_benchmark_case.case_id: planned_tracker_row,
-    }
 
-  def resolve_case_with_planned_fixture(case_id):
-    if case_id == planned_benchmark_case.case_id:
-      return planned_benchmark_case
-    return resolve_case(case_id)
+def test_catalogue_and_detail(explorer):
+  origin, _ = explorer
+  with urlopen(origin + "/api/cases") as response:
+    listing = json.load(response)
+  assert len(listing["cases"]) == 300
+  assert len(listing["applications"]) == 5
+  with urlopen(origin + "/api/coverage") as response:
+    assert json.load(response)["statistics"]["context_dependency"]["graph_dependent"]["count"] == 35
+  with urlopen(origin + "/api/cases/bs-sem-115") as response:
+    detail = json.load(response)
+  assert detail["annotation"]["seeded"] == "targeted_violation"
+  clean, seeded = (detail["sides"][side] for side in ("clean", "seeded"))
+  assert clean["states"][0]["route"] == seeded["states"][0]["route"] == "/review"
+  assert {x["transition"]["action"]["text"] for x in (clean, seeded)} == {"Change service"}
+  assert [x["transition"]["destination_route"] for x in (clean, seeded)] == ["/services", "/schedule"]
+  assert detail["references"][1]["transition"]["action"]["text"] == "Change appointment"
 
-  monkeypatch.setattr(
-    server,
-    "load_tracker_cases",
-    load_tracker_cases_with_planned_fixture,
+
+def test_html_and_screenshot_are_served_as_data(explorer):
+  origin, dataset = explorer
+  with urlopen(origin + "/api/evidence/bs-sem-115/clean-0-dom") as response:
+    assert response.headers.get_content_type() == "text/plain"
+    assert response.headers["X-Content-Type-Options"] == "nosniff"
+    assert response.read() == dataset.resolve(dataset.artifact("bs-sem-115", "clean-0-dom")).read_bytes()
+  with urlopen(origin + "/api/evidence/bs-sem-115/clean-0-screenshot") as response:
+    assert response.headers.get_content_type() == "image/png"
+    assert response.read(8) == b"\x89PNG\r\n\x1a\n"
+
+
+@pytest.mark.parametrize("route", [
+  "/api/evidence/bs-sem-115/%2e%2e",
+  "/api/evidence/bs-sem-115/another-case-file",
+  "/api/evidence/co-sem-012/video",
+  "/accessgraph-dataset/dataset-manifest.json",
+  "/api/session/status",
+])
+def test_unbound_routes_are_not_served(explorer, route):
+  origin, _ = explorer
+  with pytest.raises(HTTPError) as error:
+    urlopen(origin + route)
+  assert error.value.code == 404
+
+
+def test_resolver_rejects_escaping_relative_and_redirected_paths(explorer, monkeypatch):
+  _, dataset = explorer
+  for candidate in ("evidence/../dataset-manifest.json", "dataset-manifest.json", r"evidence\fixture"):
+    with pytest.raises(FileNotFoundError):
+      dataset.resolve(Artifact(candidate, "text/plain"))
+  bound = dataset.artifact("bs-sem-115", "clean-0-dom")
+  exposed = dataset.root / bound.path
+  original = Path.resolve
+
+  def resolve(candidate, *args, **kwargs):
+    if candidate == exposed:
+      return dataset.repo / "README.md"
+    return original(candidate, *args, **kwargs)
+
+  monkeypatch.setattr(Path, "resolve", resolve)
+  with pytest.raises(FileNotFoundError):
+    dataset.resolve(bound)
+
+
+def test_pinned_video_supports_byte_range(explorer):
+  origin, _ = explorer
+  with urlopen(Request(origin + "/api/evidence/co-sem-139/video", headers={"Range": "bytes=0-31"})) as response:
+    assert response.status == 206
+    assert response.headers["Content-Range"].startswith("bytes 0-31/")
+    assert response.headers.get_content_type() == "video/mp4"
+    assert len(response.read()) == 32
+  with pytest.raises(HTTPError) as error:
+    urlopen(Request(origin + "/api/evidence/co-sem-139/video", headers={"Range": "bytes=999999999-"}))
+  assert error.value.code == 416
+
+
+def test_missing_evidence_and_unrecognized_video_identity(explorer, monkeypatch):
+  origin, dataset = explorer
+  artifact = dataset.artifact
+
+  def unavailable(case, key):
+    record = artifact(case, key)
+    if record.repository:
+      return replace(record, digest="0" * 64)
+    if record.digest:
+      return replace(record, digest="0" * 64)
+    return replace(record, path="evidence/missing")
+
+  monkeypatch.setattr(dataset, "artifact", unavailable)
+  for url in ("/api/evidence/co-sem-139/video", "/api/evidence/cp-sem-001/video",
+              "/api/evidence/co-sem-139/clean-0-dom"):
+    with pytest.raises(HTTPError) as error:
+      urlopen(origin + url)
+    assert error.value.code == 404
+  with urlopen(origin + "/api/cases/co-sem-139") as response:
+    assert response.status == 200
+
+
+def test_passive_startup_without_site_packages():
+  result = subprocess.run(
+    [sys.executable, "-B", "-S", "-c",
+     "from scripts.benchmarks.explorer.server import create_server; create_server().server_close()"],
+    capture_output=True, text=True, timeout=15,
   )
-  monkeypatch.setattr(
-    server,
-    "resolve_case",
-    resolve_case_with_planned_fixture,
-  )
-  fake_session = FakeSession()
-  httpd = server.create_server("127.0.0.1", 0, session=fake_session)
-  thread = threading.Thread(target=httpd.serve_forever, daemon=True)
-  thread.start()
-  base_url = f"http://127.0.0.1:{httpd.server_address[1]}"
-  try:
-    yield base_url, fake_session
-  finally:
-    httpd.shutdown()
-    httpd.server_close()
-    thread.join(timeout=5)
-
-
-def test_cases_api_returns_catalogue(explorer_server, planned_benchmark_case):
-  base_url, _ = explorer_server
-
-  status, data = request_json(f"{base_url}/api/cases")
-
-  assert status == 200
-  cases = data["cases"]
-  co_sem_052 = single(case for case in cases if case["case_id"] == "co-sem-052")
-  assert co_sem_052["launchable"] is True
-  planned_case_id = planned_benchmark_case.case_id
-  planned_case = single(case for case in cases if case["case_id"] == planned_case_id)
-  assert planned_case["launchable"] is False
-  assert planned_case["launch_error"] == "Not implemented yet."
-
-
-def test_case_detail_api_returns_metadata(explorer_server):
-  base_url, _ = explorer_server
-
-  status, data = request_json(f"{base_url}/api/cases/co-sem-052")
-
-  assert status == 200
-  detail = data["case"]
-  assert detail["case_id"] == "co-sem-052"
-  assert detail["violation_type"] == "landmark-purpose-mismatch"
-  assert detail["profile"] == "checkout-co-sem-052"
-  assert detail["launchable"] is True
-  assert "baseline" in detail
-  assert "mutation" in detail
-
-
-def test_booking_case_detail_is_launchable(explorer_server):
-  base_url, _ = explorer_server
-
-  status, data = request_json(f"{base_url}/api/cases/bs-sem-162")
-
-  assert status == 200
-  detail = data["case"]
-  assert detail["app"] == "booking-scheduler"
-  assert detail["profile"] == "booking-bs-sem-162"
-  assert detail["launchable"] is True
-
-
-def test_unknown_case_detail_returns_404(explorer_server):
-  base_url, _ = explorer_server
-
-  status, data = request_json(f"{base_url}/api/cases/co-sem-999")
-
-  assert status == 404
-  assert data["error"]["code"] == "unknown_case"
-
-
-def test_open_endpoint_dispatches_to_session(explorer_server):
-  base_url, fake_session = explorer_server
-
-  status, data = request_json(
-    f"{base_url}/api/session/open",
-    method="POST",
-    body={"case_id": "co-sem-052"},
-  )
-
-  assert status == 200
-  assert fake_session.opened_cases == ["co-sem-052"]
-  assert data["session"]["state"] == "running"
-  assert data["session"]["case_id"] == "co-sem-052"
-
-
-def test_open_endpoint_rejects_planned_case(
-  explorer_server,
-  planned_benchmark_case,
-):
-  base_url, fake_session = explorer_server
-  planned_case_id = planned_benchmark_case.case_id
-
-  status, data = request_json(
-    f"{base_url}/api/session/open",
-    method="POST",
-    body={"case_id": planned_case_id},
-  )
-
-  assert status == 409
-  assert data["error"]["code"] == "case_not_launchable"
-  assert "Not implemented yet" in data["error"]["message"]
-  assert fake_session.opened_cases == []
-
-
-def test_stop_endpoint_is_idempotent(explorer_server):
-  base_url, fake_session = explorer_server
-
-  status, data = request_json(f"{base_url}/api/session/stop", method="POST")
-
-  assert status == 200
-  assert data["session"]["state"] == "idle"
-  assert fake_session.stop_count == 1
-
-
-def test_session_status_endpoint(explorer_server):
-  base_url, fake_session = explorer_server
-  fake_session.current = SessionStatus(
-    state="running",
-    case_id="co-sem-052",
-    profile="checkout-co-sem-052",
-  )
-
-  status, data = request_json(f"{base_url}/api/session/status")
-
-  assert status == 200
-  assert data["session"]["state"] == "running"
-  assert data["session"]["case_id"] == "co-sem-052"
-
-
-def test_static_files_are_served(explorer_server):
-  base_url, _ = explorer_server
-
-  index_status, index_html = request_text(f"{base_url}/")
-  js_status, app_js = request_text(f"{base_url}/app.js")
-
-  assert index_status == 200
-  assert "AccessGraph Benchmark SPA Explorer" in index_html
-  assert "Checkout or Booking variants" in index_html
-  assert js_status == 200
-  assert "/api/cases" in app_js
-
-
-def test_configuration_error_payload(monkeypatch):
-  def fake_resolve_case(case_id):
-    raise CaseConfigurationError("registry mismatch")
-
-  monkeypatch.setattr(server, "resolve_case", fake_resolve_case)
-  monkeypatch.setattr(
-    server,
-    "load_tracker_cases",
-    lambda: {
-      "co-sem-900": {
-        "case_id": "co-sem-900",
-        "violation_type": "link-text-mismatch",
-        "app": "checkout",
-        "status": "implemented",
-        "tier": "hard",
-        "evidence_state": "initial",
-        "short_description": "Mismatch fixture",
-        "pattern": "fixture",
-        "baseline": "Correct baseline.",
-        "mutation": "Incorrect mutation.",
-        "why_unambiguous": "Mismatch is clear.",
-        "interaction_path": "Initial state",
-      }
-    },
-  )
-
-  payload = server.case_payload("co-sem-900", detail=True)
-
-  assert payload["launchable"] is False
-  assert payload["config_error"] is True
-  assert payload["launch_error"] == "Configuration error: registry mismatch"
-
-
-def test_unsupported_app_payload_is_not_launchable():
-  benchmark_case = BenchmarkCase(
-    case_id="tm-sem-001",
-    violation_type="link-text-mismatch",
-    app="task-manager",
-    status="implemented",
-    short_description="Booking fixture",
-    pattern="fixture",
-    tier="hard",
-    baseline="Correct baseline.",
-    mutation="Incorrect mutation.",
-    why_unambiguous="Unavailable app fixture.",
-    interaction_path="Initial state",
-    evidence_state="initial",
-    notes="",
-    executable_configuration=ExecutableConfiguration(
-      configuration_id="task-manager-tm-sem-001",
-      app="task-manager",
-      seed_ids=("tm-sem-001",),
-      status="implemented",
-    ),
-  )
-
-  payload = server._launchability_payload(benchmark_case)
-
-  assert payload["launchable"] is False
-  assert payload["launch_error"] == "Explorer launcher not available for this app yet."
-
-
-def request_json(url, *, method="GET", body=None):
-  data = None
-  headers = {}
-  if body is not None:
-    data = json.dumps(body).encode("utf-8")
-    headers["Content-Type"] = "application/json"
-  request = Request(url, data=data, headers=headers, method=method)
-  try:
-    with urlopen(request, timeout=5) as response:
-      return response.status, json.loads(response.read().decode("utf-8"))
-  except HTTPError as exc:
-    return exc.code, json.loads(exc.read().decode("utf-8"))
-
-
-def request_text(url):
-  with urlopen(url, timeout=5) as response:
-    return response.status, response.read().decode("utf-8")
-
-
-def single(items):
-  matches = list(items)
-  assert len(matches) == 1
-  return matches[0]
+  assert result.returncode == 0, result.stderr

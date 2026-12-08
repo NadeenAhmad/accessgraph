@@ -1,0 +1,380 @@
+{
+  "candidate_type": "image-alt-not-descriptive",
+  "variants": [
+    {
+      "variant_id": "fp-sem-013",
+      "candidate_type": "image-alt-not-descriptive",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-013",
+      "workflow_state": "FP-S001 /accounts Accounts overview",
+      "baseline_behavior": "The monthly spending pie chart has alt 'Spending by category; Groceries is the largest share at 40 percent.'",
+      "seeded_behavior": "Keep the chart image, caption and legend unchanged, but the alt says Travel is the largest share at 40 percent.",
+      "expected_candidate": {
+        "candidate_type": "image-alt-not-descriptive",
+        "type": "image-alt-not-descriptive",
+        "selector_hint": "[data-testid=\"spending-chart-image\"]",
+        "alt": "Spending by category; Travel is the largest share at 40 percent."
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S001"
+        ],
+        "routes": [
+          "/accounts"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.accounts.spendingChart",
+          "mutation_property": "alt"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "images",
+        "primary_evidence_key": "image",
+        "selector_hint": "[data-testid=\"spending-chart-image\"]",
+        "attributes": {
+          "alt": "Spending by category; Travel is the largest share at 40 percent."
+        },
+        "attribute_contains": {
+          "src": "/images/spending-month.svg"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "image": {
+              "alt": "Spending by category; Travel is the largest share at 40 percent.",
+              "accessible_name": "Spending by category; Travel is the largest share at 40 percent."
+            }
+          },
+          "supporting": {
+            "image_alt_context_v1": {
+              "local_context": {
+                "nearby_text": "This month",
+                "parent_text": "This monthGroceries: 40 percentTransport: 20 percentEating out: 15 percentUtilities: 15 percentTravel: 10 percent",
+                "section_heading": "Spending by category"
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/accounts",
+          "image": "/images/spending-month.svg",
+          "purpose_evidence": "The chart and its legend show Groceries at 40 percent as the largest share; Travel is 10 percent."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-content",
+          "criterion": "1.1.1 Non-text Content"
+        }
+      ],
+      "validation_approach": "Capture /accounts (FP-S001) for clean and finance-portal-fp-sem-013, build image-alt candidates and require the /images/spending-month.svg image with the seeded alt text and its unchanged visible context."
+    },
+    {
+      "variant_id": "fp-sem-014",
+      "candidate_type": "image-alt-not-descriptive",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-014",
+      "workflow_state": "FP-S008 /help Help and support",
+      "baseline_behavior": "The branch map, whose marker is labelled Königstraße 10, has alt 'Map showing the branch at Königstraße 10'.",
+      "seeded_behavior": "Keep the map image and the visible address unchanged, but the alt names Marktplatz 3.",
+      "expected_candidate": {
+        "candidate_type": "image-alt-not-descriptive",
+        "type": "image-alt-not-descriptive",
+        "selector_hint": "[data-testid=\"branch-map-image\"]",
+        "alt": "Map showing the branch at Marktplatz 3"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S008"
+        ],
+        "routes": [
+          "/help"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.help.branchMap",
+          "mutation_property": "alt"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "images",
+        "primary_evidence_key": "image",
+        "selector_hint": "[data-testid=\"branch-map-image\"]",
+        "attributes": {
+          "alt": "Map showing the branch at Marktplatz 3"
+        },
+        "attribute_contains": {
+          "src": "/images/branch-map.svg"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "image": {
+              "alt": "Map showing the branch at Marktplatz 3",
+              "accessible_name": "Map showing the branch at Marktplatz 3"
+            }
+          },
+          "supporting": {
+            "image_alt_context_v1": {
+              "local_context": {
+                "section_heading": "Visit a branch"
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/help",
+          "image": "/images/branch-map.svg",
+          "purpose_evidence": "The marker label and the visible address next to the map both say Königstraße 10."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-content",
+          "criterion": "1.1.1 Non-text Content"
+        }
+      ],
+      "validation_approach": "Capture /help (FP-S008) for clean and finance-portal-fp-sem-014, build image-alt candidates and require the /images/branch-map.svg image with the seeded alt text and its unchanged visible context."
+    },
+    {
+      "variant_id": "fp-sem-015",
+      "candidate_type": "image-alt-not-descriptive",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-015",
+      "workflow_state": "FP-S002 /transactions Everyday account transactions",
+      "baseline_behavior": "The red cross status icon in the failed transaction row has alt 'Failed'.",
+      "seeded_behavior": "Keep the icon, row styling and the status note unchanged, but the icon alt says Completed.",
+      "expected_candidate": {
+        "candidate_type": "image-alt-not-descriptive",
+        "type": "image-alt-not-descriptive",
+        "selector_hint": "[data-testid=\"failed-status-icon\"]",
+        "alt": "Completed"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S002"
+        ],
+        "routes": [
+          "/transactions"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.transactions.failedIcon",
+          "mutation_property": "alt"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "images",
+        "primary_evidence_key": "image",
+        "selector_hint": "[data-testid=\"failed-status-icon\"]",
+        "attributes": {
+          "alt": "Completed"
+        },
+        "attribute_contains": {
+          "src": "/images/status-failed.svg"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "image": {
+              "alt": "Completed",
+              "accessible_name": "Completed"
+            }
+          },
+          "supporting": {
+            "image_alt_context_v1": {
+              "local_context": {
+                "section_heading": "Failed transactions"
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/transactions",
+          "image": "/images/status-failed.svg",
+          "purpose_evidence": "The red cross icon, the red row and the note 'Payment failed. No money left your account.' show the transfer failed."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-content",
+          "criterion": "1.1.1 Non-text Content"
+        }
+      ],
+      "validation_approach": "Capture /transactions (FP-S002) for clean and finance-portal-fp-sem-015, build image-alt candidates and require the /images/status-failed.svg image with the seeded alt text and its unchanged visible context."
+    },
+    {
+      "variant_id": "fp-sem-054",
+      "candidate_type": "image-alt-not-descriptive",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-054",
+      "workflow_state": "FP-S001 /accounts Accounts overview",
+      "baseline_behavior": "The Income by month bar chart (bars labelled 2,400, 2,400 and 2,831) has alt 'Income by month; March is highest at 2,831 euros.'",
+      "seeded_behavior": "Keep the chart image and caption unchanged, but the alt says March is highest at 2,400 euros.",
+      "expected_candidate": {
+        "candidate_type": "image-alt-not-descriptive",
+        "type": "image-alt-not-descriptive",
+        "selector_hint": "[data-testid=\"income-chart-image\"]",
+        "alt": "Income by month; March is highest at 2,400 euros."
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S001"
+        ],
+        "routes": [
+          "/accounts"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.accounts.incomeChart",
+          "mutation_property": "alt"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "images",
+        "primary_evidence_key": "image",
+        "selector_hint": "[data-testid=\"income-chart-image\"]",
+        "attributes": {
+          "alt": "Income by month; March is highest at 2,400 euros."
+        },
+        "attribute_contains": {
+          "src": "/images/income-by-month.svg"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "image": {
+              "alt": "Income by month; March is highest at 2,400 euros."
+            }
+          },
+          "supporting": {
+            "image_alt_context_v1": {
+              "local_context": {
+                "nearby_text": "January to March 2026",
+                "section_heading": "Income by month"
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/accounts",
+          "purpose_evidence": "The March bar is labelled 2,831; 2,400 is the January and February value."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-content",
+          "criterion": "1.1.1 Non-text Content"
+        }
+      ],
+      "validation_approach": "Reach /accounts (open Accounts) for clean and finance-portal-fp-sem-054, build image-alt-not-descriptive candidates and require the target with the seeded evidence."
+    },
+    {
+      "variant_id": "fp-sem-069",
+      "candidate_type": "image-alt-not-descriptive",
+      "app": "finance-portal",
+      "profile": "finance-portal-fp-sem-069",
+      "workflow_state": "FP-S001 /accounts Accounts overview after choosing Yearly",
+      "baseline_behavior": "Choosing Yearly shows the yearly spending chart with caption 'This year', annual percentages, and alt 'Spending by category this year; Groceries is the largest share at 35 percent.'",
+      "seeded_behavior": "Keep the yearly image, annual percentages, caption and selected Yearly control unchanged, but the alt says 'Spending by category this month; Groceries is the largest share at 35 percent.'",
+      "expected_candidate": {
+        "candidate_type": "image-alt-not-descriptive",
+        "type": "image-alt-not-descriptive",
+        "selector_hint": "[data-testid=\"spending-chart-image\"]",
+        "alt": "Spending by category this month; Groceries is the largest share at 35 percent."
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": [
+          "FP-S001"
+        ],
+        "routes": [
+          "/accounts"
+        ]
+      },
+      "mutation_targets": [
+        {
+          "subject": "finance.accounts.spendingChart",
+          "mutation_property": "yearlyAlt"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "images",
+        "primary_evidence_key": "image",
+        "selector_hint": "[data-testid=\"spending-chart-image\"]",
+        "attributes": {
+          "tag": "img",
+          "data_testid": "spending-chart-image",
+          "alt": "Spending by category this month; Groceries is the largest share at 35 percent.",
+          "accessible_name": "Spending by category this month; Groceries is the largest share at 35 percent."
+        },
+        "attribute_contains": {
+          "src": "/images/spending-year.svg"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "image": {
+              "tag": "img",
+              "data_testid": "spending-chart-image",
+              "alt": "Spending by category this month; Groceries is the largest share at 35 percent.",
+              "accessible_name": "Spending by category this month; Groceries is the largest share at 35 percent.",
+              "text_alternative_present": true
+            }
+          },
+          "supporting": {
+            "image_alt_context_v1": {
+              "target_image": {
+                "data_testid": "spending-chart-image",
+                "alt": "Spending by category this month; Groceries is the largest share at 35 percent.",
+                "accessible_name": "Spending by category this month; Groceries is the largest share at 35 percent.",
+                "text_alternative_present": true,
+                "is_visible": true
+              },
+              "text_alternative_sources": {
+                "alt": "Spending by category this month; Groceries is the largest share at 35 percent.",
+                "accessible_name": "Spending by category this month; Groceries is the largest share at 35 percent.",
+                "present": true
+              },
+              "local_context": {
+                "nearby_text": "This year",
+                "parent_text": "This yearGroceries: 35 percentTransport: 20 percentTravel: 20 percentUtilities: 15 percentEating out: 10 percent",
+                "section_heading": "Spending by category"
+              },
+              "state_context": {
+                "route": "/accounts",
+                "benchmark_state": "FP-S001"
+              }
+            }
+          }
+        },
+        "context": {
+          "route": "/accounts",
+          "image": "/images/spending-year.svg",
+          "purpose_evidence": "The Yearly control is selected; the unchanged graphic, caption This year and 35/20/20/15/10 legend identify an annual view while the alt explicitly says this month."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-content",
+          "criterion": "1.1.1 Non-text Content"
+        }
+      ],
+      "validation_approach": "Reach /accounts, choose Yearly, capture FP-S001 for clean and finance-portal-fp-sem-069, build image-alt candidates, and require the exact yearly image, seeded alt, annual caption and legend context. Browser assertions separately enforce the selected Yearly control."
+    }
+  ]
+}

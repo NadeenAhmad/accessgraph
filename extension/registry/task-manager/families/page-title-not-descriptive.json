@@ -1,0 +1,172 @@
+{
+  "candidate_type": "page-title-not-descriptive",
+  "variants": [
+    {
+      "variant_id": "tm-sem-004",
+      "why_semantic": "Completed tasks is a legitimate title for the completed filter, but the saved route, All tasks heading, newly created Draft benchmark note task, and four-task summary establish that the current page is the All tasks create-success state.",
+      "seeded_behavior": "After creating Draft benchmark note, keep the /tasks route, All tasks heading, new task, summary counts, status, navigation, focus, and behavior unchanged but change only the document title to Completed tasks | Task Manager Benchmark.",
+      "expected_candidate": {
+        "candidate_type": "page-title-not-descriptive",
+        "selection_reason": "page_title_with_route_and_content_context",
+        "type": "page-title-not-descriptive",
+        "title": "Completed tasks | Task Manager Benchmark",
+        "route": "/tasks",
+        "primary_heading": "All tasks"
+      },
+      "baseline_behavior": "Canonical create-success state TM-S6 remains on /tasks with document title All tasks | Task Manager Benchmark, visible All tasks content, and the newly created Draft benchmark note task.",
+      "risk_subjectivity": "low",
+      "profile": "task-manager-tm-sem-004",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_evidence": {
+        "bucket": "page",
+        "primary_evidence_key": "page",
+        "attributes": {
+          "title": "Completed tasks | Task Manager Benchmark"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "page": {
+              "title": "Completed tasks | Task Manager Benchmark",
+              "document_lang": "en",
+              "html_lang": "en"
+            }
+          },
+          "supporting": {
+            "route": "/tasks",
+            "headings": [
+              {"level": 1, "text": "Task Manager"},
+              {"level": 2, "text": "All tasks"},
+              {"level": 3, "text": "Draft benchmark note"}
+            ],
+            "buttons": [
+              {
+                "tag": "button",
+                "type": "button",
+                "text": "Create task",
+                "accessible_name": "Create task",
+                "disabled": false,
+                "visible": true
+              }
+            ]
+          }
+        },
+        "context": {
+          "route": "/tasks",
+          "benchmark_state_id": "TM-S6",
+          "expected_visible_heading": "All tasks",
+          "expected_create_success_context": "Draft benchmark note is present after the Create task transition, the task summary reports four total tasks, and the All filter remains current."
+        }
+      },
+      "app": "task-manager",
+      "workflow_state": "TM-S6 /tasks after creating Draft benchmark note",
+      "mutation_targets": [
+        {
+          "subject": "taskManager.createSuccessPage",
+          "mutation_property": "documentTitle"
+        }
+      ],
+      "candidate_type": "page-title-not-descriptive",
+      "expected_state": {
+        "benchmark_state_ids": ["TM-S6"],
+        "routes": ["/tasks"]
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/page-titled",
+          "criterion": "2.4.2 Page Titled"
+        }
+      ],
+      "validation_approach": "Acquire equivalent clean and task-manager-tm-sem-004 runs through the canonical Create task transition to TM-S6, verify title-only DOM isolation and unchanged AX, visible content, screenshot, task data, status, counts, and navigation, build page-title-not-descriptive candidates, and recover only the seeded /tasks candidate whose Completed tasks title contradicts the All tasks create-success context."
+    },
+    {
+      "variant_id": "tm-sem-006",
+      "candidate_type": "page-title-not-descriptive",
+      "app": "task-manager",
+      "profile": "task-manager-tm-sem-006",
+      "workflow_state": "TM-S13 /tasks/completed after deleting Archive crawl notes",
+      "baseline_behavior": "After deleting Archive crawl notes, canonical completed-empty state TM-S13 remains on /tasks/completed with document title Completed tasks | Task Manager Benchmark, no completed tasks, and the completed empty-state content.",
+      "seeded_behavior": "Keep the deletion, route, Completed tasks heading, empty-state content, counts, navigation, status, focus, and behavior unchanged but change only the settled document title to Delete Archive crawl notes | Task Manager Benchmark.",
+      "why_semantic": "The Delete Archive crawl notes title is appropriate only for the earlier deletion workflow, while the closed dialog, Completed tasks and No completed tasks headings, zero-result completed section, route, and canonical state establish the settled Completed tasks page.",
+      "expected_candidate": {
+        "candidate_type": "page-title-not-descriptive",
+        "selection_reason": "page_title_with_route_and_content_context",
+        "type": "page-title-not-descriptive",
+        "title": "Delete Archive crawl notes | Task Manager Benchmark",
+        "route": "/tasks/completed",
+        "primary_heading": "Completed tasks"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "not_required",
+      "expected_state": {
+        "benchmark_state_ids": ["TM-S13"],
+        "routes": ["/tasks/completed"]
+      },
+      "mutation_targets": [
+        {
+          "subject": "taskManager.completed.emptyPage",
+          "mutation_property": "documentTitle"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "page",
+        "primary_evidence_key": "page",
+        "attributes": {
+          "title": "Delete Archive crawl notes | Task Manager Benchmark"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "page": {
+              "title": "Delete Archive crawl notes | Task Manager Benchmark",
+              "document_lang": "en",
+              "html_lang": "en"
+            }
+          },
+          "supporting": {
+            "route": "/tasks/completed",
+            "headings": [
+              {"level": 1, "text": "Task Manager"},
+              {"level": 2, "text": "Completed tasks"},
+              {"level": 3, "text": "No completed tasks"}
+            ],
+            "buttons": [
+              {
+                "tag": "button",
+                "type": "button",
+                "text": "Create task",
+                "accessible_name": "Create task",
+                "disabled": false,
+                "visible": true
+              }
+            ],
+            "landmarks": [
+              {
+                "tag": "section",
+                "role": null,
+                "accessible_name": "Completed tasks",
+                "aria_label": null,
+                "aria_labelledby": "task-view-heading",
+                "text_sample": "Completed tasks 0 completed tasks visible Create task No completed tasks Completed tasks will appear here after they are marked done.",
+                "visible": true
+              }
+            ]
+          }
+        },
+        "context": {
+          "route": "/tasks/completed",
+          "benchmark_state_id": "TM-S13",
+          "expected_visible_heading": "Completed tasks",
+          "expected_empty_state": "No completed tasks and Completed tasks will appear here after they are marked done."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/page-titled",
+          "criterion": "2.4.2 Page Titled"
+        }
+      ],
+      "validation_approach": "Acquire equivalent clean and task-manager-tm-sem-006 runs through the same Archive crawl notes deletion transition to TM-S13, verify title-only DOM isolation and unchanged AX, screenshot, empty-state content, counts, status, navigation, and behavior, then recover only the seeded state-local candidate. Browser checks establish the closed dialog and current Completed filter; production matching enforces the title, route, canonical state, Completed and empty-state headings, completed-section landmark, and exact empty-state text exposed by neutral evidence."
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+ "candidate_type": "form-label-mismatch",
+ "variants": [
+  {
+   "variant_id": "cp-sem-046",
+   "candidate_type": "form-label-mismatch",
+   "seeded_behavior": "The required code-of-conduct checkbox is labeled Subscribe to the newsletter; required state and validation are unchanged.",
+   "expected_candidate": {
+    "candidate_type": "form-label-mismatch",
+    "type": "form-label-mismatch",
+    "selection_reason": "form_control_with_label_and_context_evidence"
+   },
+   "baseline_behavior": "The required checkbox is labeled I agree to the course code of conduct, next to the code-of-conduct link.",
+   "why_semantic": "The checkbox is required for enrollment, sits next to Read the code of conduct and its error refers to the code of conduct.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-046",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/enroll"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.enroll.codeOfConduct",
+     "mutation_property": "label_text"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "form_controls",
+    "primary_evidence_key": "form_control",
+    "selector_hint": "[data-testid=\"enroll-code-of-conduct\"]",
+    "control": {
+     "id": "code-of-conduct"
+    },
+    "attributes": {
+     "tag": "input",
+     "type": "checkbox",
+     "label": "Subscribe to the newsletter",
+     "accessible_name": "Subscribe to the newsletter",
+     "required": true
+    },
+    "context": {
+     "route": "/enroll",
+     "neighbour_link": "Read the code of conduct"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/enroll Enroll page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions",
+     "criterion": "3.3.2 Labels or Instructions"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+     "criterion": "2.4.6 Headings and Labels"
+    }
+   ],
+   "validation_approach": "Acquire the Enroll page (initial state) through real UI actions with the clean and cp-sem-046 profiles, compare the artifacts, build the form-label-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-047",
+   "candidate_type": "form-label-mismatch",
+   "seeded_behavior": "The Student ID input gets aria-labelledby pointing to the email hint We will send your confirmation to this address.",
+   "expected_candidate": {
+    "candidate_type": "form-label-mismatch",
+    "type": "form-label-mismatch",
+    "selection_reason": "form_control_with_label_and_context_evidence"
+   },
+   "baseline_behavior": "The Student ID input is labelled by its visible label Student ID.",
+   "why_semantic": "The field expects an 8-digit student ID, not an email address; its own label and hint say Student ID.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-047",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/enroll"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.enroll.studentId",
+     "mutation_property": "aria_labelledby"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "form_controls",
+    "primary_evidence_key": "form_control",
+    "selector_hint": "[data-testid=\"enroll-student-id\"]",
+    "control": {
+     "id": "student-id"
+    },
+    "attributes": {
+     "tag": "input",
+     "aria_labelledby": "email-hint",
+     "label": "Student ID",
+     "accessible_name": "We will send your confirmation to this address."
+    },
+    "context": {
+     "route": "/enroll",
+     "hint": "8 digits, e.g. 20261234"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/enroll Enroll page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions",
+     "criterion": "3.3.2 Labels or Instructions"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+     "criterion": "2.4.6 Headings and Labels"
+    }
+   ],
+   "validation_approach": "Acquire the Enroll page (initial state) through real UI actions with the clean and cp-sem-047 profiles, compare the artifacts, build the form-label-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-048",
+   "candidate_type": "form-label-mismatch",
+   "seeded_behavior": "The file input under Submit chart exercise is labeled Upload profile photo; accept=.pdf,.docx is unchanged.",
+   "expected_candidate": {
+    "candidate_type": "form-label-mismatch",
+    "type": "form-label-mismatch",
+    "selection_reason": "form_control_with_label_and_context_evidence"
+   },
+   "baseline_behavior": "The file input under Submit chart exercise is labeled Upload your exercise (PDF or DOCX).",
+   "why_semantic": "The section heading, accept list (.pdf,.docx) and Submit exercise button all concern the chart exercise.",
+   "risk_subjectivity": "low",
+   "profile": "course-portal-cp-sem-048",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "not_required",
+   "expected_state": {
+    "routes": [
+     "/course/data-analysis/lesson-1"
+    ]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.lesson.exerciseUpload",
+     "mutation_property": "label_text"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "form_controls",
+    "primary_evidence_key": "form_control",
+    "selector_hint": "[data-testid=\"exercise-upload\"]",
+    "control": {
+     "id": "exercise-file"
+    },
+    "attributes": {
+     "tag": "input",
+     "type": "file",
+     "label": "Upload profile photo",
+     "accessible_name": "Upload profile photo"
+    },
+    "context": {
+     "route": "/course/data-analysis/lesson-1",
+     "section_heading": "Submit chart exercise",
+     "accept": ".pdf,.docx"
+    }
+   },
+   "app": "course-portal",
+   "workflow_state": "/course/data-analysis/lesson-1 Lesson 1 page (initial state)",
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions",
+     "criterion": "3.3.2 Labels or Instructions"
+    },
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+     "criterion": "2.4.6 Headings and Labels"
+    }
+   ],
+   "validation_approach": "Acquire the Lesson 1 page (initial state) through real UI actions with the clean and cp-sem-048 profiles, compare the artifacts, build the form-label-mismatch candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  }
+ ]
+}
