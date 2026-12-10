@@ -133,9 +133,11 @@ with unchanged prompts costs nothing.
 **The benchmark** is a set of 300 test cases for accessibility checkers. We built five small web apps (a shop
 checkout, an appointment booking, a course portal, a banking portal and a task list). In each case, we broke the
 accessibility of one element on purpose. For example, a link says "Change service", but it opens the page for
-changing the date and time instead. A screen reader user trusts the link and ends up somewhere else. Each case also
-comes with the same app unbroken, where a checker should find nothing. In 35 of the 300 cases, the problem only
-shows when you click the element and see what happens.
+changing the date and time instead. A screen reader user trusts the link and ends up somewhere else. We call the
+changed app *seeded* and the unchanged app *clean*. Each case comes with the same element in the clean app, where a
+checker should not report this problem. (We checked the clean apps only for the absence of each case's problem, not
+for their accessibility overall.) In 35 of the 300 cases, the problem only shows when you know what the user did and
+what happened next, for example where a link actually leads.
 
 **The Benchmark Explorer** is a small web page that runs on your own computer. It lets you look at every case without
 installing the apps:
@@ -144,8 +146,8 @@ installing the apps:
    `python scripts/benchmarks/serve_benchmark_explorer.py --port 8790`
 2. **Coverage** shows how many cases there are for each app and each type of problem. Click a number to see those
    cases.
-3. **Cases** lists all 300. Pick one to see the unbroken app on the left and the broken one on the right: the screen
-   before and after the click, the page code, what a screen reader reads, and an explanation of what is wrong.
+3. **Cases** lists all 300. Pick one to see the clean app on the left and the seeded one on the right: the screen
+   before and after the user's action, the page code, what a screen reader reads, and an explanation of what is wrong.
 
 Looking at the saved screens works on every computer. Starting the real apps from the Explorer currently works only
 on Windows ([docs/getting-started.md](docs/getting-started.md)).
@@ -161,12 +163,12 @@ name does not say what it does), one column for each app, and in each cell the n
 shows those cases.
 </details>
 
-![One case in the Explorer. Left, the unbroken app: on the Review page, the link Change service opens the page for choosing a service. Right, the broken app: the same link opens the page for choosing a date and time instead.](docs/figures/explorer-case.png)
+![One case in the Explorer. Left, the clean app: on the Review page, the link Change service opens the page for choosing a service. Right, the seeded app: the same link opens the page for choosing a date and time instead.](docs/figures/explorer-case.png)
 
 <details>
 <summary>Full description of the case</summary>
 
-The case is shown in two columns: on the left the unbroken app ("Clean"), on the right the broken one ("Seeded").
+The case is shown in two columns: on the left the clean app, on the right the seeded one.
 Each column starts with one line: the user is on the page /review and clicks "Change service". On the left, this
 leads to /services; on the right, to /schedule. Below, both columns show the Review page as it looked before the
 click; it is the same on both sides. At the bottom, both columns show the page after the click: on the left "Select

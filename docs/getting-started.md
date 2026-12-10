@@ -35,7 +35,7 @@ npm.cmd ci --prefix benchmarks/local-spas/checkout-flow
 npm.cmd ci --prefix benchmarks/local-spas/booking-scheduler
 ```
 
-The repository does not currently contain a runnable Task Manager SPA. Task Manager appears in the submitted-thesis history, but there is no local package or startup command to reproduce it from this checkout.
+Course Portal, Finance Portal and Task Manager are in `extension/apps/`; install them with `npm ci --prefix extension/apps/<app>` (see below) and start them with `npm run dev --prefix extension/apps/<app>`.
 
 ## Start A Local SPA
 
@@ -173,7 +173,7 @@ captions, narration, and the original video when it is available and verified.
 The Explorer loads the canonical `accessgraph-dataset/` next to the repository
 scripts; no per-case registration is needed. A later release on the same schema
 is discoverable after checkout and restart with its updated cases, annotations,
-taxonomy, manifest, and statistics. Saved inspection needs only Python (3.11+)
+taxonomy, manifest, and statistics. Saved inspection needs only Python (3.10+)
 and a browser, not Node, Playwright, the crawler, credentials, or the separate
 verification bundle.
 
@@ -304,6 +304,3 @@ Confirm the configured `url` is reachable, `crawl.scope_policy` permits the inte
 
 First rerun with `--provider fake`. For OpenAI, verify `OPENAI_API_KEY`, provider name, and model access. For Ollama, verify the local service, base URL, and installed model. Do not report a failed or partial run as an evaluation result.
 
-### Task Manager cannot be started
-
-This is expected for the current repository: no Task Manager SPA package is present. The historical thesis reference does not imply that its source or artifacts are reproducible here.
