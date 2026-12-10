@@ -245,5 +245,5 @@ AccessGraph's per-item verdicts on the real SPAs. See [TODO.md](TODO.md).
 
 ## License
 
-Code: [MIT](LICENSE). Data in the archive: CC BY 4.0 (the recorded applications keep their own licences; see
+Code: [MIT](LICENSE). The benchmark (`accessgraph-dataset/`) and the data in the archive: CC BY 4.0 (the recorded applications keep their own licences; see
 [docs/data.md](docs/data.md)).

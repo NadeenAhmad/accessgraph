@@ -32,7 +32,7 @@
     "evaluated_membership_sha256": "f86d41d6422ad025ca520cdb30e09c8966883ca45dfbc0729a98be4088125b21",
     "researcher_acceptance_sha256": "3977c2c7ea5ace7837273802682d9015de33c2aa125c4cce41468e8ddae4a7c2"
   },
-  "redistribution_permission": "pending",
+  "redistribution_permission": "CC-BY-4.0",
   "packaging": "repository_media_reuse",
   "source_acceptance_commit": "d98f636aaf1a52fadd184270201e6ca88063ef71"
 }

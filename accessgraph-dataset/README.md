@@ -1,12 +1,12 @@
 # AccessGraph controlled SPA benchmark, release 1.0.1
 
-This package contains the exact 300 researcher-accepted cases. The
-AccessGraph maintainer has confirmed permission to publish this finalized
-dataset, including its media-dependent evidence, on the public
-`NadeenAhmad/accessgraph` GitHub repository. This covers the original
-screenshots, captions, narration, and associated semantic-context evidence.
-It does not grant a general redistribution license. The manifest's
-`redistribution_permission` field records the status at export.
+This package contains the exact 300 researcher-accepted cases. It is released
+under the Creative Commons Attribution 4.0 International license (CC BY 4.0,
+https://creativecommons.org/licenses/by/4.0/), including its screenshots,
+captions, narration, videos, and associated semantic-context evidence. The
+narration of the extension videos was synthesized with Piper TTS (voice
+en_US-ljspeech-high, LJ Speech dataset, public domain). The manifest's
+`redistribution_permission` field records the license.
 
 Release 1.0.1 makes the ground-truth rationales easier to read without changing
 case membership, expected judgments, captured evidence, taxonomy, or statistics.
