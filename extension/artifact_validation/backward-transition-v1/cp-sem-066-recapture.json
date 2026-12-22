@@ -1,0 +1,29 @@
+{
+  "schema_version": "backward-transition-cp-sem-066-recapture-v1",
+  "status": "prepared-not-acquired",
+  "reason": "Prevent screenshot caret suppression from adding empty inline styles to surviving enrollment inputs.",
+  "original_commit": "8db8a7c4f1a27340b400cec191ca6b59e6b8afb2",
+  "original_tree": "ce289b051d033426cef1ad9a56ea74abb8503c81",
+  "original_capture_plan_sha256": "4a7d36a91e971f777983da2ac5d1e67f9ed5588c14a6bc0422a6373ba7f871de",
+  "original_validation_summary_sha256": "3f8386e4f5af0650e45342b4c959179187d1cbcf1fda89befeb28b08da81972a",
+  "replacement_runs": ["cases/cp-sem-066/clean", "cases/cp-sem-066/seeded"],
+  "screenshot_caret": "initial",
+  "original_runs": {
+    "cases/cp-sem-066/clean": "80ce1bc799d9e54d0ff057b4e3bf4e0f126a4bb3e3268a85b75dadf76f3b66a8",
+    "cases/cp-sem-066/seeded": "dcfe7f0cf6c3d29ce6fb46300d1d81bf01494294dfced0fbf551295678fa2c92",
+    "cases/cp-sem-074/clean": "4e0f1cbddba05c814bf63a12c6a8e1d45860c873fd3d71ff5a185f56228dbb38",
+    "cases/cp-sem-074/seeded": "8f1115ba1185ee04025f60070a589da5856c6c9d4ebef3525687384ad0bf4da5",
+    "cases/tm-sem-005/clean": "37d64c5b0067dc1dc3664be0df69e8f2db1f5463e3d0eb8af69ccdaeadb8ddc9",
+    "cases/tm-sem-005/seeded": "7d292139de467ee642d9c7f7a54eb0ac90240f76e212ba39c2710ce0031f16f1",
+    "cases/tm-sem-006/clean": "ff84f319b0c74d0304df526d4d6ff26c6264a7686aa5ee8760307a173cc865cc",
+    "cases/tm-sem-006/seeded": "14fef80298cf31524e8c9b7f5865bf009a9227b5a0e2139dc56684885aaf6a9e",
+    "cases/tm-sem-010/clean": "beb3a5b0c54b4c07dd5649912dcf56359911c831efcd59b18e2c36ec5795c168",
+    "cases/tm-sem-010/seeded": "688ee8a781a2e7a349fe5ac3e6bd74a089505fbb57564ef8ccaa8d823889f6c7",
+    "cases/tm-sem-015/clean": "0ae6fe1c0fca8fd64726da12e6c59728e3d5fb875d66d2a8b7d7eb122a614cac",
+    "cases/tm-sem-015/seeded": "ed7639cc52155164db077533f5253ad1e7025673e911aed4dd7b29de3e2665f4",
+    "cases/tm-sem-115/clean": "5814e60e4deb5837a2c111d9e8754349c18df0aabccd51bf9a0a05b3da10abe5",
+    "cases/tm-sem-115/seeded": "646f7552dc22fc15979ff453373fad64c19a846468144cb0829a364b54eadcaf",
+    "references/course-cp-sem-066-initialized-step1-saved-backward-v1": "05d257779bd6a8e956952eeb77aa5dd04d6db73ef1310d60d797acd74e6b5ca6",
+    "references/course-cp-sem-066-natural-step2-backward-v1": "b069463d1fd17b9afe85be41ca4369a2363b62fb869ce070c5a0e2fdb27a2817"
+  }
+}

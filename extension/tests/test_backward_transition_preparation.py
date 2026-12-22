@@ -1,8 +1,11 @@
 """Readiness checks using live in-memory observations, not artifact acquisition."""
 from __future__ import annotations
 
+import asyncio
 import csv
 import json
+from contextlib import asynccontextmanager
+from types import SimpleNamespace
 from urllib.parse import urlsplit
 
 import pytest
@@ -24,6 +27,7 @@ from extension.tools.validate_artifact_contracts import (
 )
 from src.analysis.evaluation.benchmark_registry import load_benchmark_registry
 from src.crawler.state.focused_run import FocusedStateRecord
+from src.crawler.state.state_extractor import _capture_primary_screenshot
 
 
 PLAN = cohort.load_plan()
@@ -32,6 +36,92 @@ CASES = {case["case_id"]: case for case in PLAN["cases"]}
 
 def _contract(case):
   return contract_from_dict(json.loads((cohort.COHORT / case["contract"]).read_text(encoding="utf-8")))
+
+
+def test_cp_sem_066_screenshot_preserves_inline_style_identity(course_browser, tmp_path):
+  loop, browser = course_browser
+
+  async def exercise():
+    page = await browser.new_page()
+    try:
+      await page.set_content(
+        '<main><input id="name" value="Example"><input type="email"><input type="text">'
+        '<input type="number"><input type="number"><input type="checkbox">'
+        '<select><option>May</option></select><button>Save and continue</button></main>'
+      )
+      before = await page.content()
+      before_ax = await page.locator("body").aria_snapshot()
+      assert await page.locator("input[style]").count() == 0
+      mode = await _capture_primary_screenshot(cohort._CaretPreservingPage(page), tmp_path / "synthetic.png")
+      assert mode == "full_page"
+      assert await page.locator("input[style]").count() == 0
+      assert await page.content() == before
+      assert await page.locator("body").aria_snapshot() == before_ax
+      assert (tmp_path / "synthetic.png").stat().st_size > 0
+    finally:
+      await page.close()
+
+  loop.run_until_complete(exercise())
+
+
+def test_replacement_capture_selects_only_cp_sem_066(monkeypatch, tmp_path):
+  recapture = json.loads(cohort.RECAPTURE_PLAN.read_bytes())
+  recapture["browser_version"] = "test-browser"
+  captured, bindings = [], []
+
+  async def close():
+    pass
+
+  async def launch(**kwargs):
+    return SimpleNamespace(version="test-browser", close=close)
+
+  @asynccontextmanager
+  async def manager():
+    yield SimpleNamespace(chromium=SimpleNamespace(launch=launch))
+
+  async def capture(browser, base_url, case, side, run_dir):
+    captured.append((case["case_id"], side, run_dir.relative_to(tmp_path).as_posix()))
+
+  def bind(run_dir, provenance, **identity):
+    bindings.append((run_dir.relative_to(tmp_path).as_posix(), identity))
+
+  monkeypatch.setattr("playwright.async_api.async_playwright", manager)
+  monkeypatch.setattr(cohort, "capture_course_case", capture)
+  monkeypatch.setattr(cohort, "_verify_build", lambda *args: None)
+  monkeypatch.setattr(cohort, "_bind_run", bind)
+  monkeypatch.setattr(cohort, "_capture_recipe", lambda *a, **k: pytest.fail("Reference recapture attempted"))
+  asyncio.run(cohort._capture_application("course-portal", SimpleNamespace(base_url="test"), PLAN,
+                                         tmp_path, {}, recapture=recapture))
+  assert captured == [("cp-sem-066", side, f"cases/cp-sem-066/{side}") for side in ("clean", "seeded")]
+  for rel, identity in bindings:
+    assert identity["screenshot_caret"] == "initial"
+    assert identity["recapture_plan_sha256"] == cohort.sha256_file(cohort.RECAPTURE_PLAN)
+    assert identity["supersedes"]["provenance_sha256"] == recapture["original_runs"][rel]
+    assert identity["supersedes"]["commit"] == recapture["original_commit"]
+  assert len(bindings) == 2 and not list(tmp_path.iterdir())
+
+
+def test_retained_run_copy_preserves_original_provenance(tmp_path):
+  original, output = tmp_path / "original", tmp_path / "combined"
+  replacement = ["cases/cp-sem-066/clean", "cases/cp-sem-066/seeded"]
+  retained = "references/test-only"
+  digests = {}
+  for rel in [*replacement, retained]:
+    run = original / rel
+    run.mkdir(parents=True)
+    (run / "test-only.txt").write_text(rel, encoding="utf-8")
+    record = {"commit": "a" * 40, "capture_artifacts": cohort._directory_inventory(run)}
+    path = run / "source-provenance.json"
+    path.write_text(json.dumps(record), encoding="utf-8")
+    digests[rel] = cohort.sha256_file(path)
+  cohort.copy_retained_runs(original, output, {"original_runs": digests, "replacement_runs": replacement})
+  assert not any((output / rel).exists() for rel in replacement)
+  assert cohort._verified_saved_run(output / retained, digests[retained])["commit"] == "a" * 40
+  assert (output / retained / "source-provenance.json").read_bytes() == (original / retained / "source-provenance.json").read_bytes()
+  (output / retained / "test-only.txt").write_text("changed fixture", encoding="utf-8")
+  with pytest.raises(RuntimeError, match="Original run artifacts differ"):
+    cohort._verified_saved_run(output / retained, digests[retained])
+  cohort._verified_saved_run(original / retained, digests[retained])
 
 
 def test_cohort_contracts_and_reference_recipes():
@@ -153,6 +243,8 @@ def test_committed_source_gate_rejects_dirty_before_output(monkeypatch, tmp_path
   output = tmp_path / "not-created"
   with pytest.raises(RuntimeError, match="requires a clean committed source"):
     cohort.capture_cohort(output, commit, tree)
+  with pytest.raises(RuntimeError, match="requires a clean committed source"):
+    cohort.recapture_cp_sem_066(tmp_path / "original", output, commit, tree)
   assert not output.exists()
   with pytest.raises(RuntimeError, match="HEAD does not match"):
     cohort.require_committed_source("c" * 40, tree)

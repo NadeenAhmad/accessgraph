@@ -11,6 +11,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 from importlib.metadata import version
@@ -27,6 +28,7 @@ from extension.tools.graph_references import load_graph_reference_recipes, _capt
 REPO = Path(__file__).resolve().parents[2]
 COHORT = REPO / "extension/artifact_validation/backward-transition-v1"
 PLAN = COHORT / "capture-plan.json"
+RECAPTURE_PLAN = COHORT / "cp-sem-066-recapture.json"
 APPLICATIONS = ("task-manager", "course-portal")
 
 
@@ -144,6 +146,19 @@ def _verify_build(provenance: dict) -> None:
     raise RuntimeError("Installed dependency bytes changed after build")
 
 
+class _CaretPreservingPage:
+  """Keep screenshot caret handling local to the benchmark capture."""
+
+  def __init__(self, page):
+    self._page = page
+
+  def __getattr__(self, name):
+    return getattr(self._page, name)
+
+  async def screenshot(self, **kwargs):
+    return await self._page.screenshot(**{**kwargs, "caret": "initial"})
+
+
 async def capture_course_case(browser, base_url: str, case: dict, side: str, run_dir: Path):
   """Use the existing same-route focused transition helper for both Course cases."""
   profile = case["profiles"][side]
@@ -174,8 +189,9 @@ async def capture_course_case(browser, base_url: str, case: dict, side: str, run
         if side == "clean" and (await page.get_by_test_id("enroll-confirm").inner_text() != "Enroll"
                               or await page.locator('input[name="course"]:checked').count()):
           raise RuntimeError("Unselected course-choice screen changed")
+    capture_page = _CaretPreservingPage(page) if case["case_id"] == "cp-sem-066" else page
     return await capture_transition(
-      page, run_dir, source_name=case["source"]["focused_state"],
+      capture_page, run_dir, source_name=case["source"]["focused_state"],
       source_selectors=case["source"]["selectors"], trigger_testid=case["trigger"]["data_testid"],
       action_text=case["trigger"]["action_text"], destination_name=case["destination"]["focused_state"],
       wait_for=settled,
@@ -213,15 +229,20 @@ def _bind_run(run_dir: Path, provenance: dict, **identity) -> None:
     handle.write("\n")
 
 
-async def _capture_application(application: str, server, plan: dict, output: Path, provenance: dict) -> None:
+async def _capture_application(application: str, server, plan: dict, output: Path, provenance: dict,
+                               *, recapture: dict | None = None) -> None:
   from playwright.async_api import async_playwright
 
   async with async_playwright() as manager:
     browser = await manager.chromium.launch(headless=True)
     try:
       provenance = {**provenance, "browser_version": browser.version}
+      if recapture is not None and browser.version != recapture["browser_version"]:
+        raise RuntimeError("Replacement browser version differs from the original capture")
       for case in plan["cases"]:
         if case["application"] != application:
+          continue
+        if recapture is not None and case["case_id"] != "cp-sem-066":
           continue
         for side in ("clean", "seeded"):
           _verify_build(provenance)
@@ -232,10 +253,19 @@ async def _capture_application(application: str, server, plan: dict, output: Pat
             observed = await _capture_task_case(browser, server.base_url, case, side, run_dir, provenance)
           else:
             await capture_course_case(browser, server.base_url, case, side, run_dir)
-            observed = {}
+            observed = {"screenshot_caret": "initial"} if case["case_id"] == "cp-sem-066" else {}
+          if recapture is not None:
+            relative = run_dir.relative_to(output).as_posix()
+            observed.update({
+              "recapture_plan_sha256": sha256_file(RECAPTURE_PLAN),
+              "supersedes": {
+                "commit": recapture["original_commit"], "tree": recapture["original_tree"],
+                "provenance_sha256": recapture["original_runs"][relative],
+              },
+            })
           _bind_run(run_dir, provenance, case_id=case["case_id"], profile=case["profiles"][side],
                     side=side, contract_sha256=case["contract_sha256"], **observed)
-      if application == "course-portal":
+      if application == "course-portal" and recapture is None:
         recipes = load_graph_reference_recipes(COHORT / plan["references"]["recipe_file"])
         for recipe in recipes.values():
           _verify_build(provenance)
@@ -265,14 +295,130 @@ def capture_cohort(output: Path, commit: str, tree: str) -> None:
   require_committed_source(commit, tree)
 
 
+def _verified_saved_run(run: Path, expected_digest: str) -> dict:
+  path = run / "source-provenance.json"
+  raw = path.read_bytes()
+  if hashlib.sha256(raw).hexdigest() != expected_digest:
+    raise RuntimeError(f"Original run provenance differs: {run}")
+  provenance = json.loads(raw)
+  inventory = _inventory(run, [p for p in run.rglob("*") if p.is_file() and p != path])
+  if inventory != provenance["capture_artifacts"]:
+    raise RuntimeError(f"Original run artifacts differ: {run}")
+  return provenance
+
+
+def verify_original_package(original: Path, plan: dict, recapture: dict) -> dict[str, dict]:
+  """Check the exact reviewed acquisition before reusing any run."""
+  if (recapture["replacement_runs"] != ["cases/cp-sem-066/clean", "cases/cp-sem-066/seeded"]
+      or recapture["screenshot_caret"] != "initial"):
+    raise RuntimeError("Replacement scope or screenshot policy differs")
+  if sha256_file(PLAN) != recapture["original_capture_plan_sha256"]:
+    raise RuntimeError("Original capture plan differs")
+  summary = original / "validation-summary.json"
+  if sha256_file(summary) != recapture["original_validation_summary_sha256"]:
+    raise RuntimeError("Original validation summary differs")
+  result = json.loads(summary.read_bytes())
+  expected_cases = {case["case_id"]: "FAIL" if case["case_id"] == "cp-sem-066" else "PASS"
+                    for case in plan["cases"]}
+  if result["cases"] != expected_cases or any(
+    result["destination_graph_references"]["cp-sem-066"][ref["contract_side"]]["status"] != "PASS"
+    for ref in plan["references"]["runs"]
+  ):
+    raise RuntimeError("Original validation results do not authorize fourteen retained runs")
+  paths = {f"cases/{case['case_id']}/{side}" for case in plan["cases"] for side in ("clean", "seeded")}
+  paths.update(f"references/{ref['reference_id']}" for ref in plan["references"]["runs"])
+  actual = {p.parent.relative_to(original).as_posix() for p in original.rglob("source-provenance.json")}
+  if actual != paths or set(recapture["original_runs"]) != paths:
+    raise RuntimeError("Original run membership differs")
+  records = {rel: _verified_saved_run(original / rel, digest)
+             for rel, digest in recapture["original_runs"].items()}
+  for rel, record in records.items():
+    if (record["commit"], record["tree"], record["capture_plan_sha256"]) != (
+      recapture["original_commit"], recapture["original_tree"], recapture["original_capture_plan_sha256"],
+    ):
+      raise RuntimeError(f"Original source binding differs: {rel}")
+  return records
+
+
+def copy_retained_runs(original: Path, output: Path, recapture: dict) -> None:
+  for rel, digest in recapture["original_runs"].items():
+    if rel in recapture["replacement_runs"]:
+      continue
+    _verified_saved_run(original / rel, digest)
+    shutil.copytree(original / rel, output / rel)
+    _verified_saved_run(output / rel, digest)
+
+
+def _verify_original_applications(records: dict[str, dict]) -> None:
+  for application in APPLICATIONS:
+    root = REPO / f"extension/apps/{application}"
+    source = application_source_inventory(application)
+    dependencies = _directory_inventory(root / "node_modules")
+    build = _directory_inventory(root / "dist")
+    application_tree = _git("rev-parse", f"HEAD:extension/apps/{application}").decode().strip()
+    for record in records.values():
+      if record["application"] == application and (
+        record["source"] != source or record["dependencies"] != dependencies
+        or record["build"]["output"] != build or record["application_git_tree"] != application_tree
+      ):
+        raise RuntimeError(f"Original {application} source, dependency or build identity changed")
+
+
+def recapture_cp_sem_066(original: Path, output: Path, commit: str, tree: str) -> None:
+  require_committed_source(commit, tree)
+  plan = load_plan()
+  recapture = json.loads(RECAPTURE_PLAN.read_bytes())
+  original, output = original.resolve(), output.resolve()
+  if output.exists() or output.is_relative_to(REPO.resolve()) or output.is_relative_to(original):
+    raise RuntimeError("Replacement capture requires a fresh external output outside the original package")
+  if commit == recapture["original_commit"]:
+    raise RuntimeError("Replacement capture requires the reviewed correction commit")
+  if _git("rev-parse", f"{recapture['original_commit']}^{{tree}}").decode().strip() != recapture["original_tree"]:
+    raise RuntimeError("Original committed tree differs")
+  _git("merge-base", "--is-ancestor", recapture["original_commit"], commit)
+  if _git("diff", "--name-only", recapture["original_commit"], commit, "--", "src", "eval", "scripts/evaluation",
+          "accessgraph-dataset", "extension/tools/artifact_isolation.py", "extension/tools/validate_artifact_contracts.py",
+          "extension/tools/graph_references.py"):
+    raise RuntimeError("Frozen components or published evidence changed since original acquisition")
+  records = verify_original_package(original, plan, recapture)
+  _verify_original_applications(records)
+  old = records["cases/cp-sem-066/clean"]
+  provenance = _build_provenance("course-portal", plan, commit, tree)
+  if (provenance["source"] != old["source"] or provenance["dependencies"] != old["dependencies"]
+      or provenance["build"]["output"] != old["build"]["output"] or provenance["runtime"] != old["runtime"]):
+    raise RuntimeError("Replacement build or runtime differs from the original acquisition")
+  output.mkdir()
+  copy_retained_runs(original, output, recapture)
+  with open_course_portal_spa(build=False) as server:
+    asyncio.run(_capture_application("course-portal", server, plan, output, provenance,
+                                     recapture={**recapture, "browser_version": old["browser_version"]}))
+  require_committed_source(commit, tree)
+  with (output / "recapture-composition.json").open("x", encoding="utf-8") as handle:
+    json.dump({
+      "status": "captured-not-validated", "recapture_plan_sha256": sha256_file(RECAPTURE_PLAN),
+      "original_package": str(original),
+      "original_source": {"commit": recapture["original_commit"], "tree": recapture["original_tree"]},
+      "replacement_source": {"commit": commit, "tree": tree},
+      "runs": {rel: {"origin": "replacement" if rel.startswith("cases/cp-sem-066/") else "retained",
+                     "provenance_sha256": sha256_file(output / rel / "source-provenance.json")}
+               for rel in records},
+    }, handle, indent=2)
+    handle.write("\n")
+
+
 def main() -> None:
   parser = argparse.ArgumentParser(description=__doc__)
   parser.add_argument("--capture", action="store_true", required=True)
   parser.add_argument("--commit", required=True)
   parser.add_argument("--tree", required=True)
   parser.add_argument("--output", type=Path, required=True)
+  parser.add_argument("--recapture-from", type=Path,
+                      help="Retain fourteen verified original runs and recapture only the cp-sem-066 pair")
   args = parser.parse_args()
-  capture_cohort(args.output, args.commit, args.tree)
+  if args.recapture_from is not None:
+    recapture_cp_sem_066(args.recapture_from, args.output, args.commit, args.tree)
+  else:
+    capture_cohort(args.output, args.commit, args.tree)
 
 
 if __name__ == "__main__":

@@ -24,6 +24,25 @@ The entry point rejects dirty or mismatched source, checks raw tracked applicati
 
 The separate initialized cp-sem-066 reference also requires a new source binding because the frozen reference validator compares its captured application source content with the current source. Both refreshed references need independent review and any required new approvals. Preserve the originals.
 
+## Bounded cp-sem-066 recapture (separate authorization)
+
+The original sixteen-run acquisition at commit `8db8a7c4f1a27340b400cec191ca6b59e6b8afb2`, tree `ce289b051d033426cef1ad9a56ea74abb8503c81`, produced six passing case contracts and one failing cp-sem-066 destination comparison. Both independent references passed. The retained seeded Step 1 form contained six empty `style` attributes from the source screenshot's caret suppression; the initialized reference first captured the enrollment form at its destination. Saved screenshots and AX snapshots were identical. A synthetic probe in the actual Playwright 1.62 / Chromium 151 acquisition runtime reproduced the empty attributes and confirmed that `caret="initial"` prevents them.
+
+The cohort-specific page adapter supplies this option only to cp-sem-066 screenshots, for both variants. It delegates the existing UI actions, state extraction and screenshot destination/options without editing DOM or changing the frozen recorder. The original plan, seven contracts, manifest and two reference recipes are unchanged. The separate [recapture plan](cp-sem-066-recapture.json) pins the original commit/tree, plan, validation summary and sixteen run provenance records.
+
+After the correction is independently reviewed and committed, use the same acquisition runtime and a fresh external output. The replacement mode verifies all original run bytes and validation results, compares current application source, dependency and build identities to the original records, rebuilds Course Portal and requires the same build bytes and runtime, then copies the fourteen retained runs and captures only the cp-sem-066 clean/seeded pair. It rejects a dirty source, the old capture commit, changed identities and output inside the repository or original package. No reference or Task Manager acquisition is repeated.
+
+```powershell
+python -B -m extension.scripts.backward_transition_capture --capture `
+  --commit <reviewed-correction-commit> --tree <reviewed-correction-tree> `
+  --recapture-from D:\Thesis\checkpoint-reviews\accessgraph-backward-transition-v1 `
+  --output D:\Thesis\checkpoint-reviews\accessgraph-backward-transition-v1-cp066-caret
+```
+
+The original package and reports remain untouched. In the new combined package the fourteen copied runs retain their byte-identical provenance records and original capture commit/tree. The two replacement runs record the actual correction commit/tree, `screenshot_caret`, the separate recapture-plan digest, and the original run provenance they supersede. `recapture-composition.json` records both acquisition identities and each selected run's provenance digest. It does not imply a common capture commit for all sixteen runs. Absolute historical paths inside copied metadata are retained, not rewritten.
+
+Use the existing manifest validation command below with `$out` set to the new combined output. The frozen validator resolves the same run-local states and recipe IDs, and the initialized reference compares application-source content rather than requiring identical capture commits. Mixed acquisition commits are permissible only with the verified unchanged application, dependency and build identities; no historical reference approval is inferred. Require all seven cases and both references to pass before independent review. The previous failure and any new diagnostic results must be retained separately.
+
 ## Cohort validation
 
 The [validation manifest](validation-manifest.json), [graph requirements](graph-validation-requirements.json), [inventory](graph-inventory.json), [membership](cohort-membership.json) and [tracker projection](cohort-tracker.csv) are separate, review-pending inputs. The tracker projection contains the exact seven rows from the current authoritative extension tracker; the graph loader checks all four graph-dependent rows against the scoped inventory. `remaining` denotes cases awaiting review for this cohort, not cases remaining in the historical release. The other three cases retain state-local classification. All of these inputs are pinned by the capture plan.
@@ -43,7 +62,7 @@ python -B -m extension.tools.validate_artifact_contracts `
   --tracker "$c/cohort-tracker.csv" --graph-inventory "$c/graph-inventory.json"
 ```
 
-Before acquisition the root must not exist. The real validator must load all seven entries and resolve both cp-sem-066 reference recipes, returning exactly seven `INSUFFICIENT_EVIDENCE`, zero `FAIL` and exit 1 for the missing evidence. This verifies configuration compatibility, not artifact validity. After acquisition, require seven `PASS`, both references `PASS` and exit 0. Check the exact fourteen paired runs and two references, their per-run artifact inventories and common reviewed commit/tree/plan identities, plus consistent source/dependency/build identities per application. Review actual recorded graph/transition and focal DOM/AX evidence as well. In particular, verify real state serialization and the expanded tm-sem-015 trigger; the in-memory tests alone do not prove these output properties. The three state-local cases must retain their Archive deletion edge even though the isolation contract does not validate it. No output reports are written by this command unless `--output-dir` is supplied.
+Before a full acquisition the root must not exist. The real validator must load all seven entries and resolve both cp-sem-066 reference recipes, returning exactly seven `INSUFFICIENT_EVIDENCE`, zero `FAIL` and exit 1 for the missing evidence. This verifies configuration compatibility, not artifact validity. After acquisition, require seven `PASS`, both references `PASS` and exit 0. Check the exact fourteen paired runs and two references, their per-run artifact inventories and reviewed acquisition identities (the original commit/tree for retained runs, the correction commit/tree for replacements), plus consistent source/dependency/build identities per application. Review actual recorded graph/transition and focal DOM/AX evidence as well. In particular, verify real state serialization and the expanded tm-sem-015 trigger; the in-memory tests alone do not prove these output properties. The three state-local cases must retain their Archive deletion edge even though the isolation contract does not validate it. No output reports are written by this command unless `--output-dir` is supplied.
 
 ## Exact-byte evaluation checkout (after source commit)
 
@@ -90,7 +109,7 @@ from eval.freeze import verify_freeze
 
 verify_freeze(root=d1.ROOT, path=d1.ROOT / 'eval/FREEZE.json')
 cohort = d1.ROOT / 'extension/artifact_validation/backward-transition-v1'
-package = Path(r'D:\Thesis\checkpoint-reviews\accessgraph-backward-transition-v1')
+package = Path(r'D:\Thesis\checkpoint-reviews\accessgraph-backward-transition-v1-cp066-caret')
 mapping = json.loads((cohort / 'evaluation-handoff.json').read_bytes())
 d1.ACCEPTED = cohort / mapping['membership']
 d1.RUNS = d1.ROOT / mapping['run_root']
@@ -134,4 +153,4 @@ For subsequent judging, Nadeen must choose the separate cohort's reporting and r
 
 The current import-provenance README digest test is known to fail on the original committed Task Manager README. It is not used as the current-source identity for this cohort and remains unchanged. It blocks any workflow that requires a fully passing historical import-inventory test.
 
-No artifacts, approvals, or activation records exist for this cohort yet.
+The original sixteen runs and their initial validation reports are preserved. The replacement pair has not been acquired, and no new reference approvals or activation records exist.
