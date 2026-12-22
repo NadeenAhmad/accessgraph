@@ -112,6 +112,12 @@ export const TASK_MANAGER_EFFECTS = Object.freeze([
     property: "labelText",
     value: "Save changes",
   }),
+  Object.freeze({
+    seedId: TASK_MANAGER_BENCHMARK_SEEDS.deleteDialogHeadingWrongTask,
+    subjectId: TASK_MANAGER_SUBJECTS.deleteDialog.heading.id,
+    property: "textContent",
+    value: "Delete Prepare slide outline?",
+  }),
 ]);
 
 export function resolveTaskManagerEffects(

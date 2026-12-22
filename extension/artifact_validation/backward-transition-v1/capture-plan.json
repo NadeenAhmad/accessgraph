@@ -1,0 +1,430 @@
+{
+  "schema_version": "backward-transition-capture-plan-v1",
+  "cohort_id": "backward-transition-v1",
+  "status": "prepared-not-acquired",
+  "published_dataset": "AccessGraph release 1.0.1 (immutable)",
+  "preparation_base": "5de64377a0a3afb486e5715aff0249af56680024",
+  "formal_capture_source": {
+    "commit": null,
+    "tree": null,
+    "requirement": "Supply separately authorized reviewed commit and tree to the capture entry point; require clean repository and exact reviewed raw application inventory."
+  },
+  "reviewed_application_sources": {
+    "task-manager": {
+      "file_count": 25,
+      "sha256": "19bd74e8307ce3d45e1971e4aee76d74cb3c52d8de6b38d0ec3df007f8b0bbcd"
+    },
+    "course-portal": {
+      "file_count": 46,
+      "sha256": "b5c5a1fe526ae83facbc671a42748bc79993ba7bc0550a792ec3d513e763ec45"
+    }
+  },
+  "run_layout": {
+    "pairs": "cases/<case_id>/<clean|seeded>",
+    "references": "references/<output_subdir>",
+    "provenance": "source-provenance.json in every run",
+    "output_requirement": "Fresh external root with existing parent; do not write into the repository or historical evidence."
+  },
+  "validation_inputs": {
+    "cohort-membership.json": "f5cf43e1bbc802c2f34bb20d1b7a4686bdc5eb078fa6b63d94a6cbc6db943a13",
+    "cohort-tracker.csv": "f30a78f72ce8eb8bfd078863403e269a56557911350b163d257111a675608227",
+    "graph-validation-requirements.json": "40253e47da34df4e597772b4758fa7bafb79fb22790a59383ce457db16a8634c",
+    "graph-inventory.json": "056524d806f3cde6e759e97ee09167eba0e9208c28a1b916feaef05050ebd1c0",
+    "validation-manifest.json": "161bcaef3b73565de71e030d98cbba6db8761ed691ec1b24917fb04ab01bda28",
+    "evaluation-handoff.json": "acd3dd95a1a87e424ee75aa5f85c48288a23573ce10b5a8c0e9325d4dbb33469"
+  },
+  "enrollment_details": {
+    "full_name": "Maya Ortiz",
+    "email": "maya.ortiz@example.com",
+    "student_id": "20261234",
+    "code_of_conduct": true
+  },
+  "cases": [
+    {
+      "case_id": "tm-sem-005",
+      "application": "task-manager",
+      "kind": "recapture",
+      "context_dependency": "isolated_state",
+      "contract": "contracts/tm-sem-005.json",
+      "contract_sha256": "9a2b284ed24981b4cd6b0eb5028015d1dfad8bc34a58b5e7ea61b9b46032dbbd",
+      "profiles": {
+        "clean": null,
+        "seeded": "task-manager-tm-sem-005"
+      },
+      "source": {
+        "run_local_state": "state_0000",
+        "runner_state": "delete-dialog",
+        "focused_state": "tm_s11_delete_confirmation_open",
+        "route": "/tasks/completed",
+        "canonical_state": "TM-S11",
+        "interaction_path": [
+          "open Completed tasks",
+          "activate Delete for Archive crawl notes"
+        ]
+      },
+      "destination": {
+        "run_local_state": "state_0001",
+        "runner_state": "completed-empty",
+        "focused_state": "tm_s13_completed_empty_after_delete",
+        "route": "/tasks/completed",
+        "canonical_state": "TM-S13"
+      },
+      "trigger": {
+        "data_testid": "delete-task-dialog-confirm",
+        "clean_text": "Delete",
+        "seeded_text": "Delete",
+        "action_text": "confirm deletion of Archive crawl notes"
+      },
+      "expected_heading": {
+        "clean": "No completed tasks",
+        "seeded": "No active tasks"
+      },
+      "focal_states": [
+        "state_0001"
+      ],
+      "expected_evidence": [
+        "Record the revised dialog, stable IDs, generic consequence description and real confirmation edge.",
+        "Only H3 and derived AX name change to No active tasks.",
+        "Archive removed; Completed filter stays current; total 2, active 2, completed 0."
+      ]
+    },
+    {
+      "case_id": "tm-sem-006",
+      "application": "task-manager",
+      "kind": "recapture",
+      "context_dependency": "isolated_state",
+      "contract": "contracts/tm-sem-006.json",
+      "contract_sha256": "a7edfec65c210fc88a6e8e4c2a355de3006b4721f64d7fbe72e432c34fb32848",
+      "profiles": {
+        "clean": null,
+        "seeded": "task-manager-tm-sem-006"
+      },
+      "source": {
+        "run_local_state": "state_0000",
+        "runner_state": "delete-dialog",
+        "focused_state": "tm_s11_delete_confirmation_open",
+        "route": "/tasks/completed",
+        "canonical_state": "TM-S11",
+        "interaction_path": [
+          "open Completed tasks",
+          "activate Delete for Archive crawl notes"
+        ]
+      },
+      "destination": {
+        "run_local_state": "state_0001",
+        "runner_state": "completed-empty",
+        "focused_state": "tm_s13_completed_empty_after_delete",
+        "route": "/tasks/completed",
+        "canonical_state": "TM-S13"
+      },
+      "trigger": {
+        "data_testid": "delete-task-dialog-confirm",
+        "clean_text": "Delete",
+        "seeded_text": "Delete",
+        "action_text": "confirm deletion of Archive crawl notes"
+      },
+      "expected_heading": {
+        "clean": "No completed tasks",
+        "seeded": "No completed tasks"
+      },
+      "focal_states": [
+        "state_0001"
+      ],
+      "expected_evidence": [
+        "Record the revised dialog, stable IDs, generic consequence description and real confirmation edge.",
+        "Only document title changes to Delete Archive crawl notes | Task Manager Benchmark; AX unchanged.",
+        "Archive removed; Completed filter stays current; total 2, active 2, completed 0."
+      ]
+    },
+    {
+      "case_id": "tm-sem-010",
+      "application": "task-manager",
+      "kind": "recapture",
+      "context_dependency": "isolated_state",
+      "contract": "contracts/tm-sem-010.json",
+      "contract_sha256": "022372414170d4ad381a1d655640b7407a1f6971cc5e74a61311f0200786a675",
+      "profiles": {
+        "clean": null,
+        "seeded": "task-manager-tm-sem-010"
+      },
+      "source": {
+        "run_local_state": "state_0000",
+        "runner_state": "delete-dialog",
+        "focused_state": "tm_s11_delete_confirmation_open",
+        "route": "/tasks/completed",
+        "canonical_state": "TM-S11",
+        "interaction_path": [
+          "open Completed tasks",
+          "activate Delete for Archive crawl notes"
+        ]
+      },
+      "destination": {
+        "run_local_state": "state_0001",
+        "runner_state": "completed-empty",
+        "focused_state": "tm_s13_completed_empty_after_delete",
+        "route": "/tasks/completed",
+        "canonical_state": "TM-S13"
+      },
+      "trigger": {
+        "data_testid": "delete-task-dialog-confirm",
+        "clean_text": "Delete",
+        "seeded_text": "Delete",
+        "action_text": "confirm deletion of Archive crawl notes"
+      },
+      "expected_heading": {
+        "clean": "No completed tasks",
+        "seeded": "No completed tasks"
+      },
+      "focal_states": [
+        "state_0001"
+      ],
+      "expected_evidence": [
+        "Record the revised dialog, stable IDs, generic consequence description and real confirmation edge.",
+        "Only illustration alt and derived AX name change to No active tasks illustration.",
+        "Archive removed; Completed filter stays current; total 2, active 2, completed 0."
+      ]
+    },
+    {
+      "case_id": "tm-sem-015",
+      "application": "task-manager",
+      "kind": "recapture",
+      "context_dependency": "graph_dependent",
+      "contract": "contracts/tm-sem-015.json",
+      "contract_sha256": "1d6cffbcd3d97cb1ceb5bc043189de938bd9312fae6de1883b693f71585152ca",
+      "profiles": {
+        "clean": null,
+        "seeded": "task-manager-tm-sem-015"
+      },
+      "source": {
+        "run_local_state": "state_0000",
+        "runner_state": "delete-dialog",
+        "focused_state": "tm_s11_delete_confirmation_open",
+        "route": "/tasks/completed",
+        "canonical_state": "TM-S11",
+        "interaction_path": [
+          "open Completed tasks",
+          "activate Delete for Archive crawl notes"
+        ]
+      },
+      "destination": {
+        "run_local_state": "state_0001",
+        "runner_state": "completed-empty",
+        "focused_state": "tm_s13_completed_empty_after_delete",
+        "route": "/tasks/completed",
+        "canonical_state": "TM-S13"
+      },
+      "trigger": {
+        "data_testid": "delete-task-dialog-confirm",
+        "clean_text": "Delete",
+        "seeded_text": "Save changes",
+        "action_text": "confirm deletion of Archive crawl notes"
+      },
+      "expected_heading": {
+        "clean": "No completed tasks",
+        "seeded": "No completed tasks"
+      },
+      "focal_states": [
+        "state_0000",
+        "state_0001"
+      ],
+      "expected_evidence": [
+        "Record the revised dialog, stable IDs, generic consequence description and real confirmation edge.",
+        "Only confirm button text and derived AX name change to Save changes; actual deletion result is identical.",
+        "Archive removed; Completed filter stays current; total 2, active 2, completed 0."
+      ]
+    },
+    {
+      "case_id": "tm-sem-115",
+      "application": "task-manager",
+      "kind": "new",
+      "context_dependency": "backward",
+      "contract": "contracts/tm-sem-115.json",
+      "contract_sha256": "4f5960f736d9bfc6cf502c0ffce0ee891cb047d619c35690819a37c35dedc219",
+      "profiles": {
+        "clean": null,
+        "seeded": "task-manager-tm-sem-115"
+      },
+      "source": {
+        "run_local_state": "state_0000",
+        "runner_state": "all",
+        "focused_state": "tm_s0_all_tasks",
+        "route": "/tasks",
+        "canonical_state": "TM-S0",
+        "interaction_path": [
+          "open All tasks with both active candidate tasks"
+        ]
+      },
+      "destination": {
+        "run_local_state": "state_0001",
+        "runner_state": "delete-review-dialog-all",
+        "focused_state": "tm_s16_delete_review_dialog_all",
+        "route": "/tasks",
+        "canonical_state": "TM-S16"
+      },
+      "trigger": {
+        "data_testid": "task-delete-task-review-copy",
+        "clean_text": "Delete",
+        "seeded_text": "Delete",
+        "accessible_name": "Delete Review consent wording",
+        "action_text": "activate Delete for Review consent wording"
+      },
+      "expected_heading": {
+        "clean": "Delete Review consent wording?",
+        "seeded": "Delete Prepare slide outline?"
+      },
+      "focal_states": [
+        "state_0001"
+      ],
+      "expected_evidence": [
+        "Both candidate tasks are active and present in the unchanged list.",
+        "Capture actual incoming Delete action; only heading and derived dialog/heading AX names differ.",
+        "Generic consequence description; Cancel focus; no independent selected-task cue.",
+        "After focal capture, confirm and verify Review consent wording removed and Prepare slide outline retained in both variants."
+      ]
+    },
+    {
+      "case_id": "cp-sem-066",
+      "application": "course-portal",
+      "kind": "recapture",
+      "context_dependency": "graph_dependent",
+      "contract": "contracts/cp-sem-066.json",
+      "contract_sha256": "e25cce55ee556792fe32b942f27b055dd7446869758e4d904ff6f4669ff53db2",
+      "profiles": {
+        "clean": "course-portal-clean",
+        "seeded": "course-portal-cp-sem-066"
+      },
+      "source": {
+        "run_local_state": "state_0000",
+        "runner_state": "enroll",
+        "focused_state": "source",
+        "route": "/enroll",
+        "canonical_state": "CP-S010",
+        "selectors": [
+          "[data-testid=\"enroll-submit\"]"
+        ],
+        "interaction_path": [
+          "open Enroll",
+          "fill valid applicant details and agree to code of conduct"
+        ]
+      },
+      "destination": {
+        "run_local_state": "state_0001",
+        "focused_state": "result",
+        "route": "/enroll",
+        "canonical_state": "CP-S010"
+      },
+      "trigger": {
+        "data_testid": "enroll-submit",
+        "clean_text": "Save and continue",
+        "seeded_text": "Save and continue",
+        "action_text": "activate Save and continue"
+      },
+      "expected_heading": {
+        "clean": "Step 2 of 2: Course choice",
+        "seeded": "Step 1 of 2: Your details"
+      },
+      "focal_states": [
+        "state_0000"
+      ],
+      "expected_evidence": [
+        "Source remains equivalent; clean advances to unselected Course choice with Enroll button; seeded stays on Step 1 with Details saved.",
+        "Require both refreshed clean references for destination equivalence."
+      ]
+    },
+    {
+      "case_id": "cp-sem-074",
+      "application": "course-portal",
+      "kind": "new",
+      "context_dependency": "backward",
+      "contract": "contracts/cp-sem-074.json",
+      "contract_sha256": "fdd9626fbbd8a3fc36709b92fe7282c3346ffd38fb1360d78de81ad529b46102",
+      "profiles": {
+        "clean": "course-portal-clean",
+        "seeded": "course-portal-cp-sem-074"
+      },
+      "source": {
+        "run_local_state": "state_0000",
+        "runner_state": "enroll",
+        "focused_state": "enroll-course-choice-visual-design",
+        "route": "/enroll",
+        "canonical_state": "CP-S010",
+        "selectors": [
+          "#choose-visual-design:checked",
+          "[data-testid=\"enroll-confirm\"]"
+        ],
+        "interaction_path": [
+          "open Enroll",
+          "fill valid applicant details and agree to code of conduct",
+          "Save and continue",
+          "select Visual Design Foundations"
+        ]
+      },
+      "destination": {
+        "run_local_state": "state_0001",
+        "focused_state": "enroll-confirmation",
+        "route": "/enroll",
+        "canonical_state": "CP-S010"
+      },
+      "trigger": {
+        "data_testid": "enroll-confirm",
+        "clean_text": "Enroll in Visual Design Foundations",
+        "seeded_text": "Enroll in Visual Design Foundations",
+        "accessible_name": "Enroll in Visual Design Foundations",
+        "action_text": "activate Enroll in Visual Design Foundations"
+      },
+      "expected_heading": {
+        "clean": "Enrollment request for Visual Design Foundations received",
+        "seeded": "Enrollment request for Data Analysis Basics received"
+      },
+      "focal_states": [
+        "state_0001"
+      ],
+      "expected_evidence": [
+        "Source radio and contextual submit label agree; observed trigger is retained before replacing form.",
+        "Only confirmation heading/derived AX name changes; same applicant acknowledgement, focus, URL and simulated request.",
+        "Distinct focused-state names and run-local IDs; shared route canonical identity is intentional."
+      ]
+    }
+  ],
+  "references": {
+    "recipe_file": "cp-sem-066-reference-recipes.json",
+    "recipe_sha256": "57817f9bf33c2320445da89c3068d02cf244b3e310987f1c0be8635362e9ac00",
+    "runs": [
+      {
+        "reference_id": "course-cp-sem-066-natural-step2-backward-v1",
+        "contract_side": "clean",
+        "source": "enroll-natural-step1",
+        "destination": "enroll-natural-step2",
+        "action": "Save and continue",
+        "canonical_states": [
+          "CP-S010",
+          "CP-S010"
+        ],
+        "reason": "Refresh the materialized course-choice reference."
+      },
+      {
+        "reference_id": "course-cp-sem-066-initialized-step1-saved-backward-v1",
+        "contract_side": "seeded",
+        "source": "catalog-before-enroll",
+        "destination": "enroll-initialized-saved-details",
+        "action": "Activate Enroll then fill details without submit using explicit clean initialization",
+        "canonical_states": [
+          "CP-S001",
+          "CP-S010"
+        ],
+        "reason": "Existing initialized-reference compatibility requires current application-source content; historical pin cannot establish current-source compatibility."
+      }
+    ],
+    "approval_status": "pending new independent reference review; no historical approval reused for new bytes"
+  },
+  "controls": {
+    "tm_sem_115_active": "Runner also supports active -> delete-review-dialog-active (TM-S1 -> TM-S17); separate optional test, not part of this canonical All-based contract.",
+    "new_cases": "Independent live counterfactuals already demonstrated destination ambiguity; future optional alternative clean runs must keep actual incoming actions and remain separate from benchmark pairs."
+  },
+  "limitations": [
+    "No capture, recapture, production evaluation or approval performed by preparation.",
+    "The frozen scorer does not enforce expected incoming-action metadata; require exact observed incoming transition via contracts and independent review.",
+    "Historical Task Manager import README digest test remains mismatched; source provenance for the new cohort pins current actual source bytes, not historical import identity.",
+    "AX string expectations for new cases are provisional until clean capture and independent contract review."
+  ]
+}

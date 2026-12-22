@@ -175,7 +175,7 @@ h1 {
 }
 
 .primary-action:not(:disabled):hover,
-.task-actions button:not(:disabled):hover,
+.app-shell:not(:has(#delete-task-dialog[open])) .task-actions button:not(:disabled):hover,
 .dialog-actions button:not(:disabled):hover {
   filter: brightness(0.96);
 }

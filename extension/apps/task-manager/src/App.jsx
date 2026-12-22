@@ -905,6 +905,15 @@ export default function App() {
         <DeleteDialog
           activeSemanticSeeds={activeSemanticSeeds}
           confirmButtonLabelOverride={benchmarkDeleteConfirmButtonLabel}
+          headingOverride={
+            filterId !== "completed" && activeDialogTask.id === "task-review-copy"
+              ? getTaskManagerEffect(
+                  resolvedBenchmarkEffects,
+                  TASK_MANAGER_SUBJECTS.deleteDialog.heading.id,
+                  "textContent",
+                )
+              : undefined
+          }
           task={activeDialogTask}
           onCancel={closeDialog}
           onConfirm={handleDeleteTask}

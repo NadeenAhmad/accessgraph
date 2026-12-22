@@ -1,0 +1,66 @@
+{
+  "schema_version": "artifact-isolation-contract-v1",
+  "case_id": "tm-sem-005",
+  "application": "task-manager",
+  "profile": "task-manager-tm-sem-005",
+  "effects": [
+    {
+      "seed_id": "tm-sem-005",
+      "subject_id": "taskManager.completed.emptyHeading",
+      "property": "textContent",
+      "value": "No active tasks"
+    }
+  ],
+  "mutation_targets": [
+    "empty-state-heading"
+  ],
+  "states": [
+    {
+      "label": "unchanged-delete-dialog",
+      "clean_state": "state_0000",
+      "seeded_state": "state_0000",
+      "expected_route": "/tasks/completed",
+      "expected_canonical_state": "TM-S11",
+      "dom_differences": [],
+      "ax_replacements": []
+    },
+    {
+      "label": "completed-empty-after-delete",
+      "clean_state": "state_0001",
+      "seeded_state": "state_0001",
+      "expected_route": "/tasks/completed",
+      "expected_canonical_state": "TM-S13",
+      "dom_differences": [
+        {
+          "path": "testid:empty-state-heading>#text[0]",
+          "kind": "text",
+          "field": "value",
+          "clean": "No completed tasks",
+          "seeded": "No active tasks"
+        }
+      ],
+      "ax_replacements": [
+        {
+          "clean": "    - heading \"No completed tasks\" [level=3]",
+          "seeded": "    - heading \"No active tasks\" [level=3]"
+        }
+      ]
+    }
+  ],
+  "transition": null,
+  "draft_review": {
+    "status": "review-pending",
+    "capture_status": "not-acquired",
+    "historical_contract": {
+      "repository": "D:/Thesis/accessgraph-semantic-a11y",
+      "path": "extension/artifact_validation/contracts/task-manager-review-pending/tm-sem-005.json",
+      "sha256": "3253dd8ed6691bbf4ea125343bbeb678a5090d1a00b2433971806d49a689145e"
+    },
+    "expected_changes_derived_before_new_seeded_comparison": true,
+    "new_seeded_artifact_consulted": false,
+    "manual_decisions": [
+      "Preserve the historical exact mutation and AX expectation. Both variants use the revised shared Delete dialog with stable IDs and the generic consequence description.",
+      "Capture the same Archive deletion transition with both states. The three state-local cases retain transition:null; their observed edge remains required by the capture plan, not their violation classification."
+    ]
+  }
+}

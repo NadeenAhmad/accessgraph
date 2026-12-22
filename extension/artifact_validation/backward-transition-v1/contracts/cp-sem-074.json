@@ -1,0 +1,95 @@
+{
+  "schema_version": "artifact-isolation-contract-v1",
+  "case_id": "cp-sem-074",
+  "application": "course-portal",
+  "profile": "course-portal-cp-sem-074",
+  "effects": [
+    {
+      "seed_id": "cp-sem-074",
+      "subject_id": "course.enroll.confirmationHeading",
+      "property": "text",
+      "value": "Enrollment request for Data Analysis Basics received"
+    }
+  ],
+  "mutation_targets": [
+    "enroll-confirmation-heading"
+  ],
+  "states": [
+    {
+      "label": "unchanged-populated-course-choice",
+      "clean_state": "enroll-course-choice-visual-design",
+      "seeded_state": "enroll-course-choice-visual-design",
+      "expected_route": "/enroll",
+      "expected_canonical_state": "CP-S010",
+      "dom_differences": [],
+      "ax_replacements": []
+    },
+    {
+      "label": "enrollment-confirmation",
+      "clean_state": "enroll-confirmation",
+      "seeded_state": "enroll-confirmation",
+      "expected_route": "/enroll",
+      "expected_canonical_state": "CP-S010",
+      "dom_differences": [
+        {
+          "path": "testid:enroll-confirmation-heading>#text[0]",
+          "kind": "text",
+          "field": "value",
+          "clean": "Enrollment request for Visual Design Foundations received",
+          "seeded": "Enrollment request for Data Analysis Basics received"
+        }
+      ],
+      "ax_replacements": [
+        {
+          "clean": "  - heading \"Enrollment request for Visual Design Foundations received\" [level=2]",
+          "seeded": "  - heading \"Enrollment request for Data Analysis Basics received\" [level=2]"
+        }
+      ]
+    }
+  ],
+  "transition": {
+    "source_clean_state": "enroll-course-choice-visual-design",
+    "source_seeded_state": "enroll-course-choice-visual-design",
+    "clean": {
+      "destination_state": "enroll-confirmation",
+      "expected_route": "/enroll",
+      "expected_canonical_state": "CP-S010",
+      "expected_url": "/enroll",
+      "trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"enroll-confirm\"]",
+        "data_testid": "enroll-confirm",
+        "text": "Enroll in Visual Design Foundations",
+        "accessible_name": "Enroll in Visual Design Foundations"
+      }
+    },
+    "seeded": {
+      "destination_state": "enroll-confirmation",
+      "expected_route": "/enroll",
+      "expected_canonical_state": "CP-S010",
+      "expected_url": "/enroll",
+      "trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"enroll-confirm\"]",
+        "data_testid": "enroll-confirm",
+        "text": "Enroll in Visual Design Foundations",
+        "accessible_name": "Enroll in Visual Design Foundations"
+      }
+    },
+    "destinations_equivalent": true,
+    "destination_comparison_label": "enrollment-confirmation"
+  },
+  "draft_review": {
+    "status": "review-pending",
+    "capture_status": "not-acquired",
+    "historical_contract": null,
+    "expected_changes_derived_before_new_seeded_comparison": true,
+    "new_seeded_artifact_consulted": false,
+    "manual_decisions": [
+      "Source and destination have distinct focused names and run-local IDs despite a shared route-level CP-S010 identity.",
+      "The actual request stores Visual Design Foundations; the form is replaced by the confirmation and the generic applicant acknowledgement. The heading is the only semantic mutation.",
+      "The destination is equivalent under the exact declared heading delta. The incoming contextual submit trigger is mandatory independent of scorer recovery.",
+      "Exact AX line syntax remains review-pending until authorized clean capture."
+    ]
+  }
+}

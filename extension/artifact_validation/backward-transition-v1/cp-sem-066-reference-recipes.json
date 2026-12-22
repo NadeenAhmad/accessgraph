@@ -1,0 +1,336 @@
+{
+  "schema_version": "clean-graph-reference-recipes-v1",
+  "recipes": [
+    {
+      "reference_id": "course-cp-sem-066-natural-step2-backward-v1",
+      "case_id": "cp-sem-066",
+      "application": "course-portal",
+      "clean_profile": "course-portal-clean",
+      "contract": "contracts/cp-sem-066.json",
+      "contract_invariant": "clean",
+      "requires_contract_declaration": false,
+      "source_invariant": {
+        "dom_facts": [
+          {
+            "path": "testid:enroll-form",
+            "field": "exists",
+            "value": true
+          }
+        ],
+        "ax_fragments": [
+          "  - 'heading \"Step 1 of 2: Your details\" [level=2]'",
+          "  - form \"Enrollment details\":"
+        ]
+      },
+      "reference_invariant": {
+        "state": "enroll-natural-step2",
+        "dom_facts": [
+          {
+            "path": "testid:enroll-status>#text[0]",
+            "field": "text",
+            "value": "Details saved."
+          },
+          {
+            "path": "id:enroll-step-heading>#text[0]",
+            "field": "text",
+            "value": "Step 2 of 2: Course choice"
+          },
+          {
+            "path": "testid:enroll-confirm>#text[0]",
+            "field": "text",
+            "value": "Enroll"
+          },
+          {
+            "path": "id:choose-data-analysis",
+            "field": "attribute:checked",
+            "value": null
+          },
+          {
+            "path": "id:choose-visual-design",
+            "field": "attribute:checked",
+            "value": null
+          },
+          {
+            "path": "id:choose-statistics",
+            "field": "attribute:checked",
+            "value": null
+          },
+          {
+            "path": "id:choose-spanish",
+            "field": "attribute:checked",
+            "value": null
+          }
+        ],
+        "ax_fragments": [
+          "  - status: Details saved.",
+          "  - 'heading \"Step 2 of 2: Course choice\" [level=2]'",
+          "  - form \"Course choice\":",
+          "    - button \"Enroll\""
+        ]
+      },
+      "contract_binding": {
+        "dom_fact_paths": [
+          "testid:enroll-status>#text[0]",
+          "id:enroll-step-heading>#text[0]",
+          "testid:enroll-confirm>#text[0]",
+          "id:choose-data-analysis",
+          "id:choose-visual-design",
+          "id:choose-statistics",
+          "id:choose-spanish"
+        ],
+        "ax_fragments": [
+          "  - status: Details saved.",
+          "  - 'heading \"Step 2 of 2: Course choice\" [level=2]'",
+          "  - form \"Course choice\":",
+          "    - button \"Enroll\""
+        ]
+      },
+      "output_subdir": "course-cp-sem-066-natural-step2-backward-v1",
+      "source": {
+        "runner_state": "enroll",
+        "focused_state": "enroll-natural-step1",
+        "route": "/enroll",
+        "canonical_state": "CP-S010",
+        "h1": "Enroll in a course",
+        "action_path": [
+          "open Enroll",
+          "fill required details"
+        ],
+        "pre_actions": [
+          {
+            "type": "fill",
+            "data_testid": "enroll-full-name",
+            "value": "Maya Ortiz"
+          },
+          {
+            "type": "fill",
+            "data_testid": "enroll-email",
+            "value": "maya.ortiz@example.com"
+          },
+          {
+            "type": "fill",
+            "data_testid": "enroll-student-id",
+            "value": "20261234"
+          },
+          {
+            "type": "check",
+            "data_testid": "enroll-code-of-conduct",
+            "checked": true
+          }
+        ]
+      },
+      "trigger": {
+        "data_testid": "enroll-submit",
+        "text": "Save and continue",
+        "action_text": "activate Save and continue"
+      },
+      "destination": {
+        "focused_state": "enroll-natural-step2",
+        "route": "/enroll",
+        "url": "/enroll",
+        "canonical_state": "CP-S010",
+        "h1": "Enroll in a course",
+        "waits": [
+          {
+            "type": "selector_state",
+            "selector": "form[aria-label=\"Course choice\"]",
+            "state": "visible"
+          }
+        ],
+        "dom_assertions": [
+          {
+            "selector": "[data-testid=\"enroll-status\"]",
+            "text": "Details saved."
+          },
+          {
+            "selector": "#enroll-step-heading",
+            "text": "Step 2 of 2: Course choice"
+          },
+          {
+            "selector": "form[aria-label=\"Course choice\"]",
+            "count": 1
+          },
+          {
+            "selector": "[data-testid=\"enroll-confirm\"]",
+            "text": "Enroll"
+          },
+          {
+            "selector": "input[name=\"course\"]:checked",
+            "count": 0
+          }
+        ]
+      }
+    },
+    {
+      "reference_id": "course-cp-sem-066-initialized-step1-saved-backward-v1",
+      "case_id": "cp-sem-066",
+      "application": "course-portal",
+      "clean_profile": "course-portal-clean",
+      "initial_state": {
+        "route": "/enroll",
+        "enroll": {
+          "detailsSaved": true
+        }
+      },
+      "contract": "contracts/cp-sem-066.json",
+      "contract_invariant": "seeded",
+      "requires_contract_declaration": false,
+      "source_invariant": {
+        "dom_facts": [
+          {
+            "path": "testid:route-catalog",
+            "field": "exists",
+            "value": true
+          }
+        ],
+        "ax_fragments": [
+          "  - heading \"Course catalogue\" [level=1]"
+        ]
+      },
+      "reference_invariant": {
+        "state": "enroll-initialized-saved-details",
+        "dom_facts": [
+          {
+            "path": "testid:enroll-status>#text[0]",
+            "field": "text",
+            "value": "Details saved."
+          },
+          {
+            "path": "id:enroll-step-heading>#text[0]",
+            "field": "text",
+            "value": "Step 1 of 2: Your details"
+          },
+          {
+            "path": "testid:enroll-form",
+            "field": "exists",
+            "value": true
+          }
+        ],
+        "ax_fragments": [
+          "  - status: Details saved.",
+          "  - 'heading \"Step 1 of 2: Your details\" [level=2]'",
+          "  - form \"Enrollment details\":"
+        ]
+      },
+      "contract_binding": {
+        "dom_fact_paths": [
+          "testid:enroll-status>#text[0]",
+          "id:enroll-step-heading>#text[0]",
+          "testid:enroll-form"
+        ],
+        "ax_fragments": [
+          "  - status: Details saved.",
+          "  - 'heading \"Step 1 of 2: Your details\" [level=2]'",
+          "  - form \"Enrollment details\":"
+        ]
+      },
+      "output_subdir": "course-cp-sem-066-initialized-step1-saved-backward-v1",
+      "source": {
+        "runner_state": "catalog",
+        "focused_state": "catalog-before-enroll",
+        "route": "/catalog",
+        "canonical_state": "CP-S001",
+        "h1": "Course catalogue",
+        "action_path": [
+          "open Course catalogue"
+        ]
+      },
+      "trigger": {
+        "selector": "nav[aria-label=\"Main\"] a[href=\"/enroll\"]",
+        "text": "Enroll",
+        "action_text": "activate Enroll in main navigation"
+      },
+      "destination": {
+        "focused_state": "enroll-initialized-saved-details",
+        "route": "/enroll",
+        "url": "/enroll",
+        "canonical_state": "CP-S010",
+        "h1": "Enroll in a course",
+        "waits": [
+          {
+            "type": "selector_state",
+            "selector": "[data-testid=\"enroll-form\"]",
+            "state": "visible"
+          }
+        ],
+        "actions": [
+          {
+            "type": "fill",
+            "data_testid": "enroll-full-name",
+            "value": "Maya Ortiz",
+            "expect": {
+              "data_testid": "enroll-full-name",
+              "value": "Maya Ortiz"
+            }
+          },
+          {
+            "type": "fill",
+            "data_testid": "enroll-email",
+            "value": "maya.ortiz@example.com",
+            "expect": {
+              "data_testid": "enroll-email",
+              "value": "maya.ortiz@example.com"
+            }
+          },
+          {
+            "type": "fill",
+            "data_testid": "enroll-student-id",
+            "value": "20261234",
+            "expect": {
+              "data_testid": "enroll-student-id",
+              "value": "20261234"
+            }
+          },
+          {
+            "type": "check",
+            "data_testid": "enroll-code-of-conduct",
+            "checked": true,
+            "expect": {
+              "data_testid": "enroll-code-of-conduct",
+              "checked": true
+            }
+          }
+        ],
+        "dom_assertions": [
+          {
+            "selector": "[data-testid=\"enroll-status\"]",
+            "text": "Details saved."
+          },
+          {
+            "selector": "#enroll-step-heading",
+            "text": "Step 1 of 2: Your details"
+          },
+          {
+            "selector": "[data-testid=\"enroll-full-name\"]",
+            "attribute": "value",
+            "value": "Maya Ortiz"
+          },
+          {
+            "selector": "[data-testid=\"enroll-email\"]",
+            "attribute": "value",
+            "value": "maya.ortiz@example.com"
+          },
+          {
+            "selector": "[data-testid=\"enroll-student-id\"]",
+            "attribute": "value",
+            "value": "20261234"
+          },
+          {
+            "selector": "[data-testid=\"enroll-code-of-conduct\"]:checked",
+            "count": 1
+          },
+          {
+            "selector": "form[aria-label=\"Course choice\"]",
+            "count": 0
+          }
+        ]
+      }
+    }
+  ],
+  "historical_recipe": {
+    "repository": "D:/Thesis/accessgraph-semantic-a11y",
+    "path": "extension/artifact_validation/cp-sem-066-initialized-reference-recipes-v2.json",
+    "sha256": "470c1fed5fd50e3d809bbe17a81d515a0ab7bb232b92122e626b991cfa5caf93"
+  },
+  "status": "review-pending-not-acquired"
+}

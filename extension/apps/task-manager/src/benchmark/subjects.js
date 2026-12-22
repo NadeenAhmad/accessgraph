@@ -55,6 +55,11 @@ export const TASK_MANAGER_SUBJECTS = Object.freeze({
     ),
   }),
   deleteDialog: Object.freeze({
+    heading: subject(
+      "taskManager.deleteDialog.heading",
+      "delete-task-dialog-title",
+      "Heading in the task-specific Delete dialog.",
+    ),
     confirmButton: subject(
       "taskManager.deleteDialog.confirmButton",
       "delete-task-dialog-confirm",
@@ -132,6 +137,7 @@ export const TASK_MANAGER_SUBJECT_LIST = Object.freeze([
   TASK_MANAGER_SUBJECTS.createDialog.titleError,
   TASK_MANAGER_SUBJECTS.editDialog.heading,
   TASK_MANAGER_SUBJECTS.editDialog.titleFieldLabel,
+  TASK_MANAGER_SUBJECTS.deleteDialog.heading,
   TASK_MANAGER_SUBJECTS.deleteDialog.confirmButton,
   TASK_MANAGER_SUBJECTS.filters.navigation,
   TASK_MANAGER_SUBJECTS.filters.activeLink,

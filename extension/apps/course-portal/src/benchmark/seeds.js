@@ -68,6 +68,7 @@ export const COURSE_BENCHMARK_SEEDS = Object.freeze({
   outlineLesson4OpensLesson2: "cp-sem-070",
   germanOptionAppliesSpanish: "cp-sem-071",
   shareCopyLinkEmails: "cp-sem-072",
+  enrollmentConfirmationWrongCourse: "cp-sem-074",
   birthYearAutocompleteCardExpirationYear: "cp-sem-077",
 });
 

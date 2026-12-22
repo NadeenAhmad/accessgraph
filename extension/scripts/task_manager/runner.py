@@ -61,6 +61,8 @@ TASK_MANAGER_TM_SEM_114_PROFILE = "task-manager-tm-sem-114"
 TASK_MANAGER_TM_SEM_114_SEED = "tm-sem-114"
 TASK_MANAGER_TM_SEM_015_PROFILE = "task-manager-tm-sem-015"
 TASK_MANAGER_TM_SEM_015_SEED = "tm-sem-015"
+TASK_MANAGER_TM_SEM_115_PROFILE = "task-manager-tm-sem-115"
+TASK_MANAGER_TM_SEM_115_SEED = "tm-sem-115"
 TASK_MANAGER_DEVELOPMENT_PROFILES = {
   TASK_MANAGER_TM_SEM_101_PROFILE: (TASK_MANAGER_TM_SEM_101_SEED,),
   TASK_MANAGER_TM_SEM_102_PROFILE: (TASK_MANAGER_TM_SEM_102_SEED,),
@@ -79,6 +81,7 @@ TASK_MANAGER_DEVELOPMENT_PROFILES = {
   TASK_MANAGER_TM_SEM_006_PROFILE: (TASK_MANAGER_TM_SEM_006_SEED,),
   TASK_MANAGER_TM_SEM_114_PROFILE: (TASK_MANAGER_TM_SEM_114_SEED,),
   TASK_MANAGER_TM_SEM_015_PROFILE: (TASK_MANAGER_TM_SEM_015_SEED,),
+  TASK_MANAGER_TM_SEM_115_PROFILE: (TASK_MANAGER_TM_SEM_115_SEED,),
 }
 ACTION_TIMEOUT_MS = 10_000
 VIEWPORT = {"width": 1280, "height": 900}
@@ -186,6 +189,16 @@ STATE_DEFINITIONS = {
     "TM-S15", "/tasks", "tm_s15_edit_dialog_open",
     ("open /tasks", "activate Edit for Review consent wording"),
     ('[data-testid="edit-task-dialog"]', '[data-testid="edit-task-dialog-title-field"]'),
+  ),
+  "delete-review-dialog-all": TaskManagerState(
+    "TM-S16", "/tasks", "tm_s16_delete_review_dialog_all",
+    ("open All tasks", "activate Delete for Review consent wording"),
+    ('[data-testid="delete-task-dialog"]', '[data-testid="delete-task-dialog-title"]'),
+  ),
+  "delete-review-dialog-active": TaskManagerState(
+    "TM-S17", "/tasks/active", "tm_s17_delete_review_dialog_active",
+    ("open Active tasks", "activate Delete for Review consent wording"),
+    ('[data-testid="delete-task-dialog"]', '[data-testid="delete-task-dialog-title"]'),
   ),
 }
 SUPPORTED_FUNCTIONAL_STATES = tuple(STATE_DEFINITIONS)
@@ -357,6 +370,32 @@ async def reach_delete_dialog(page: Page, base_url: str) -> None:
   await _expect_focused(page, '[data-testid="delete-task-dialog-cancel"]')
 
 
+async def _assert_delete_review_dialog(page: Page) -> None:
+  seeds = await page.evaluate(f"window.{TASK_MANAGER_ACTIVE_SEEDS_GLOBAL} || []")
+  expected_heading = (
+    "Delete Prepare slide outline?" if TASK_MANAGER_TM_SEM_115_SEED in seeds
+    else "Delete Review consent wording?"
+  )
+  await _expect_text(page, '[data-testid="delete-task-dialog-title"]', expected_heading)
+  await _expect_text(page, '#delete-task-dialog-description', "This task will be removed from your task list.")
+  await _expect_focused(page, '[data-testid="delete-task-dialog-cancel"]')
+
+
+async def _open_delete_review_dialog(page: Page) -> None:
+  await page.get_by_test_id("task-delete-task-review-copy").click()
+  await _assert_delete_review_dialog(page)
+
+
+async def reach_delete_review_dialog_all(page: Page, base_url: str) -> None:
+  await reach_all(page, base_url)
+  await _open_delete_review_dialog(page)
+
+
+async def reach_delete_review_dialog_active(page: Page, base_url: str) -> None:
+  await reach_active(page, base_url)
+  await _open_delete_review_dialog(page)
+
+
 async def _assert_completed_empty(page: Page) -> None:
   await page.locator('[data-testid="delete-task-dialog"]').wait_for(state="detached")
   active_seed_ids = tuple(await page.evaluate(
@@ -402,6 +441,8 @@ STATE_SETUP: dict[str, StateSetup] = {
   "completed-empty": reach_completed_empty,
   "cancel-return": reach_cancel_return,
   "edit-dialog-evaluation": reach_edit_dialog,
+  "delete-review-dialog-all": reach_delete_review_dialog_all,
+  "delete-review-dialog-active": reach_delete_review_dialog_active,
 }
 
 
@@ -693,12 +734,14 @@ def _write_phase_a_metadata(
   *,
   requested_states: list[str],
   records: list[FocusedStateRecord],
+  source_provenance: dict[str, object] | None = None,
 ) -> None:
   payload = {
     "schema_version": "1",
     "generated_at_utc": datetime.now(timezone.utc).isoformat(),
     "phase": "task-manager-phase-a-clean-acquisition",
-    "source": {
+    "source": source_provenance or {"status": "unbound-development-capture"},
+    "historical_import": {
       "repository": SOURCE_REPOSITORY,
       "branch": SOURCE_BRANCH,
       "revision": SOURCE_REVISION,
@@ -726,12 +769,14 @@ def _write_acquisition_metadata(
   *,
   requested_states: list[str],
   records: list[FocusedStateRecord],
+  source_provenance: dict[str, object] | None = None,
 ) -> None:
   payload = {
     "schema_version": "1",
     "generated_at_utc": datetime.now(timezone.utc).isoformat(),
     "phase": "task-manager-development-benchmark-acquisition",
-    "source": {
+    "source": source_provenance or {"status": "unbound-development-capture"},
+    "historical_import": {
       "repository": SOURCE_REPOSITORY,
       "branch": SOURCE_BRANCH,
       "revision": SOURCE_REVISION,
@@ -756,6 +801,7 @@ def _write_acquisition_metadata(
       run_dir,
       requested_states=requested_states,
       records=records,
+      source_provenance=source_provenance,
     )
 
 
@@ -786,18 +832,36 @@ async def capture_task_manager_transition(
   run_dir: Path,
   *,
   destination_state: str,
+  source_provenance: dict[str, object] | None = None,
 ) -> dict[str, object]:
   transition_key = (session.requested_state, destination_state)
   allowed = {
     ("create-validation", "create-success"),
     ("active-before-completion", "active-after-completion"),
     ("delete-dialog", "completed-empty"),
+    ("all", "delete-review-dialog-all"),
+    ("active", "delete-review-dialog-active"),
   }
   if transition_key not in allowed:
     raise TaskManagerRunnerError(
       f"Unsupported Task Manager transition {transition_key!r}; expected one of {sorted(allowed)!r}"
     )
 
+  page = session.page
+  incoming_review_delete = destination_state in {
+    "delete-review-dialog-all", "delete-review-dialog-active",
+  }
+  if incoming_review_delete:
+    # Both potential targets must still be active and present before the action.
+    await _expect_count(page, "total", 3)
+    await _expect_count(page, "active", 2)
+    await _expect_count(page, "completed", 1)
+    if await page.get_by_role("dialog").count():
+      raise TaskManagerRunnerError("Incoming deletion capture requires a closed dialog")
+    for task_id in ("task-review-copy", "task-outline-slides"):
+      await page.get_by_test_id(f"task-delete-{task_id}").wait_for(state="visible")
+      if await page.get_by_test_id(f"task-complete-{task_id}").is_checked():
+        raise TaskManagerRunnerError("Both candidate tasks must be active before deletion")
   recorder = _recorder(run_dir, session.profile)
   source = await recorder.capture_page_state(
     session.page,
@@ -806,7 +870,6 @@ async def capture_task_manager_transition(
       active_test_id=await _active_test_id(session.page),
     ),
   )
-  page = session.page
   preceding_operations: list[dict[str, object]] = []
   if transition_key == ("create-validation", "create-success"):
     field_selector = '[data-testid="create-task-dialog-title-field"]'
@@ -824,6 +887,10 @@ async def capture_task_manager_transition(
     trigger_selector = '[data-testid="task-complete-task-outline-slides"]'
     transition_text = "mark Prepare slide outline complete"
     destination_assertion = _assert_active_after_completion
+  elif incoming_review_delete:
+    trigger_selector = '[data-testid="task-delete-task-review-copy"]'
+    transition_text = "activate Delete for Review consent wording"
+    destination_assertion = _assert_delete_review_dialog
   else:
     trigger_selector = '[data-testid="delete-task-dialog-confirm"]'
     transition_text = "confirm deletion of Archive crawl notes"
@@ -857,5 +924,6 @@ async def capture_task_manager_transition(
     session,
     requested_states=[session.requested_state, destination_state],
     records=[source, destination_record],
+    source_provenance=source_provenance,
   )
   return manifest

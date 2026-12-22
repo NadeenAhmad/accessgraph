@@ -1,0 +1,66 @@
+{
+  "schema_version": "artifact-isolation-contract-v1",
+  "case_id": "tm-sem-010",
+  "application": "task-manager",
+  "profile": "task-manager-tm-sem-010",
+  "effects": [
+    {
+      "seed_id": "tm-sem-010",
+      "subject_id": "taskManager.completed.emptyIllustration",
+      "property": "alt",
+      "value": "No active tasks illustration"
+    }
+  ],
+  "mutation_targets": [
+    "empty-state-illustration"
+  ],
+  "states": [
+    {
+      "label": "unchanged-delete-dialog",
+      "clean_state": "state_0000",
+      "seeded_state": "state_0000",
+      "expected_route": "/tasks/completed",
+      "expected_canonical_state": "TM-S11",
+      "dom_differences": [],
+      "ax_replacements": []
+    },
+    {
+      "label": "completed-empty-after-delete",
+      "clean_state": "state_0001",
+      "seeded_state": "state_0001",
+      "expected_route": "/tasks/completed",
+      "expected_canonical_state": "TM-S13",
+      "dom_differences": [
+        {
+          "path": "testid:empty-state-illustration",
+          "kind": "attribute",
+          "field": "alt",
+          "clean": "Completed tasks illustration",
+          "seeded": "No active tasks illustration"
+        }
+      ],
+      "ax_replacements": [
+        {
+          "clean": "    - img \"Completed tasks illustration\"",
+          "seeded": "    - img \"No active tasks illustration\""
+        }
+      ]
+    }
+  ],
+  "transition": null,
+  "draft_review": {
+    "status": "review-pending",
+    "capture_status": "not-acquired",
+    "historical_contract": {
+      "repository": "D:/Thesis/accessgraph-semantic-a11y",
+      "path": "extension/artifact_validation/contracts/task-manager-review-pending/tm-sem-010.json",
+      "sha256": "ff940890bdfba422b916724963a2f015e4d0ce49d16a60d9e946411b0e206479"
+    },
+    "expected_changes_derived_before_new_seeded_comparison": true,
+    "new_seeded_artifact_consulted": false,
+    "manual_decisions": [
+      "Preserve the historical exact mutation and AX expectation. Both variants use the revised shared Delete dialog with stable IDs and the generic consequence description.",
+      "Capture the same Archive deletion transition with both states. The three state-local cases retain transition:null; their observed edge remains required by the capture plan, not their violation classification."
+    ]
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "schema_version": "artifact-isolation-contract-v1",
+  "case_id": "tm-sem-115",
+  "application": "task-manager",
+  "profile": "task-manager-tm-sem-115",
+  "effects": [
+    {
+      "seed_id": "tm-sem-115",
+      "subject_id": "taskManager.deleteDialog.heading",
+      "property": "textContent",
+      "value": "Delete Prepare slide outline?"
+    }
+  ],
+  "mutation_targets": [
+    "delete-task-dialog-title"
+  ],
+  "states": [
+    {
+      "label": "unchanged-task-list",
+      "clean_state": "state_0000",
+      "seeded_state": "state_0000",
+      "expected_route": "/tasks",
+      "expected_canonical_state": "TM-S0",
+      "dom_differences": [],
+      "ax_replacements": []
+    },
+    {
+      "label": "delete-review-dialog",
+      "clean_state": "state_0001",
+      "seeded_state": "state_0001",
+      "expected_route": "/tasks",
+      "expected_canonical_state": "TM-S16",
+      "dom_differences": [
+        {
+          "path": "testid:delete-task-dialog-title>#text[0]",
+          "kind": "text",
+          "field": "value",
+          "clean": "Delete Review consent wording?",
+          "seeded": "Delete Prepare slide outline?"
+        }
+      ],
+      "ax_replacements": [
+        {
+          "clean": "- dialog \"Delete Review consent wording?\":",
+          "seeded": "- dialog \"Delete Prepare slide outline?\":"
+        },
+        {
+          "clean": "  - heading \"Delete Review consent wording?\" [level=2]",
+          "seeded": "  - heading \"Delete Prepare slide outline?\" [level=2]"
+        }
+      ]
+    }
+  ],
+  "transition": {
+    "source_clean_state": "state_0000",
+    "source_seeded_state": "state_0000",
+    "clean": {
+      "destination_state": "state_0001",
+      "expected_route": "/tasks",
+      "expected_canonical_state": "TM-S16",
+      "expected_url": "/tasks",
+      "trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"task-delete-task-review-copy\"]",
+        "data_testid": "task-delete-task-review-copy",
+        "text": "Delete",
+        "accessible_name": "Delete Review consent wording"
+      }
+    },
+    "seeded": {
+      "destination_state": "state_0001",
+      "expected_route": "/tasks",
+      "expected_canonical_state": "TM-S16",
+      "expected_url": "/tasks",
+      "trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"task-delete-task-review-copy\"]",
+        "data_testid": "task-delete-task-review-copy",
+        "text": "Delete",
+        "accessible_name": "Delete Review consent wording"
+      }
+    },
+    "destinations_equivalent": true,
+    "destination_comparison_label": "delete-review-dialog"
+  },
+  "draft_review": {
+    "status": "review-pending",
+    "capture_status": "not-acquired",
+    "historical_contract": null,
+    "expected_changes_derived_before_new_seeded_comparison": true,
+    "new_seeded_artifact_consulted": false,
+    "manual_decisions": [
+      "All tasks is the canonical acquisition workflow; Active tasks is a supported alternate runner state, not an additional accepted case.",
+      "Both potential targets must be present in the unchanged source. The dialog name is derived from the heading. The generic description, controls, focus and actual deletion target remain unchanged.",
+      "The destination is equivalent under the exact declared heading delta, not raw identical. The contract binds the actual incoming Review consent wording action independently of the frozen scorer.",
+      "Exact AX line syntax is a review-pending expectation derived from existing snapshot conventions and the approved live UI; verify on first authorized clean capture."
+    ]
+  }
+}

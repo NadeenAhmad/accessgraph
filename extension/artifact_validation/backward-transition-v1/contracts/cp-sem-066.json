@@ -1,0 +1,143 @@
+{
+  "schema_version": "artifact-isolation-contract-v1",
+  "case_id": "cp-sem-066",
+  "application": "course-portal",
+  "profile": "course-portal-cp-sem-066",
+  "effects": [
+    {
+      "seed_id": "cp-sem-066",
+      "subject_id": "course.enroll.saveAndContinue",
+      "property": "advances",
+      "value": false
+    }
+  ],
+  "mutation_targets": [
+    "enroll-submit"
+  ],
+  "states": [
+    {
+      "label": "source",
+      "clean_state": "source",
+      "seeded_state": "source",
+      "expected_route": "/enroll",
+      "expected_canonical_state": "CP-S010",
+      "dom_differences": [],
+      "ax_replacements": []
+    }
+  ],
+  "transition": {
+    "source_clean_state": "source",
+    "source_seeded_state": "source",
+    "clean": {
+      "destination_state": "result",
+      "expected_route": "/enroll",
+      "expected_canonical_state": "CP-S010",
+      "expected_url": "/enroll",
+      "trigger": {
+        "data_testid": "enroll-submit",
+        "text": "Save and continue",
+        "accessible_name": "Save and continue"
+      }
+    },
+    "seeded": {
+      "destination_state": "result",
+      "expected_route": "/enroll",
+      "expected_canonical_state": "CP-S010",
+      "expected_url": "/enroll",
+      "trigger": {
+        "data_testid": "enroll-submit",
+        "text": "Save and continue",
+        "accessible_name": "Save and continue"
+      }
+    },
+    "destinations_equivalent": false,
+    "destination_comparison_label": null,
+    "clean_invariant": {
+      "state": "result",
+      "dom_facts": [
+        {
+          "path": "testid:enroll-status>#text[0]",
+          "field": "text",
+          "value": "Details saved."
+        },
+        {
+          "path": "id:enroll-step-heading>#text[0]",
+          "field": "text",
+          "value": "Step 2 of 2: Course choice"
+        },
+        {
+          "path": "testid:enroll-confirm>#text[0]",
+          "field": "text",
+          "value": "Enroll"
+        },
+        {
+          "path": "id:choose-data-analysis",
+          "field": "attribute:checked",
+          "value": null
+        },
+        {
+          "path": "id:choose-visual-design",
+          "field": "attribute:checked",
+          "value": null
+        },
+        {
+          "path": "id:choose-statistics",
+          "field": "attribute:checked",
+          "value": null
+        },
+        {
+          "path": "id:choose-spanish",
+          "field": "attribute:checked",
+          "value": null
+        }
+      ],
+      "ax_fragments": [
+        "  - status: Details saved.",
+        "  - 'heading \"Step 2 of 2: Course choice\" [level=2]'",
+        "  - form \"Course choice\":",
+        "    - button \"Enroll\""
+      ]
+    },
+    "seeded_invariant": {
+      "state": "result",
+      "dom_facts": [
+        {
+          "path": "testid:enroll-status>#text[0]",
+          "field": "text",
+          "value": "Details saved."
+        },
+        {
+          "path": "id:enroll-step-heading>#text[0]",
+          "field": "text",
+          "value": "Step 1 of 2: Your details"
+        },
+        {
+          "path": "testid:enroll-form",
+          "field": "exists",
+          "value": true
+        }
+      ],
+      "ax_fragments": [
+        "  - status: Details saved.",
+        "  - 'heading \"Step 1 of 2: Your details\" [level=2]'",
+        "  - form \"Enrollment details\":"
+      ]
+    }
+  },
+  "draft_review": {
+    "status": "review-pending",
+    "capture_status": "not-acquired",
+    "historical_contract": {
+      "repository": "D:/Thesis/accessgraph-semantic-a11y",
+      "path": "extension/artifact_validation/contracts/batch-c-group-4-review-pending/cp-sem-066.json",
+      "sha256": "841e618d62a8ef6c7e78c89ede7d55bce0b87bb6cfcbd8a7b7560a3d7fe744be"
+    },
+    "expected_changes_derived_before_new_seeded_comparison": true,
+    "new_seeded_artifact_consulted": false,
+    "manual_decisions": [
+      "Preserve the advances=false mutation and both original destination invariants. Require unchanged unselected course-choice form and generic Enroll label in the clean destination.",
+      "The initialized Step 1 saved-details reference is still a separate clean initialization, not an observed Save and continue outcome. The current source identity must be freshly bound.",
+      "Both independent reference destinations must be captured and reviewed again before production destination equivalence can be claimed."
+    ]
+  }
+}

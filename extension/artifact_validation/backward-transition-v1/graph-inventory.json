@@ -1,0 +1,69 @@
+{
+  "schema_version": "artifact-contract-inventory-v1",
+  "description": "Seven proposed contracts awaiting cohort artifact review; remaining denotes the pending cohort, not the historical release inventory.",
+  "summary": {
+    "case_count": 7,
+    "by_graph_dependency": {
+      "graph-dependent": 4,
+      "state-local": 3
+    }
+  },
+  "cases": [
+    {
+      "case_id": "tm-sem-005",
+      "application": "task-manager",
+      "candidate_type": "heading-not-descriptive",
+      "graph_dependency": "state-local",
+      "contract": "contracts/tm-sem-005.json",
+      "status": "review-pending-not-acquired"
+    },
+    {
+      "case_id": "tm-sem-006",
+      "application": "task-manager",
+      "candidate_type": "page-title-not-descriptive",
+      "graph_dependency": "state-local",
+      "contract": "contracts/tm-sem-006.json",
+      "status": "review-pending-not-acquired"
+    },
+    {
+      "case_id": "tm-sem-010",
+      "application": "task-manager",
+      "candidate_type": "image-alt-not-descriptive",
+      "graph_dependency": "state-local",
+      "contract": "contracts/tm-sem-010.json",
+      "status": "review-pending-not-acquired"
+    },
+    {
+      "case_id": "tm-sem-015",
+      "application": "task-manager",
+      "candidate_type": "button-label-mismatch",
+      "graph_dependency": "graph-dependent",
+      "contract": "contracts/tm-sem-015.json",
+      "status": "review-pending-not-acquired"
+    },
+    {
+      "case_id": "tm-sem-115",
+      "application": "task-manager",
+      "candidate_type": "heading-not-descriptive",
+      "graph_dependency": "graph-dependent",
+      "contract": "contracts/tm-sem-115.json",
+      "status": "review-pending-not-acquired"
+    },
+    {
+      "case_id": "cp-sem-066",
+      "application": "course-portal",
+      "candidate_type": "button-label-mismatch",
+      "graph_dependency": "graph-dependent",
+      "contract": "contracts/cp-sem-066.json",
+      "status": "review-pending-not-acquired"
+    },
+    {
+      "case_id": "cp-sem-074",
+      "application": "course-portal",
+      "candidate_type": "heading-not-descriptive",
+      "graph_dependency": "graph-dependent",
+      "contract": "contracts/cp-sem-074.json",
+      "status": "review-pending-not-acquired"
+    }
+  ]
+}

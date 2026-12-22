@@ -16,6 +16,7 @@ export const TASK_MANAGER_BENCHMARK_SEEDS = Object.freeze({
   completedEmptyTitleDeleteTask: "tm-sem-006",
   allTasksPanelRoleSearch: "tm-sem-114",
   deleteDialogConfirmLabelSaveChanges: "tm-sem-015",
+  deleteDialogHeadingWrongTask: "tm-sem-115",
 });
 
 export const TASK_MANAGER_BENCHMARK_SEED_IDS = Object.freeze(

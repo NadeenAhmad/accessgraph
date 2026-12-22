@@ -254,6 +254,79 @@
     }
    ],
    "validation_approach": "Acquire the Grades page (initial state) through real UI actions with the clean and cp-sem-059 profiles, compare the artifacts, build the heading-not-descriptive candidates, and require the decisive matcher-evaluated evidence of this variant: clean 0/1, seeded 1/1, no extra matches."
+  },
+  {
+   "variant_id": "cp-sem-074",
+   "candidate_type": "heading-not-descriptive",
+   "app": "course-portal",
+   "profile": "course-portal-cp-sem-074",
+   "workflow_state": "CP-S010 /enroll confirmation after submitting Visual Design Foundations from Course choice",
+   "baseline_behavior": "Selecting Visual Design Foundations names the submit button Enroll in Visual Design Foundations. Successful submission replaces the form with a confirmation heading Enrollment request for Visual Design Foundations received and an applicant acknowledgement.",
+   "seeded_behavior": "Replace only the confirmation heading with Enrollment request for Data Analysis Basics received. Preserve the submitted Visual Design Foundations request, applicant acknowledgement, focus, and route.",
+   "why_semantic": "The confirmation no longer contains the course selection form. Either course could have been submitted, so the preceding submit action is needed to establish that the heading names the wrong course.",
+   "expected_candidate": {
+    "candidate_type": "heading-not-descriptive",
+    "type": "heading-not-descriptive",
+    "selection_reason": "heading_with_section_context_evidence"
+   },
+   "risk_subjectivity": "low",
+   "expected_human_judgment": "violation",
+   "graph_context_needed": "required",
+   "transition_direction": "backward",
+   "expected_incoming_transition": {
+    "source_benchmark_state_ids": ["CP-S010"],
+    "source_focused_state_name": "enroll-course-choice-visual-design",
+    "action": {
+     "type": "click",
+     "selector": "[data-testid=\"enroll-confirm\"]",
+     "text": "Enroll in Visual Design Foundations",
+     "accessible_name": "Enroll in Visual Design Foundations"
+    },
+    "destination_benchmark_state_ids": ["CP-S010"],
+    "destination_focused_state_name": "enroll-confirmation"
+   },
+   "expected_state": {
+    "routes": ["/enroll"],
+    "benchmark_state_ids": ["CP-S010"]
+   },
+   "mutation_targets": [
+    {
+     "subject": "course.enroll.confirmationHeading",
+     "mutation_property": "text"
+    }
+   ],
+   "expected_evidence": {
+    "bucket": "headings",
+    "primary_evidence_key": "heading",
+    "selector_hint": "[data-testid=\"enroll-confirmation-heading\"]",
+    "attributes": {
+     "tag": "h2",
+     "level": 2,
+     "text": "Enrollment request for Data Analysis Basics received",
+     "accessible_name": "Enrollment request for Data Analysis Basics received"
+    },
+    "candidate_evidence": {
+     "primary": {
+      "heading": {
+       "tag": "h2",
+       "level": 2,
+       "text": "Enrollment request for Data Analysis Basics received",
+       "accessible_name": "Enrollment request for Data Analysis Basics received"
+      }
+     }
+    },
+    "context": {
+     "route": "/enroll",
+     "purpose_evidence": "The incoming submit control identifies Visual Design Foundations. The resulting confirmation and applicant acknowledgement alone do not identify the actual selected course."
+    }
+   },
+   "wcag_wai_basis": [
+    {
+     "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+     "criterion": "2.4.6 Headings and Labels"
+    }
+   ],
+   "validation_approach": "Verify clean and seeded confirmation behavior and an equivalent clean Data Analysis Basics destination. Future acquisition must retain the populated Course choice source and the actual contextual submit trigger. Both stages share the route-level CP-S010 identity. The backward direction and expected incoming transition are review metadata; the frozen recovery scorer does not enforce incoming-action identity. A matching destination heading alone does not establish a violation."
   }
  ]
 }

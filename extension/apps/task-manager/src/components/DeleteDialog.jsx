@@ -8,14 +8,15 @@ import {
 export function DeleteDialog({
   activeSemanticSeeds = [],
   confirmButtonLabelOverride,
+  headingOverride,
   task,
   onCancel,
   onConfirm,
 }) {
   const dialogRef = useRef(null);
   const cancelButtonRef = useRef(null);
-  const titleId = `delete-task-dialog-title-${task.id}`;
-  const descriptionId = `delete-task-dialog-description-${task.id}`;
+  const titleId = "delete-task-dialog-title";
+  const descriptionId = "delete-task-dialog-description";
   const usesHistoricalLabelMutation = hasActiveSemanticSeed(
     activeSemanticSeeds,
     TASK_MANAGER_SEMANTIC_VARIANTS.deleteConfirmLabelSaveChanges,
@@ -63,6 +64,7 @@ export function DeleteDialog({
   return (
     <dialog
       ref={dialogRef}
+      id="delete-task-dialog"
       className="task-dialog"
       aria-labelledby={titleId}
       aria-describedby={descriptionId}
@@ -73,13 +75,13 @@ export function DeleteDialog({
     >
       <div className="dialog-header">
         <h2 id={titleId} data-testid="delete-task-dialog-title">
-          Delete {task.title}?
+          {headingOverride ?? `Delete ${task.title}?`}
         </h2>
       </div>
 
       <div className="dialog-body">
         <p id={descriptionId}>
-          Task selected: {task.title}.
+          This task will be removed from your task list.
         </p>
       </div>
 

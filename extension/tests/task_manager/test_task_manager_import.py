@@ -24,7 +24,7 @@ APP_DIR = REPO_ROOT / "extension" / "apps" / "task-manager"
 PROVENANCE_PATH = APP_DIR / "import-provenance.json"
 PROFILE_MODULE = APP_DIR / "src" / "utils" / "semanticVariants.js"
 SEEDS_MODULE = APP_DIR / "src" / "benchmark" / "seeds.js"
-PHASE_B_ADAPTED_IMPORTED_FILES = {
+ADAPTED_IMPORTED_FILES = {
   "index.html",
   "src/App.jsx",
   "src/components/TaskDialog.jsx",
@@ -32,6 +32,7 @@ PHASE_B_ADAPTED_IMPORTED_FILES = {
   "src/components/FilterNav.jsx",
   "src/components/TaskItem.jsx",
   "src/components/TaskList.jsx",
+  "src/styles.css",  # Delete modal must not show inactive task-list hover cues.
   "src/utils/semanticVariants.js",
 }
 
@@ -91,7 +92,7 @@ def test_imported_source_matches_pinned_inventory() -> None:
   for entry in files:
     imported = APP_DIR / entry["path"]
     assert imported.is_file(), entry["path"]
-    if entry["path"] not in PHASE_B_ADAPTED_IMPORTED_FILES:
+    if entry["path"] not in ADAPTED_IMPORTED_FILES:
       assert _sha256(imported) == entry["sha256"], entry["path"]
 
 
@@ -115,6 +116,7 @@ def test_historical_resolver_and_phase_a_clean_contract() -> None:
   independent_006 = _resolve_profile("task-manager-tm-sem-006")
   independent_114 = _resolve_profile("task-manager-tm-sem-114")
   independent_015 = _resolve_profile("task-manager-tm-sem-015")
+  independent_115 = _resolve_profile("task-manager-tm-sem-115")
   evaluation = _resolve_profile("task-manager-evaluation-v1")
 
   assert len(clean["profiles"]) == 9
@@ -137,6 +139,7 @@ def test_historical_resolver_and_phase_a_clean_contract() -> None:
   assert independent_006["seeds"] == ["tm-sem-006"]
   assert independent_114["seeds"] == ["tm-sem-114"]
   assert independent_015["seeds"] == ["tm-sem-015"]
+  assert independent_115["seeds"] == ["tm-sem-115"]
   assert len(evaluation["seeds"]) == 9
   assert "tm-sem-101-create-dialog-save-name-delete" in evaluation["seeds"]
   for result in (
@@ -149,6 +152,7 @@ def test_historical_resolver_and_phase_a_clean_contract() -> None:
     independent_006,
     independent_114,
     independent_015,
+    independent_115,
     evaluation,
   ):
     assert result["samePublication"] is True
@@ -326,8 +330,8 @@ def test_development_tracker_inventory_includes_task_manager_cases() -> None:
   ):
     with tracker.open(encoding="utf-8-sig", newline="") as handle:
       rows.extend(csv.DictReader(handle))
-  assert len(rows) == 329
-  assert sum(row["status"] == "implemented" for row in rows) == 304
+  assert len(rows) == 377
+  assert sum(row["status"] == "implemented" for row in rows) == 353
   task_rows = [row for row in rows if row["app"] == "task-manager"]
   assert [row["case_id"] for row in task_rows] == [
     "tm-sem-101", "tm-sem-102", "tm-sem-010", "tm-sem-107", "tm-sem-109",
@@ -335,4 +339,5 @@ def test_development_tracker_inventory_includes_task_manager_cases() -> None:
     "tm-sem-104", "tm-sem-110", "tm-sem-111", "tm-sem-004", "tm-sem-006",
     "tm-sem-114",
     "tm-sem-015",
+    "tm-sem-115",
   ]

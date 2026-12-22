@@ -270,6 +270,76 @@
         }
       ],
       "validation_approach": "Acquire clean and task-manager-tm-sem-104 at TM-S7, verify only the task-specific H2 text and the directly derived dialog and heading AX names change, build production heading candidates, and recover only the seeded Edit-dialog H2 through its exact identity, level, existing-task description, scoped form and actions, current All navigation, route, and canonical state."
+    },
+    {
+      "variant_id": "tm-sem-115",
+      "candidate_type": "heading-not-descriptive",
+      "app": "task-manager",
+      "profile": "task-manager-tm-sem-115",
+      "workflow_state": "TM-S16 /tasks or TM-S17 /tasks/active after activating Delete for Review consent wording",
+      "baseline_behavior": "Delete Review consent wording? is the heading and dialog name. The description states This task will be removed from your task list. Confirming deletes Review consent wording.",
+      "seeded_behavior": "Replace only the heading text with Delete Prepare slide outline? and let the dialog name derive from it. Keep the selected task, generic description, controls, route, focus and deletion behavior unchanged.",
+      "why_semantic": "The preceding Delete action targets Review consent wording, but the heading identifies Prepare slide outline. Either task could have been selected from the same unchanged task list; the dialog alone cannot establish the mismatch.",
+      "expected_candidate": {
+        "candidate_type": "heading-not-descriptive",
+        "type": "heading-not-descriptive",
+        "selection_reason": "heading_with_section_context_evidence"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "transition_direction": "backward",
+      "expected_incoming_transition": {
+        "source_benchmark_state_ids": ["TM-S0", "TM-S1"],
+        "action": {
+          "type": "click",
+          "selector": "[data-testid=\"task-delete-task-review-copy\"]",
+          "accessible_name": "Delete Review consent wording"
+        },
+        "destination_benchmark_state_ids": ["TM-S16", "TM-S17"]
+      },
+      "expected_state": {
+        "benchmark_state_ids": ["TM-S16", "TM-S17"],
+        "routes": ["/tasks", "/tasks/active"]
+      },
+      "mutation_targets": [
+        {
+          "subject": "taskManager.deleteDialog.heading",
+          "mutation_property": "textContent"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "headings",
+        "primary_evidence_key": "heading",
+        "selector_hint": "h2#delete-task-dialog-title",
+        "attributes": {
+          "tag": "h2",
+          "text": "Delete Prepare slide outline?",
+          "accessible_name": "Delete Prepare slide outline?",
+          "level": 2
+        },
+        "candidate_evidence": {
+          "primary": {
+            "heading": {
+              "selector": "h2#delete-task-dialog-title",
+              "tag": "h2",
+              "text": "Delete Prepare slide outline?",
+              "level": 2,
+              "accessible_name": "Delete Prepare slide outline?"
+            }
+          }
+        },
+        "context": {
+          "purpose_evidence": "The incoming action identifies Review consent wording as the selected task. The unchanged generic consequence description and confirmation controls do not independently identify the selected task."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Verify the live browser clean and seeded dialogs and the deletion result independently. Future acquisition must retain the incoming action and source state. The backward direction and expected incoming transition are review metadata; the frozen recovery scorer does not enforce the incoming-action identity. A matching destination heading alone is not proof of a violation."
     }
   ]
 }

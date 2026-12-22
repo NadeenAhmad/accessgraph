@@ -1,0 +1,53 @@
+{
+  "schema_version": "artifact-isolation-manifest-v1",
+  "cohort_id": "backward-transition-v1",
+  "status": "review-pending-not-acquired",
+  "cases": [
+    {
+      "case_id": "tm-sem-005",
+      "contract": "contracts/tm-sem-005.json",
+      "clean_run": "cases/tm-sem-005/clean",
+      "seeded_run": "cases/tm-sem-005/seeded"
+    },
+    {
+      "case_id": "tm-sem-006",
+      "contract": "contracts/tm-sem-006.json",
+      "clean_run": "cases/tm-sem-006/clean",
+      "seeded_run": "cases/tm-sem-006/seeded"
+    },
+    {
+      "case_id": "tm-sem-010",
+      "contract": "contracts/tm-sem-010.json",
+      "clean_run": "cases/tm-sem-010/clean",
+      "seeded_run": "cases/tm-sem-010/seeded"
+    },
+    {
+      "case_id": "tm-sem-015",
+      "contract": "contracts/tm-sem-015.json",
+      "clean_run": "cases/tm-sem-015/clean",
+      "seeded_run": "cases/tm-sem-015/seeded"
+    },
+    {
+      "case_id": "tm-sem-115",
+      "contract": "contracts/tm-sem-115.json",
+      "clean_run": "cases/tm-sem-115/clean",
+      "seeded_run": "cases/tm-sem-115/seeded"
+    },
+    {
+      "case_id": "cp-sem-066",
+      "contract": "contracts/cp-sem-066.json",
+      "clean_run": "cases/cp-sem-066/clean",
+      "seeded_run": "cases/cp-sem-066/seeded",
+      "destination_references": {
+        "clean": "course-cp-sem-066-natural-step2-backward-v1",
+        "seeded": "course-cp-sem-066-initialized-step1-saved-backward-v1"
+      }
+    },
+    {
+      "case_id": "cp-sem-074",
+      "contract": "contracts/cp-sem-074.json",
+      "clean_run": "cases/cp-sem-074/clean",
+      "seeded_run": "cases/cp-sem-074/seeded"
+    }
+  ]
+}

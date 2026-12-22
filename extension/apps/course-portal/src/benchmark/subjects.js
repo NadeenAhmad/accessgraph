@@ -131,6 +131,7 @@ export const COURSE_SUBJECTS = Object.freeze({
     languageOptionSpanish: subject("course.enroll.language.spanish", "language-option-es", "Spanish course-language option."),
     languageOptionGerman: subject("course.enroll.language.german", "language-option-de", "German course-language option."),
     saveAndContinue: subject("course.enroll.saveAndContinue", "enroll-submit", "Save and continue button of enrollment step 1."),
+    confirmationHeading: subject("course.enroll.confirmationHeading", "enroll-confirmation-heading", "Heading of a submitted enrollment request."),
     codeOfConduct: subject("course.enroll.codeOfConduct", "enroll-code-of-conduct", "Required code-of-conduct checkbox.", "enroll-code-of-conduct-label"),
   }),
   help: Object.freeze({

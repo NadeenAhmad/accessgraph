@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useCourseEffect } from "../benchmark/effects.js";
 import { COURSE_SUBJECTS } from "../benchmark/subjects.js";
 import { COURSES, COURSE_LANGUAGES, ENROLLED_EMAIL, MONTHS } from "../data/content.js";
@@ -37,7 +37,7 @@ export function EnrollPage({ onNavigate, initialState = null }) {
     codeOfConduct: false,
   });
   const [errors, setErrors] = useState({});
-  const [submittedName, setSubmittedName] = useState("");
+  const [submittedRequest, setSubmittedRequest] = useState(null);
   const [step, setStep] = useState(1);
   const [saveStatus, setSaveStatus] = useState(
     initialState?.detailsSaved === true ? ENROLL_DETAILS_SAVED_MESSAGE : "",
@@ -86,12 +86,21 @@ export function EnrollPage({ onNavigate, initialState = null }) {
       return;
     }
     setCourseError("");
-    setSubmittedName(`${values.fullName.trim()}|${course.title}`);
+    setSubmittedRequest({ applicantName: values.fullName.trim(), courseId: course.id });
   }
 
   function describedBy(...ids) {
     const present = ids.filter(Boolean);
     return present.length ? present.join(" ") : undefined;
+  }
+
+  if (submittedRequest) {
+    return (
+      <>
+        <h1 tabIndex={-1}>Enroll in a course</h1>
+        <EnrollmentConfirmation request={submittedRequest} />
+      </>
+    );
   }
 
   return (
@@ -105,7 +114,6 @@ export function EnrollPage({ onNavigate, initialState = null }) {
           onChoose={setChosenCourse}
           error={courseError}
           onSubmit={handleCourseSubmit}
-          submitted={submittedName}
         />
       ) : (
       <>
@@ -261,8 +269,8 @@ export function EnrollPage({ onNavigate, initialState = null }) {
   );
 }
 
-function CourseChoice({ chosenCourse, onChoose, error, onSubmit, submitted }) {
-  const [name, courseTitle] = submitted ? submitted.split("|") : ["", ""];
+function CourseChoice({ chosenCourse, onChoose, error, onSubmit }) {
+  const selectedCourse = COURSES.find((course) => course.id === chosenCourse);
   return (
     <>
       <h2 id="enroll-step-heading">Step 2 of 2: Course choice</h2>
@@ -285,13 +293,36 @@ function CourseChoice({ chosenCourse, onChoose, error, onSubmit, submitted }) {
           ))}
           {error ? <p id="course-choice-error" className="field-error">{error}</p> : null}
         </fieldset>
-        <button type="submit" data-testid="enroll-confirm">Enroll</button>
+        <button type="submit" data-testid="enroll-confirm">
+          {selectedCourse ? (
+            <>Enroll in {selectedCourse.titleLang ? (
+              <span lang={selectedCourse.titleLang}>{selectedCourse.title}</span>
+            ) : selectedCourse.title}</>
+          ) : "Enroll"}
+        </button>
       </form>
-      {submitted ? (
-        <p className="success" data-testid="enroll-success">
-          Thank you, {name}. Your enrollment request for {courseTitle} was received.
-        </p>
-      ) : null}
+    </>
+  );
+}
+
+function EnrollmentConfirmation({ request }) {
+  const course = COURSES.find((item) => item.id === request.courseId);
+  const headingRef = useRef(null);
+  const cleanHeading = `Enrollment request for ${course.title} received`;
+  const seededHeading = useCourseEffect(E.confirmationHeading, "text", cleanHeading);
+
+  useEffect(() => {
+    headingRef.current?.focus();
+  }, []);
+
+  return (
+    <>
+      <h2 id="enroll-confirmation-heading" data-testid={E.confirmationHeading.testId} tabIndex={-1} ref={headingRef}>
+        {course.titleLang ? (
+          <>Enrollment request for <span lang={course.titleLang}>{course.title}</span> received</>
+        ) : course.id === "visual-design" ? seededHeading : cleanHeading}
+      </h2>
+      <p className="success" data-testid="enroll-success">Thank you, {request.applicantName}.</p>
     </>
   );
 }

@@ -1,0 +1,172 @@
+{
+  "schema_version": "backward-transition-evaluation-handoff-v1",
+  "status": "planned-not-linked",
+  "membership": "cohort-membership.json",
+  "protocol": "eval.d1.link with separately authorized process-local cohort and path selection; no stock CLI cohort option",
+  "run_root": "runs/backward-transition-v1",
+  "result_root": "results/backward-transition-v1",
+  "cases": [
+    {
+      "case_id": "tm-sem-005",
+      "application": "task-manager",
+      "configuration_id": "task-manager-tm-sem-005",
+      "candidate_type": "heading-not-descriptive",
+      "graph_context_needed": "not_required",
+      "direction": "none",
+      "focal_states": [
+        "state_0001"
+      ],
+      "runs": {
+        "clean": {
+          "capture": "cases/tm-sem-005/clean",
+          "evaluation": "runs/backward-transition-v1/task-manager/task-manager-tm-sem-005/clean"
+        },
+        "seeded": {
+          "capture": "cases/tm-sem-005/seeded",
+          "evaluation": "runs/backward-transition-v1/task-manager/task-manager-tm-sem-005/seeded"
+        }
+      }
+    },
+    {
+      "case_id": "tm-sem-006",
+      "application": "task-manager",
+      "configuration_id": "task-manager-tm-sem-006",
+      "candidate_type": "page-title-not-descriptive",
+      "graph_context_needed": "not_required",
+      "direction": "none",
+      "focal_states": [
+        "state_0001"
+      ],
+      "runs": {
+        "clean": {
+          "capture": "cases/tm-sem-006/clean",
+          "evaluation": "runs/backward-transition-v1/task-manager/task-manager-tm-sem-006/clean"
+        },
+        "seeded": {
+          "capture": "cases/tm-sem-006/seeded",
+          "evaluation": "runs/backward-transition-v1/task-manager/task-manager-tm-sem-006/seeded"
+        }
+      }
+    },
+    {
+      "case_id": "tm-sem-010",
+      "application": "task-manager",
+      "configuration_id": "task-manager-tm-sem-010",
+      "candidate_type": "image-alt-not-descriptive",
+      "graph_context_needed": "not_required",
+      "direction": "none",
+      "focal_states": [
+        "state_0001"
+      ],
+      "runs": {
+        "clean": {
+          "capture": "cases/tm-sem-010/clean",
+          "evaluation": "runs/backward-transition-v1/task-manager/task-manager-tm-sem-010/clean"
+        },
+        "seeded": {
+          "capture": "cases/tm-sem-010/seeded",
+          "evaluation": "runs/backward-transition-v1/task-manager/task-manager-tm-sem-010/seeded"
+        }
+      }
+    },
+    {
+      "case_id": "tm-sem-015",
+      "application": "task-manager",
+      "configuration_id": "task-manager-tm-sem-015",
+      "candidate_type": "button-label-mismatch",
+      "graph_context_needed": "required",
+      "direction": "forward",
+      "focal_states": [
+        "state_0000",
+        "state_0001"
+      ],
+      "runs": {
+        "clean": {
+          "capture": "cases/tm-sem-015/clean",
+          "evaluation": "runs/backward-transition-v1/task-manager/task-manager-tm-sem-015/clean"
+        },
+        "seeded": {
+          "capture": "cases/tm-sem-015/seeded",
+          "evaluation": "runs/backward-transition-v1/task-manager/task-manager-tm-sem-015/seeded"
+        }
+      }
+    },
+    {
+      "case_id": "tm-sem-115",
+      "application": "task-manager",
+      "configuration_id": "task-manager-tm-sem-115",
+      "candidate_type": "heading-not-descriptive",
+      "graph_context_needed": "required",
+      "direction": "backward",
+      "focal_states": [
+        "state_0001"
+      ],
+      "runs": {
+        "clean": {
+          "capture": "cases/tm-sem-115/clean",
+          "evaluation": "runs/backward-transition-v1/task-manager/task-manager-tm-sem-115/clean"
+        },
+        "seeded": {
+          "capture": "cases/tm-sem-115/seeded",
+          "evaluation": "runs/backward-transition-v1/task-manager/task-manager-tm-sem-115/seeded"
+        }
+      }
+    },
+    {
+      "case_id": "cp-sem-066",
+      "application": "course-portal",
+      "configuration_id": "course-portal-cp-sem-066",
+      "candidate_type": "button-label-mismatch",
+      "graph_context_needed": "required",
+      "direction": "forward",
+      "focal_states": [
+        "state_0000"
+      ],
+      "runs": {
+        "clean": {
+          "capture": "cases/cp-sem-066/clean",
+          "evaluation": "runs/backward-transition-v1/course-portal/course-portal-cp-sem-066/clean"
+        },
+        "seeded": {
+          "capture": "cases/cp-sem-066/seeded",
+          "evaluation": "runs/backward-transition-v1/course-portal/course-portal-cp-sem-066/seeded"
+        }
+      }
+    },
+    {
+      "case_id": "cp-sem-074",
+      "application": "course-portal",
+      "configuration_id": "course-portal-cp-sem-074",
+      "candidate_type": "heading-not-descriptive",
+      "graph_context_needed": "required",
+      "direction": "backward",
+      "focal_states": [
+        "state_0001"
+      ],
+      "runs": {
+        "clean": {
+          "capture": "cases/cp-sem-074/clean",
+          "evaluation": "runs/backward-transition-v1/course-portal/course-portal-cp-sem-074/clean"
+        },
+        "seeded": {
+          "capture": "cases/cp-sem-074/seeded",
+          "evaluation": "runs/backward-transition-v1/course-portal/course-portal-cp-sem-074/seeded"
+        }
+      }
+    }
+  ],
+  "reference_runs": [
+    {
+      "reference_id": "course-cp-sem-066-natural-step2-backward-v1",
+      "capture": "references/course-cp-sem-066-natural-step2-backward-v1",
+      "contract_side": "clean",
+      "use": "artifact validation only; not a D1 positive or negative"
+    },
+    {
+      "reference_id": "course-cp-sem-066-initialized-step1-saved-backward-v1",
+      "capture": "references/course-cp-sem-066-initialized-step1-saved-backward-v1",
+      "contract_side": "seeded",
+      "use": "artifact validation only; not a D1 positive or negative"
+    }
+  ]
+}
