@@ -1,6 +1,9 @@
 from __future__ import annotations
 
 import asyncio
+import csv
+import io
+import json
 import socket
 import subprocess
 import sys
@@ -10,6 +13,16 @@ from pathlib import Path
 from urllib.request import urlopen
 
 import pytest
+from PIL import Image, ImageChops
+from playwright.async_api import expect
+
+from extension.tools.artifact_isolation import compare_dom
+from src.analysis.evaluation.benchmark_registry import load_benchmark_registry
+from src.crawler.state.focused_run import (
+  FocusedRunRecorder,
+  FocusedStateSpec,
+  capture_focused_transition_trigger,
+)
 
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
@@ -180,7 +193,8 @@ async def _review_table_snapshot(page) -> dict[str, object]:
         })),
         rowHeaderText: text('#review-item-header-prod-desk-lamp'),
         rowHeaderScope: attr('#review-item-header-prod-desk-lamp', 'scope'),
-        quantityText: text('[data-testid="review-order-quantity-prod-desk-lamp"]'),
+        quantityText: text('[data-testid="review-order-quantity-value-prod-desk-lamp"]'),
+        quantityCellText: text('[data-testid="review-order-quantity-prod-desk-lamp"]'),
         quantityHeaders: attr('[data-testid="review-order-quantity-prod-desk-lamp"]', 'headers'),
         quantityAssociatedHeaders: headerTexts(attr('[data-testid="review-order-quantity-prod-desk-lamp"]', 'headers')),
         lineTotalText: text('[data-testid="review-order-line-total-prod-desk-lamp"]'),
@@ -194,7 +208,8 @@ async def _review_table_snapshot(page) -> dict[str, object]:
             rowHeaderId: rowHeader.id,
             rowHeaderText: rowHeader.textContent.trim(),
             rowHeaderScope: rowHeader.getAttribute('scope'),
-            quantityText: cells[0].textContent.trim(),
+            quantityText: cells[0].querySelector('[data-testid^="review-order-quantity-value-"]').textContent.trim(),
+            quantityCellText: cells[0].textContent.trim(),
             quantityHeaders: cells[0].getAttribute('headers'),
             lineTotalText: cells[1].textContent.trim(),
             lineTotalHeaders: cells[1].getAttribute('headers'),
@@ -217,6 +232,7 @@ def _assert_table_structure(snapshot: dict[str, object]) -> None:
   assert snapshot["rowHeaderText"] == "Desk lamp"
   assert snapshot["rowHeaderScope"] == "row"
   assert snapshot["quantityText"] == "1"
+  assert snapshot["quantityCellText"] == "1 Edit"
   assert snapshot["lineTotalText"] == "$32.00"
 
 
@@ -296,6 +312,7 @@ def test_co_sem_131_changes_only_desk_lamp_line_total_row_header(
         "rowHeaderText": "Desk lamp",
         "rowHeaderScope": "row",
         "quantityText": "1",
+        "quantityCellText": "1 Edit",
         "quantityHeaders": BASELINE_QUANTITY_HEADERS,
         "lineTotalText": "$32.00",
         "lineTotalHeaders": expected_desk_lamp_line_total_headers,
@@ -306,6 +323,7 @@ def test_co_sem_131_changes_only_desk_lamp_line_total_row_header(
         "rowHeaderText": "Notebook set",
         "rowHeaderScope": "row",
         "quantityText": "1",
+        "quantityCellText": "1 Edit",
         "quantityHeaders": (
           "review-item-header-prod-notebook-set review-quantity-header"
         ),
@@ -340,6 +358,7 @@ def test_co_sem_132_swaps_both_line_total_row_header_associations():
         "rowHeaderText": "Desk lamp",
         "rowHeaderScope": "row",
         "quantityText": "1",
+        "quantityCellText": "1 Edit",
         "quantityHeaders": BASELINE_QUANTITY_HEADERS,
         "lineTotalText": "$32.00",
         "lineTotalHeaders": NOTEBOOK_ROW_LINE_TOTAL_HEADERS,
@@ -350,6 +369,7 @@ def test_co_sem_132_swaps_both_line_total_row_header_associations():
         "rowHeaderText": "Notebook set",
         "rowHeaderScope": "row",
         "quantityText": "1",
+        "quantityCellText": "1 Edit",
         "quantityHeaders": (
           "review-item-header-prod-notebook-set review-quantity-header"
         ),
@@ -359,3 +379,212 @@ def test_co_sem_132_swaps_both_line_total_row_header_associations():
     ]
 
   asyncio.run(_with_checkout_page(run, profile="checkout-co-sem-132"))
+
+
+def test_co_sem_141_registration():
+  registry = load_benchmark_registry(REPO_ROOT / "benchmarks/registry/benchmark-case-registry.json")
+  variant = next(item for item in registry["variants"] if item["variant_id"] == "co-sem-141")
+  assert variant["profile"] == "checkout-co-sem-141"
+  assert variant["candidate_type"] == "heading-not-descriptive"
+  assert variant["graph_context_needed"] == "required"
+  assert variant["transition_direction"] == "backward"
+  assert variant["expected_incoming_transition"]["action"]["accessible_name"] == "Edit Desk lamp quantity"
+  assert variant["mutation_targets"] == [{
+    "subject": "checkout.review.quantityEditor.deskLamp.heading",
+    "mutation_property": "visible_text",
+  }]
+  with (REPO_ROOT / "benchmarks/case-tracker.csv").open(encoding="utf-8-sig", newline="") as handle:
+    rows = [row for row in csv.DictReader(handle) if row["case_id"] == "co-sem-141"]
+  assert len(rows) == 1 and rows[0]["status"] == "implemented"
+  assert "transition-direction: backward" in rows[0]["notes"]
+
+
+@pytest.mark.parametrize(
+  "scenario,product_id,heading,expected_total",
+  [
+    ("notebook-absent", "prod-desk-lamp", "Edit Desk lamp quantity", "$69.00"),
+    ("unequal-quantities", "prod-desk-lamp", "Edit Desk lamp quantity", "$105.00"),
+    ("edit-notebook", "prod-notebook-set", "Edit Notebook set quantity", "$73.00"),
+    ("extra-product", "prod-desk-lamp", "Edit Desk lamp quantity", "$99.00"),
+  ],
+)
+def test_co_sem_141_heading_override_excludes_other_cart_contexts(
+  scenario, product_id, heading, expected_total,
+):
+  async def run(page):
+    if scenario == "extra-product":
+      await page.get_by_test_id("product-add-prod-cable-organizer").click()
+    await _complete_checkout_to_review(page, add_notebook_set=scenario != "notebook-absent")
+    dialog = page.get_by_test_id("review-quantity-editor")
+
+    if scenario == "unequal-quantities":
+      await page.get_by_test_id("review-edit-quantity-prod-notebook-set").click()
+      await expect(dialog).to_have_accessible_name("Edit Notebook set quantity")
+      await dialog.get_by_role("button", name="Increase quantity").click()
+      await dialog.get_by_role("button", name="Save").click()
+      await expect(page.get_by_test_id("review-order-quantity-value-prod-notebook-set")).to_have_text("2")
+
+    trigger = page.get_by_test_id(f"review-edit-quantity-{product_id}")
+    await expect(trigger).to_have_accessible_name(heading)
+    await trigger.click()
+    await expect(dialog.get_by_role("heading", level=2)).to_have_text(heading)
+    await expect(dialog).to_have_accessible_name(heading)
+    await expect(dialog.get_by_test_id("review-quantity-draft")).to_have_text("1")
+    await dialog.get_by_role("button", name="Increase quantity").click()
+    await expect(dialog.get_by_test_id("review-quantity-draft")).to_have_text("2")
+    await expect(dialog.get_by_role("heading", level=2)).to_have_text(heading)
+    await expect(dialog).to_have_accessible_name(heading)
+    await dialog.get_by_role("button", name="Save").click()
+    await expect(dialog).to_have_count(0)
+    await expect(trigger).to_be_focused()
+    await expect(page.get_by_test_id(f"review-order-quantity-value-{product_id}")).to_have_text("2")
+    await expect(page.get_by_test_id("cart-summary-total")).to_have_text(expected_total)
+    if scenario == "unequal-quantities":
+      await trigger.click()
+      await expect(dialog).to_have_accessible_name("Edit Notebook set quantity")
+      await dialog.get_by_role("button", name="Cancel").click()
+
+  asyncio.run(_with_checkout_page(run, profile="checkout-co-sem-141"))
+
+
+def test_co_sem_141_quantity_editor_behavior_and_backward_dependency(tmp_path):
+  async def exercise(page, *, selected, product_id, heading, run_dir=None):
+    await _complete_checkout_to_review(page, add_notebook_set=True)
+    for pid, name in (("prod-desk-lamp", "Desk lamp"), ("prod-notebook-set", "Notebook set")):
+      await expect(page.get_by_test_id(f"review-order-quantity-value-{pid}")).to_have_text("1")
+      await expect(page.get_by_test_id(f"review-edit-quantity-{pid}")).to_have_accessible_name(f"Edit {name} quantity")
+    await expect(page.get_by_test_id("cart-summary-total")).to_have_text("$55.00")
+    source = await page.content()
+    selector = f'[data-testid="review-edit-quantity-{product_id}"]'
+    trigger = page.locator(selector)
+    if run_dir is not None:
+      recorder = FocusedRunRecorder(
+        run_dir=run_dir, app_name="checkout-flow", benchmark_name="checkout-flow",
+        source_script="tests/test_checkout_table_headers.py",
+      )
+      await recorder.capture_page_state(page, FocusedStateSpec(
+        benchmark_state_id="CO-S005", focused_state_name="review",
+        action_path=["complete checkout to review with two items"],
+        key_validated_selectors=[selector],
+      ))
+    action = await capture_focused_transition_trigger(trigger, action_type="click", selector=selector)
+    assert action["accessible_name"] == f"Edit {selected} quantity"
+    await trigger.click()
+    dialog = page.get_by_test_id("review-quantity-editor")
+    await expect(dialog).to_be_visible()
+    await expect(dialog).to_have_accessible_name(heading)
+    await expect(dialog.get_by_role("heading", level=2)).to_have_text(heading)
+    await expect(dialog.get_by_role("button", name="Cancel")).to_be_focused()
+    await expect(dialog.get_by_test_id("review-quantity-draft")).to_have_text("1")
+    assert await dialog.evaluate("element => element.matches(':modal')")
+    await trigger.evaluate("element => element.focus()")
+    await expect(dialog.get_by_role("button", name="Cancel")).to_be_focused()
+    assert await page.locator(".route-layout button").evaluate_all(
+      "buttons => buttons.every(button => getComputedStyle(button).filter === 'none')")
+    session = await page.context.new_cdp_session(page)
+    try:
+      tree = await session.send("Accessibility.getFullAXTree")
+      names = {node.get("name", {}).get("value") for node in tree["nodes"]
+               if not node.get("ignored") and node.get("role", {}).get("value") == "button"}
+      assert names == {"Decrease quantity", "Increase quantity", "Cancel", "Save"}
+    finally:
+      await session.detach()
+    await page.evaluate("() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)))")
+    geometry = await page.evaluate("""() => ({
+      scrollY: window.scrollY,
+      regions: ["review-order-summary", "review-quantity-editor"].map(id => {
+        const {x, y, width, height} = document.querySelector('[data-testid="' + id + '"]').getBoundingClientRect();
+        return {x, y, width, height};
+      }),
+    })""")
+    with Image.open(io.BytesIO(await page.screenshot(animations="disabled"))) as screenshot:
+      pixels = screenshot.convert("RGB")
+    result = (source, await page.content(), await page.locator("body").aria_snapshot(), pixels, geometry)
+    if run_dir is not None:
+      await recorder.capture_page_state(page, FocusedStateSpec(
+        benchmark_state_id="CO-S005", focused_state_name="review-quantity-editor",
+        parent_focused_state_name="review", transition_text=f"activate {action['accessible_name']}",
+        transition_trigger=action, action_path=["complete checkout to review with two items", f"activate {action['accessible_name']}"],
+        key_validated_selectors=['[data-testid="review-quantity-editor"]'],
+      ))
+      recorder.write_run_artifacts()
+      edges = json.loads((run_dir / "transitions.json").read_text(encoding="utf-8"))
+      assert len(edges) == 1
+      assert (edges[0]["from"], edges[0]["to"]) == ("state_0000", "state_0001")
+      assert edges[0]["action"]["primary_trigger"] == action
+    increase = dialog.get_by_role("button", name="Increase quantity")
+    decrease = dialog.get_by_role("button", name="Decrease quantity")
+    await expect(decrease).to_be_disabled()
+    await increase.click()
+    await increase.click()
+    await expect(increase).to_be_disabled()
+    await expect(dialog.get_by_test_id("review-quantity-draft")).to_have_text("3")
+    await expect(dialog.get_by_role("heading", level=2)).to_have_text(heading)
+    await expect(dialog).to_have_accessible_name(heading)
+    await expect(page.get_by_test_id("cart-summary-total")).to_have_text("$55.00")
+    await dialog.get_by_role("button", name="Cancel").click()
+    await expect(dialog).to_have_count(0)
+    await expect(trigger).to_be_focused()
+    await expect(page.get_by_test_id("cart-summary-total")).to_have_text("$55.00")
+    await trigger.click()
+    await increase.click()
+    await page.keyboard.press("Escape")
+    await expect(dialog).to_have_count(0)
+    await expect(trigger).to_be_focused()
+    await trigger.click()
+    await expect(dialog.get_by_test_id("review-quantity-draft")).to_have_text("1")
+    await increase.click()
+    await dialog.get_by_role("button", name="Save").click()
+    await expect(dialog).to_have_count(0)
+    await expect(trigger).to_be_focused()
+    other_id = "prod-notebook-set" if product_id == "prod-desk-lamp" else "prod-desk-lamp"
+    await expect(page.get_by_test_id(f"review-order-quantity-value-{product_id}")).to_have_text("2")
+    await expect(page.get_by_test_id(f"review-order-quantity-value-{other_id}")).to_have_text("1")
+    await expect(page.get_by_test_id("review-order-line-total-prod-desk-lamp")).to_have_text(
+      "$64.00" if product_id == "prod-desk-lamp" else "$32.00")
+    await expect(page.get_by_test_id("review-order-line-total-prod-notebook-set")).to_have_text(
+      "$36.00" if product_id == "prod-notebook-set" else "$18.00")
+    await expect(page.get_by_test_id("cart-summary-total")).to_have_text(
+      "$87.00" if product_id == "prod-desk-lamp" else "$73.00")
+    await expect(page.get_by_test_id("review-payment-card")).to_have_text("Card ending in 4242")
+    await expect(page.get_by_test_id("review-shipping-full-name")).to_have_text("Jordan Lee")
+    await trigger.click()
+    await expect(dialog.get_by_test_id("review-quantity-draft")).to_have_text("2")
+    await expect(dialog.get_by_role("heading", level=2)).to_have_text(f"Edit {selected} quantity")
+    await decrease.click()
+    await dialog.get_by_role("button", name="Save").click()
+    await expect(page.get_by_test_id("cart-summary-total")).to_have_text("$55.00")
+    return result
+
+  def run(profile, selected, product_id, heading, run_dir=None):
+    return asyncio.run(_with_checkout_page(
+      lambda page: exercise(page, selected=selected, product_id=product_id,
+                            heading=heading, run_dir=run_dir), profile=profile))
+
+  clean = run(None, "Desk lamp", "prod-desk-lamp", "Edit Desk lamp quantity", tmp_path / "clean")
+  seeded = run("checkout-co-sem-141", "Desk lamp", "prod-desk-lamp",
+               "Edit Notebook set quantity", tmp_path / "seeded")
+  other = run(None, "Notebook set", "prod-notebook-set", "Edit Notebook set quantity")
+  seeded_other = run("checkout-co-sem-141", "Notebook set", "prod-notebook-set",
+                     "Edit Notebook set quantity")
+  assert clean[0] == seeded[0] == other[0] == seeded_other[0]
+  differences, _, errors = compare_dom(clean[1], seeded[1])
+  assert not errors
+  assert [difference.to_dict() for difference in differences] == [{
+    "path": "testid:review-quantity-editor-heading>#text[0]", "kind": "text",
+    "field": "value", "clean": "Edit Desk lamp quantity", "seeded": "Edit Notebook set quantity",
+  }]
+  assert seeded[2] == clean[2].replace(
+    'dialog "Edit Desk lamp quantity"', 'dialog "Edit Notebook set quantity"').replace(
+    'heading "Edit Desk lamp quantity"', 'heading "Edit Notebook set quantity"')
+  assert seeded[1:3] == other[1:3] == seeded_other[1:3]
+  assert seeded[4] == other[4] == seeded_other[4]
+  # Compare every rendered pixel in the editor and order region. Unrelated
+  # controls elsewhere can have minor browser rasterization differences.
+  for region in seeded[4]["regions"]:
+    x, y = region["x"], region["y"]
+    box = (max(0, int(x)), max(0, int(y)),
+           min(VIEWPORT["width"], int(x + region["width"] + 1)),
+           min(VIEWPORT["height"], int(y + region["height"] + 1)))
+    assert ImageChops.difference(seeded[3].crop(box), other[3].crop(box)).getbbox() is None
+    assert ImageChops.difference(other[3].crop(box), seeded_other[3].crop(box)).getbbox() is None

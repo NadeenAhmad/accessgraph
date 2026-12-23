@@ -818,6 +818,51 @@ p {
   white-space: nowrap;
 }
 
+.review-quantity-edit {
+  margin-left: 4px;
+  min-height: 32px;
+  padding: 4px 8px;
+}
+
+.review-quantity-dialog {
+  width: min(440px, calc(100% - 32px));
+  padding: 22px;
+  border: 1px solid #9ea9a5;
+  border-radius: 8px;
+  color: #1f2528;
+  background: #fff;
+}
+
+.review-quantity-dialog::backdrop {
+  background: rgba(31, 37, 40, 0.52);
+}
+
+.checkout-step-route:has(.review-quantity-dialog[open]) .route-layout button:hover {
+  filter: none;
+}
+
+.review-quantity-dialog h2 {
+  margin-bottom: 18px;
+  font-size: 1.35rem;
+}
+
+.review-quantity-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.review-quantity-dialog .quantity-controls {
+  width: max-content;
+}
+
+.review-quantity-dialog .dialog-actions {
+  gap: 8px;
+}
+
 .summary-lines {
   display: grid;
   gap: 6px;

@@ -328,6 +328,11 @@ export const CHECKOUT_SUBJECTS = Object.freeze({
     "review-order-summary",
     "Final order-item summary in review.",
   ),
+  reviewDeskLampQuantityHeading: subject(
+    "checkout.review.quantityEditor.deskLamp.heading",
+    "review-quantity-editor-heading",
+    "Heading of the Review quantity editor for Desk lamp in the two-product equal-quantity context.",
+  ),
   reviewOrderDeskLampQuantityCell: subject(
     "checkout.review.orderItems.deskLamp.quantityCell",
     "review-order-quantity-prod-desk-lamp",

@@ -936,6 +936,15 @@ IMPLEMENTED_DATASET_CASES = {
       }
     },
   },
+  "checkout-co-sem-141": {
+    "seed_ids": ["co-sem-141"],
+    "heading_effects": {
+      "headingTextOverrides": {
+        "checkout.review.quantityEditor.deskLamp.heading": "Edit Notebook set quantity",
+      },
+    },
+    "product_effects": {},
+  },
 }
 IMPLEMENTED_DATASET_PROFILE_IDS = list(IMPLEMENTED_DATASET_CASES)
 IMPLEMENTED_DATASET_SEED_IDS = [

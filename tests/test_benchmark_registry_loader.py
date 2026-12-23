@@ -25,7 +25,7 @@ EXPECTED_FAMILY_COUNTS = {
   "button-label-mismatch": 16,
   "error-message-mismatch": 13,
   "form-label-mismatch": 12,
-  "heading-not-descriptive": 14,
+  "heading-not-descriptive": 15,
   "image-alt-not-descriptive": 7,
   "landmark-purpose-mismatch": 13,
   "lang-mismatch": 10,
@@ -198,6 +198,7 @@ EXPECTED_VARIANT_IDS = [
   "co-sem-137",
   "co-sem-138",
   "co-sem-139",
+  "co-sem-141",
 ]
 
 EXPLICIT_CONFIGURATION_IDS = {
@@ -273,8 +274,8 @@ def test_registry_loader_returns_compatibility_shape():
   ]
   assert registry["schema_version"] == "benchmark-case-registry-v1"
   assert registry["benchmark_generation"] == "controlled-local-spas"
-  assert len(registry["variants"]) == 160
-  assert len(registry["seeded_configurations"]) == 159
+  assert len(registry["variants"]) == 161
+  assert len(registry["seeded_configurations"]) == 160
 
 
 def test_registry_manifest_stores_only_explicit_configuration_exceptions():
@@ -300,7 +301,7 @@ def test_registry_loader_preserves_variant_order_and_deterministic_configuration
   assert configuration_ids == _expected_configuration_ids()
   assert len(configuration_ids) == len(set(configuration_ids))
   assert configuration_ids[0] == "booking-bs-sem-112"
-  assert configuration_ids[-1] == "checkout-co-sem-139"
+  assert configuration_ids[-1] == "checkout-co-sem-141"
 
 
 def test_registry_loader_preserves_explicit_configuration_exceptions():
@@ -8072,8 +8073,8 @@ def test_registry_loader_is_independent_of_current_working_directory(tmp_path, m
 
   registry = load_benchmark_registry(REGISTRY)
 
-  assert len(registry["variants"]) == 160
-  assert len(registry["seeded_configurations"]) == 159
+  assert len(registry["variants"]) == 161
+  assert len(registry["seeded_configurations"]) == 160
 
 
 def test_registry_loader_rejects_family_candidate_type_mismatch(tmp_path):

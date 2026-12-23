@@ -60,6 +60,7 @@ import {
   getProductById,
   getProductQuantity,
   incrementProduct,
+  updateProductQuantity,
 } from "./state/cartStore.js";
 import { CHECKOUT_ROUTES, getRouteId, normalizeRoute } from "./utils/routes.js";
 
@@ -387,6 +388,11 @@ export default function App() {
     handleNavigate(CHECKOUT_ROUTES.products);
   }
 
+  function handleReviewQuantity(productId, quantity) {
+    setCartItems((currentItems) => updateProductQuantity(currentItems, productId, quantity));
+    setStatusMessage(`${getProductById(productId).name} quantity updated to ${quantity}.`);
+  }
+
   function handleContinueToAddress() {
     handleNavigate(CHECKOUT_ROUTES.address);
   }
@@ -489,6 +495,8 @@ export default function App() {
           <ReviewPage
             cartItems={cartItems}
             activeSeeds={activeSeeds}
+            headingEffects={headingEffects}
+            onUpdateQuantity={handleReviewQuantity}
             submittedAddress={submittedAddress}
             submittedPayment={submittedPayment}
             onReturnToAddress={handleContinueToAddress}

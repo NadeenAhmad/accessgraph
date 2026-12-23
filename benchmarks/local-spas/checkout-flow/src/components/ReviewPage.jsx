@@ -1,5 +1,11 @@
+import { useEffect, useRef, useState } from "react";
 import { CartSummary } from "./CartSummary.jsx";
 import { CheckoutProgress } from "./CheckoutProgress.jsx";
+import { MAX_QUANTITY } from "../data/fixtures.js";
+import {
+  CHECKOUT_HEADING_TARGETS,
+  getHeadingTextOverride,
+} from "../benchmark/effects/headingEffects.js";
 import {
   CHECKOUT_REVIEW_TABLE_TARGETS,
   getReviewTableHeaderAssociationOverride,
@@ -20,6 +26,8 @@ const REVIEW_ORDER_CELL_TARGETS_BY_PRODUCT_ID = Object.freeze({
 export function ReviewPage({
   cartItems,
   activeSeeds = [],
+  headingEffects,
+  onUpdateQuantity,
   submittedAddress,
   submittedPayment,
   onReturnToAddress,
@@ -27,6 +35,21 @@ export function ReviewPage({
 }) {
   const lineItems = getCartLineItems(cartItems);
   const reviewEffects = resolveReviewEffects(activeSeeds);
+  const [quantityEdit, setQuantityEdit] = useState(null);
+  const editingItem = lineItems.find((item) => item.id === quantityEdit?.productId);
+
+  function openQuantityEditor(item) {
+    const notebook = lineItems.find((line) => line.id === "prod-notebook-set");
+    const eligible = lineItems.length === 2
+      && item.id === "prod-desk-lamp"
+      && notebook?.quantity === item.quantity;
+    setQuantityEdit({
+      productId: item.id,
+      headingOverride: eligible
+        ? getHeadingTextOverride(headingEffects, CHECKOUT_HEADING_TARGETS.reviewDeskLampQuantityHeading)
+        : undefined,
+    });
+  }
 
   if (!submittedAddress) {
     return (
@@ -198,6 +221,7 @@ export function ReviewPage({
                     item={item}
                     key={item.id}
                     reviewEffects={reviewEffects}
+                    onEdit={() => openQuantityEditor(item)}
                   />
                 ))}
               </tbody>
@@ -216,11 +240,81 @@ export function ReviewPage({
           </button>
         </aside>
       </div>
+      {editingItem ? (
+        <QuantityEditor
+          item={editingItem}
+          headingOverride={quantityEdit.headingOverride}
+          onCancel={() => setQuantityEdit(null)}
+          onSave={(quantity) => {
+            onUpdateQuantity(editingItem.id, quantity);
+            setQuantityEdit(null);
+          }}
+        />
+      ) : null}
     </ReviewContent>
   );
 }
 
-function ReviewOrderRow({ item, reviewEffects }) {
+function QuantityEditor({ item, headingOverride, onCancel, onSave }) {
+  const [quantity, setQuantity] = useState(item.quantity);
+  const dialogRef = useRef(null);
+  const cancelRef = useRef(null);
+
+  useEffect(() => {
+    const dialog = dialogRef.current;
+    dialog.showModal();
+    cancelRef.current.focus();
+    return () => {
+      if (dialog.open) dialog.close();
+    };
+  }, []);
+
+  function close(callback) {
+    dialogRef.current.close();
+    callback();
+  }
+
+  return (
+    <dialog
+      ref={dialogRef}
+      className="review-quantity-dialog"
+      data-testid="review-quantity-editor"
+      aria-labelledby="review-quantity-editor-heading"
+      onCancel={(event) => {
+        event.preventDefault();
+        close(onCancel);
+      }}
+    >
+      <h2 id="review-quantity-editor-heading" data-testid="review-quantity-editor-heading">
+        {headingOverride ?? `Edit ${item.name} quantity`}
+      </h2>
+      <div className="review-quantity-row">
+        <span id="review-quantity-editor-label">Quantity</span>
+        <div className="quantity-controls" role="group" aria-labelledby="review-quantity-editor-label">
+          <button type="button" className="quantity-button" aria-label="Decrease quantity"
+            disabled={quantity <= 1} onClick={() => setQuantity((value) => Math.max(1, value - 1))}>
+            -
+          </button>
+          <output className="quantity-output" aria-label="Quantity" data-testid="review-quantity-draft">
+            {quantity}
+          </output>
+          <button type="button" className="quantity-button" aria-label="Increase quantity"
+            disabled={quantity >= MAX_QUANTITY} onClick={() => setQuantity((value) => Math.min(MAX_QUANTITY, value + 1))}>
+            +
+          </button>
+        </div>
+      </div>
+      <div className="dialog-actions">
+        <button ref={cancelRef} type="button" className="secondary-action" onClick={() => close(onCancel)}>Cancel</button>
+        <button type="button" className="primary-action" onClick={() => close(() => onSave(quantity))}>
+          Save
+        </button>
+      </div>
+    </dialog>
+  );
+}
+
+function ReviewOrderRow({ item, reviewEffects, onEdit }) {
   const rowHeaderId = `review-item-header-${item.id}`;
   const cellTargets = REVIEW_ORDER_CELL_TARGETS_BY_PRODUCT_ID[item.id] ?? {};
   const quantityHeaders = getEffectiveReviewCellHeaders(
@@ -260,7 +354,16 @@ function ReviewOrderRow({ item, reviewEffects }) {
         headers={quantityHeaders}
         data-testid={`review-order-quantity-${item.id}`}
       >
-        {item.quantity}
+        <span data-testid={`review-order-quantity-value-${item.id}`}>{item.quantity}</span>{" "}
+        <button
+          type="button"
+          className="secondary-action review-quantity-edit"
+          data-testid={`review-edit-quantity-${item.id}`}
+          aria-label={`Edit ${item.name} quantity`}
+          onClick={onEdit}
+        >
+          Edit
+        </button>
       </td>
       <td
         className="review-order-number"
