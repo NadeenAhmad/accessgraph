@@ -9,7 +9,7 @@ from PIL import Image, ImageChops
 from playwright.async_api import expect
 
 from .helpers import (  # noqa: F401
-  CLEAN, REPO_ROOT, course_browser, course_spa, fill_enrollment,
+  CLEAN, REPO_ROOT, capture_transition, course_browser, course_spa, fill_enrollment,
   open_course_portal_run, registry_variant, resolve_profile, run_async,
 )
 
@@ -74,6 +74,34 @@ async def _expect_confirmation(page, title):
   await expect(page.get_by_test_id("enroll-status")).to_have_count(0)
   await expect(page).to_have_title("Enroll | Halden Academy")
   assert urlsplit(page.url).path == "/enroll"
+
+
+def test_cp_sem_074_acquire_pair(course_spa, course_browser, tmp_path):
+  """Produce ordinary D1 clean/seeded runs with the contextual submit action."""
+  _, browser = course_browser
+
+  async def acquire():
+    for label, profile, title in (("clean", CLEAN, VISUAL), ("seeded", PROFILE, DATA)):
+      async with open_course_portal_run(
+        browser, base_url=course_spa.base_url, profile=profile, target_state="enroll",
+      ) as run:
+        page = run.page
+        await _reach_course_choice(page)
+        await page.get_by_role("radio", name=VISUAL, exact=True).check()
+        await expect(page.get_by_test_id("enroll-confirm")).to_have_accessible_name(f"Enroll in {VISUAL}")
+
+        async def settled():
+          await _expect_confirmation(page, title)
+
+        await capture_transition(
+          page, tmp_path / CASE / label,
+          source_name="enroll-course-choice-visual-design",
+          source_selectors=['#choose-visual-design:checked', '[data-testid="enroll-confirm"]'],
+          trigger_testid="enroll-confirm", action_text=f"activate Enroll in {VISUAL}",
+          destination_name="enroll-confirmation", wait_for=settled,
+        )
+
+  run_async(course_browser, acquire())
 
 
 def test_contextual_submit_and_backward_dependency(course_spa, course_browser):

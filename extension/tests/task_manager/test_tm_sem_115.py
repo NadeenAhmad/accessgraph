@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import csv
 import io
+import json
 from urllib.parse import urlsplit
 
 import pytest
@@ -11,6 +12,7 @@ from playwright.async_api import expect
 from extension.scripts.task_manager.runner import (
   STATE_DEFINITIONS,
   TASK_MANAGER_TM_SEM_115_PROFILE,
+  capture_task_manager_transition,
   open_task_manager_run,
 )
 from extension.tests.task_manager.helpers import (
@@ -70,6 +72,34 @@ async def _inspect_dialog(page, heading: str, *, confirm_label: str = "Delete") 
   await expect(dialog.get_by_role("button", name="Cancel")).to_be_focused()
   await expect(dialog.get_by_role("button", name=confirm_label)).to_have_count(1)
   assert await dialog.locator("input, select, textarea").count() == 0
+
+
+def test_tm_sem_115_acquire_pair(task_manager_spa, task_manager_browser, tmp_path) -> None:
+  """Produce ordinary D1 clean/seeded runs with the actual incoming Delete action."""
+  _, browser = task_manager_browser
+
+  async def acquire():
+    for label, profile, heading in (
+      ("clean", CLEAN, f"Delete {REVIEW}?"),
+      ("seeded", PROFILE, f"Delete {OUTLINE}?"),
+    ):
+      run_dir = tmp_path / CASE / label
+      async with open_task_manager_run(
+        browser, base_url=task_manager_spa.base_url, profile=profile, target_state="all",
+      ) as run:
+        await capture_task_manager_transition(
+          run, run_dir, destination_state="delete-review-dialog-all",
+        )
+      # The runner checks focus before capture; verify the recorded state rather than
+      # requiring the browser to retain focus after screenshot/evidence extraction.
+      state = run_dir / "states/state_0001"
+      metadata = json.loads((state / "metadata.json").read_text(encoding="utf-8"))
+      assert metadata["focused_acquisition"]["active_test_id"] == "delete-task-dialog-cancel"
+      ax = json.loads((state / "aria_snapshot.json").read_text(encoding="utf-8"))["raw"]
+      assert f'- dialog "{heading}":' in ax
+      assert f'- heading "{heading}" [level=2]' in ax
+
+  run_async(task_manager_browser, acquire())
 
 
 @pytest.mark.parametrize("view", ["all", "active"])
