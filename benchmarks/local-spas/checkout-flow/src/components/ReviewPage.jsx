@@ -107,6 +107,13 @@ export function ReviewPage({
 
   const ReviewContent = reviewEffects.reviewContentElement ?? "div";
   const deliveryInstructions = submittedAddress.deliveryInstructions?.trim();
+  const cardBrand = submittedPayment.cardBrand;
+  const paymentHeading = cardBrand
+    ? `Payment method: ${cardBrand}`
+    : "Payment method";
+  const paymentHeadingOverride = cardBrand === "Visa"
+    ? getHeadingTextOverride(headingEffects, CHECKOUT_HEADING_TARGETS.reviewVisaPaymentHeading)
+    : undefined;
 
   return (
     <ReviewContent
@@ -167,7 +174,9 @@ export function ReviewPage({
             data-testid="review-payment-summary"
           >
             <div className="section-heading">
-              <h2 id="review-payment-heading">Payment method</h2>
+              <h2 id="review-payment-heading" data-testid="review-payment-heading">
+                {paymentHeadingOverride ?? paymentHeading}
+              </h2>
               <p>Card information is shown as a short review summary.</p>
             </div>
             <dl className="summary-dl">

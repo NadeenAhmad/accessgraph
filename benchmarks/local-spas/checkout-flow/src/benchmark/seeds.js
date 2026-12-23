@@ -110,6 +110,7 @@ export const CHECKOUT_BENCHMARK_SEEDS = Object.freeze({
   shippingInformationBodySpanishLocalLangEnglish: "co-sem-138",
   walkthroughCaptionsCartDestination: "co-sem-139",
   reviewDeskLampQuantityHeadingNotebookSet: "co-sem-141",
+  reviewVisaPaymentHeadingMastercard: "co-sem-142",
 });
 
 export const CHECKOUT_BENCHMARK_SEED_IDS = Object.freeze(

@@ -318,6 +318,11 @@ export const CHECKOUT_SUBJECTS = Object.freeze({
     "review-payment-summary",
     "Submitted payment summary in review.",
   ),
+  reviewVisaPaymentHeading: subject(
+    "checkout.review.paymentMethod.visaHeading",
+    "review-payment-heading",
+    "Review payment section heading for a submitted Visa card.",
+  ),
   reviewContent: subject(
     "checkout.review.content",
     "checkout-review-content",

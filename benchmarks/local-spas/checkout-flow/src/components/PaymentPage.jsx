@@ -12,6 +12,7 @@ import {
 } from "../benchmark/effects/headingEffects.js";
 import { CartSummary } from "./CartSummary.jsx";
 import { CheckoutProgress } from "./CheckoutProgress.jsx";
+import { getSubmittedPayment } from "../state/paymentSummary.js";
 
 export const PAYMENT_FIELDS = [
   {
@@ -276,15 +277,4 @@ function getPaymentValidationStatus(errors) {
   return messages.every((message) => message.endsWith(" is required."))
     ? REQUIRED_PAYMENT_STATUS
     : INVALID_PAYMENT_STATUS;
-}
-
-function getSubmittedPayment(values) {
-  const cardNumber = values.cardNumber.replace(/\D/g, "");
-  const cardLastFour = cardNumber.slice(-4);
-
-  return {
-    cardholder: values.cardholder.trim(),
-    cardLastFour,
-    expiry: values.expiry.trim(),
-  };
 }
