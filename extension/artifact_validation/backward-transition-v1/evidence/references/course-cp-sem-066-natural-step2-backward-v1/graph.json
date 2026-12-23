@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:61987/enroll",
+      "route": "/enroll",
+      "title": "Enroll | Halden Academy",
+      "html_hash": "acefdc68147e7d35a917b195749a608b2456a535f9ebf75ea4b9ff3c57adeca2",
+      "dom_identity_hash": "d39a405aed44c95a33609090035f0cc73d25997c78a974d38a28f24e2f5e854d",
+      "stable_state_key": "78fc6e04989834a957d7492995c341b7f90a195b4b3fcbb0d9041ac33e33b560",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S010",
+      "focused_state_name": "enroll-natural-step1"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:61987/enroll",
+      "route": "/enroll",
+      "title": "Enroll | Halden Academy",
+      "html_hash": "6214c98f3d64c5f15f3893454abfc63d4194e8ec3c080c94e6aad1d417ae8caa",
+      "dom_identity_hash": "430027adf60eae540554b709d87ed4956f09a441ad02611ff2d9e928ec424f0b",
+      "stable_state_key": "53c62aa506ab24ef5f345dc9574acaff266377bc3ceee556164da766cebc2a73",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Save and continue",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"enroll-submit\"]",
+          "data_testid": "enroll-submit",
+          "dom_path": "main#main-content>div>form>button",
+          "text": "Save and continue",
+          "accessible_name": "Save and continue",
+          "button_type": "submit",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S010",
+      "focused_state_name": "enroll-natural-step2"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Save and continue",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"enroll-submit\"]",
+          "data_testid": "enroll-submit",
+          "dom_path": "main#main-content>div>form>button",
+          "text": "Save and continue",
+          "accessible_name": "Save and continue",
+          "button_type": "submit",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "clean-reference-course-cp-sem-066-natural-step2-backward-v1",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

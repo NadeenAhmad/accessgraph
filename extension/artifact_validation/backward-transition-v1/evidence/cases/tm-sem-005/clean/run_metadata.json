@@ -1,0 +1,32 @@
+{
+  "schema_version": "1",
+  "generated_at_utc": "2026-12-22T22:05:37.352030+00:00",
+  "run_id": "clean",
+  "run_dir": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1\\cases\\tm-sem-005\\clean",
+  "generator": "focused_scripted_state_normalizer",
+  "acquisition_method": "focused_scripted",
+  "app_name": "task-manager",
+  "benchmark_name": "Task Manager Phase A clean acquisition",
+  "source_script": "extension/scripts/task_manager/capture_clean.py",
+  "source_assertion_run_dir": null,
+  "ordinary_crawler_policy_changed": false,
+  "semantic_judgments_included": false,
+  "state_count": 2,
+  "transition_count": 1,
+  "states": [
+    {
+      "state_id": "state_0000",
+      "benchmark_state_id": "TM-S11",
+      "focused_state_name": "tm_s11_delete_confirmation_open",
+      "route": "/tasks/completed",
+      "parent_state_id": null
+    },
+    {
+      "state_id": "state_0001",
+      "benchmark_state_id": "TM-S13",
+      "focused_state_name": "tm_s13_completed_empty_after_delete",
+      "route": "/tasks/completed",
+      "parent_state_id": "state_0000"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": "1",
+  "generated_at_utc": "2026-12-22T22:06:20.051715+00:00",
+  "run_id": "seeded",
+  "run_dir": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1\\cases\\cp-sem-074\\seeded",
+  "generator": "focused_scripted_state_normalizer",
+  "acquisition_method": "focused_scripted",
+  "app_name": "course-portal",
+  "benchmark_name": "course-portal-seeded",
+  "source_script": "extension/tests/course_portal",
+  "source_assertion_run_dir": null,
+  "ordinary_crawler_policy_changed": false,
+  "semantic_judgments_included": false,
+  "state_count": 2,
+  "transition_count": 1,
+  "states": [
+    {
+      "state_id": "state_0000",
+      "benchmark_state_id": "CP-S010",
+      "focused_state_name": "enroll-course-choice-visual-design",
+      "route": "/enroll",
+      "parent_state_id": null
+    },
+    {
+      "state_id": "state_0001",
+      "benchmark_state_id": "CP-S010",
+      "focused_state_name": "enroll-confirmation",
+      "route": "/enroll",
+      "parent_state_id": "state_0000"
+    }
+  ]
+}

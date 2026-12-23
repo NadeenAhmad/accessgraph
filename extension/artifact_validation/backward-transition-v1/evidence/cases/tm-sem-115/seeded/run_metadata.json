@@ -1,0 +1,32 @@
+{
+  "schema_version": "1",
+  "generated_at_utc": "2026-12-22T22:06:03.701781+00:00",
+  "run_id": "seeded",
+  "run_dir": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1\\cases\\tm-sem-115\\seeded",
+  "generator": "focused_scripted_state_normalizer",
+  "acquisition_method": "focused_scripted",
+  "app_name": "task-manager",
+  "benchmark_name": "Task Manager focused acquisition",
+  "source_script": "extension/scripts/task_manager/runner.py",
+  "source_assertion_run_dir": null,
+  "ordinary_crawler_policy_changed": false,
+  "semantic_judgments_included": false,
+  "state_count": 2,
+  "transition_count": 1,
+  "states": [
+    {
+      "state_id": "state_0000",
+      "benchmark_state_id": "TM-S0",
+      "focused_state_name": "tm_s0_all_tasks",
+      "route": "/tasks",
+      "parent_state_id": null
+    },
+    {
+      "state_id": "state_0001",
+      "benchmark_state_id": "TM-S16",
+      "focused_state_name": "tm_s16_delete_review_dialog_all",
+      "route": "/tasks",
+      "parent_state_id": "state_0000"
+    }
+  ]
+}

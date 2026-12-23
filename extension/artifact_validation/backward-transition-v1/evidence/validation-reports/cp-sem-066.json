@@ -1,0 +1,552 @@
+{
+  "case_id": "cp-sem-066",
+  "application": "course-portal",
+  "profile": "course-portal-cp-sem-066",
+  "mutation_targets": [
+    "enroll-submit"
+  ],
+  "approved_effects": [
+    {
+      "seed_id": "cp-sem-066",
+      "subject_id": "course.enroll.saveAndContinue",
+      "property": "advances",
+      "value": false
+    }
+  ],
+  "provenance": {
+    "status": "PASS",
+    "errors": [],
+    "profile": "course-portal-cp-sem-066",
+    "seeds": [
+      "cp-sem-066"
+    ],
+    "effects": [
+      {
+        "property": "advances",
+        "seed_id": "cp-sem-066",
+        "subject_id": "course.enroll.saveAndContinue",
+        "value": false
+      }
+    ],
+    "targets": [
+      "enroll-submit"
+    ],
+    "target_coverage_required": false
+  },
+  "capture_identity": {
+    "status": "NOT_APPLICABLE",
+    "reason": "application does not publish Task Manager acquisition metadata"
+  },
+  "target_coverage": {
+    "status": "PASS",
+    "reason": "singular-target compatibility; plural target accounting is not required",
+    "accounted_targets": [],
+    "missing_targets": []
+  },
+  "states_compared": [
+    {
+      "label": "source",
+      "clean_state": "source",
+      "seeded_state": "source",
+      "route": "/enroll",
+      "canonical_state": "CP-S010",
+      "dom": {
+        "status": "PASS",
+        "actual_differences": [],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": []
+      },
+      "ax": {
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      },
+      "artifact_paths": {
+        "clean": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-066\\clean\\states\\state_0000",
+        "seeded": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-066\\seeded\\states\\state_0000",
+        "clean_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-066\\clean\\states\\state_0000\\dom.html",
+        "seeded_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-066\\seeded\\states\\state_0000\\dom.html",
+        "clean_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-066\\clean\\states\\state_0000\\aria_snapshot.json",
+        "seeded_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-066\\seeded\\states\\state_0000\\aria_snapshot.json"
+      }
+    }
+  ],
+  "dom_isolation_result": {
+    "status": "PASS",
+    "states": [
+      {
+        "label": "source",
+        "status": "PASS",
+        "actual_differences": [],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": []
+      }
+    ]
+  },
+  "ax_isolation_result": {
+    "status": "PASS",
+    "states": [
+      {
+        "label": "source",
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      }
+    ]
+  },
+  "transition": {
+    "status": "PASS",
+    "clean": {
+      "status": "PASS",
+      "errors": [],
+      "source": "state_0000",
+      "destination": "state_0001",
+      "route": "/enroll",
+      "canonical_state": "CP-S010",
+      "url": "http://127.0.0.1:60397/enroll",
+      "trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"enroll-submit\"]",
+        "data_testid": "enroll-submit",
+        "dom_path": "main#main-content>div>form>button",
+        "text": "Save and continue",
+        "accessible_name": "Save and continue",
+        "button_type": "submit",
+        "tag_name": "button"
+      },
+      "graph": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-066\\clean\\graph.json"
+    },
+    "seeded": {
+      "status": "PASS",
+      "errors": [],
+      "source": "state_0000",
+      "destination": "state_0001",
+      "route": "/enroll",
+      "canonical_state": "CP-S010",
+      "url": "http://127.0.0.1:60397/enroll",
+      "trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"enroll-submit\"]",
+        "data_testid": "enroll-submit",
+        "dom_path": "main#main-content>div>form>button",
+        "text": "Save and continue",
+        "accessible_name": "Save and continue",
+        "button_type": "submit",
+        "tag_name": "button"
+      },
+      "graph": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-066\\seeded\\graph.json"
+    }
+  },
+  "destination_isolation": {
+    "status": "PASS",
+    "equality_status": "PASS",
+    "reason": "destinations differ; outcomes use approved invariants and complete DOM/AX isolation uses independent clean references",
+    "clean": {
+      "status": "PASS",
+      "errors": [],
+      "state_id": "state_0001",
+      "dom_facts": [
+        {
+          "path": "testid:enroll-status>#text[0]",
+          "field": "text",
+          "value": "Details saved."
+        },
+        {
+          "path": "id:enroll-step-heading>#text[0]",
+          "field": "text",
+          "value": "Step 2 of 2: Course choice"
+        },
+        {
+          "path": "testid:enroll-confirm>#text[0]",
+          "field": "text",
+          "value": "Enroll"
+        },
+        {
+          "path": "id:choose-data-analysis",
+          "field": "attribute:checked",
+          "value": null
+        },
+        {
+          "path": "id:choose-visual-design",
+          "field": "attribute:checked",
+          "value": null
+        },
+        {
+          "path": "id:choose-statistics",
+          "field": "attribute:checked",
+          "value": null
+        },
+        {
+          "path": "id:choose-spanish",
+          "field": "attribute:checked",
+          "value": null
+        }
+      ],
+      "ax_fragments": [
+        {
+          "fragment": "  - status: Details saved.",
+          "occurrences": 1
+        },
+        {
+          "fragment": "  - 'heading \"Step 2 of 2: Course choice\" [level=2]'",
+          "occurrences": 1
+        },
+        {
+          "fragment": "  - form \"Course choice\":",
+          "occurrences": 1
+        },
+        {
+          "fragment": "    - button \"Enroll\"",
+          "occurrences": 1
+        }
+      ],
+      "artifact_paths": {
+        "dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-066\\clean\\states\\state_0001\\dom.html",
+        "ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-066\\clean\\states\\state_0001\\aria_snapshot.json"
+      }
+    },
+    "seeded": {
+      "status": "PASS",
+      "errors": [],
+      "state_id": "state_0001",
+      "dom_facts": [
+        {
+          "path": "testid:enroll-status>#text[0]",
+          "field": "text",
+          "value": "Details saved."
+        },
+        {
+          "path": "id:enroll-step-heading>#text[0]",
+          "field": "text",
+          "value": "Step 1 of 2: Your details"
+        },
+        {
+          "path": "testid:enroll-form",
+          "field": "exists",
+          "value": true
+        }
+      ],
+      "ax_fragments": [
+        {
+          "fragment": "  - status: Details saved.",
+          "occurrences": 1
+        },
+        {
+          "fragment": "  - 'heading \"Step 1 of 2: Your details\" [level=2]'",
+          "occurrences": 1
+        },
+        {
+          "fragment": "  - form \"Enrollment details\":",
+          "occurrences": 1
+        }
+      ],
+      "artifact_paths": {
+        "dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-066\\seeded\\states\\state_0001\\dom.html",
+        "ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-066\\seeded\\states\\state_0001\\aria_snapshot.json"
+      }
+    },
+    "reference_comparison": {
+      "status": "PASS",
+      "clean": {
+        "status": "PASS",
+        "errors": [],
+        "reference_run": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-natural-step2-backward-v1",
+        "reference_state": "enroll-natural-step2",
+        "observed_state": "result",
+        "dom": {
+          "status": "PASS",
+          "actual_differences": [],
+          "unexpected_differences": [],
+          "missing_expected_differences": [],
+          "accounted_targets": []
+        },
+        "ax": {
+          "status": "PASS",
+          "replacements": [],
+          "snapshots_equal": true
+        },
+        "artifact_paths": {
+          "clean": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-natural-step2-backward-v1\\states\\state_0001",
+          "seeded": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-066\\clean\\states\\state_0001",
+          "clean_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-natural-step2-backward-v1\\states\\state_0001\\dom.html",
+          "seeded_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-066\\clean\\states\\state_0001\\dom.html",
+          "clean_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-natural-step2-backward-v1\\states\\state_0001\\aria_snapshot.json",
+          "seeded_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-066\\clean\\states\\state_0001\\aria_snapshot.json"
+        }
+      },
+      "seeded": {
+        "status": "PASS",
+        "errors": [],
+        "reference_run": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-initialized-step1-saved-backward-v1",
+        "reference_state": "enroll-initialized-saved-details",
+        "observed_state": "result",
+        "dom": {
+          "status": "PASS",
+          "actual_differences": [],
+          "unexpected_differences": [],
+          "missing_expected_differences": [],
+          "accounted_targets": []
+        },
+        "ax": {
+          "status": "PASS",
+          "replacements": [],
+          "snapshots_equal": true
+        },
+        "artifact_paths": {
+          "clean": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-initialized-step1-saved-backward-v1\\states\\state_0001",
+          "seeded": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-066\\seeded\\states\\state_0001",
+          "clean_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-initialized-step1-saved-backward-v1\\states\\state_0001\\dom.html",
+          "seeded_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-066\\seeded\\states\\state_0001\\dom.html",
+          "clean_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-initialized-step1-saved-backward-v1\\states\\state_0001\\aria_snapshot.json",
+          "seeded_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-066\\seeded\\states\\state_0001\\aria_snapshot.json"
+        }
+      }
+    }
+  },
+  "overall_status": "PASS",
+  "unexpected_differences": [],
+  "missing_evidence": [],
+  "status_counts": {
+    "PASS": 7,
+    "FAIL": 0,
+    "INSUFFICIENT_EVIDENCE": 0,
+    "NOT_APPLICABLE": 1
+  },
+  "clean_run": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-066\\clean",
+  "seeded_run": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-066\\seeded",
+  "batch_status": "PASS",
+  "graph_reference": null,
+  "destination_graph_references": {
+    "clean": {
+      "reference_id": "course-cp-sem-066-natural-step2-backward-v1",
+      "run": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-natural-step2-backward-v1",
+      "destination_state": "enroll-natural-step2",
+      "status": "PASS",
+      "source_identity": {
+        "status": "PASS",
+        "errors": [],
+        "state_id": "state_0000",
+        "route": "/enroll",
+        "canonical_state": "CP-S010"
+      },
+      "source_invariant": {
+        "status": "PASS",
+        "errors": [],
+        "state_id": "state_0000",
+        "dom_facts": [
+          {
+            "path": "testid:enroll-form",
+            "field": "exists",
+            "value": true
+          }
+        ],
+        "ax_fragments": [
+          {
+            "fragment": "  - 'heading \"Step 1 of 2: Your details\" [level=2]'",
+            "occurrences": 1
+          },
+          {
+            "fragment": "  - form \"Enrollment details\":",
+            "occurrences": 1
+          }
+        ],
+        "artifact_paths": {
+          "dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-natural-step2-backward-v1\\states\\state_0000\\dom.html",
+          "ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-natural-step2-backward-v1\\states\\state_0000\\aria_snapshot.json"
+        }
+      },
+      "transition": {
+        "status": "PASS",
+        "errors": [],
+        "source": "state_0000",
+        "destination": "state_0001",
+        "route": "/enroll",
+        "canonical_state": "CP-S010",
+        "url": "http://127.0.0.1:61987/enroll",
+        "trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"enroll-submit\"]",
+          "data_testid": "enroll-submit",
+          "dom_path": "main#main-content>div>form>button",
+          "text": "Save and continue",
+          "accessible_name": "Save and continue",
+          "button_type": "submit",
+          "tag_name": "button"
+        },
+        "graph": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-natural-step2-backward-v1\\graph.json"
+      },
+      "invariant": {
+        "status": "PASS",
+        "errors": [],
+        "state_id": "state_0001",
+        "dom_facts": [
+          {
+            "path": "testid:enroll-status>#text[0]",
+            "field": "text",
+            "value": "Details saved."
+          },
+          {
+            "path": "id:enroll-step-heading>#text[0]",
+            "field": "text",
+            "value": "Step 2 of 2: Course choice"
+          },
+          {
+            "path": "testid:enroll-confirm>#text[0]",
+            "field": "text",
+            "value": "Enroll"
+          },
+          {
+            "path": "id:choose-data-analysis",
+            "field": "attribute:checked",
+            "value": null
+          },
+          {
+            "path": "id:choose-visual-design",
+            "field": "attribute:checked",
+            "value": null
+          },
+          {
+            "path": "id:choose-statistics",
+            "field": "attribute:checked",
+            "value": null
+          },
+          {
+            "path": "id:choose-spanish",
+            "field": "attribute:checked",
+            "value": null
+          }
+        ],
+        "ax_fragments": [
+          {
+            "fragment": "  - status: Details saved.",
+            "occurrences": 1
+          },
+          {
+            "fragment": "  - 'heading \"Step 2 of 2: Course choice\" [level=2]'",
+            "occurrences": 1
+          },
+          {
+            "fragment": "  - form \"Course choice\":",
+            "occurrences": 1
+          },
+          {
+            "fragment": "    - button \"Enroll\"",
+            "occurrences": 1
+          }
+        ],
+        "artifact_paths": {
+          "dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-natural-step2-backward-v1\\states\\state_0001\\dom.html",
+          "ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-natural-step2-backward-v1\\states\\state_0001\\aria_snapshot.json"
+        }
+      },
+      "provenance": {
+        "status": "PASS",
+        "errors": [],
+        "capture": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-natural-step2-backward-v1\\reference_capture.json",
+        "run_metadata": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-natural-step2-backward-v1\\run_metadata.json"
+      }
+    },
+    "seeded": {
+      "reference_id": "course-cp-sem-066-initialized-step1-saved-backward-v1",
+      "run": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-initialized-step1-saved-backward-v1",
+      "destination_state": "enroll-initialized-saved-details",
+      "status": "PASS",
+      "source_identity": {
+        "status": "PASS",
+        "errors": [],
+        "state_id": "state_0000",
+        "route": "/catalog",
+        "canonical_state": "CP-S001"
+      },
+      "source_invariant": {
+        "status": "PASS",
+        "errors": [],
+        "state_id": "state_0000",
+        "dom_facts": [
+          {
+            "path": "testid:route-catalog",
+            "field": "exists",
+            "value": true
+          }
+        ],
+        "ax_fragments": [
+          {
+            "fragment": "  - heading \"Course catalogue\" [level=1]",
+            "occurrences": 1
+          }
+        ],
+        "artifact_paths": {
+          "dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-initialized-step1-saved-backward-v1\\states\\state_0000\\dom.html",
+          "ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-initialized-step1-saved-backward-v1\\states\\state_0000\\aria_snapshot.json"
+        }
+      },
+      "transition": {
+        "status": "PASS",
+        "errors": [],
+        "source": "state_0000",
+        "destination": "state_0001",
+        "route": "/enroll",
+        "canonical_state": "CP-S010",
+        "url": "http://127.0.0.1:61987/enroll",
+        "trigger": {
+          "type": "click",
+          "selector": "nav[aria-label=\"Main\"] a[href=\"/enroll\"]",
+          "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(4)>a",
+          "href": "/enroll",
+          "text": "Enroll",
+          "accessible_name": "Enroll",
+          "tag_name": "a"
+        },
+        "graph": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-initialized-step1-saved-backward-v1\\graph.json"
+      },
+      "invariant": {
+        "status": "PASS",
+        "errors": [],
+        "state_id": "state_0001",
+        "dom_facts": [
+          {
+            "path": "testid:enroll-status>#text[0]",
+            "field": "text",
+            "value": "Details saved."
+          },
+          {
+            "path": "id:enroll-step-heading>#text[0]",
+            "field": "text",
+            "value": "Step 1 of 2: Your details"
+          },
+          {
+            "path": "testid:enroll-form",
+            "field": "exists",
+            "value": true
+          }
+        ],
+        "ax_fragments": [
+          {
+            "fragment": "  - status: Details saved.",
+            "occurrences": 1
+          },
+          {
+            "fragment": "  - 'heading \"Step 1 of 2: Your details\" [level=2]'",
+            "occurrences": 1
+          },
+          {
+            "fragment": "  - form \"Enrollment details\":",
+            "occurrences": 1
+          }
+        ],
+        "artifact_paths": {
+          "dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-initialized-step1-saved-backward-v1\\states\\state_0001\\dom.html",
+          "ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-initialized-step1-saved-backward-v1\\states\\state_0001\\aria_snapshot.json"
+        }
+      },
+      "provenance": {
+        "status": "PASS",
+        "errors": [],
+        "capture": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-initialized-step1-saved-backward-v1\\reference_capture.json",
+        "run_metadata": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\references\\course-cp-sem-066-initialized-step1-saved-backward-v1\\run_metadata.json"
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "state_id": "state_0000",
+  "url": "http://127.0.0.1:61987/enroll",
+  "depth": 0,
+  "parent_state": null,
+  "action_from_parent": null,
+  "route": "/enroll",
+  "title": "Enroll | Halden Academy",
+  "html_hash": "acefdc68147e7d35a917b195749a608b2456a535f9ebf75ea4b9ff3c57adeca2",
+  "dom_identity_hash": "d39a405aed44c95a33609090035f0cc73d25997c78a974d38a28f24e2f5e854d",
+  "html": "dom.html",
+  "screenshot": "screenshot.png",
+  "screenshot_mode": "full_page",
+  "aria_snapshot": {
+    "status": "ok",
+    "path": "aria_snapshot.json"
+  },
+  "accessibility_context": "accessibility_context.json",
+  "screenshot_tiles": [],
+  "coordinate_space": {
+    "schema_version": "coordinate_space_v1",
+    "bounding_boxes": {
+      "units": "css_pixels",
+      "origin": "viewport",
+      "source": "Element.getBoundingClientRect",
+      "captured_with": "accessibility_context"
+    },
+    "screenshot": {
+      "units": "image_pixels",
+      "mode": "full_page",
+      "image": {
+        "status": "ok",
+        "width": 1280,
+        "height": 908,
+        "mode": "RGB"
+      }
+    },
+    "screenshot_capture": {
+      "viewport": {
+        "width": 1280,
+        "height": 900,
+        "client_width": 1280,
+        "client_height": 900
+      },
+      "device_pixel_ratio": 1,
+      "scroll_offset": {
+        "x": 0,
+        "y": 0
+      },
+      "document": {
+        "scroll_width": 1280,
+        "scroll_height": 908
+      },
+      "captured_at_utc": "2026-12-22T22:06:21.551923Z",
+      "status": "ok"
+    },
+    "evidence_capture": {
+      "viewport": {
+        "width": 1280,
+        "height": 900,
+        "client_width": 1280,
+        "client_height": 900
+      },
+      "device_pixel_ratio": 1,
+      "scroll_offset": {
+        "x": 0,
+        "y": 0
+      },
+      "document": {
+        "scroll_width": 1280,
+        "scroll_height": 908
+      },
+      "captured_at_utc": "2026-12-22T22:06:22.158730Z",
+      "status": "ok"
+    },
+    "capture_order": [
+      "dom_snapshot",
+      "screenshot_coordinate_metrics",
+      "primary_screenshot",
+      "tile_screenshots",
+      "aria_snapshot",
+      "accessibility_context",
+      "evidence_coordinate_metrics"
+    ],
+    "transform_note": "Bounding boxes use viewport-relative CSS pixels. Full-page screenshot coordinates require scroll-offset and image-scale handling; viewport screenshots require image-to-viewport scaling.",
+    "warnings": []
+  },
+  "focused_acquisition": {
+    "schema_version": "1",
+    "method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "clean-reference-course-cp-sem-066-natural-step2-backward-v1",
+    "benchmark_state_id": "CP-S010",
+    "focused_state_name": "enroll-natural-step1",
+    "action_path": [
+      "open Enroll",
+      "fill required details"
+    ],
+    "active_test_id": null,
+    "key_validated_selectors": [
+      "[data-testid=\"enroll-submit\"]"
+    ],
+    "source_script": "extension/tools/capture_graph_references.py"
+  }
+}

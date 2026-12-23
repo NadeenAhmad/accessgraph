@@ -1,0 +1,32 @@
+{
+  "schema_version": "1",
+  "generated_at_utc": "2026-12-23T00:00:56.833734+00:00",
+  "run_id": "clean",
+  "run_dir": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-066\\clean",
+  "generator": "focused_scripted_state_normalizer",
+  "acquisition_method": "focused_scripted",
+  "app_name": "course-portal",
+  "benchmark_name": "course-portal-clean",
+  "source_script": "extension/tests/course_portal",
+  "source_assertion_run_dir": null,
+  "ordinary_crawler_policy_changed": false,
+  "semantic_judgments_included": false,
+  "state_count": 2,
+  "transition_count": 1,
+  "states": [
+    {
+      "state_id": "state_0000",
+      "benchmark_state_id": "CP-S010",
+      "focused_state_name": "source",
+      "route": "/enroll",
+      "parent_state_id": null
+    },
+    {
+      "state_id": "state_0001",
+      "benchmark_state_id": "CP-S010",
+      "focused_state_name": "result",
+      "route": "/enroll",
+      "parent_state_id": "state_0000"
+    }
+  ]
+}

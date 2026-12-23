@@ -1,0 +1,79 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:61987/enroll",
+      "route": "/enroll",
+      "title": "Enroll | Halden Academy",
+      "html_hash": "dcd297b42d2f7b47e7fb052225bf4ee8bfbca18e5635d0abf445896583452d30",
+      "dom_identity_hash": "6af988746b31a726ee8a9717f023cebba6c047043365233ae3742baac38045e1",
+      "stable_state_key": "0340a0e2db69dcc7f7282681a3f277d8cbe34b41770acfc3e87017ea834962f0",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S010",
+      "focused_state_name": "enroll-course-choice-visual-design"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:61987/enroll",
+      "route": "/enroll",
+      "title": "Enroll | Halden Academy",
+      "html_hash": "ae3b4d5d4e5738ee7be8567293b2ae3ca5b6cc78ee847678f08fdba431826d3d",
+      "dom_identity_hash": "16469e42b7719209d084903397de3bc31ff18c18b9ef3400a48b43cf405a4b89",
+      "stable_state_key": "848d36d238861028f07675666a3c885e247bf53e541e8536186b8d7c3ae72fd2",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "activate Enroll in Visual Design Foundations",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"enroll-confirm\"]",
+          "data_testid": "enroll-confirm",
+          "dom_path": "main#main-content>div>form>button",
+          "text": "Enroll in Visual Design Foundations",
+          "accessible_name": "Enroll in Visual Design Foundations",
+          "button_type": "submit",
+          "tag_name": "button"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CP-S010",
+      "focused_state_name": "enroll-confirmation"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "activate Enroll in Visual Design Foundations",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"enroll-confirm\"]",
+          "data_testid": "enroll-confirm",
+          "dom_path": "main#main-content>div>form>button",
+          "text": "Enroll in Visual Design Foundations",
+          "accessible_name": "Enroll in Visual Design Foundations",
+          "button_type": "submit",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "course-portal-clean",
+    "state_count": 2,
+    "transition_count": 1
+  }
+}

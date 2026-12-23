@@ -1,0 +1,253 @@
+{
+  "case_id": "tm-sem-015",
+  "application": "task-manager",
+  "profile": "task-manager-tm-sem-015",
+  "mutation_targets": [
+    "delete-task-dialog-confirm"
+  ],
+  "approved_effects": [
+    {
+      "seed_id": "tm-sem-015",
+      "subject_id": "taskManager.deleteDialog.confirmButton",
+      "property": "labelText",
+      "value": "Save changes"
+    }
+  ],
+  "provenance": {
+    "status": "PASS",
+    "errors": [],
+    "profile": "task-manager-tm-sem-015",
+    "seeds": [
+      "tm-sem-015"
+    ],
+    "effects": [
+      {
+        "property": "labelText",
+        "seed_id": "tm-sem-015",
+        "subject_id": "taskManager.deleteDialog.confirmButton",
+        "value": "Save changes"
+      }
+    ],
+    "targets": [
+      "delete-task-dialog-confirm"
+    ],
+    "target_coverage_required": false
+  },
+  "capture_identity": {
+    "status": "PASS",
+    "errors": [],
+    "clean": {
+      "phase": "task-manager-development-benchmark-acquisition",
+      "profile_global": "__ACCESSGRAPH_SEMANTIC_PROFILE__",
+      "profile": null,
+      "active_seed_ids": [],
+      "locked": true
+    },
+    "seeded": {
+      "phase": "task-manager-development-benchmark-acquisition",
+      "profile_global": "__ACCESSGRAPH_SEMANTIC_PROFILE__",
+      "profile": "task-manager-tm-sem-015",
+      "active_seed_ids": [
+        "tm-sem-015"
+      ],
+      "locked": true
+    }
+  },
+  "target_coverage": {
+    "status": "PASS",
+    "reason": "singular-target compatibility; plural target accounting is not required",
+    "accounted_targets": [
+      "delete-task-dialog-confirm"
+    ],
+    "missing_targets": []
+  },
+  "states_compared": [
+    {
+      "label": "delete-dialog",
+      "clean_state": "state_0000",
+      "seeded_state": "state_0000",
+      "route": "/tasks/completed",
+      "canonical_state": "TM-S11",
+      "dom": {
+        "status": "PASS",
+        "actual_differences": [
+          {
+            "path": "testid:delete-task-dialog-confirm>#text[0]",
+            "kind": "text",
+            "field": "value",
+            "clean": "Delete",
+            "seeded": "Save changes"
+          }
+        ],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": [
+          "delete-task-dialog-confirm"
+        ]
+      },
+      "ax": {
+        "status": "PASS",
+        "replacements": [
+          {
+            "clean": "  - button \"Delete\"",
+            "seeded": "  - button \"Save changes\""
+          }
+        ],
+        "snapshots_equal": false
+      },
+      "artifact_paths": {
+        "clean": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\tm-sem-015\\clean\\states\\state_0000",
+        "seeded": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\tm-sem-015\\seeded\\states\\state_0000",
+        "clean_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\tm-sem-015\\clean\\states\\state_0000\\dom.html",
+        "seeded_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\tm-sem-015\\seeded\\states\\state_0000\\dom.html",
+        "clean_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\tm-sem-015\\clean\\states\\state_0000\\aria_snapshot.json",
+        "seeded_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\tm-sem-015\\seeded\\states\\state_0000\\aria_snapshot.json"
+      }
+    },
+    {
+      "label": "completed-empty-after-delete",
+      "clean_state": "state_0001",
+      "seeded_state": "state_0001",
+      "route": "/tasks/completed",
+      "canonical_state": "TM-S13",
+      "dom": {
+        "status": "PASS",
+        "actual_differences": [],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": []
+      },
+      "ax": {
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      },
+      "artifact_paths": {
+        "clean": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\tm-sem-015\\clean\\states\\state_0001",
+        "seeded": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\tm-sem-015\\seeded\\states\\state_0001",
+        "clean_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\tm-sem-015\\clean\\states\\state_0001\\dom.html",
+        "seeded_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\tm-sem-015\\seeded\\states\\state_0001\\dom.html",
+        "clean_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\tm-sem-015\\clean\\states\\state_0001\\aria_snapshot.json",
+        "seeded_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\tm-sem-015\\seeded\\states\\state_0001\\aria_snapshot.json"
+      }
+    }
+  ],
+  "dom_isolation_result": {
+    "status": "PASS",
+    "states": [
+      {
+        "label": "delete-dialog",
+        "status": "PASS",
+        "actual_differences": [
+          {
+            "path": "testid:delete-task-dialog-confirm>#text[0]",
+            "kind": "text",
+            "field": "value",
+            "clean": "Delete",
+            "seeded": "Save changes"
+          }
+        ],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": [
+          "delete-task-dialog-confirm"
+        ]
+      },
+      {
+        "label": "completed-empty-after-delete",
+        "status": "PASS",
+        "actual_differences": [],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": []
+      }
+    ]
+  },
+  "ax_isolation_result": {
+    "status": "PASS",
+    "states": [
+      {
+        "label": "delete-dialog",
+        "status": "PASS",
+        "replacements": [
+          {
+            "clean": "  - button \"Delete\"",
+            "seeded": "  - button \"Save changes\""
+          }
+        ],
+        "snapshots_equal": false
+      },
+      {
+        "label": "completed-empty-after-delete",
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      }
+    ]
+  },
+  "transition": {
+    "status": "PASS",
+    "clean": {
+      "status": "PASS",
+      "errors": [],
+      "source": "state_0000",
+      "destination": "state_0001",
+      "route": "/tasks/completed",
+      "canonical_state": "TM-S13",
+      "url": "http://127.0.0.1:63305/tasks/completed",
+      "trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"delete-task-dialog-confirm\"]",
+        "data_testid": "delete-task-dialog-confirm",
+        "dom_path": "dialog#delete-task-dialog>div:nth-of-type(3)>button:nth-of-type(2)",
+        "text": "Delete",
+        "accessible_name": "Delete",
+        "button_type": "button",
+        "tag_name": "button"
+      },
+      "graph": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\tm-sem-015\\clean\\graph.json"
+    },
+    "seeded": {
+      "status": "PASS",
+      "errors": [],
+      "source": "state_0000",
+      "destination": "state_0001",
+      "route": "/tasks/completed",
+      "canonical_state": "TM-S13",
+      "url": "http://127.0.0.1:63305/tasks/completed",
+      "trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"delete-task-dialog-confirm\"]",
+        "data_testid": "delete-task-dialog-confirm",
+        "dom_path": "dialog#delete-task-dialog>div:nth-of-type(3)>button:nth-of-type(2)",
+        "text": "Save changes",
+        "accessible_name": "Save changes",
+        "button_type": "button",
+        "tag_name": "button"
+      },
+      "graph": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\tm-sem-015\\seeded\\graph.json"
+    }
+  },
+  "destination_isolation": {
+    "status": "PASS",
+    "comparison_label": "completed-empty-after-delete",
+    "errors": [],
+    "clean_state_id": "state_0001",
+    "seeded_state_id": "state_0001",
+    "equality_status": "PASS"
+  },
+  "overall_status": "PASS",
+  "unexpected_differences": [],
+  "missing_evidence": [],
+  "status_counts": {
+    "PASS": 10,
+    "FAIL": 0,
+    "INSUFFICIENT_EVIDENCE": 0,
+    "NOT_APPLICABLE": 0
+  },
+  "clean_run": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\tm-sem-015\\clean",
+  "seeded_run": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\tm-sem-015\\seeded",
+  "batch_status": "PASS",
+  "graph_reference": null,
+  "destination_graph_references": null
+}

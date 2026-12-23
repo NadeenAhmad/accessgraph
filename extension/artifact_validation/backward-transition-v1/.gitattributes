@@ -1,0 +1,8 @@
+# Keep reviewed configuration and captured evidence byte-exact.
+*.json -text
+*.csv -text
+combined-evidence.sha256 -text
+evidence/** -text
+# The recorded DOM/JSON bytes, not source formatting, are the evidence.
+evidence/cases/** -whitespace
+evidence/references/** -whitespace

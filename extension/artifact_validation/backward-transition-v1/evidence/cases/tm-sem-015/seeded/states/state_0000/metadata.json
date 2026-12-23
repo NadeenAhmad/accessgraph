@@ -1,0 +1,106 @@
+{
+  "state_id": "state_0000",
+  "url": "http://127.0.0.1:63305/tasks/completed",
+  "depth": 0,
+  "parent_state": null,
+  "action_from_parent": null,
+  "route": "/tasks/completed",
+  "title": "Completed tasks | Task Manager Benchmark",
+  "html_hash": "69d6f70141ea65622480af21967936c3a062a4f67dff647001d6c7726ad31b61",
+  "dom_identity_hash": "310d5dbf4720dfecb8fe5a94513d3ff0cf492075cba0f267573498bcfe97ea19",
+  "html": "dom.html",
+  "screenshot": "screenshot.png",
+  "screenshot_mode": "full_page",
+  "aria_snapshot": {
+    "status": "ok",
+    "path": "aria_snapshot.json"
+  },
+  "accessibility_context": "accessibility_context.json",
+  "screenshot_tiles": [],
+  "coordinate_space": {
+    "schema_version": "coordinate_space_v1",
+    "bounding_boxes": {
+      "units": "css_pixels",
+      "origin": "viewport",
+      "source": "Element.getBoundingClientRect",
+      "captured_with": "accessibility_context"
+    },
+    "screenshot": {
+      "units": "image_pixels",
+      "mode": "full_page",
+      "image": {
+        "status": "ok",
+        "width": 1280,
+        "height": 900,
+        "mode": "RGB"
+      }
+    },
+    "screenshot_capture": {
+      "viewport": {
+        "width": 1280,
+        "height": 900,
+        "client_width": 1280,
+        "client_height": 900
+      },
+      "device_pixel_ratio": 1,
+      "scroll_offset": {
+        "x": 0,
+        "y": 0
+      },
+      "document": {
+        "scroll_width": 1280,
+        "scroll_height": 900
+      },
+      "captured_at_utc": "2026-12-22T22:05:56.690971Z",
+      "status": "ok"
+    },
+    "evidence_capture": {
+      "viewport": {
+        "width": 1280,
+        "height": 900,
+        "client_width": 1280,
+        "client_height": 900
+      },
+      "device_pixel_ratio": 1,
+      "scroll_offset": {
+        "x": 0,
+        "y": 0
+      },
+      "document": {
+        "scroll_width": 1280,
+        "scroll_height": 900
+      },
+      "captured_at_utc": "2026-12-22T22:05:57.138867Z",
+      "status": "ok"
+    },
+    "capture_order": [
+      "dom_snapshot",
+      "screenshot_coordinate_metrics",
+      "primary_screenshot",
+      "tile_screenshots",
+      "aria_snapshot",
+      "accessibility_context",
+      "evidence_coordinate_metrics"
+    ],
+    "transform_note": "Bounding boxes use viewport-relative CSS pixels. Full-page screenshot coordinates require scroll-offset and image-scale handling; viewport screenshots require image-to-viewport scaling.",
+    "warnings": []
+  },
+  "focused_acquisition": {
+    "schema_version": "1",
+    "method": "focused_scripted",
+    "app_name": "task-manager",
+    "benchmark_name": "Task Manager focused acquisition",
+    "benchmark_state_id": "TM-S11",
+    "focused_state_name": "tm_s11_delete_confirmation_open",
+    "action_path": [
+      "open Completed tasks",
+      "activate Delete for Archive crawl notes"
+    ],
+    "active_test_id": "delete-task-dialog-cancel",
+    "key_validated_selectors": [
+      "[data-testid=\"delete-task-dialog\"]",
+      "[data-testid=\"delete-task-dialog-confirm\"]"
+    ],
+    "source_script": "extension/scripts/task_manager/runner.py"
+  }
+}

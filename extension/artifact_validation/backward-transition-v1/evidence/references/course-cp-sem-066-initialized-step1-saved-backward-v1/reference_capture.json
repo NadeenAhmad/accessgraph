@@ -1,0 +1,85 @@
+{
+  "schema_version": "clean-graph-reference-capture-v2",
+  "reference_id": "course-cp-sem-066-initialized-step1-saved-backward-v1",
+  "case_id": "cp-sem-066",
+  "application": "course-portal",
+  "profile": "course-portal-clean",
+  "source": {
+    "focused_state": "catalog-before-enroll",
+    "route": "/catalog",
+    "canonical_state": "CP-S001"
+  },
+  "destination": {
+    "focused_state": "enroll-initialized-saved-details",
+    "route": "/enroll",
+    "canonical_state": "CP-S010",
+    "url": "/enroll"
+  },
+  "trigger": {
+    "selector": "nav[aria-label=\"Main\"] a[href=\"/enroll\"]",
+    "text": "Enroll",
+    "action_text": "activate Enroll in main navigation"
+  },
+  "seeded_mutations_activated": false,
+  "clean_state_initialization": {
+    "requested": {
+      "route": "/enroll",
+      "enroll": {
+        "detailsSaved": true
+      }
+    },
+    "normalized": {
+      "route": "/enroll",
+      "enroll": {
+        "detailsSaved": true
+      }
+    },
+    "sha256": "4f5425ae44669f859ba6111ffe34c30171b0ff6691c4a288cbe78036f2c91c35",
+    "application_source_revision": {
+      "repository_head": "8db8a7c4f1a27340b400cec191ca6b59e6b8afb2",
+      "source_root": "extension/apps/course-portal",
+      "file_count": 27,
+      "sha256": "f16fb0bed97242a7e37f9bc6548aee884b202713a12df4fd6683d265c617f4a8"
+    },
+    "applied_route": "/enroll",
+    "applied_canonical_state": "CP-S010"
+  },
+  "destination_actions": [
+    {
+      "type": "fill",
+      "data_testid": "enroll-full-name",
+      "value": "Maya Ortiz",
+      "expect": {
+        "data_testid": "enroll-full-name",
+        "value": "Maya Ortiz"
+      }
+    },
+    {
+      "type": "fill",
+      "data_testid": "enroll-email",
+      "value": "maya.ortiz@example.com",
+      "expect": {
+        "data_testid": "enroll-email",
+        "value": "maya.ortiz@example.com"
+      }
+    },
+    {
+      "type": "fill",
+      "data_testid": "enroll-student-id",
+      "value": "20261234",
+      "expect": {
+        "data_testid": "enroll-student-id",
+        "value": "20261234"
+      }
+    },
+    {
+      "type": "check",
+      "data_testid": "enroll-code-of-conduct",
+      "checked": true,
+      "expect": {
+        "data_testid": "enroll-code-of-conduct",
+        "checked": true
+      }
+    }
+  ]
+}

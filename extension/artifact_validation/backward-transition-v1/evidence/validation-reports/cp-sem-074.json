@@ -1,0 +1,237 @@
+{
+  "case_id": "cp-sem-074",
+  "application": "course-portal",
+  "profile": "course-portal-cp-sem-074",
+  "mutation_targets": [
+    "enroll-confirmation-heading"
+  ],
+  "approved_effects": [
+    {
+      "seed_id": "cp-sem-074",
+      "subject_id": "course.enroll.confirmationHeading",
+      "property": "text",
+      "value": "Enrollment request for Data Analysis Basics received"
+    }
+  ],
+  "provenance": {
+    "status": "PASS",
+    "errors": [],
+    "profile": "course-portal-cp-sem-074",
+    "seeds": [
+      "cp-sem-074"
+    ],
+    "effects": [
+      {
+        "property": "text",
+        "seed_id": "cp-sem-074",
+        "subject_id": "course.enroll.confirmationHeading",
+        "value": "Enrollment request for Data Analysis Basics received"
+      }
+    ],
+    "targets": [
+      "enroll-confirmation-heading"
+    ],
+    "target_coverage_required": false
+  },
+  "capture_identity": {
+    "status": "NOT_APPLICABLE",
+    "reason": "application does not publish Task Manager acquisition metadata"
+  },
+  "target_coverage": {
+    "status": "PASS",
+    "reason": "singular-target compatibility; plural target accounting is not required",
+    "accounted_targets": [
+      "enroll-confirmation-heading"
+    ],
+    "missing_targets": []
+  },
+  "states_compared": [
+    {
+      "label": "unchanged-populated-course-choice",
+      "clean_state": "enroll-course-choice-visual-design",
+      "seeded_state": "enroll-course-choice-visual-design",
+      "route": "/enroll",
+      "canonical_state": "CP-S010",
+      "dom": {
+        "status": "PASS",
+        "actual_differences": [],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": []
+      },
+      "ax": {
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      },
+      "artifact_paths": {
+        "clean": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-074\\clean\\states\\state_0000",
+        "seeded": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-074\\seeded\\states\\state_0000",
+        "clean_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-074\\clean\\states\\state_0000\\dom.html",
+        "seeded_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-074\\seeded\\states\\state_0000\\dom.html",
+        "clean_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-074\\clean\\states\\state_0000\\aria_snapshot.json",
+        "seeded_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-074\\seeded\\states\\state_0000\\aria_snapshot.json"
+      }
+    },
+    {
+      "label": "enrollment-confirmation",
+      "clean_state": "enroll-confirmation",
+      "seeded_state": "enroll-confirmation",
+      "route": "/enroll",
+      "canonical_state": "CP-S010",
+      "dom": {
+        "status": "PASS",
+        "actual_differences": [
+          {
+            "path": "testid:enroll-confirmation-heading>#text[0]",
+            "kind": "text",
+            "field": "value",
+            "clean": "Enrollment request for Visual Design Foundations received",
+            "seeded": "Enrollment request for Data Analysis Basics received"
+          }
+        ],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": [
+          "enroll-confirmation-heading"
+        ]
+      },
+      "ax": {
+        "status": "PASS",
+        "replacements": [
+          {
+            "clean": "  - heading \"Enrollment request for Visual Design Foundations received\" [level=2]",
+            "seeded": "  - heading \"Enrollment request for Data Analysis Basics received\" [level=2]"
+          }
+        ],
+        "snapshots_equal": false
+      },
+      "artifact_paths": {
+        "clean": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-074\\clean\\states\\state_0001",
+        "seeded": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-074\\seeded\\states\\state_0001",
+        "clean_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-074\\clean\\states\\state_0001\\dom.html",
+        "seeded_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-074\\seeded\\states\\state_0001\\dom.html",
+        "clean_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-074\\clean\\states\\state_0001\\aria_snapshot.json",
+        "seeded_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-074\\seeded\\states\\state_0001\\aria_snapshot.json"
+      }
+    }
+  ],
+  "dom_isolation_result": {
+    "status": "PASS",
+    "states": [
+      {
+        "label": "unchanged-populated-course-choice",
+        "status": "PASS",
+        "actual_differences": [],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": []
+      },
+      {
+        "label": "enrollment-confirmation",
+        "status": "PASS",
+        "actual_differences": [
+          {
+            "path": "testid:enroll-confirmation-heading>#text[0]",
+            "kind": "text",
+            "field": "value",
+            "clean": "Enrollment request for Visual Design Foundations received",
+            "seeded": "Enrollment request for Data Analysis Basics received"
+          }
+        ],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": [
+          "enroll-confirmation-heading"
+        ]
+      }
+    ]
+  },
+  "ax_isolation_result": {
+    "status": "PASS",
+    "states": [
+      {
+        "label": "unchanged-populated-course-choice",
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      },
+      {
+        "label": "enrollment-confirmation",
+        "status": "PASS",
+        "replacements": [
+          {
+            "clean": "  - heading \"Enrollment request for Visual Design Foundations received\" [level=2]",
+            "seeded": "  - heading \"Enrollment request for Data Analysis Basics received\" [level=2]"
+          }
+        ],
+        "snapshots_equal": false
+      }
+    ]
+  },
+  "transition": {
+    "status": "PASS",
+    "clean": {
+      "status": "PASS",
+      "errors": [],
+      "source": "state_0000",
+      "destination": "state_0001",
+      "route": "/enroll",
+      "canonical_state": "CP-S010",
+      "url": "http://127.0.0.1:61987/enroll",
+      "trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"enroll-confirm\"]",
+        "data_testid": "enroll-confirm",
+        "dom_path": "main#main-content>div>form>button",
+        "text": "Enroll in Visual Design Foundations",
+        "accessible_name": "Enroll in Visual Design Foundations",
+        "button_type": "submit",
+        "tag_name": "button"
+      },
+      "graph": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-074\\clean\\graph.json"
+    },
+    "seeded": {
+      "status": "PASS",
+      "errors": [],
+      "source": "state_0000",
+      "destination": "state_0001",
+      "route": "/enroll",
+      "canonical_state": "CP-S010",
+      "url": "http://127.0.0.1:61987/enroll",
+      "trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"enroll-confirm\"]",
+        "data_testid": "enroll-confirm",
+        "dom_path": "main#main-content>div>form>button",
+        "text": "Enroll in Visual Design Foundations",
+        "accessible_name": "Enroll in Visual Design Foundations",
+        "button_type": "submit",
+        "tag_name": "button"
+      },
+      "graph": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-074\\seeded\\graph.json"
+    }
+  },
+  "destination_isolation": {
+    "status": "PASS",
+    "comparison_label": "enrollment-confirmation",
+    "errors": [],
+    "clean_state_id": "state_0001",
+    "seeded_state_id": "state_0001",
+    "equality_status": "PASS"
+  },
+  "overall_status": "PASS",
+  "unexpected_differences": [],
+  "missing_evidence": [],
+  "status_counts": {
+    "PASS": 9,
+    "FAIL": 0,
+    "INSUFFICIENT_EVIDENCE": 0,
+    "NOT_APPLICABLE": 1
+  },
+  "clean_run": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-074\\clean",
+  "seeded_run": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-cp066-caret\\cases\\cp-sem-074\\seeded",
+  "batch_status": "PASS",
+  "graph_reference": null,
+  "destination_graph_references": null
+}

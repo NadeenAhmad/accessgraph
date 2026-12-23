@@ -1,0 +1,104 @@
+{
+  "state_id": "state_0000",
+  "url": "http://127.0.0.1:61987/catalog",
+  "depth": 0,
+  "parent_state": null,
+  "action_from_parent": null,
+  "route": "/catalog",
+  "title": "Course catalogue | Halden Academy",
+  "html_hash": "8b92978d4e21e9282afe484623554424d93fecfe705eff0cf39167df9b0ef9b9",
+  "dom_identity_hash": "67f6faa3fe4700ed202cb1f5662f66bbdfdb17ec0fd490aa6d19f0d621932aea",
+  "html": "dom.html",
+  "screenshot": "screenshot.png",
+  "screenshot_mode": "full_page",
+  "aria_snapshot": {
+    "status": "ok",
+    "path": "aria_snapshot.json"
+  },
+  "accessibility_context": "accessibility_context.json",
+  "screenshot_tiles": [],
+  "coordinate_space": {
+    "schema_version": "coordinate_space_v1",
+    "bounding_boxes": {
+      "units": "css_pixels",
+      "origin": "viewport",
+      "source": "Element.getBoundingClientRect",
+      "captured_with": "accessibility_context"
+    },
+    "screenshot": {
+      "units": "image_pixels",
+      "mode": "full_page",
+      "image": {
+        "status": "ok",
+        "width": 1280,
+        "height": 1598,
+        "mode": "RGB"
+      }
+    },
+    "screenshot_capture": {
+      "viewport": {
+        "width": 1280,
+        "height": 900,
+        "client_width": 1280,
+        "client_height": 900
+      },
+      "device_pixel_ratio": 1,
+      "scroll_offset": {
+        "x": 0,
+        "y": 0
+      },
+      "document": {
+        "scroll_width": 1280,
+        "scroll_height": 1598
+      },
+      "captured_at_utc": "2026-12-22T22:06:24.419847Z",
+      "status": "ok"
+    },
+    "evidence_capture": {
+      "viewport": {
+        "width": 1280,
+        "height": 900,
+        "client_width": 1280,
+        "client_height": 900
+      },
+      "device_pixel_ratio": 1,
+      "scroll_offset": {
+        "x": 0,
+        "y": 602
+      },
+      "document": {
+        "scroll_width": 1280,
+        "scroll_height": 1598
+      },
+      "captured_at_utc": "2026-12-22T22:06:25.127532Z",
+      "status": "ok"
+    },
+    "capture_order": [
+      "dom_snapshot",
+      "screenshot_coordinate_metrics",
+      "primary_screenshot",
+      "tile_screenshots",
+      "aria_snapshot",
+      "accessibility_context",
+      "evidence_coordinate_metrics"
+    ],
+    "transform_note": "Bounding boxes use viewport-relative CSS pixels. Full-page screenshot coordinates require scroll-offset and image-scale handling; viewport screenshots require image-to-viewport scaling.",
+    "warnings": []
+  },
+  "focused_acquisition": {
+    "schema_version": "1",
+    "method": "focused_scripted",
+    "app_name": "course-portal",
+    "benchmark_name": "clean-reference-course-cp-sem-066-initialized-step1-saved-backward-v1",
+    "benchmark_state_id": "CP-S001",
+    "focused_state_name": "catalog-before-enroll",
+    "action_path": [
+      "open Course catalogue"
+    ],
+    "active_test_id": null,
+    "key_validated_selectors": [
+      "nav[aria-label=\"Main\"] a[href=\"/enroll\"]"
+    ],
+    "source_script": "extension/tools/capture_graph_references.py"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": "clean-graph-reference-capture-v1",
+  "reference_id": "course-cp-sem-066-natural-step2-backward-v1",
+  "case_id": "cp-sem-066",
+  "application": "course-portal",
+  "profile": "course-portal-clean",
+  "source": {
+    "focused_state": "enroll-natural-step1",
+    "route": "/enroll",
+    "canonical_state": "CP-S010"
+  },
+  "destination": {
+    "focused_state": "enroll-natural-step2",
+    "route": "/enroll",
+    "canonical_state": "CP-S010",
+    "url": "/enroll"
+  },
+  "trigger": {
+    "data_testid": "enroll-submit",
+    "text": "Save and continue",
+    "action_text": "activate Save and continue"
+  },
+  "seeded_mutations_activated": false
+}

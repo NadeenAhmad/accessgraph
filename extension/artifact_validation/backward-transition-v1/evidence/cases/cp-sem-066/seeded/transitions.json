@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate Save and continue",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"enroll-submit\"]",
+        "data_testid": "enroll-submit",
+        "dom_path": "main#main-content>div>form>button",
+        "text": "Save and continue",
+        "accessible_name": "Save and continue",
+        "button_type": "submit",
+        "tag_name": "button"
+      }
+    }
+  }
+]
