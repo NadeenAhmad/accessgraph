@@ -17,6 +17,7 @@ import extension.tools.graph_references as reference_tools
 import src.crawler.state.focused_run as focused_run
 from extension.tests.course_portal.helpers import course_spa, course_browser  # noqa: F401
 from extension.tests.task_manager.conftest import task_manager_spa, task_manager_browser  # noqa: F401
+from extension.tests.task_manager.helpers import validate_backward_case_manifest
 from extension.tools.artifact_isolation import (
   _check_provenance, _dom_fact_value, _index_dom, _normalise_ax,
   _replace_exact_ax_block, compare_dom, contract_from_dict,
@@ -196,6 +197,14 @@ def test_real_manifest_preflight_without_acquisition(tmp_path):
   }
   assert all(ref["status"] == "INSUFFICIENT_EVIDENCE" for ref in refs["cp-sem-066"].values())
   assert not root.exists()
+
+
+@pytest.mark.parametrize("case_id", ["tm-sem-005", "tm-sem-006", "tm-sem-010", "tm-sem-015"])
+def test_task_manager_single_case_manifest(case_id, tmp_path):
+  run_dir = cohort.COHORT / "evidence" / "cases" / case_id
+  result = validate_backward_case_manifest(case_id, run_dir, tmp_path)
+  assert result["case_count"] == 1
+  assert result["cases"] == {case_id: "PASS"}
 
 
 def test_evaluation_handoff_membership_and_paths(monkeypatch):

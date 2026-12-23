@@ -11,6 +11,7 @@ from extension.scripts.task_manager.runner import (
   open_task_manager_run,
 )
 from extension.tests.task_manager.helpers import (
+  BACKWARD_COHORT,
   CLEAN,
   PROFILE_015,
   PROFILE_104,
@@ -21,27 +22,14 @@ from extension.tests.task_manager.helpers import (
   run_async,
   score,
   score_counterfactual,
+  validate_backward_case_manifest,
 )
 from extension.tools.artifact_isolation import contract_from_dict, validate_case
-from extension.tools.validate_artifact_contracts import (
-  load_expected_case_ids,
-  validate_manifest,
-)
 
 
 CASE = "tm-sem-015"
 REPOSITORY_ROOT = Path(__file__).resolve().parents[3]
-CONTRACT_PATH = (
-  REPOSITORY_ROOT
-  / "extension/artifact_validation/contracts/task-manager-review-pending/tm-sem-015.json"
-)
-MANIFEST_PATH = (
-  REPOSITORY_ROOT / "extension/artifact_validation/task-manager-tm-sem-015-manifest.json"
-)
-COHORT_PATH = (
-  REPOSITORY_ROOT
-  / "extension/artifact_validation/cohorts/task-manager-tm-sem-015-review-pending.json"
-)
+CONTRACT_PATH = BACKWARD_COHORT / "contracts" / f"{CASE}.json"
 
 
 def test_tm_sem_015_registration_tracker_and_historical_identity() -> None:
@@ -352,8 +340,7 @@ def test_tm_sem_015_browser_recovery_counterfactuals_and_artifact_isolation(
     artifact_root / "clean", artifact_root / "clean", contract
   )["overall_status"] == "FAIL"
 
-  expected = load_expected_case_ids(COHORT_PATH)
-  batch = validate_manifest(MANIFEST_PATH, tmp_path, expected)
+  batch = validate_backward_case_manifest(CASE, artifact_root, tmp_path)
   assert batch["case_count"] == 1
   assert batch["cases"] == {CASE: "PASS"}
 

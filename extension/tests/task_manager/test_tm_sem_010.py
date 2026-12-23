@@ -10,6 +10,7 @@ from extension.scripts.task_manager.runner import (
   open_task_manager_run,
 )
 from extension.tests.task_manager.helpers import (
+  BACKWARD_COHORT,
   CLEAN,
   PROFILE_010,
   acquire_completed_empty_transition,
@@ -18,28 +19,14 @@ from extension.tests.task_manager.helpers import (
   run_async,
   score,
   score_counterfactual,
+  validate_backward_case_manifest,
 )
 from extension.tools.artifact_isolation import contract_from_dict, validate_case
-from extension.tools.validate_artifact_contracts import (
-  load_expected_case_ids,
-  validate_manifest,
-)
 
 
 CASE = "tm-sem-010"
 REPOSITORY_ROOT = Path(__file__).resolve().parents[3]
-CONTRACT_PATH = (
-  REPOSITORY_ROOT
-  / "extension/artifact_validation/contracts/task-manager-review-pending/tm-sem-010.json"
-)
-MANIFEST_PATH = (
-  REPOSITORY_ROOT
-  / "extension/artifact_validation/task-manager-tm-sem-010-manifest.json"
-)
-COHORT_PATH = (
-  REPOSITORY_ROOT
-  / "extension/artifact_validation/cohorts/task-manager-tm-sem-010-review-pending.json"
-)
+CONTRACT_PATH = BACKWARD_COHORT / "contracts" / f"{CASE}.json"
 ILLUSTRATION_SRC_PREFIX = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'"
 
 
@@ -98,7 +85,7 @@ def _assert_delete_transition(run_dir: Path) -> None:
         "type": "click",
         "selector": '[data-testid="delete-task-dialog-confirm"]',
         "data_testid": "delete-task-dialog-confirm",
-        "dom_path": "div#root>div>dialog>div:nth-of-type(3)>button:nth-of-type(2)",
+        "dom_path": "dialog#delete-task-dialog>div:nth-of-type(3)>button:nth-of-type(2)",
         "text": "Delete",
         "accessible_name": "Delete",
         "button_type": "button",
@@ -291,8 +278,7 @@ def test_tm_sem_010_browser_semantics_recovery_and_artifact_isolation(
   assert report["ax_isolation_result"]["status"] == "PASS"
   assert report["unexpected_differences"] == []
 
-  expected = load_expected_case_ids(COHORT_PATH)
-  batch = validate_manifest(MANIFEST_PATH, tmp_path, expected)
+  batch = validate_backward_case_manifest(CASE, artifact_root, tmp_path)
   assert batch["case_count"] == 1
   assert batch["cases"] == {CASE: "PASS"}
   assert validate_case(

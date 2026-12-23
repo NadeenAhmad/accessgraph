@@ -27,12 +27,14 @@ from extension.scripts.task_manager.runner import (
   capture_task_manager_transition,
   open_task_manager_run,
 )
+from extension.tools.validate_artifact_contracts import load_expected_case_ids, validate_manifest
 from src.analysis.candidates import build_semantic_candidates
 from src.analysis.evaluation.benchmark_registry import load_benchmark_registry
 from src.analysis.evaluation.seeded_scorer import SeededScorerOptions, score_seeded_experiment
 
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
+BACKWARD_COHORT = REPO_ROOT / "extension/artifact_validation/backward-transition-v1"
 REGISTRY = REPO_ROOT / "extension" / "registry" / "task-manager" / "benchmark-case-registry.json"
 CLEAN = TASK_MANAGER_CLEAN_PROFILE
 PROFILE_010 = TASK_MANAGER_TM_SEM_010_PROFILE
@@ -53,6 +55,34 @@ PROFILE_006 = TASK_MANAGER_TM_SEM_006_PROFILE
 PROFILE_114 = TASK_MANAGER_TM_SEM_114_PROFILE
 PROFILE_015 = TASK_MANAGER_TM_SEM_015_PROFILE
 PROFILE = PROFILE_101
+
+
+def validate_backward_case_manifest(case_id: str, run_dir: Path, tmp_path: Path) -> dict:
+  """Validate one fresh pair with the reviewed cohort's authoritative graph scope."""
+  membership = load_expected_case_ids(BACKWARD_COHORT / "cohort-membership.json")
+  assert case_id in membership
+  manifest = json.loads((BACKWARD_COHORT / "validation-manifest.json").read_text(encoding="utf-8"))
+  entries = manifest["cases"]
+  assert len(entries) == len(membership)
+  assert {entry["case_id"] for entry in entries} == membership
+  entry = next(entry for entry in entries if entry["case_id"] == case_id)
+  assert entry["contract"] == f"contracts/{case_id}.json"
+  assert entry["clean_run"] == f"cases/{case_id}/clean"
+  assert entry["seeded_run"] == f"cases/{case_id}/seeded"
+  manifest["cases"] = [{
+    **entry,
+    "contract": str(BACKWARD_COHORT / entry["contract"]),
+    "clean_run": "clean",
+    "seeded_run": "seeded",
+  }]
+  manifest_path = tmp_path / f"{case_id}-validation-manifest.json"
+  manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+  return validate_manifest(
+    manifest_path, run_dir, {case_id},
+    graph_requirements_path=BACKWARD_COHORT / "graph-validation-requirements.json",
+    tracker_path=BACKWARD_COHORT / "cohort-tracker.csv",
+    graph_inventory_path=BACKWARD_COHORT / "graph-inventory.json",
+  )
 
 
 def run_async(browser_fixture, coroutine):
