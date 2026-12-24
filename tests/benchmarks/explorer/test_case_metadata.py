@@ -90,7 +90,7 @@ def test_current_tracker_catalogue_matches_registry_and_legacy_session_capabilit
     case.app for case in cases.values()
     if case.is_launchable and case.app in SUPPORTED_EXPLORER_APPS
   ) == Counter(
-    {"checkout": 108, "booking-scheduler": 50}
+    {"checkout": 110, "booking-scheduler": 50}
   )
   assert set(configurations).difference(tracker_cases) == {
     "co-sem-001",

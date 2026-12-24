@@ -111,6 +111,8 @@ export const CHECKOUT_CO_SEM_136_PROFILE = "checkout-co-sem-136";
 export const CHECKOUT_CO_SEM_137_PROFILE = "checkout-co-sem-137";
 export const CHECKOUT_CO_SEM_138_PROFILE = "checkout-co-sem-138";
 export const CHECKOUT_CO_SEM_139_PROFILE = "checkout-co-sem-139";
+export const CHECKOUT_CO_SEM_141_PROFILE = "checkout-co-sem-141";
+export const CHECKOUT_CO_SEM_142_PROFILE = "checkout-co-sem-142";
 
 export const CHECKOUT_PROFILES = Object.freeze({
   [CHECKOUT_CLEAN_PROFILE]: Object.freeze([]),
@@ -226,6 +228,8 @@ export const CHECKOUT_PROFILES = Object.freeze({
   [CHECKOUT_CO_SEM_137_PROFILE]: Object.freeze(["co-sem-137"]),
   [CHECKOUT_CO_SEM_138_PROFILE]: Object.freeze(["co-sem-138"]),
   [CHECKOUT_CO_SEM_139_PROFILE]: Object.freeze(["co-sem-139"]),
+  [CHECKOUT_CO_SEM_141_PROFILE]: Object.freeze(["co-sem-141"]),
+  [CHECKOUT_CO_SEM_142_PROFILE]: Object.freeze(["co-sem-142"]),
 });
 
 export function getActiveSeeds(profileId = getConfiguredProfileId()) {
@@ -248,4 +252,24 @@ function getConfiguredProfileId() {
   }
 
   return window[CHECKOUT_PROFILE_GLOBAL];
+}
+
+// Review-page features used only by two backward cases. Each feature is on in that case's seeded profile and in its
+// own clean profile, so both twins share the feature, and the ordinary Checkout app (all other profiles) is unchanged.
+export const CHECKOUT_CO_SEM_141_CLEAN_PROFILE = "checkout-co-sem-141-clean";
+export const CHECKOUT_CO_SEM_142_CLEAN_PROFILE = "checkout-co-sem-142-clean";
+const REVIEW_QUANTITY_EDITOR_PROFILES = Object.freeze([
+  CHECKOUT_CO_SEM_141_PROFILE,
+  CHECKOUT_CO_SEM_141_CLEAN_PROFILE,
+]);
+const CARD_TYPE_PROFILES = Object.freeze([
+  CHECKOUT_CO_SEM_142_PROFILE,
+  CHECKOUT_CO_SEM_142_CLEAN_PROFILE,
+]);
+
+export function getCaseFeatures(profileId = getConfiguredProfileId()) {
+  return Object.freeze({
+    reviewQuantityEditor: REVIEW_QUANTITY_EDITOR_PROFILES.includes(profileId),
+    cardType: CARD_TYPE_PROFILES.includes(profileId),
+  });
 }

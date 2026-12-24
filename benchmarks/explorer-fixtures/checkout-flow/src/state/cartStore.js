@@ -66,6 +66,16 @@ export function incrementProduct(cartItems, productId) {
   return addProduct(cartItems, productId);
 }
 
+export function updateProductQuantity(cartItems, productId, quantity) {
+  if (!Number.isInteger(quantity) || quantity < 1 || quantity > MAX_QUANTITY
+      || !getProductQuantity(cartItems, productId)) {
+    return cartItems;
+  }
+  return cartItems.map((item) =>
+    item.productId === productId ? { ...item, quantity } : item,
+  );
+}
+
 export function decrementProduct(cartItems, productId) {
   const quantity = getProductQuantity(cartItems, productId);
 

@@ -1,0 +1,20 @@
+[
+  {
+    "from": "state_0000",
+    "to": "state_0001",
+    "action": {
+      "type": "focused_script_step",
+      "text": "activate Delete for Review consent wording",
+      "primary_trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"task-delete-task-review-copy\"]",
+        "data_testid": "task-delete-task-review-copy",
+        "dom_path": "div#root>div>main>section>ul>li:nth-of-type(2)>div:nth-of-type(2)>button:nth-of-type(2)",
+        "text": "Delete",
+        "accessible_name": "Delete Review consent wording",
+        "button_type": "button",
+        "tag_name": "button"
+      }
+    }
+  }
+]

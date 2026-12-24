@@ -30,10 +30,10 @@ def test_catalogue_and_detail(explorer):
   origin, _ = explorer
   with urlopen(origin + "/api/cases") as response:
     listing = json.load(response)
-  assert len(listing["cases"]) == 300
+  assert len(listing["cases"]) == 304
   assert len(listing["applications"]) == 5
   with urlopen(origin + "/api/coverage") as response:
-    assert json.load(response)["statistics"]["context_dependency"]["graph_dependent"]["count"] == 35
+    assert json.load(response)["statistics"]["context_dependency"]["graph_dependent"]["count"] == 39
   with urlopen(origin + "/api/cases/bs-sem-115") as response:
     detail = json.load(response)
   assert detail["annotation"]["seeded"] == "targeted_violation"

@@ -52,7 +52,7 @@ import {
 } from "./benchmark/effects/pageTitleEffects.js";
 import { resolveProductsEffects } from "./benchmark/effects/productsEffects.js";
 import { resolveWidgetEffects } from "./benchmark/effects/widgetEffects.js";
-import { getActiveSeeds } from "./benchmark/profiles.js";
+import { getActiveSeeds, getCaseFeatures } from "./benchmark/profiles.js";
 import {
   addProduct,
   decrementProduct,
@@ -60,6 +60,7 @@ import {
   getProductById,
   getProductQuantity,
   incrementProduct,
+  updateProductQuantity,
 } from "./state/cartStore.js";
 import { CHECKOUT_ROUTES, getRouteId, normalizeRoute } from "./utils/routes.js";
 
@@ -85,6 +86,7 @@ export default function App() {
   const routeId = getRouteId(currentPath);
   const lineItems = useMemo(() => getCartLineItems(cartItems), [cartItems]);
   const activeSeeds = useMemo(() => getActiveSeeds(), []);
+  const caseFeatures = useMemo(() => getCaseFeatures(), []);
   const appEffects = useMemo(() => resolveAppEffects(activeSeeds), [activeSeeds]);
   const autocompleteEffects = useMemo(
     () => resolveAutocompleteEffects(activeSeeds),
@@ -387,6 +389,11 @@ export default function App() {
     handleNavigate(CHECKOUT_ROUTES.products);
   }
 
+  function handleReviewQuantity(productId, quantity) {
+    setCartItems((currentItems) => updateProductQuantity(currentItems, productId, quantity));
+    setStatusMessage(`${getProductById(productId).name} quantity updated to ${quantity}.`);
+  }
+
   function handleContinueToAddress() {
     handleNavigate(CHECKOUT_ROUTES.address);
   }
@@ -480,6 +487,7 @@ export default function App() {
             errorMessageEffects={errorMessageEffects}
             formLabelEffects={formLabelEffects}
             headingEffects={headingEffects}
+            showCardType={caseFeatures.cardType}
             submittedAddress={submittedAddress}
             onReturnToAddress={handleContinueToAddress}
             onStatus={setStatusMessage}
@@ -489,6 +497,9 @@ export default function App() {
           <ReviewPage
             cartItems={cartItems}
             activeSeeds={activeSeeds}
+            headingEffects={headingEffects}
+            caseFeatures={caseFeatures}
+            onUpdateQuantity={handleReviewQuantity}
             submittedAddress={submittedAddress}
             submittedPayment={submittedPayment}
             onReturnToAddress={handleContinueToAddress}

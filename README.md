@@ -130,14 +130,15 @@ with unchanged prompts costs nothing.
 
 ## Benchmark and Benchmark Explorer
 
-**The benchmark** is a set of 300 test cases for accessibility checkers. We built five small web apps (a shop
+**The benchmark** is a set of 304 test cases for accessibility checkers. We built five small web apps (a shop
 checkout, an appointment booking, a course portal, a banking portal and a task list). In each case, we broke the
 accessibility of one element on purpose. For example, a link says "Change service", but it opens the page for
 changing the date and time instead. A screen reader user trusts the link and ends up somewhere else. We call the
 changed app *seeded* and the unchanged app *clean*. Each case comes with the same element in the clean app, where a
 checker should not report this problem. (We checked the clean apps only for the absence of each case's problem, not
-for their accessibility overall.) In 35 of the 300 cases, the problem only shows when you know what the user did and
-what happened next, for example where a link actually leads.
+for their accessibility overall.) In 39 of the 304 cases, the problem only shows when you know what the user did and
+what happened next, for example where a link actually leads, or which task a confirmation dialog should name after
+the user chose Delete for one task.
 
 **The Benchmark Explorer** is a small web page that runs on your own computer. It lets you look at every case without
 installing the apps:
@@ -146,18 +147,18 @@ installing the apps:
    `python scripts/benchmarks/serve_benchmark_explorer.py --port 8790`
 2. **Coverage** shows how many cases there are for each app and each type of problem. Click a number to see those
    cases.
-3. **Cases** lists all 300. Pick one to see the clean app on the left and the seeded one on the right: the screen
+3. **Cases** lists all 304. Pick one to see the clean app on the left and the seeded one on the right: the screen
    before and after the user's action, the page code, what a screen reader reads, and an explanation of what is wrong.
 
 Looking at the saved screens works on every computer. Starting the real apps from the Explorer currently works only
 on Windows ([docs/getting-started.md](docs/getting-started.md)).
 
-![The Explorer's Coverage page: 300 cases, 5 apps and 15 types of problem, and a table that counts the cases for each type of problem in each app.](docs/figures/explorer-coverage.png)
+![The Explorer's Coverage page: 304 cases, 5 apps and 15 types of problem, and a table that counts the cases for each type of problem in each app.](docs/figures/explorer-coverage.png)
 
 <details>
 <summary>Full description of the Coverage page</summary>
 
-At the top: the title "AccessGraph Benchmark Explorer" and two buttons, Coverage and Cases. Below, three numbers: 300
+At the top: the title "AccessGraph Benchmark Explorer" and two buttons, Coverage and Cases. Below, three numbers: 304
 cases, 5 apps and 15 types of problem. Then a table: one row for each type of problem (for example, a button whose
 name does not say what it does), one column for each app, and in each cell the number of cases. Clicking a number
 shows those cases.
@@ -194,6 +195,9 @@ apps are in `benchmarks/local-spas/` and `extension/apps/`. How we designed, bui
 | Our benchmark: 265 state-local cases | recall 93.5% (mean of 3 runs) | InterA11y 86.0% (on the 129 cases it covers) | comparable (adjusted p = .15) |
 | Our benchmark: 288 unmodified counterparts | false alarms 0.5% (mean of 3 runs) | InterA11y 2.0% | no significant difference |
 | 10 real open-source SPAs | 52 of 62 violation findings confirmed by labellers; precision 0.79 (weighted, 95% CI 0.66 to 0.91) | | estimated 71% of confirmed violations beyond the initial state, 38% depend on a transition |
+
+These results are for the 300 cases of benchmark release 1.0; release 1.1.0 adds four cases (see
+[accessgraph-dataset/README.md](accessgraph-dataset/README.md)).
 
 Full tables, confidence intervals and per-run results: [results/README.md](results/README.md).
 

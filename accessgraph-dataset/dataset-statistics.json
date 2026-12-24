@@ -1,97 +1,97 @@
 {
-  "total": 300,
+  "total": 304,
   "applications": {
     "booking-scheduler": {
       "count": 49,
-      "percent_of_dataset": 16.33
+      "percent_of_dataset": 16.12
     },
     "checkout-flow": {
-      "count": 107,
-      "percent_of_dataset": 35.67
+      "count": 109,
+      "percent_of_dataset": 35.86
     },
     "course-portal": {
-      "count": 70,
-      "percent_of_dataset": 23.33
+      "count": 71,
+      "percent_of_dataset": 23.36
     },
     "finance-portal": {
       "count": 57,
-      "percent_of_dataset": 19.0
+      "percent_of_dataset": 18.75
     },
     "task-manager": {
-      "count": 17,
-      "percent_of_dataset": 5.67
+      "count": 18,
+      "percent_of_dataset": 5.92
     }
   },
   "violation_types": {
     "aria-state-mismatch": {
       "count": 24,
-      "percent_of_dataset": 8.0
+      "percent_of_dataset": 7.89
     },
     "autocomplete-purpose-mismatch": {
       "count": 19,
-      "percent_of_dataset": 6.33
+      "percent_of_dataset": 6.25
     },
     "button-label-mismatch": {
       "count": 30,
-      "percent_of_dataset": 10.0
+      "percent_of_dataset": 9.87
     },
     "error-message-mismatch": {
       "count": 20,
-      "percent_of_dataset": 6.67
+      "percent_of_dataset": 6.58
     },
     "form-label-mismatch": {
       "count": 18,
-      "percent_of_dataset": 6.0
+      "percent_of_dataset": 5.92
     },
     "heading-not-descriptive": {
-      "count": 24,
-      "percent_of_dataset": 8.0
+      "count": 28,
+      "percent_of_dataset": 9.21
     },
     "image-alt-not-descriptive": {
       "count": 19,
-      "percent_of_dataset": 6.33
+      "percent_of_dataset": 6.25
     },
     "landmark-purpose-mismatch": {
       "count": 23,
-      "percent_of_dataset": 7.67
+      "percent_of_dataset": 7.57
     },
     "lang-mismatch": {
       "count": 14,
-      "percent_of_dataset": 4.67
+      "percent_of_dataset": 4.61
     },
     "language-of-parts-mismatch": {
       "count": 16,
-      "percent_of_dataset": 5.33
+      "percent_of_dataset": 5.26
     },
     "link-text-mismatch": {
       "count": 28,
-      "percent_of_dataset": 9.33
+      "percent_of_dataset": 9.21
     },
     "page-title-not-descriptive": {
       "count": 20,
-      "percent_of_dataset": 6.67
+      "percent_of_dataset": 6.58
     },
     "table-header-association-mismatch": {
       "count": 14,
-      "percent_of_dataset": 4.67
+      "percent_of_dataset": 4.61
     },
     "video-captions-inaccurate": {
       "count": 11,
-      "percent_of_dataset": 3.67
+      "percent_of_dataset": 3.62
     },
     "widget-label-purpose-mismatch": {
       "count": 20,
-      "percent_of_dataset": 6.67
+      "percent_of_dataset": 6.58
     }
   },
   "context_dependency": {
     "graph_dependent": {
-      "count": 35,
-      "percent_of_dataset": 11.67
+      "count": 39,
+      "percent_of_dataset": 12.83
     },
     "isolated_state": {
       "count": 265,
-      "percent_of_dataset": 88.33
+      "percent_of_dataset": 87.17
     }
   },
   "application_by_family": {
@@ -132,10 +132,10 @@
     },
     "heading-not-descriptive": {
       "booking-scheduler": 5,
-      "checkout-flow": 8,
-      "course-portal": 5,
+      "checkout-flow": 10,
+      "course-portal": 6,
       "finance-portal": 4,
-      "task-manager": 2
+      "task-manager": 3
     },
     "image-alt-not-descriptive": {
       "booking-scheduler": 0,
@@ -239,10 +239,10 @@
     },
     "heading-not-descriptive": {
       "booking-scheduler": 0,
-      "checkout-flow": 0,
-      "course-portal": 0,
+      "checkout-flow": 2,
+      "course-portal": 1,
       "finance-portal": 0,
-      "task-manager": 0
+      "task-manager": 1
     },
     "image-alt-not-descriptive": {
       "booking-scheduler": 0,
@@ -314,7 +314,7 @@
     "button-label-mismatch": 17,
     "error-message-mismatch": 0,
     "form-label-mismatch": 0,
-    "heading-not-descriptive": 0,
+    "heading-not-descriptive": 4,
     "image-alt-not-descriptive": 0,
     "landmark-purpose-mismatch": 0,
     "lang-mismatch": 0,
@@ -327,9 +327,9 @@
   },
   "graph_by_application": {
     "booking-scheduler": 4,
-    "checkout-flow": 5,
-    "course-portal": 14,
+    "checkout-flow": 7,
+    "course-portal": 15,
     "finance-portal": 11,
-    "task-manager": 1
+    "task-manager": 2
   }
 }

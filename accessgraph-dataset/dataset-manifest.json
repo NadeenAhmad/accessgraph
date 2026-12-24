@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
   "dataset_id": "accessgraph-controlled-local-spa-benchmark",
-  "release_version": "1.0.1",
+  "release_version": "1.1.0",
   "export_status": "complete_for_local_research",
-  "case_count": 300,
+  "case_count": 304,
   "cases": {
     "path": "cases.jsonl",
-    "sha256": "65cba27c4185fe78557e78961be57932f571ee0509bdb3282d260425831bc51e"
+    "sha256": "1c49d02cbba5c98403b3988939e62e70c29450e3419a7d214cdf4557a8eed466"
   },
   "annotations": {
     "path": "annotations.jsonl",
-    "sha256": "f1f938a3d1c6af3f196310f26f8dc026e0fe562b13240c15953c12ccdb1cd13a"
+    "sha256": "27f7e3b564a717c58a9dfa76c63fc787bcc87461a0efb289d4bdf7f84d500e20"
   },
   "taxonomy": {
     "path": "taxonomy.json",
@@ -34,5 +34,15 @@
   },
   "redistribution_permission": "CC-BY-4.0",
   "packaging": "repository_media_reuse",
-  "source_acceptance_commit": "d98f636aaf1a52fadd184270201e6ca88063ef71"
+  "source_acceptance_commit": "d98f636aaf1a52fadd184270201e6ca88063ef71",
+  "additions": {
+    "release_version": "1.1.0",
+    "case_ids": [
+      "co-sem-141",
+      "co-sem-142",
+      "cp-sem-074",
+      "tm-sem-115"
+    ],
+    "note": "Four backward transition-dependent heading cases, added after the 300-case release; the verification block and source_acceptance_commit describe the 300 cases of release 1.0.x."
+  }
 }

@@ -21,7 +21,7 @@ def test_saved_explorer_workflows(explorer, monkeypatch):
     with runtime.chromium.launch() as browser:
       page = browser.new_page(viewport={"width": 1440, "height": 1000})
       page.goto(origin)
-      playwright.expect(page.locator("#metrics")).to_contain_text("300")
+      playwright.expect(page.locator("#metrics")).to_contain_text("304")
       playwright.expect(page.get_by_text("Graph-dependent", exact=False)).to_have_count(0)
       screenshot_dir = os.environ.get("ACCESSGRAPH_EXPLORER_SCREENSHOTS")
       if screenshot_dir:

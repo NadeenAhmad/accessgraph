@@ -72,7 +72,7 @@ def test_release_registry_covers_canonical_membership():
   live = LiveExplorer(dataset)
   cases = [live.resolve(cid) for cid in dataset.cases]
   assert Counter(case.app for case in cases) == {
-    "checkout": 107, "booking-scheduler": 49, "course-portal": 70, "finance-portal": 57, "task-manager": 17,
+    "checkout": 109, "booking-scheduler": 49, "course-portal": 71, "finance-portal": 57, "task-manager": 18,
   }
   assert all(case.seed_ids == (case.case_id,) and case.expected_routes for case in cases)
 
@@ -137,7 +137,7 @@ def test_post_only_dispatches_same_origin_published_case_and_mode(explorer, monk
 
 
 @pytest.mark.skipif(os.environ.get("ACCESSGRAPH_LIVE_SMOKE") != "1", reason="Requires optional live dependencies")
-def test_executable_profile_maps_match_all_300_cases():
+def test_executable_profile_maps_match_all_cases():
   dataset = Dataset()
   live = LiveExplorer(dataset)
   exports = {

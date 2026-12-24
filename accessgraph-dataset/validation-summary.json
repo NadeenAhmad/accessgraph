@@ -15,5 +15,17 @@
     "unresolved": 0,
     "rescored": false
   },
-  "methodology": "Previously sealed production evaluation; no new run or semantic assessment."
+  "methodology": "Previously sealed production evaluation; no new run or semantic assessment.",
+  "additions_1_1_0": {
+    "case_ids": [
+      "co-sem-141",
+      "co-sem-142",
+      "cp-sem-074",
+      "tm-sem-115"
+    ],
+    "dom_isolation_pass": 4,
+    "ax_isolation_pass": 4,
+    "graph_transition_and_destination_pass": 4,
+    "methodology": "Seeded and clean runs differ only in the targeted heading text (DOM) and the heading and the dialog or region it names (accessibility tree), in the destination state of the recorded action."
+  }
 }

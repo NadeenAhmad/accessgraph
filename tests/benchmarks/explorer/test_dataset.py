@@ -8,11 +8,11 @@ from scripts.benchmarks.explorer.dataset import Dataset, DatasetError
 
 def test_published_dataset_reconciles():
   dataset = Dataset()
-  assert len(dataset.catalogue()) == len(dataset.annotations) == 300
+  assert len(dataset.catalogue()) == len(dataset.annotations) == 304
   assert len(dataset.statistics["applications"]) == 5
   assert len(dataset.taxonomy) == 15
   assert Counter(c["context_dependency"] for c in dataset.catalogue()) == {
-    "graph_dependent": 35, "isolated_state": 265,
+    "graph_dependent": 39, "isolated_state": 265,
   }
   seeded = dataset.detail("co-sem-124")["sides"]["seeded"]["states"][0]
   assert seeded["observed_attributes"] == [

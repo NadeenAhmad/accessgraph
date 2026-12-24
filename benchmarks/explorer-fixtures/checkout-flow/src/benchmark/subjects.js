@@ -318,6 +318,11 @@ export const CHECKOUT_SUBJECTS = Object.freeze({
     "review-payment-summary",
     "Submitted payment summary in review.",
   ),
+  reviewVisaPaymentHeading: subject(
+    "checkout.review.paymentMethod.visaHeading",
+    "review-payment-heading",
+    "Review payment section heading for a submitted Visa card.",
+  ),
   reviewContent: subject(
     "checkout.review.content",
     "checkout-review-content",
@@ -327,6 +332,11 @@ export const CHECKOUT_SUBJECTS = Object.freeze({
     "checkout.review.orderSummary",
     "review-order-summary",
     "Final order-item summary in review.",
+  ),
+  reviewDeskLampQuantityHeading: subject(
+    "checkout.review.quantityEditor.deskLamp.heading",
+    "review-quantity-editor-heading",
+    "Heading of the Review quantity editor for Desk lamp in the two-product equal-quantity context.",
   ),
   reviewOrderDeskLampQuantityCell: subject(
     "checkout.review.orderItems.deskLamp.quantityCell",

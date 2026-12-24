@@ -1160,6 +1160,155 @@
         }
       ],
       "validation_approach": "Run the Checkout co-sem-094 focused acquisition through the real Products-to-Cart transition, inspect the Cart h1 candidate's heading_scoped_content structure and candidate-local heading_scope sampled paragraph, and recover only the Cart destination candidate that combines Products heading evidence with the retained Products introduction. Verify clean Cart, the Products source, co-sem-047 h1-only evidence, missing or wrong scoped evidence, and Products text elsewhere do not recover this seed."
+    },
+    {
+      "variant_id": "co-sem-141",
+      "app": "checkout-flow",
+      "profile": "checkout-co-sem-141",
+      "clean_profile": "checkout-co-sem-141-clean",
+      "candidate_type": "heading-not-descriptive",
+      "workflow_state": "CO-S005 /checkout/review quantity editor",
+      "baseline_behavior": "With Desk lamp and Notebook set both at quantity 1, Edit Desk lamp quantity opens a modal headed Edit Desk lamp quantity.",
+      "seeded_behavior": "When Desk lamp is selected and the cart contains exactly Desk lamp and Notebook set with equal starting quantities, change only the heading to Edit Notebook set quantity for that editor session. Save still updates Desk lamp and Cancel changes neither product. In other cart contexts the heading remains correct.",
+      "why_semantic": "The generic editor controls and equal quantities do not identify the selected product. The incoming Edit Desk lamp quantity action establishes the correct heading.",
+      "expected_candidate": {
+        "candidate_type": "heading-not-descriptive",
+        "type": "heading-not-descriptive",
+        "tag": "h2",
+        "level": 2,
+        "text": "Edit Notebook set quantity",
+        "accessible_name": "Edit Notebook set quantity"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "transition_direction": "backward",
+      "expected_incoming_transition": {
+        "source_benchmark_state_ids": ["CO-S005"],
+        "action": {
+          "type": "click",
+          "selector": "[data-testid=\"review-edit-quantity-prod-desk-lamp\"]",
+          "accessible_name": "Edit Desk lamp quantity"
+        },
+        "destination_benchmark_state_ids": ["CO-S005"]
+      },
+      "expected_state": {
+        "benchmark_state_ids": ["CO-S005"],
+        "routes": ["/checkout/review"]
+      },
+      "mutation_targets": [
+        {
+          "subject": "checkout.review.quantityEditor.deskLamp.heading",
+          "mutation_property": "visible_text"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "headings",
+        "primary_evidence_key": "heading",
+        "selector_hint": "h2#review-quantity-editor-heading",
+        "attributes": {
+          "tag": "h2",
+          "level": 2,
+          "text": "Edit Notebook set quantity",
+          "accessible_name": "Edit Notebook set quantity"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "heading": {
+              "selector": "h2#review-quantity-editor-heading",
+              "tag": "h2",
+              "level": 2,
+              "text": "Edit Notebook set quantity",
+              "accessible_name": "Edit Notebook set quantity"
+            }
+          }
+        },
+        "context": {
+          "purpose_evidence": "The product-specific preceding Edit action identifies Desk lamp. The modal and its inert background do not independently identify the selected product."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Capture distinct focused Review source and modal destination states with both quantities initially 1. Compare clean and seeded DOM and AX including the derived dialog name. Check the actual incoming Edit action and preserved selected product on Save. The incoming-transition metadata is review metadata; a destination heading match alone is insufficient."
+    },
+    {
+      "variant_id": "co-sem-142",
+      "app": "checkout-flow",
+      "profile": "checkout-co-sem-142",
+      "clean_profile": "checkout-co-sem-142-clean",
+      "candidate_type": "heading-not-descriptive",
+      "workflow_state": "CO-S004 Payment to CO-S005 Review",
+      "baseline_behavior": "Submitting the synthetic Visa card ending in 4242 displays Payment method: Visa and retains the masked summary.",
+      "seeded_behavior": "Only for a submitted Visa card change the Review payment heading to Payment method: Mastercard. The retained Visa brand, cardholder, last four digits, expiry and simulated payment workflow are unchanged. Mastercard and unrecognized card brands retain their clean headings.",
+      "why_semantic": "The masked summary is compatible with Visa or Mastercard. The preceding submitted synthetic card details identify the actual card brand.",
+      "expected_candidate": {
+        "candidate_type": "heading-not-descriptive",
+        "type": "heading-not-descriptive",
+        "tag": "h2",
+        "level": 2,
+        "text": "Payment method: Mastercard",
+        "accessible_name": "Payment method: Mastercard"
+      },
+      "risk_subjectivity": "low",
+      "expected_human_judgment": "violation",
+      "graph_context_needed": "required",
+      "transition_direction": "backward",
+      "expected_incoming_transition": {
+        "source_benchmark_state_ids": ["CO-S004"],
+        "action": {
+          "type": "click",
+          "selector": "[data-testid=\"continue-to-review\"]",
+          "accessible_name": "Continue to review"
+        },
+        "destination_benchmark_state_ids": ["CO-S005"],
+        "source_context": "Populated synthetic Visa card number beginning with 4 and ending in 4242."
+      },
+      "expected_state": {
+        "benchmark_state_ids": ["CO-S005"],
+        "routes": ["/checkout/review"]
+      },
+      "mutation_targets": [
+        {
+          "subject": "checkout.review.paymentMethod.visaHeading",
+          "mutation_property": "visible_text"
+        }
+      ],
+      "expected_evidence": {
+        "bucket": "headings",
+        "primary_evidence_key": "heading",
+        "selector_hint": "h2#review-payment-heading",
+        "attributes": {
+          "tag": "h2",
+          "level": 2,
+          "text": "Payment method: Mastercard",
+          "accessible_name": "Payment method: Mastercard"
+        },
+        "candidate_evidence": {
+          "primary": {
+            "heading": {
+              "selector": "h2#review-payment-heading",
+              "tag": "h2",
+              "level": 2,
+              "text": "Payment method: Mastercard",
+              "accessible_name": "Payment method: Mastercard"
+            }
+          }
+        },
+        "context": {
+          "purpose_evidence": "The populated Payment source immediately before submission identifies Visa. The masked Review summary does not distinguish it from a Mastercard with equivalent masked details."
+        }
+      },
+      "wcag_wai_basis": [
+        {
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/headings-and-labels",
+          "criterion": "2.4.6 Headings and Labels"
+        }
+      ],
+      "validation_approach": "Capture the populated synthetic Payment state before Continue to review and the resulting Review state. Compare exact DOM and AX including the derived payment-region name. Independently compare a clean Mastercard with identical masked details. Incoming-transition and source-context metadata are review metadata; a destination heading match alone is insufficient."
     }
   ]
 }

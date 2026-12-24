@@ -163,9 +163,12 @@ def load_templates(repository: Path = REPOSITORY_ROOT) -> list[dict[str, Any]]:
     raise ValueError("Checkout templates must contain 108 unique cases")
 
   with (repository / TRACKER).open(encoding="utf-8-sig", newline="") as handle:
+    # Backward transition-dependent cases are validated in extension/artifact_validation/backward-transition-v1,
+    # not in these batch templates.
     implemented = {
       row["case_id"] for row in csv.DictReader(handle)
       if row["app"] == "checkout" and row["status"] == "implemented"
+      and "transition-direction: backward" not in row.get("notes", "")
     }
   if set(case_ids) != implemented:
     raise ValueError(

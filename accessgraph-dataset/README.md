@@ -1,6 +1,7 @@
-# AccessGraph controlled SPA benchmark, release 1.0.1
+# AccessGraph controlled SPA benchmark, release 1.1.0
 
-This package contains the exact 300 researcher-accepted cases. It is released
+This package contains 304 cases: the 300 researcher-accepted cases of release
+1.0 and four backward transition-dependent cases added in release 1.1.0. It is released
 under the Creative Commons Attribution 4.0 International license (CC BY 4.0,
 https://creativecommons.org/licenses/by/4.0/), including its screenshots,
 captions, narration, videos, and associated semantic-context evidence. The
@@ -13,6 +14,17 @@ case membership, expected judgments, captured evidence, taxonomy, or statistics.
 The researcher acceptance and production evaluation records still refer to the
 original 1.0.0 release; they do not hash the revised annotations. This release's
 annotation digest is recorded in dataset-manifest.json.
+
+Release 1.1.0 adds four backward transition-dependent cases (tm-sem-115,
+cp-sem-074, co-sem-141, co-sem-142): a heading on the screen reached by an
+action names a different task, course, product or card than the action and the
+preceding screen show, while the new screen alone looks consistent. Their seeded
+and clean runs differ only in that heading (see `additions_1_1_0` in
+validation-summary.json). The manifest's verification block and acceptance
+commit still describe the 300 cases of release 1.0.x; `additions` lists the new
+cases. The two Checkout cases use their own clean profiles
+(checkout-co-sem-141-clean, checkout-co-sem-142-clean), so the ordinary Checkout
+application and the evidence of all other cases are unchanged.
 
 ## Reading the data
 

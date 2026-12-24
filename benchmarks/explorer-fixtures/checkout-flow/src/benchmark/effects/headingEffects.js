@@ -9,9 +9,17 @@ export const CHECKOUT_HEADING_TARGETS = Object.freeze({
   productsFeaturedProductsHeading:
     "checkout.products.featuredProductsHeading",
   paymentMethodHeading: "checkout.payment.methodHeading",
+  reviewDeskLampQuantityHeading: "checkout.review.quantityEditor.deskLamp.heading",
+  reviewVisaPaymentHeading: "checkout.review.paymentMethod.visaHeading",
 });
 
 const HEADING_TEXT_OVERRIDES_BY_SEED = Object.freeze({
+  [CHECKOUT_BENCHMARK_SEEDS.reviewVisaPaymentHeadingMastercard]: Object.freeze({
+    [CHECKOUT_HEADING_TARGETS.reviewVisaPaymentHeading]: "Payment method: Mastercard",
+  }),
+  [CHECKOUT_BENCHMARK_SEEDS.reviewDeskLampQuantityHeadingNotebookSet]: Object.freeze({
+    [CHECKOUT_HEADING_TARGETS.reviewDeskLampQuantityHeading]: "Edit Notebook set quantity",
+  }),
   [CHECKOUT_BENCHMARK_SEEDS.productsPageHeadingPaymentDetails]: Object.freeze({
     [CHECKOUT_HEADING_TARGETS.productsPageHeading]: "Payment details",
   }),

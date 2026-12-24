@@ -102,7 +102,9 @@ class LiveExplorer:
     route_states = registry.get("benchmark_state_ids_by_route", {})
     states = tuple(expected.get("benchmark_state_ids", ())) or tuple(
       route_states[r] for r in routes if r in route_states)
-    return LiveCase(case_id, app.runner_app, profile, app.clean_profile, routes, states,
+    # A case may name its own clean profile when it needs a feature that the ordinary app does not show.
+    clean_profile = variant.get("clean_profile", app.clean_profile)
+    return LiveCase(case_id, app.runner_app, profile, clean_profile, routes, states,
                     tuple(config["seed_ids"]), variant.get("workflow_state", ""))
 
   def describe(self, case_id):
