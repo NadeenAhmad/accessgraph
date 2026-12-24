@@ -340,7 +340,7 @@ def _check_pair(contract, clean, seeded):
     assert transformed == _normalise_ax(s["ax"])
   if contract.transition:
     for observed, side in ((clean, contract.transition.clean), (seeded, contract.transition.seeded)):
-      actual = observed[1]["spec"].transition_trigger
+      actual = resolve(observed, side.destination_state)["spec"].transition_trigger
       assert all(actual[key] == value for key, value in side.trigger.items())
   if contract.case_id == "cp-sem-066":
     for observed, invariant in ((clean, contract.transition.clean_invariant), (seeded, contract.transition.seeded_invariant)):
@@ -431,4 +431,107 @@ def test_course_capture_sequence_in_memory(course_spa, course_browser, monkeypat
       differences, _, errors = compare_dom(expected["dom"], destination["dom"])
       assert not errors and not differences
       assert _normalise_ax(expected["ax"]) == _normalise_ax(destination["ax"])
+  assert not list(tmp_path.iterdir())
+
+
+def test_checkout_combined_manifest_preflight(tmp_path):
+  base = cohort.CHECKOUT_BATCH
+  plan = cohort.load_checkout_plan()
+  expected = load_expected_case_ids(base / "cohort-membership.json")
+  assert expected == set(CASES) | set(cohort.CHECKOUT_CASES)
+  assert len(cohort.verify_retained_checkout_batch_inputs()) == 16
+  assert plan["new_case_runs"] == 4 and plan["replacement_case_runs"] == 8
+  source = cohort.application_source_inventory("checkout-flow")
+  assert {k: source[k] for k in ("file_count", "sha256")} == plan["reviewed_application_sources"]["checkout-flow"]
+  with (base / "checkout-tracker.csv").open(encoding="utf-8-sig", newline="") as handle:
+    projected = list(csv.DictReader(handle))
+  with (cohort.REPO / "benchmarks/case-tracker.csv").open(encoding="utf-8-sig", newline="") as handle:
+    assert projected == [row for row in csv.DictReader(handle) if row["case_id"] in cohort.CHECKOUT_CASES]
+  for case in plan["cases"]:
+    contract = contract_from_dict(json.loads((base / case["contract"]).read_bytes()))
+    assert _check_provenance(contract, cohort.REPO)["status"] == "PASS"
+    assert (contract.transition is not None) == (case["kind"] == "new")
+  for root, passed in ((tmp_path / "not-acquired", 0), (cohort.COHORT / "evidence", 7)):
+    result = validate_manifest(
+      base / "validation-manifest.json", root, expected,
+      graph_reference_root=root / "references", graph_recipes_path=cohort.COHORT / PLAN["references"]["recipe_file"],
+      graph_requirements_path=base / "graph-validation-requirements.json", tracker_path=cohort.COHORT / "cohort-tracker.csv",
+      graph_inventory_path=base / "graph-inventory.json", checkout_tracker_path=base / "checkout-tracker.csv",
+    )
+    assert result["status_counts"] == {"PASS": passed, "FAIL": 0, "INSUFFICIENT_EVIDENCE": 13-passed, "NOT_APPLICABLE": 0}
+    assert all(r["status"] == ("PASS" if passed else "INSUFFICIENT_EVIDENCE")
+               for r in result["destination_graph_references"]["cp-sem-066"].values())
+  assert not (tmp_path / "not-acquired").exists()
+  assert cohort.checkout_manifest_preflight()["status_counts"]["PASS"] == 7
+
+
+def test_checkout_capture_gate_rejects_dirty_source(monkeypatch, tmp_path):
+  def rejected(*args):
+    raise RuntimeError("dirty source")
+  monkeypatch.setattr(cohort, "require_committed_source", rejected)
+  with pytest.raises(RuntimeError, match="dirty source"):
+    cohort.capture_checkout_batch(tmp_path / "not-created", "a" * 40, "b" * 40)
+  assert not list(tmp_path.iterdir())
+
+
+def test_checkout_capture_sequences_in_memory(monkeypatch, tmp_path):
+  from playwright.async_api import async_playwright
+  from src.crawler.evidence.extractor import extract_accessibility_context
+  from src.analysis.evaluation.seeded_scorer import _data_cell_matches_expected
+
+  plan = cohort.load_checkout_plan()
+
+  class CheckoutMemoryRecorder(MemoryRecorder):
+    async def capture_page_state(self, page, spec):
+      record = await super().capture_page_state(page, spec)
+      self.observed[-1]["context"] = await extract_accessibility_context(
+        page, state_id=record.state_id, screenshot_path=tmp_path / "unused.png")
+      return record
+
+  async def exercise(url):
+    async with async_playwright() as manager:
+      browser = await manager.chromium.launch(headless=True)
+      try:
+        async def run(case, side, control=None):
+          recorder = CheckoutMemoryRecorder()
+          monkeypatch.setattr(cohort, "FocusedRunRecorder", lambda **kwargs: recorder)
+          await cohort.capture_checkout_case(browser, url, case, side, tmp_path / side, counterfactual=control)
+          records = recorder.observed
+          assert [(r["record"].state_id, r["spec"].focused_state_name, r["record"].route, r["spec"].benchmark_state_id)
+                  for r in records] == [(s["clean_state"], s["label"], s["expected_route"], s["expected_canonical_state"])
+                                       for s in case["state_sequence"]]
+          assert [r["record"].parent_state_id for r in records] == [None] + [r["record"].state_id for r in records[:-1]]
+          return records
+
+        for case in plan["cases"]:
+          contract = contract_from_dict(json.loads((cohort.CHECKOUT_BATCH / case["contract"]).read_bytes()))
+          clean, seeded = [await run(case, side) for side in ("clean", "seeded")]
+          _check_pair(contract, clean, seeded)
+          if case["case_id"] == "co-sem-075":
+            expected = contract.effects[0].value["expected_evidence"]["data_cell"]
+            assert expected["text"] == "1 Edit"
+            def cell(observed):
+              return next(c for t in observed[-1]["context"]["tables"] for c in t["data_cells"]
+                          if c["row_index"] == 1 and c["column_index"] == 1)
+            assert _data_cell_matches_expected(cell(seeded), expected)
+            assert not _data_cell_matches_expected(cell(clean), expected)
+          if case["case_id"] == "co-sem-142":
+            for records in (clean, seeded):
+              number = cohort.checkout.VALID_PAYMENT_VALUES["payment-card-number"]
+              assert any(c.get("name") == "cardNumber" and c.get("current_value") == number
+                         for c in records[3]["context"]["form_controls"])
+              assert number in records[3]["dom"] and number not in records[-1]["dom"]
+          for control in plan["counterfactuals"]:
+            if control["case_id"] == case["case_id"]:
+              other = await run(case, "clean", control)
+              differences, _, errors = compare_dom(seeded[-1]["dom"], other[-1]["dom"])
+              assert not differences and not errors
+              assert _normalise_ax(seeded[-1]["ax"]) == _normalise_ax(other[-1]["ax"])
+              assert seeded[-1]["context"] == other[-1]["context"]
+      finally:
+        await browser.close()
+
+  cohort.checkout_spa.build_checkout_app()
+  with cohort._checkout_preview() as url:
+    asyncio.run(exercise(url))
   assert not list(tmp_path.iterdir())

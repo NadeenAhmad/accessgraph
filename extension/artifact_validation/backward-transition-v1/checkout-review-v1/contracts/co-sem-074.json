@@ -1,0 +1,142 @@
+{
+  "schema_version": "artifact-isolation-contract-v1",
+  "case_id": "co-sem-074",
+  "application": "checkout-flow",
+  "profile": "checkout-co-sem-074",
+  "effects": [
+    {
+      "seed_id": "co-sem-074",
+      "subject_id": "checkout.review.orderItems.deskLamp.lineTotalCell",
+      "property": "table_header_association",
+      "value": {
+        "seeded_behavior": "After progressing to Review, keep the Review order table caption, headers, row header, row count, column count, visible values, and route behavior unchanged, but change only the Desk lamp line-total data cell headers value from review-item-header-prod-desk-lamp review-line-total-header to review-item-header-prod-desk-lamp review-quantity-header.",
+        "expected_candidate": {
+          "candidate_type": "table-header-association-mismatch",
+          "selection_reason": "table_with_structural_header_associations",
+          "type": "table-header-association-mismatch",
+          "selector_hint": "[data-testid=\"review-order-line-total-prod-desk-lamp\"]",
+          "target_text": "$32.00",
+          "header_ids": [
+            "review-item-header-prod-desk-lamp",
+            "review-quantity-header"
+          ],
+          "associated_headers": [
+            "Desk lamp",
+            "Quantity"
+          ]
+        },
+        "expected_evidence": {
+          "bucket": "tables",
+          "selector_hint": "[data-testid=\"review-order-table\"]",
+          "primary_evidence_key": "table",
+          "attributes": {
+            "caption": "Product quantities and totals",
+            "header_count": 4,
+            "data_cell_count": 2
+          },
+          "data_cell": {
+            "text": "$32.00",
+            "header_ids": [
+              "review-item-header-prod-desk-lamp",
+              "review-quantity-header"
+            ],
+            "headers_all_resolved": true,
+            "row_index": 1,
+            "column_index": 2
+          },
+          "context": {
+            "route": "/checkout/review",
+            "document_title": "Review | Brightlane Checkout",
+            "table_caption": "Product quantities and totals",
+            "target_cell": "review-order-line-total-prod-desk-lamp",
+            "target_text": "$32.00",
+            "seeded_header_ids": [
+              "review-item-header-prod-desk-lamp",
+              "review-quantity-header"
+            ],
+            "associated_headers": [
+              "Desk lamp",
+              "Quantity"
+            ],
+            "purpose_evidence": "The visible monetary line total remains $32.00 in the Line total column while its resolved column header is Quantity."
+          }
+        }
+      }
+    }
+  ],
+  "mutation_targets": [
+    "review-order-line-total-prod-desk-lamp"
+  ],
+  "states": [
+    {
+      "label": "products",
+      "clean_state": "state_0000",
+      "seeded_state": "state_0000",
+      "expected_route": "/products",
+      "expected_canonical_state": "CO-S001",
+      "dom_differences": [],
+      "ax_replacements": []
+    },
+    {
+      "label": "cart",
+      "clean_state": "state_0001",
+      "seeded_state": "state_0001",
+      "expected_route": "/cart",
+      "expected_canonical_state": "CO-S002",
+      "dom_differences": [],
+      "ax_replacements": []
+    },
+    {
+      "label": "address",
+      "clean_state": "state_0002",
+      "seeded_state": "state_0002",
+      "expected_route": "/checkout/address",
+      "expected_canonical_state": "CO-S003",
+      "dom_differences": [],
+      "ax_replacements": []
+    },
+    {
+      "label": "payment",
+      "clean_state": "state_0003",
+      "seeded_state": "state_0003",
+      "expected_route": "/checkout/payment",
+      "expected_canonical_state": "CO-S004",
+      "dom_differences": [],
+      "ax_replacements": []
+    },
+    {
+      "label": "review",
+      "clean_state": "state_0004",
+      "seeded_state": "state_0004",
+      "expected_route": "/checkout/review",
+      "expected_canonical_state": "CO-S005",
+      "dom_differences": [
+        {
+          "path": "testid:review-order-line-total-prod-desk-lamp",
+          "kind": "attribute",
+          "field": "headers",
+          "clean": "review-item-header-prod-desk-lamp review-line-total-header",
+          "seeded": "review-item-header-prod-desk-lamp review-quantity-header"
+        }
+      ],
+      "ax_replacements": []
+    }
+  ],
+  "transition": null,
+  "draft_review": {
+    "status": "review-pending",
+    "capture_status": "not-acquired",
+    "version": "checkout-review-v1",
+    "historical_contract": {
+      "path": "extension/artifact_validation/contracts/checkout-co-sem-074-reviewed/co-sem-074.json",
+      "repository": "accessgraph-semantic-a11y",
+      "sha256": "70f24ff72a4e57286774787b7ec4dc611f68e4dd54b3e2ac8bdf66d1ec0ef8a4"
+    },
+    "formal_approval_created": false,
+    "preparation_method": "previously reviewed implementation probes and historical reviewed allowances",
+    "manual_decisions": [
+      "Exact DOM and AX allowances only; all captured preceding states must agree.",
+      "No historical evidence or approval is replaced by this draft."
+    ]
+  }
+}

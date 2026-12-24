@@ -2283,7 +2283,7 @@ def test_registry_describes_quantity_table_header_case():
     "data_cell_count": 2,
   }
   assert expected_evidence["data_cell"] == {
-    "text": "1",
+    "text": "1 Edit",
     "header_ids": [
       "review-item-header-prod-desk-lamp",
       "review-line-total-header",
@@ -2295,7 +2295,8 @@ def test_registry_describes_quantity_table_header_case():
   assert variant["expected_candidate"]["selector_hint"] == (
     '[data-testid="review-order-quantity-prod-desk-lamp"]'
   )
-  assert variant["expected_candidate"]["target_text"] == "1"
+  assert variant["expected_candidate"]["target_text"] == "1 Edit"
+  assert expected_evidence["context"]["target_text"] == "1 Edit"
   assert expected_evidence["context"]["seeded_header_ids"] == [
     "review-item-header-prod-desk-lamp",
     "review-line-total-header",

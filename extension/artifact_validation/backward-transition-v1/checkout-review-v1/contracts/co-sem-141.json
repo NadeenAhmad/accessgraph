@@ -1,0 +1,174 @@
+{
+  "schema_version": "artifact-isolation-contract-v1",
+  "case_id": "co-sem-141",
+  "application": "checkout-flow",
+  "profile": "checkout-co-sem-141",
+  "effects": [
+    {
+      "seed_id": "co-sem-141",
+      "subject_id": "checkout.review.quantityEditor.deskLamp.heading",
+      "property": "visible_text",
+      "value": {
+        "seeded_behavior": "When Desk lamp is selected and the cart contains exactly Desk lamp and Notebook set with equal starting quantities, change only the heading to Edit Notebook set quantity for that editor session. Save still updates Desk lamp and Cancel changes neither product. In other cart contexts the heading remains correct.",
+        "expected_candidate": {
+          "candidate_type": "heading-not-descriptive",
+          "type": "heading-not-descriptive",
+          "tag": "h2",
+          "level": 2,
+          "text": "Edit Notebook set quantity",
+          "accessible_name": "Edit Notebook set quantity"
+        },
+        "expected_evidence": {
+          "bucket": "headings",
+          "primary_evidence_key": "heading",
+          "selector_hint": "h2#review-quantity-editor-heading",
+          "attributes": {
+            "tag": "h2",
+            "level": 2,
+            "text": "Edit Notebook set quantity",
+            "accessible_name": "Edit Notebook set quantity"
+          },
+          "candidate_evidence": {
+            "primary": {
+              "heading": {
+                "selector": "h2#review-quantity-editor-heading",
+                "tag": "h2",
+                "level": 2,
+                "text": "Edit Notebook set quantity",
+                "accessible_name": "Edit Notebook set quantity"
+              }
+            }
+          },
+          "context": {
+            "purpose_evidence": "The product-specific preceding Edit action identifies Desk lamp. The modal and its inert background do not independently identify the selected product."
+          }
+        }
+      }
+    }
+  ],
+  "mutation_targets": [
+    "review-quantity-editor-heading"
+  ],
+  "states": [
+    {
+      "label": "products",
+      "clean_state": "state_0000",
+      "seeded_state": "state_0000",
+      "expected_route": "/products",
+      "expected_canonical_state": "CO-S001",
+      "dom_differences": [],
+      "ax_replacements": []
+    },
+    {
+      "label": "cart",
+      "clean_state": "state_0001",
+      "seeded_state": "state_0001",
+      "expected_route": "/cart",
+      "expected_canonical_state": "CO-S002",
+      "dom_differences": [],
+      "ax_replacements": []
+    },
+    {
+      "label": "address",
+      "clean_state": "state_0002",
+      "seeded_state": "state_0002",
+      "expected_route": "/checkout/address",
+      "expected_canonical_state": "CO-S003",
+      "dom_differences": [],
+      "ax_replacements": []
+    },
+    {
+      "label": "payment",
+      "clean_state": "state_0003",
+      "seeded_state": "state_0003",
+      "expected_route": "/checkout/payment",
+      "expected_canonical_state": "CO-S004",
+      "dom_differences": [],
+      "ax_replacements": []
+    },
+    {
+      "label": "review",
+      "clean_state": "state_0004",
+      "seeded_state": "state_0004",
+      "expected_route": "/checkout/review",
+      "expected_canonical_state": "CO-S005",
+      "dom_differences": [],
+      "ax_replacements": []
+    },
+    {
+      "label": "review-quantity-editor",
+      "clean_state": "state_0005",
+      "seeded_state": "state_0005",
+      "expected_route": "/checkout/review",
+      "expected_canonical_state": "CO-S005",
+      "dom_differences": [
+        {
+          "path": "testid:review-quantity-editor-heading>#text[0]",
+          "kind": "text",
+          "field": "value",
+          "clean": "Edit Desk lamp quantity",
+          "seeded": "Edit Notebook set quantity"
+        }
+      ],
+      "ax_replacements": [
+        {
+          "clean": "  - dialog \"Edit Desk lamp quantity\":",
+          "seeded": "  - dialog \"Edit Notebook set quantity\":"
+        },
+        {
+          "clean": "    - heading \"Edit Desk lamp quantity\" [level=2]",
+          "seeded": "    - heading \"Edit Notebook set quantity\" [level=2]"
+        }
+      ]
+    }
+  ],
+  "transition": {
+    "source_clean_state": "state_0004",
+    "source_seeded_state": "state_0004",
+    "clean": {
+      "destination_state": "state_0005",
+      "expected_route": "/checkout/review",
+      "expected_canonical_state": "CO-S005",
+      "expected_url": "/checkout/review",
+      "trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"review-edit-quantity-prod-desk-lamp\"]",
+        "data_testid": "review-edit-quantity-prod-desk-lamp",
+        "text": "Edit",
+        "accessible_name": "Edit Desk lamp quantity",
+        "button_type": "button",
+        "tag_name": "button"
+      }
+    },
+    "seeded": {
+      "destination_state": "state_0005",
+      "expected_route": "/checkout/review",
+      "expected_canonical_state": "CO-S005",
+      "expected_url": "/checkout/review",
+      "trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"review-edit-quantity-prod-desk-lamp\"]",
+        "data_testid": "review-edit-quantity-prod-desk-lamp",
+        "text": "Edit",
+        "accessible_name": "Edit Desk lamp quantity",
+        "button_type": "button",
+        "tag_name": "button"
+      }
+    },
+    "destinations_equivalent": true,
+    "destination_comparison_label": "review-quantity-editor"
+  },
+  "draft_review": {
+    "status": "review-pending",
+    "capture_status": "not-acquired",
+    "version": "checkout-review-v1",
+    "historical_contract": null,
+    "formal_approval_created": false,
+    "preparation_method": "previously reviewed implementation probes and historical reviewed allowances",
+    "manual_decisions": [
+      "Exact DOM and AX allowances only; all captured preceding states must agree.",
+      "No historical evidence or approval is replaced by this draft.",
+      "Distinct run-local IDs for source and destination; shared canonical CO-S005 is intentional."
+    ]
+  }
+}

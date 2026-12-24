@@ -1,0 +1,351 @@
+{
+  "schema_version": "backward-transition-capture-plan-v1",
+  "cohort_id": "backward-transition-v1-checkout-review-v1",
+  "status": "prepared-not-acquired",
+  "preparation_base": "2bb1cbd955c3af43f0159ded799b161bb5661465",
+  "formal_capture_source": {
+    "commit": null,
+    "tree": null,
+    "requirement": "Supply separately authorized committed preparation identity, clean source and exact raw application inventory."
+  },
+  "reviewed_application_sources": {
+    "checkout-flow": {
+      "file_count": 53,
+      "sha256": "c226a9761af31b47ec172ab8dac44d91dd83b79cd19e5010b05f73c92f18c5bb"
+    }
+  },
+  "validation_inputs": {
+    "capture-plan.json": "4a7d36a91e971f777983da2ac5d1e67f9ed5588c14a6bc0422a6373ba7f871de",
+    "combined-evidence.sha256": "2a4de1a537bf7859273ba54ab40a1a53444db049a846050e0c765851f6fd5a3d",
+    "cohort-tracker.csv": "f30a78f72ce8eb8bfd078863403e269a56557911350b163d257111a675608227",
+    "cohort-membership.json": "f5cf43e1bbc802c2f34bb20d1b7a4686bdc5eb078fa6b63d94a6cbc6db943a13",
+    "validation-manifest.json": "161bcaef3b73565de71e030d98cbba6db8761ed691ec1b24917fb04ab01bda28",
+    "graph-validation-requirements.json": "40253e47da34df4e597772b4758fa7bafb79fb22790a59383ce457db16a8634c",
+    "graph-inventory.json": "056524d806f3cde6e759e97ee09167eba0e9208c28a1b916feaef05050ebd1c0",
+    "cp-sem-066-reference-recipes.json": "57817f9bf33c2320445da89c3068d02cf244b3e310987f1c0be8635362e9ac00",
+    "contracts/tm-sem-005.json": "9a2b284ed24981b4cd6b0eb5028015d1dfad8bc34a58b5e7ea61b9b46032dbbd",
+    "contracts/tm-sem-006.json": "a7edfec65c210fc88a6e8e4c2a355de3006b4721f64d7fbe72e432c34fb32848",
+    "contracts/tm-sem-010.json": "022372414170d4ad381a1d655640b7407a1f6971cc5e74a61311f0200786a675",
+    "contracts/tm-sem-015.json": "1d6cffbcd3d97cb1ceb5bc043189de938bd9312fae6de1883b693f71585152ca",
+    "contracts/tm-sem-115.json": "4f5960f736d9bfc6cf502c0ffce0ee891cb047d619c35690819a37c35dedc219",
+    "contracts/cp-sem-066.json": "e25cce55ee556792fe32b942f27b055dd7446869758e4d904ff6f4669ff53db2",
+    "contracts/cp-sem-074.json": "fdd9626fbbd8a3fc36709b92fe7282c3346ffd38fb1360d78de81ad529b46102",
+    "checkout-review-v1/validation-manifest.json": "783f6cca71968ca6cf35fbe50cdcc37fd025ea7f70576273562e9fc04534032c",
+    "checkout-review-v1/graph-validation-requirements.json": "0b1d730f468439c7a3d8381bace966975566c2bbfc762165994d7a218367b9b5",
+    "checkout-review-v1/graph-inventory.json": "e97ee91c5e6981495d5acbd7c130fb9304abaea6c4194bbbacb4bc88d2877207",
+    "checkout-review-v1/cohort-membership.json": "623f9a277e488d5f40afd6330c440f2489031c1e75aee779f2dfca5fbba72f5c",
+    "checkout-review-v1/checkout-tracker.csv": "06145f79b41a0ac00caa5b8cd261a8bb744b8a4ceb7a0fbfcaba82cf65be768a",
+    "../../../benchmarks/registry/families/table-header-association-mismatch.json": "c3dbd6a023e695d2a431344ef91af2bc187a311edc907baaf21937f70046d2a4",
+    "../../../benchmarks/registry/families/heading-not-descriptive.json": "195b9d41acb59d7703c1a46adfe34a4f53640efbc17d3c9188216c6b595ca1b4"
+  },
+  "retained_runs": 16,
+  "new_case_runs": 4,
+  "replacement_case_runs": 8,
+  "counterfactuals": [
+    {
+      "case_id": "co-sem-141",
+      "id": "notebook-quantity",
+      "edit_product": "prod-notebook-set"
+    },
+    {
+      "case_id": "co-sem-142",
+      "id": "mastercard",
+      "card_number": "5555555555594242"
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "co-sem-074",
+      "application": "checkout-flow",
+      "kind": "recapture",
+      "profiles": {
+        "clean": "checkout-clean-v1",
+        "seeded": "checkout-co-sem-074"
+      },
+      "two_items": false,
+      "contract": "contracts/co-sem-074.json",
+      "contract_sha256": "3afdd76c55933108b53b4d4a088ebcf05362d2177b268bdd086488e351c1a509",
+      "focal_states": [
+        "state_0004"
+      ],
+      "state_sequence": [
+        {
+          "label": "products",
+          "clean_state": "state_0000",
+          "expected_route": "/products",
+          "expected_canonical_state": "CO-S001"
+        },
+        {
+          "label": "cart",
+          "clean_state": "state_0001",
+          "expected_route": "/cart",
+          "expected_canonical_state": "CO-S002"
+        },
+        {
+          "label": "address",
+          "clean_state": "state_0002",
+          "expected_route": "/checkout/address",
+          "expected_canonical_state": "CO-S003"
+        },
+        {
+          "label": "payment",
+          "clean_state": "state_0003",
+          "expected_route": "/checkout/payment",
+          "expected_canonical_state": "CO-S004"
+        },
+        {
+          "label": "review",
+          "clean_state": "state_0004",
+          "expected_route": "/checkout/review",
+          "expected_canonical_state": "CO-S005"
+        }
+      ]
+    },
+    {
+      "case_id": "co-sem-075",
+      "application": "checkout-flow",
+      "kind": "recapture",
+      "profiles": {
+        "clean": "checkout-clean-v1",
+        "seeded": "checkout-co-sem-075"
+      },
+      "two_items": false,
+      "contract": "contracts/co-sem-075.json",
+      "contract_sha256": "8e1d34c38f791e2a7b1626be02610c9047f8f7fa3aa0bc5544ecbb9bd5dd7f88",
+      "focal_states": [
+        "state_0004"
+      ],
+      "state_sequence": [
+        {
+          "label": "products",
+          "clean_state": "state_0000",
+          "expected_route": "/products",
+          "expected_canonical_state": "CO-S001"
+        },
+        {
+          "label": "cart",
+          "clean_state": "state_0001",
+          "expected_route": "/cart",
+          "expected_canonical_state": "CO-S002"
+        },
+        {
+          "label": "address",
+          "clean_state": "state_0002",
+          "expected_route": "/checkout/address",
+          "expected_canonical_state": "CO-S003"
+        },
+        {
+          "label": "payment",
+          "clean_state": "state_0003",
+          "expected_route": "/checkout/payment",
+          "expected_canonical_state": "CO-S004"
+        },
+        {
+          "label": "review",
+          "clean_state": "state_0004",
+          "expected_route": "/checkout/review",
+          "expected_canonical_state": "CO-S005"
+        }
+      ]
+    },
+    {
+      "case_id": "co-sem-131",
+      "application": "checkout-flow",
+      "kind": "recapture",
+      "profiles": {
+        "clean": "checkout-clean-v1",
+        "seeded": "checkout-co-sem-131"
+      },
+      "two_items": true,
+      "contract": "contracts/co-sem-131.json",
+      "contract_sha256": "8226fc32576480c2151f3e00471806e2d8fddf6dbecb146b2384aa7d99781bca",
+      "focal_states": [
+        "state_0004"
+      ],
+      "state_sequence": [
+        {
+          "label": "products",
+          "clean_state": "state_0000",
+          "expected_route": "/products",
+          "expected_canonical_state": "CO-S001"
+        },
+        {
+          "label": "cart",
+          "clean_state": "state_0001",
+          "expected_route": "/cart",
+          "expected_canonical_state": "CO-S002"
+        },
+        {
+          "label": "address",
+          "clean_state": "state_0002",
+          "expected_route": "/checkout/address",
+          "expected_canonical_state": "CO-S003"
+        },
+        {
+          "label": "payment",
+          "clean_state": "state_0003",
+          "expected_route": "/checkout/payment",
+          "expected_canonical_state": "CO-S004"
+        },
+        {
+          "label": "review",
+          "clean_state": "state_0004",
+          "expected_route": "/checkout/review",
+          "expected_canonical_state": "CO-S005"
+        }
+      ]
+    },
+    {
+      "case_id": "co-sem-132",
+      "application": "checkout-flow",
+      "kind": "recapture",
+      "profiles": {
+        "clean": "checkout-clean-v1",
+        "seeded": "checkout-co-sem-132"
+      },
+      "two_items": true,
+      "contract": "contracts/co-sem-132.json",
+      "contract_sha256": "43e4ca99c3d24fa917ab7f1e28aaa58956e55f7b8c7f8c308e85e2fc7ad94df4",
+      "focal_states": [
+        "state_0004"
+      ],
+      "state_sequence": [
+        {
+          "label": "products",
+          "clean_state": "state_0000",
+          "expected_route": "/products",
+          "expected_canonical_state": "CO-S001"
+        },
+        {
+          "label": "cart",
+          "clean_state": "state_0001",
+          "expected_route": "/cart",
+          "expected_canonical_state": "CO-S002"
+        },
+        {
+          "label": "address",
+          "clean_state": "state_0002",
+          "expected_route": "/checkout/address",
+          "expected_canonical_state": "CO-S003"
+        },
+        {
+          "label": "payment",
+          "clean_state": "state_0003",
+          "expected_route": "/checkout/payment",
+          "expected_canonical_state": "CO-S004"
+        },
+        {
+          "label": "review",
+          "clean_state": "state_0004",
+          "expected_route": "/checkout/review",
+          "expected_canonical_state": "CO-S005"
+        }
+      ]
+    },
+    {
+      "case_id": "co-sem-141",
+      "application": "checkout-flow",
+      "kind": "new",
+      "profiles": {
+        "clean": "checkout-clean-v1",
+        "seeded": "checkout-co-sem-141"
+      },
+      "two_items": true,
+      "contract": "contracts/co-sem-141.json",
+      "contract_sha256": "00831636f5a6209fdd6de52eefb0604f3376c1de9835e7db5a57d32954aeed05",
+      "focal_states": [
+        "state_0005"
+      ],
+      "state_sequence": [
+        {
+          "label": "products",
+          "clean_state": "state_0000",
+          "expected_route": "/products",
+          "expected_canonical_state": "CO-S001"
+        },
+        {
+          "label": "cart",
+          "clean_state": "state_0001",
+          "expected_route": "/cart",
+          "expected_canonical_state": "CO-S002"
+        },
+        {
+          "label": "address",
+          "clean_state": "state_0002",
+          "expected_route": "/checkout/address",
+          "expected_canonical_state": "CO-S003"
+        },
+        {
+          "label": "payment",
+          "clean_state": "state_0003",
+          "expected_route": "/checkout/payment",
+          "expected_canonical_state": "CO-S004"
+        },
+        {
+          "label": "review",
+          "clean_state": "state_0004",
+          "expected_route": "/checkout/review",
+          "expected_canonical_state": "CO-S005"
+        },
+        {
+          "label": "review-quantity-editor",
+          "clean_state": "state_0005",
+          "expected_route": "/checkout/review",
+          "expected_canonical_state": "CO-S005"
+        }
+      ]
+    },
+    {
+      "case_id": "co-sem-142",
+      "application": "checkout-flow",
+      "kind": "new",
+      "profiles": {
+        "clean": "checkout-clean-v1",
+        "seeded": "checkout-co-sem-142"
+      },
+      "two_items": false,
+      "contract": "contracts/co-sem-142.json",
+      "contract_sha256": "26a29c18902b4e0ce9ef1f801a9f6ee536d75696520ec9ab2ab1cf0b3888f0aa",
+      "focal_states": [
+        "state_0004"
+      ],
+      "state_sequence": [
+        {
+          "label": "products",
+          "clean_state": "state_0000",
+          "expected_route": "/products",
+          "expected_canonical_state": "CO-S001"
+        },
+        {
+          "label": "cart",
+          "clean_state": "state_0001",
+          "expected_route": "/cart",
+          "expected_canonical_state": "CO-S002"
+        },
+        {
+          "label": "address",
+          "clean_state": "state_0002",
+          "expected_route": "/checkout/address",
+          "expected_canonical_state": "CO-S003"
+        },
+        {
+          "label": "payment-populated",
+          "clean_state": "state_0003",
+          "expected_route": "/checkout/payment",
+          "expected_canonical_state": "CO-S004"
+        },
+        {
+          "label": "review",
+          "clean_state": "state_0004",
+          "expected_route": "/checkout/review",
+          "expected_canonical_state": "CO-S005"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Counterfactuals are independent clean design checks, not approved references or dataset members.",
+    "Frozen confirmation context does not include the decisive submitted card number; human review uses actual populated source evidence.",
+    "102 graph-only historical Review cases require compatibility checks, not automatic recapture."
+  ]
+}

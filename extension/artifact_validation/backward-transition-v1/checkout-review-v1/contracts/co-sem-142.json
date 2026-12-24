@@ -1,0 +1,165 @@
+{
+  "schema_version": "artifact-isolation-contract-v1",
+  "case_id": "co-sem-142",
+  "application": "checkout-flow",
+  "profile": "checkout-co-sem-142",
+  "effects": [
+    {
+      "seed_id": "co-sem-142",
+      "subject_id": "checkout.review.paymentMethod.visaHeading",
+      "property": "visible_text",
+      "value": {
+        "seeded_behavior": "Only for a submitted Visa card change the Review payment heading to Payment method: Mastercard. The retained Visa brand, cardholder, last four digits, expiry and simulated payment workflow are unchanged. Mastercard and unrecognized card brands retain their clean headings.",
+        "expected_candidate": {
+          "candidate_type": "heading-not-descriptive",
+          "type": "heading-not-descriptive",
+          "tag": "h2",
+          "level": 2,
+          "text": "Payment method: Mastercard",
+          "accessible_name": "Payment method: Mastercard"
+        },
+        "expected_evidence": {
+          "bucket": "headings",
+          "primary_evidence_key": "heading",
+          "selector_hint": "h2#review-payment-heading",
+          "attributes": {
+            "tag": "h2",
+            "level": 2,
+            "text": "Payment method: Mastercard",
+            "accessible_name": "Payment method: Mastercard"
+          },
+          "candidate_evidence": {
+            "primary": {
+              "heading": {
+                "selector": "h2#review-payment-heading",
+                "tag": "h2",
+                "level": 2,
+                "text": "Payment method: Mastercard",
+                "accessible_name": "Payment method: Mastercard"
+              }
+            }
+          },
+          "context": {
+            "purpose_evidence": "The populated Payment source immediately before submission identifies Visa. The masked Review summary does not distinguish it from a Mastercard with equivalent masked details."
+          }
+        }
+      }
+    }
+  ],
+  "mutation_targets": [
+    "review-payment-heading"
+  ],
+  "states": [
+    {
+      "label": "products",
+      "clean_state": "state_0000",
+      "seeded_state": "state_0000",
+      "expected_route": "/products",
+      "expected_canonical_state": "CO-S001",
+      "dom_differences": [],
+      "ax_replacements": []
+    },
+    {
+      "label": "cart",
+      "clean_state": "state_0001",
+      "seeded_state": "state_0001",
+      "expected_route": "/cart",
+      "expected_canonical_state": "CO-S002",
+      "dom_differences": [],
+      "ax_replacements": []
+    },
+    {
+      "label": "address",
+      "clean_state": "state_0002",
+      "seeded_state": "state_0002",
+      "expected_route": "/checkout/address",
+      "expected_canonical_state": "CO-S003",
+      "dom_differences": [],
+      "ax_replacements": []
+    },
+    {
+      "label": "payment-populated",
+      "clean_state": "state_0003",
+      "seeded_state": "state_0003",
+      "expected_route": "/checkout/payment",
+      "expected_canonical_state": "CO-S004",
+      "dom_differences": [],
+      "ax_replacements": []
+    },
+    {
+      "label": "review",
+      "clean_state": "state_0004",
+      "seeded_state": "state_0004",
+      "expected_route": "/checkout/review",
+      "expected_canonical_state": "CO-S005",
+      "dom_differences": [
+        {
+          "path": "testid:review-payment-heading>#text[0]",
+          "kind": "text",
+          "field": "value",
+          "clean": "Payment method: Visa",
+          "seeded": "Payment method: Mastercard"
+        }
+      ],
+      "ax_replacements": [
+        {
+          "clean": "  - 'region \"Payment method: Visa\"':",
+          "seeded": "  - 'region \"Payment method: Mastercard\"':"
+        },
+        {
+          "clean": "    - 'heading \"Payment method: Visa\" [level=2]'",
+          "seeded": "    - 'heading \"Payment method: Mastercard\" [level=2]'"
+        }
+      ]
+    }
+  ],
+  "transition": {
+    "source_clean_state": "state_0003",
+    "source_seeded_state": "state_0003",
+    "clean": {
+      "destination_state": "state_0004",
+      "expected_route": "/checkout/review",
+      "expected_canonical_state": "CO-S005",
+      "expected_url": "/checkout/review",
+      "trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"continue-to-review\"]",
+        "data_testid": "continue-to-review",
+        "text": "Continue to review",
+        "accessible_name": "Continue to review",
+        "button_type": "submit",
+        "tag_name": "button"
+      }
+    },
+    "seeded": {
+      "destination_state": "state_0004",
+      "expected_route": "/checkout/review",
+      "expected_canonical_state": "CO-S005",
+      "expected_url": "/checkout/review",
+      "trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"continue-to-review\"]",
+        "data_testid": "continue-to-review",
+        "text": "Continue to review",
+        "accessible_name": "Continue to review",
+        "button_type": "submit",
+        "tag_name": "button"
+      }
+    },
+    "destinations_equivalent": true,
+    "destination_comparison_label": "review"
+  },
+  "draft_review": {
+    "status": "review-pending",
+    "capture_status": "not-acquired",
+    "version": "checkout-review-v1",
+    "historical_contract": null,
+    "formal_approval_created": false,
+    "preparation_method": "previously reviewed implementation probes and historical reviewed allowances",
+    "manual_decisions": [
+      "Exact DOM and AX allowances only; all captured preceding states must agree.",
+      "No historical evidence or approval is replaced by this draft.",
+      "The populated Payment source must preserve the synthetic number; frozen confirmation prompts omit it. No change to frozen context."
+    ]
+  }
+}
