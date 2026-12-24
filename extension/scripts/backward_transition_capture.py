@@ -556,7 +556,9 @@ async def capture_checkout_case(browser, base_url: str, case: dict, side: str, r
     if case["two_items"]:
       await checkout._assert_two_item_review_ready(page)
     expected_brand = "Mastercard" if (cid == "co-sem-142" and (side == "seeded" or counterfactual)) else "Visa"
-    await checkout._assert_text(page, '#review-payment-heading', f"Payment method: {expected_brand}", "Payment heading")
+    # The card name in this heading is a co-sem-142 feature only; other profiles keep the ordinary "Payment method".
+    expected_heading = f"Payment method: {expected_brand}" if cid == "co-sem-142" else "Payment method"
+    await checkout._assert_text(page, '#review-payment-heading', expected_heading, "Payment heading")
     await checkout._assert_text(page, '[data-testid="review-payment-card"]', "Card ending in 4242", "Masked payment")
     await record("CO-S005", "review", ['[data-testid="review-order-summary"]', '[data-testid="review-payment-summary"]'],
                  payment_name, "Submit payment details", trigger)

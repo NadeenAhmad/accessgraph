@@ -97,7 +97,7 @@
         "selection_reason": "table_with_structural_header_associations",
         "type": "table-header-association-mismatch",
         "selector_hint": "[data-testid=\"review-order-quantity-prod-desk-lamp\"]",
-        "target_text": "1 Edit",
+        "target_text": "1",
         "header_ids": [
           "review-item-header-prod-desk-lamp",
           "review-line-total-header"
@@ -122,7 +122,7 @@
           "data_cell_count": 2
         },
         "data_cell": {
-          "text": "1 Edit",
+          "text": "1",
           "header_ids": [
             "review-item-header-prod-desk-lamp",
             "review-line-total-header"
@@ -136,7 +136,7 @@
           "document_title": "Review | Brightlane Checkout",
           "table_caption": "Product quantities and totals",
           "target_cell": "review-order-quantity-prod-desk-lamp",
-          "target_text": "1 Edit",
+          "target_text": "1",
           "seeded_header_ids": [
             "review-item-header-prod-desk-lamp",
             "review-line-total-header"

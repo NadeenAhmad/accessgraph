@@ -27,6 +27,7 @@ export function ReviewPage({
   cartItems,
   activeSeeds = [],
   headingEffects,
+  caseFeatures = {},
   onUpdateQuantity,
   submittedAddress,
   submittedPayment,
@@ -107,7 +108,7 @@ export function ReviewPage({
 
   const ReviewContent = reviewEffects.reviewContentElement ?? "div";
   const deliveryInstructions = submittedAddress.deliveryInstructions?.trim();
-  const cardBrand = submittedPayment.cardBrand;
+  const cardBrand = caseFeatures.cardType ? submittedPayment.cardBrand : null;
   const paymentHeading = cardBrand
     ? `Payment method: ${cardBrand}`
     : "Payment method";
@@ -174,7 +175,10 @@ export function ReviewPage({
             data-testid="review-payment-summary"
           >
             <div className="section-heading">
-              <h2 id="review-payment-heading" data-testid="review-payment-heading">
+              <h2
+                id="review-payment-heading"
+                data-testid={caseFeatures.cardType ? "review-payment-heading" : undefined}
+              >
                 {paymentHeadingOverride ?? paymentHeading}
               </h2>
               <p>Card information is shown as a short review summary.</p>
@@ -230,7 +234,7 @@ export function ReviewPage({
                     item={item}
                     key={item.id}
                     reviewEffects={reviewEffects}
-                    onEdit={() => openQuantityEditor(item)}
+                    onEdit={caseFeatures.reviewQuantityEditor ? () => openQuantityEditor(item) : undefined}
                   />
                 ))}
               </tbody>
@@ -363,16 +367,22 @@ function ReviewOrderRow({ item, reviewEffects, onEdit }) {
         headers={quantityHeaders}
         data-testid={`review-order-quantity-${item.id}`}
       >
-        <span data-testid={`review-order-quantity-value-${item.id}`}>{item.quantity}</span>{" "}
-        <button
-          type="button"
-          className="secondary-action review-quantity-edit"
-          data-testid={`review-edit-quantity-${item.id}`}
-          aria-label={`Edit ${item.name} quantity`}
-          onClick={onEdit}
-        >
-          Edit
-        </button>
+        {onEdit ? (
+          <>
+            <span data-testid={`review-order-quantity-value-${item.id}`}>{item.quantity}</span>{" "}
+            <button
+              type="button"
+              className="secondary-action review-quantity-edit"
+              data-testid={`review-edit-quantity-${item.id}`}
+              aria-label={`Edit ${item.name} quantity`}
+              onClick={onEdit}
+            >
+              Edit
+            </button>
+          </>
+        ) : (
+          item.quantity
+        )}
       </td>
       <td
         className="review-order-number"

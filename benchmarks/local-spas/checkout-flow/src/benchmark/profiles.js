@@ -253,3 +253,23 @@ function getConfiguredProfileId() {
 
   return window[CHECKOUT_PROFILE_GLOBAL];
 }
+
+// Review-page features used only by two backward cases. Each feature is on in that case's seeded profile and in its
+// own clean profile, so both twins share the feature, and the ordinary Checkout app (all other profiles) is unchanged.
+export const CHECKOUT_CO_SEM_141_CLEAN_PROFILE = "checkout-co-sem-141-clean";
+export const CHECKOUT_CO_SEM_142_CLEAN_PROFILE = "checkout-co-sem-142-clean";
+const REVIEW_QUANTITY_EDITOR_PROFILES = Object.freeze([
+  CHECKOUT_CO_SEM_141_PROFILE,
+  CHECKOUT_CO_SEM_141_CLEAN_PROFILE,
+]);
+const CARD_TYPE_PROFILES = Object.freeze([
+  CHECKOUT_CO_SEM_142_PROFILE,
+  CHECKOUT_CO_SEM_142_CLEAN_PROFILE,
+]);
+
+export function getCaseFeatures(profileId = getConfiguredProfileId()) {
+  return Object.freeze({
+    reviewQuantityEditor: REVIEW_QUANTITY_EDITOR_PROFILES.includes(profileId),
+    cardType: CARD_TYPE_PROFILES.includes(profileId),
+  });
+}

@@ -69,6 +69,7 @@ export function PaymentPage({
   errorMessageEffects,
   formLabelEffects,
   headingEffects,
+  showCardType = false,
   submittedAddress,
   onReturnToAddress,
   onStatus,
@@ -78,6 +79,8 @@ export function PaymentPage({
   const [errors, setErrors] = useState({});
   const [hasSubmitted, setHasSubmitted] = useState(false);
   const fieldRefs = useRef({});
+  // The detected card type is shown only in the two co-sem-142 profiles (seeded and clean).
+  const cardType = showCardType ? getSubmittedPayment(values).cardBrand : null;
 
   if (!submittedAddress) {
     return (
@@ -228,6 +231,11 @@ export function PaymentPage({
                         data-testid={field.testId}
                         onChange={handleChange}
                       />
+                      {field.name === "cardNumber" && showCardType && cardType ? (
+                        <p className="field-hint" data-testid="payment-card-type">
+                          Card type: {cardType}
+                        </p>
+                      ) : null}
                       {hasFieldError ? (
                         <p className="field-error" id={errorId}>
                           {errorText}

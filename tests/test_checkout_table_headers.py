@@ -197,7 +197,7 @@ async def _review_table_snapshot(page) -> dict[str, object]:
         })),
         rowHeaderText: text('#review-item-header-prod-desk-lamp'),
         rowHeaderScope: attr('#review-item-header-prod-desk-lamp', 'scope'),
-        quantityText: text('[data-testid="review-order-quantity-value-prod-desk-lamp"]'),
+        quantityText: text('[data-testid="review-order-quantity-prod-desk-lamp"]'),
         quantityCellText: text('[data-testid="review-order-quantity-prod-desk-lamp"]'),
         quantityHeaders: attr('[data-testid="review-order-quantity-prod-desk-lamp"]', 'headers'),
         quantityAssociatedHeaders: headerTexts(attr('[data-testid="review-order-quantity-prod-desk-lamp"]', 'headers')),
@@ -212,7 +212,7 @@ async def _review_table_snapshot(page) -> dict[str, object]:
             rowHeaderId: rowHeader.id,
             rowHeaderText: rowHeader.textContent.trim(),
             rowHeaderScope: rowHeader.getAttribute('scope'),
-            quantityText: cells[0].querySelector('[data-testid^="review-order-quantity-value-"]').textContent.trim(),
+            quantityText: cells[0].textContent.trim(),
             quantityCellText: cells[0].textContent.trim(),
             quantityHeaders: cells[0].getAttribute('headers'),
             lineTotalText: cells[1].textContent.trim(),
@@ -236,7 +236,7 @@ def _assert_table_structure(snapshot: dict[str, object]) -> None:
   assert snapshot["rowHeaderText"] == "Desk lamp"
   assert snapshot["rowHeaderScope"] == "row"
   assert snapshot["quantityText"] == "1"
-  assert snapshot["quantityCellText"] == "1 Edit"
+  assert snapshot["quantityCellText"] == "1"
   assert snapshot["lineTotalText"] == "$32.00"
 
 
@@ -316,7 +316,7 @@ def test_co_sem_131_changes_only_desk_lamp_line_total_row_header(
         "rowHeaderText": "Desk lamp",
         "rowHeaderScope": "row",
         "quantityText": "1",
-        "quantityCellText": "1 Edit",
+        "quantityCellText": "1",
         "quantityHeaders": BASELINE_QUANTITY_HEADERS,
         "lineTotalText": "$32.00",
         "lineTotalHeaders": expected_desk_lamp_line_total_headers,
@@ -327,7 +327,7 @@ def test_co_sem_131_changes_only_desk_lamp_line_total_row_header(
         "rowHeaderText": "Notebook set",
         "rowHeaderScope": "row",
         "quantityText": "1",
-        "quantityCellText": "1 Edit",
+        "quantityCellText": "1",
         "quantityHeaders": (
           "review-item-header-prod-notebook-set review-quantity-header"
         ),
@@ -362,7 +362,7 @@ def test_co_sem_132_swaps_both_line_total_row_header_associations():
         "rowHeaderText": "Desk lamp",
         "rowHeaderScope": "row",
         "quantityText": "1",
-        "quantityCellText": "1 Edit",
+        "quantityCellText": "1",
         "quantityHeaders": BASELINE_QUANTITY_HEADERS,
         "lineTotalText": "$32.00",
         "lineTotalHeaders": NOTEBOOK_ROW_LINE_TOTAL_HEADERS,
@@ -373,7 +373,7 @@ def test_co_sem_132_swaps_both_line_total_row_header_associations():
         "rowHeaderText": "Notebook set",
         "rowHeaderScope": "row",
         "quantityText": "1",
-        "quantityCellText": "1 Edit",
+        "quantityCellText": "1",
         "quantityHeaders": (
           "review-item-header-prod-notebook-set review-quantity-header"
         ),
@@ -565,10 +565,10 @@ def test_co_sem_141_quantity_editor_behavior_and_backward_dependency(tmp_path):
       lambda page: exercise(page, selected=selected, product_id=product_id,
                             heading=heading, run_dir=run_dir), profile=profile))
 
-  clean = run(None, "Desk lamp", "prod-desk-lamp", "Edit Desk lamp quantity", tmp_path / "clean")
+  clean = run("checkout-co-sem-141-clean", "Desk lamp", "prod-desk-lamp", "Edit Desk lamp quantity", tmp_path / "clean")
   seeded = run("checkout-co-sem-141", "Desk lamp", "prod-desk-lamp",
                "Edit Notebook set quantity", tmp_path / "seeded")
-  other = run(None, "Notebook set", "prod-notebook-set", "Edit Notebook set quantity")
+  other = run("checkout-co-sem-141-clean", "Notebook set", "prod-notebook-set", "Edit Notebook set quantity")
   seeded_other = run("checkout-co-sem-141", "Notebook set", "prod-notebook-set",
                      "Edit Notebook set quantity")
   assert clean[0] == seeded[0] == other[0] == seeded_other[0]
@@ -705,15 +705,8 @@ def test_co_sem_142_card_brand_backward_dependency(tmp_path):
       assert edges[0]["action"]["primary_trigger"] == action
       for filename in ("dom.html", "aria_snapshot.json", "accessibility_context.json"):
         assert number not in (run_dir / "states/state_0001" / filename).read_text("utf-8")
-    # Quantity editing remains correct in this profile and does not change the payment summary.
-    edit = page.get_by_test_id("review-edit-quantity-prod-desk-lamp")
-    await edit.click()
-    editor = page.get_by_test_id("review-quantity-editor")
-    await expect(editor).to_have_accessible_name("Edit Desk lamp quantity")
-    await editor.get_by_role("button", name="Increase quantity").click()
-    await editor.get_by_role("button", name="Save").click()
-    await expect(page.get_by_test_id("cart-summary-total")).to_have_text("$69.00")
-    await expect(summary).to_have_accessible_name(heading)
+    # The quantity editor belongs to co-sem-141 only; this case has no Edit buttons.
+    await expect(page.locator('[data-testid^="review-edit-quantity-"]')).to_have_count(0)
     return source, html, ax, pixels
 
   def run(profile, number, heading, run_dir=None):
@@ -721,12 +714,12 @@ def test_co_sem_142_card_brand_backward_dependency(tmp_path):
       lambda page: exercise(page, number=number, heading=heading, run_dir=run_dir),
       profile=profile))
 
-  clean = run(None, SYNTHETIC_VISA, "Payment method: Visa", tmp_path / "clean")
+  clean = run("checkout-co-sem-142-clean", SYNTHETIC_VISA, "Payment method: Visa", tmp_path / "clean")
   seeded = run("checkout-co-sem-142", SYNTHETIC_VISA, "Payment method: Mastercard", tmp_path / "seeded")
-  other = run(None, SYNTHETIC_MASTERCARD, "Payment method: Mastercard")
+  other = run("checkout-co-sem-142-clean", SYNTHETIC_MASTERCARD, "Payment method: Mastercard")
   seeded_other = run("checkout-co-sem-142", SYNTHETIC_MASTERCARD, "Payment method: Mastercard")
   unknown = "9999999999994242"
-  clean_unknown = run(None, unknown, "Payment method")
+  clean_unknown = run("checkout-co-sem-142-clean", unknown, "Payment method")
   seeded_unknown = run("checkout-co-sem-142", unknown, "Payment method")
   assert clean[0] == seeded[0]
   differences, _, errors = compare_dom(clean[1], seeded[1])
