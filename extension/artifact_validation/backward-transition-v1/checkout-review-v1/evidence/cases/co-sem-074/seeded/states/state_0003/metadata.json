@@ -1,0 +1,121 @@
+{
+  "state_id": "state_0003",
+  "url": "http://127.0.0.1:60642/checkout/payment",
+  "depth": 3,
+  "parent_state": "state_0002",
+  "action_from_parent": {
+    "type": "focused_script_step",
+    "text": "Submit shipping address",
+    "primary_trigger": {
+      "type": "click",
+      "selector": "[data-testid=\"continue-to-payment\"]",
+      "data_testid": "continue-to-payment",
+      "dom_path": "div#root>div>main>div:nth-of-type(2)>div>section>form>button",
+      "text": "Continue to payment",
+      "accessible_name": "Continue to payment",
+      "button_type": "submit",
+      "tag_name": "button"
+    }
+  },
+  "route": "/checkout/payment",
+  "title": "Payment | Brightlane Checkout",
+  "html_hash": "c26f7f046ee75f1077b6ff440376401044d68770ddb9595eb2aaa12309d1d20c",
+  "dom_identity_hash": "83ceccac6bd641326e02350b884e5d8a499b37e4c0e6abdf0c5e40cd374c03ef",
+  "html": "dom.html",
+  "screenshot": "screenshot.png",
+  "screenshot_mode": "full_page",
+  "aria_snapshot": {
+    "status": "ok",
+    "path": "aria_snapshot.json"
+  },
+  "accessibility_context": "accessibility_context.json",
+  "screenshot_tiles": [],
+  "coordinate_space": {
+    "schema_version": "coordinate_space_v1",
+    "bounding_boxes": {
+      "units": "css_pixels",
+      "origin": "viewport",
+      "source": "Element.getBoundingClientRect",
+      "captured_with": "accessibility_context"
+    },
+    "screenshot": {
+      "units": "image_pixels",
+      "mode": "full_page",
+      "image": {
+        "status": "ok",
+        "width": 1280,
+        "height": 918,
+        "mode": "RGB"
+      }
+    },
+    "screenshot_capture": {
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "client_width": 1280,
+        "client_height": 720
+      },
+      "device_pixel_ratio": 1,
+      "scroll_offset": {
+        "x": 0,
+        "y": 198
+      },
+      "document": {
+        "scroll_width": 1280,
+        "scroll_height": 918
+      },
+      "captured_at_utc": "2026-12-24T00:18:56.089688Z",
+      "status": "ok"
+    },
+    "evidence_capture": {
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "client_width": 1280,
+        "client_height": 720
+      },
+      "device_pixel_ratio": 1,
+      "scroll_offset": {
+        "x": 0,
+        "y": 0
+      },
+      "document": {
+        "scroll_width": 1280,
+        "scroll_height": 918
+      },
+      "captured_at_utc": "2026-12-24T00:18:56.739265Z",
+      "status": "ok"
+    },
+    "capture_order": [
+      "dom_snapshot",
+      "screenshot_coordinate_metrics",
+      "primary_screenshot",
+      "tile_screenshots",
+      "aria_snapshot",
+      "accessibility_context",
+      "evidence_coordinate_metrics"
+    ],
+    "transform_note": "Bounding boxes use viewport-relative CSS pixels. Full-page screenshot coordinates require scroll-offset and image-scale handling; viewport screenshots require image-to-viewport scaling.",
+    "warnings": []
+  },
+  "focused_acquisition": {
+    "schema_version": "1",
+    "method": "focused_scripted",
+    "app_name": "checkout-flow",
+    "benchmark_name": "controlled-local-spas-checkout-flow",
+    "benchmark_state_id": "CO-S004",
+    "focused_state_name": "payment",
+    "action_path": [
+      "Products",
+      "Cart",
+      "Address",
+      "Payment"
+    ],
+    "active_test_id": null,
+    "key_validated_selectors": [
+      "[data-testid=\"payment-card-number\"]",
+      "[data-testid=\"continue-to-review\"]"
+    ],
+    "source_script": "extension/scripts/backward_transition_capture.py"
+  }
+}

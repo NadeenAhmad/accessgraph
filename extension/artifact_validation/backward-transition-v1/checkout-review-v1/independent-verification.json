@@ -1,0 +1,50 @@
+{
+  "review_status": "technical-pass-not-maintainer-approval",
+  "recomputed_summary_equal": true,
+  "commit_and_tree": {
+    "commit": "6573f74069d85fd3a996948d01a92848bbe55e6a",
+    "tree": "28e96d7e97129645f36056d4136f971087c5c491"
+  },
+  "package_inventory_sha256": "0eb6f6d246ff96da0426dcdfc18bd9134a7eff6e723f580e19096dc0cef87eef",
+  "verified_files": 678,
+  "retained_runs": 16,
+  "retained_identical_files": 241,
+  "new_runs": 14,
+  "provenance_inventories_verified": 120,
+  "data_release_1_0_1_payloads_verified": 4616,
+  "checkout_git_raw_equivalence": {
+    "exact": 2,
+    "crlf_only": 51
+  },
+  "checkout_hashes": {
+    "source": "c226a9761af31b47ec172ab8dac44d91dd83b79cd19e5010b05f73c92f18c5bb",
+    "dependencies": "2e7ba3427f393b2905544c26a5a3232dd0bbc2e0c743d2562cae07581bcb20a7",
+    "build": "17d71cc03c40e289f9d6f2f9d22016f77dfbbd954357a1735e45355283de0470"
+  },
+  "case_verdicts": {
+    "tm-sem-005": "PASS",
+    "tm-sem-006": "PASS",
+    "tm-sem-010": "PASS",
+    "tm-sem-015": "PASS",
+    "tm-sem-115": "PASS",
+    "cp-sem-066": "PASS",
+    "cp-sem-074": "PASS",
+    "co-sem-074": "PASS",
+    "co-sem-075": "PASS",
+    "co-sem-131": "PASS",
+    "co-sem-132": "PASS",
+    "co-sem-141": "PASS",
+    "co-sem-142": "PASS"
+  },
+  "course_reference_checks": {
+    "clean": "PASS",
+    "seeded": "PASS"
+  },
+  "counterfactual_checks": {
+    "notebook-quantity": "same destination DOM/AX/PNG; state_context correctly retains different click",
+    "mastercard": "same destination DOM/AX/PNG and accessibility context; source number differs"
+  },
+  "publication_files_from_original": 430,
+  "publication_bytes_from_original": 27568137,
+  "formal_approval": false
+}

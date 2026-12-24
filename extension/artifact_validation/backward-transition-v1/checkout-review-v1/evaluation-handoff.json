@@ -1,0 +1,141 @@
+{
+  "schema_version": "checkout-temporary-handoff-v1",
+  "status": "offline-linked-not-confirmed",
+  "commit": "6573f74069d85fd3a996948d01a92848bbe55e6a",
+  "tree": "28e96d7e97129645f36056d4136f971087c5c491",
+  "freeze_hash": "1965a8866334e91cd2f2561e7f91cea5bb98635f7fd5a4c1a0732a83b0305a88",
+  "publication_directory": "extension/artifact_validation/backward-transition-v1/checkout-review-v1",
+  "input_root": "evidence",
+  "membership": "checkout-membership.json",
+  "inventory": "checkout-evidence.sha256",
+  "prior_inventory": "../combined-evidence.sha256",
+  "prior_inventory_sha256": "2a4de1a537bf7859273ba54ab40a1a53444db049a846050e0c765851f6fd5a3d",
+  "original_full_inventory_digest": "0eb6f6d246ff96da0426dcdfc18bd9134a7eff6e723f580e19096dc0cef87eef",
+  "combined_case_manifest": "validation-manifest.json",
+  "evaluation": "process-local eval.d1.write_cases + eval.d1.link only; use new scratch input and result folders",
+  "cases": [
+    {
+      "case_id": "co-sem-074",
+      "kind": "recapture",
+      "application": "checkout-flow",
+      "configuration_id": "checkout-co-sem-074",
+      "focal_states": [
+        "state_0004"
+      ],
+      "runs": {
+        "clean": {
+          "capture": "cases/co-sem-074/clean",
+          "evaluation": "runs/checkout/checkout-co-sem-074/clean"
+        },
+        "seeded": {
+          "capture": "cases/co-sem-074/seeded",
+          "evaluation": "runs/checkout/checkout-co-sem-074/seeded"
+        }
+      }
+    },
+    {
+      "case_id": "co-sem-075",
+      "kind": "recapture",
+      "application": "checkout-flow",
+      "configuration_id": "checkout-co-sem-075",
+      "focal_states": [
+        "state_0004"
+      ],
+      "runs": {
+        "clean": {
+          "capture": "cases/co-sem-075/clean",
+          "evaluation": "runs/checkout/checkout-co-sem-075/clean"
+        },
+        "seeded": {
+          "capture": "cases/co-sem-075/seeded",
+          "evaluation": "runs/checkout/checkout-co-sem-075/seeded"
+        }
+      }
+    },
+    {
+      "case_id": "co-sem-131",
+      "kind": "recapture",
+      "application": "checkout-flow",
+      "configuration_id": "checkout-co-sem-131",
+      "focal_states": [
+        "state_0004"
+      ],
+      "runs": {
+        "clean": {
+          "capture": "cases/co-sem-131/clean",
+          "evaluation": "runs/checkout/checkout-co-sem-131/clean"
+        },
+        "seeded": {
+          "capture": "cases/co-sem-131/seeded",
+          "evaluation": "runs/checkout/checkout-co-sem-131/seeded"
+        }
+      }
+    },
+    {
+      "case_id": "co-sem-132",
+      "kind": "recapture",
+      "application": "checkout-flow",
+      "configuration_id": "checkout-co-sem-132",
+      "focal_states": [
+        "state_0004"
+      ],
+      "runs": {
+        "clean": {
+          "capture": "cases/co-sem-132/clean",
+          "evaluation": "runs/checkout/checkout-co-sem-132/clean"
+        },
+        "seeded": {
+          "capture": "cases/co-sem-132/seeded",
+          "evaluation": "runs/checkout/checkout-co-sem-132/seeded"
+        }
+      }
+    },
+    {
+      "case_id": "co-sem-141",
+      "kind": "new",
+      "application": "checkout-flow",
+      "configuration_id": "checkout-co-sem-141",
+      "focal_states": [
+        "state_0005"
+      ],
+      "runs": {
+        "clean": {
+          "capture": "cases/co-sem-141/clean",
+          "evaluation": "runs/checkout/checkout-co-sem-141/clean"
+        },
+        "seeded": {
+          "capture": "cases/co-sem-141/seeded",
+          "evaluation": "runs/checkout/checkout-co-sem-141/seeded"
+        }
+      }
+    },
+    {
+      "case_id": "co-sem-142",
+      "kind": "new",
+      "application": "checkout-flow",
+      "configuration_id": "checkout-co-sem-142",
+      "focal_states": [
+        "state_0004"
+      ],
+      "runs": {
+        "clean": {
+          "capture": "cases/co-sem-142/clean",
+          "evaluation": "runs/checkout/checkout-co-sem-142/clean"
+        },
+        "seeded": {
+          "capture": "cases/co-sem-142/seeded",
+          "evaluation": "runs/checkout/checkout-co-sem-142/seeded"
+        }
+      }
+    }
+  ],
+  "controls_outside_membership": [
+    "counterfactuals/mastercard",
+    "counterfactuals/notebook-quantity"
+  ],
+  "limitations": [
+    "co-sem-142: submitted synthetic number absent from frozen graph/history prompt; vision uses only destination.",
+    "Retained references: technical PASS, approval pending.",
+    "No release activation or model calls."
+  ]
+}

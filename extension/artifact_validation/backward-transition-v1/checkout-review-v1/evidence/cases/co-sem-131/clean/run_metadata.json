@@ -1,0 +1,53 @@
+{
+  "schema_version": "1",
+  "generated_at_utc": "2026-12-24T00:19:19.516289+00:00",
+  "run_id": "clean",
+  "run_dir": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\clean",
+  "generator": "focused_scripted_state_normalizer",
+  "acquisition_method": "focused_scripted",
+  "app_name": "checkout-flow",
+  "benchmark_name": "controlled-local-spas-checkout-flow",
+  "source_script": "extension/scripts/backward_transition_capture.py",
+  "source_assertion_run_dir": null,
+  "ordinary_crawler_policy_changed": false,
+  "semantic_judgments_included": false,
+  "state_count": 5,
+  "transition_count": 4,
+  "states": [
+    {
+      "state_id": "state_0000",
+      "benchmark_state_id": "CO-S001",
+      "focused_state_name": "products",
+      "route": "/products",
+      "parent_state_id": null
+    },
+    {
+      "state_id": "state_0001",
+      "benchmark_state_id": "CO-S002",
+      "focused_state_name": "cart",
+      "route": "/cart",
+      "parent_state_id": "state_0000"
+    },
+    {
+      "state_id": "state_0002",
+      "benchmark_state_id": "CO-S003",
+      "focused_state_name": "address",
+      "route": "/checkout/address",
+      "parent_state_id": "state_0001"
+    },
+    {
+      "state_id": "state_0003",
+      "benchmark_state_id": "CO-S004",
+      "focused_state_name": "payment",
+      "route": "/checkout/payment",
+      "parent_state_id": "state_0002"
+    },
+    {
+      "state_id": "state_0004",
+      "benchmark_state_id": "CO-S005",
+      "focused_state_name": "review",
+      "route": "/checkout/review",
+      "parent_state_id": "state_0003"
+    }
+  ]
+}

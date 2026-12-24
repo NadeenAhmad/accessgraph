@@ -1,0 +1,438 @@
+{
+  "case_id": "co-sem-142",
+  "application": "checkout-flow",
+  "profile": "checkout-co-sem-142",
+  "mutation_targets": [
+    "review-payment-heading"
+  ],
+  "approved_effects": [
+    {
+      "seed_id": "co-sem-142",
+      "subject_id": "checkout.review.paymentMethod.visaHeading",
+      "property": "visible_text",
+      "value": {
+        "seeded_behavior": "Only for a submitted Visa card change the Review payment heading to Payment method: Mastercard. The retained Visa brand, cardholder, last four digits, expiry and simulated payment workflow are unchanged. Mastercard and unrecognized card brands retain their clean headings.",
+        "expected_candidate": {
+          "candidate_type": "heading-not-descriptive",
+          "type": "heading-not-descriptive",
+          "tag": "h2",
+          "level": 2,
+          "text": "Payment method: Mastercard",
+          "accessible_name": "Payment method: Mastercard"
+        },
+        "expected_evidence": {
+          "bucket": "headings",
+          "primary_evidence_key": "heading",
+          "selector_hint": "h2#review-payment-heading",
+          "attributes": {
+            "tag": "h2",
+            "level": 2,
+            "text": "Payment method: Mastercard",
+            "accessible_name": "Payment method: Mastercard"
+          },
+          "candidate_evidence": {
+            "primary": {
+              "heading": {
+                "selector": "h2#review-payment-heading",
+                "tag": "h2",
+                "level": 2,
+                "text": "Payment method: Mastercard",
+                "accessible_name": "Payment method: Mastercard"
+              }
+            }
+          },
+          "context": {
+            "purpose_evidence": "The populated Payment source immediately before submission identifies Visa. The masked Review summary does not distinguish it from a Mastercard with equivalent masked details."
+          }
+        }
+      }
+    }
+  ],
+  "provenance": {
+    "status": "PASS",
+    "errors": [],
+    "profile": "checkout-co-sem-142",
+    "seeds": [
+      "co-sem-142"
+    ],
+    "effects": [
+      {
+        "property": "visible_text",
+        "seed_id": "co-sem-142",
+        "subject_id": "checkout.review.paymentMethod.visaHeading",
+        "value": {
+          "expected_candidate": {
+            "accessible_name": "Payment method: Mastercard",
+            "candidate_type": "heading-not-descriptive",
+            "level": 2,
+            "tag": "h2",
+            "text": "Payment method: Mastercard",
+            "type": "heading-not-descriptive"
+          },
+          "expected_evidence": {
+            "attributes": {
+              "accessible_name": "Payment method: Mastercard",
+              "level": 2,
+              "tag": "h2",
+              "text": "Payment method: Mastercard"
+            },
+            "bucket": "headings",
+            "candidate_evidence": {
+              "primary": {
+                "heading": {
+                  "accessible_name": "Payment method: Mastercard",
+                  "level": 2,
+                  "selector": "h2#review-payment-heading",
+                  "tag": "h2",
+                  "text": "Payment method: Mastercard"
+                }
+              }
+            },
+            "context": {
+              "purpose_evidence": "The populated Payment source immediately before submission identifies Visa. The masked Review summary does not distinguish it from a Mastercard with equivalent masked details."
+            },
+            "primary_evidence_key": "heading",
+            "selector_hint": "h2#review-payment-heading"
+          },
+          "seeded_behavior": "Only for a submitted Visa card change the Review payment heading to Payment method: Mastercard. The retained Visa brand, cardholder, last four digits, expiry and simulated payment workflow are unchanged. Mastercard and unrecognized card brands retain their clean headings."
+        }
+      }
+    ],
+    "targets": [
+      "review-payment-heading"
+    ],
+    "target_coverage_required": false
+  },
+  "capture_identity": {
+    "status": "NOT_APPLICABLE",
+    "reason": "application does not publish Task Manager acquisition metadata"
+  },
+  "target_coverage": {
+    "status": "PASS",
+    "reason": "singular-target compatibility; plural target accounting is not required",
+    "accounted_targets": [
+      "review-payment-heading"
+    ],
+    "missing_targets": []
+  },
+  "states_compared": [
+    {
+      "label": "products",
+      "clean_state": "state_0000",
+      "seeded_state": "state_0000",
+      "route": "/products",
+      "canonical_state": "CO-S001",
+      "dom": {
+        "status": "PASS",
+        "actual_differences": [],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": []
+      },
+      "ax": {
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      },
+      "artifact_paths": {
+        "clean": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\clean\\states\\state_0000",
+        "seeded": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\seeded\\states\\state_0000",
+        "clean_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\clean\\states\\state_0000\\dom.html",
+        "seeded_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\seeded\\states\\state_0000\\dom.html",
+        "clean_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\clean\\states\\state_0000\\aria_snapshot.json",
+        "seeded_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\seeded\\states\\state_0000\\aria_snapshot.json"
+      }
+    },
+    {
+      "label": "cart",
+      "clean_state": "state_0001",
+      "seeded_state": "state_0001",
+      "route": "/cart",
+      "canonical_state": "CO-S002",
+      "dom": {
+        "status": "PASS",
+        "actual_differences": [],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": []
+      },
+      "ax": {
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      },
+      "artifact_paths": {
+        "clean": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\clean\\states\\state_0001",
+        "seeded": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\seeded\\states\\state_0001",
+        "clean_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\clean\\states\\state_0001\\dom.html",
+        "seeded_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\seeded\\states\\state_0001\\dom.html",
+        "clean_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\clean\\states\\state_0001\\aria_snapshot.json",
+        "seeded_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\seeded\\states\\state_0001\\aria_snapshot.json"
+      }
+    },
+    {
+      "label": "address",
+      "clean_state": "state_0002",
+      "seeded_state": "state_0002",
+      "route": "/checkout/address",
+      "canonical_state": "CO-S003",
+      "dom": {
+        "status": "PASS",
+        "actual_differences": [],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": []
+      },
+      "ax": {
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      },
+      "artifact_paths": {
+        "clean": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\clean\\states\\state_0002",
+        "seeded": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\seeded\\states\\state_0002",
+        "clean_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\clean\\states\\state_0002\\dom.html",
+        "seeded_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\seeded\\states\\state_0002\\dom.html",
+        "clean_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\clean\\states\\state_0002\\aria_snapshot.json",
+        "seeded_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\seeded\\states\\state_0002\\aria_snapshot.json"
+      }
+    },
+    {
+      "label": "payment-populated",
+      "clean_state": "state_0003",
+      "seeded_state": "state_0003",
+      "route": "/checkout/payment",
+      "canonical_state": "CO-S004",
+      "dom": {
+        "status": "PASS",
+        "actual_differences": [],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": []
+      },
+      "ax": {
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      },
+      "artifact_paths": {
+        "clean": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\clean\\states\\state_0003",
+        "seeded": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\seeded\\states\\state_0003",
+        "clean_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\clean\\states\\state_0003\\dom.html",
+        "seeded_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\seeded\\states\\state_0003\\dom.html",
+        "clean_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\clean\\states\\state_0003\\aria_snapshot.json",
+        "seeded_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\seeded\\states\\state_0003\\aria_snapshot.json"
+      }
+    },
+    {
+      "label": "review",
+      "clean_state": "state_0004",
+      "seeded_state": "state_0004",
+      "route": "/checkout/review",
+      "canonical_state": "CO-S005",
+      "dom": {
+        "status": "PASS",
+        "actual_differences": [
+          {
+            "path": "testid:review-payment-heading>#text[0]",
+            "kind": "text",
+            "field": "value",
+            "clean": "Payment method: Visa",
+            "seeded": "Payment method: Mastercard"
+          }
+        ],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": [
+          "review-payment-heading"
+        ]
+      },
+      "ax": {
+        "status": "PASS",
+        "replacements": [
+          {
+            "clean": "  - 'region \"Payment method: Visa\"':",
+            "seeded": "  - 'region \"Payment method: Mastercard\"':"
+          },
+          {
+            "clean": "    - 'heading \"Payment method: Visa\" [level=2]'",
+            "seeded": "    - 'heading \"Payment method: Mastercard\" [level=2]'"
+          }
+        ],
+        "snapshots_equal": false
+      },
+      "artifact_paths": {
+        "clean": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\clean\\states\\state_0004",
+        "seeded": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\seeded\\states\\state_0004",
+        "clean_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\clean\\states\\state_0004\\dom.html",
+        "seeded_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\seeded\\states\\state_0004\\dom.html",
+        "clean_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\clean\\states\\state_0004\\aria_snapshot.json",
+        "seeded_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\seeded\\states\\state_0004\\aria_snapshot.json"
+      }
+    }
+  ],
+  "dom_isolation_result": {
+    "status": "PASS",
+    "states": [
+      {
+        "label": "products",
+        "status": "PASS",
+        "actual_differences": [],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": []
+      },
+      {
+        "label": "cart",
+        "status": "PASS",
+        "actual_differences": [],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": []
+      },
+      {
+        "label": "address",
+        "status": "PASS",
+        "actual_differences": [],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": []
+      },
+      {
+        "label": "payment-populated",
+        "status": "PASS",
+        "actual_differences": [],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": []
+      },
+      {
+        "label": "review",
+        "status": "PASS",
+        "actual_differences": [
+          {
+            "path": "testid:review-payment-heading>#text[0]",
+            "kind": "text",
+            "field": "value",
+            "clean": "Payment method: Visa",
+            "seeded": "Payment method: Mastercard"
+          }
+        ],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": [
+          "review-payment-heading"
+        ]
+      }
+    ]
+  },
+  "ax_isolation_result": {
+    "status": "PASS",
+    "states": [
+      {
+        "label": "products",
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      },
+      {
+        "label": "cart",
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      },
+      {
+        "label": "address",
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      },
+      {
+        "label": "payment-populated",
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      },
+      {
+        "label": "review",
+        "status": "PASS",
+        "replacements": [
+          {
+            "clean": "  - 'region \"Payment method: Visa\"':",
+            "seeded": "  - 'region \"Payment method: Mastercard\"':"
+          },
+          {
+            "clean": "    - 'heading \"Payment method: Visa\" [level=2]'",
+            "seeded": "    - 'heading \"Payment method: Mastercard\" [level=2]'"
+          }
+        ],
+        "snapshots_equal": false
+      }
+    ]
+  },
+  "transition": {
+    "status": "PASS",
+    "clean": {
+      "status": "PASS",
+      "errors": [],
+      "source": "state_0003",
+      "destination": "state_0004",
+      "route": "/checkout/review",
+      "canonical_state": "CO-S005",
+      "url": "http://127.0.0.1:60642/checkout/review",
+      "trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"continue-to-review\"]",
+        "data_testid": "continue-to-review",
+        "dom_path": "div#root>div>main>div:nth-of-type(2)>div>section>form>button",
+        "text": "Continue to review",
+        "accessible_name": "Continue to review",
+        "button_type": "submit",
+        "tag_name": "button"
+      },
+      "graph": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\clean\\graph.json"
+    },
+    "seeded": {
+      "status": "PASS",
+      "errors": [],
+      "source": "state_0003",
+      "destination": "state_0004",
+      "route": "/checkout/review",
+      "canonical_state": "CO-S005",
+      "url": "http://127.0.0.1:60642/checkout/review",
+      "trigger": {
+        "type": "click",
+        "selector": "[data-testid=\"continue-to-review\"]",
+        "data_testid": "continue-to-review",
+        "dom_path": "div#root>div>main>div:nth-of-type(2)>div>section>form>button",
+        "text": "Continue to review",
+        "accessible_name": "Continue to review",
+        "button_type": "submit",
+        "tag_name": "button"
+      },
+      "graph": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\seeded\\graph.json"
+    }
+  },
+  "destination_isolation": {
+    "status": "PASS",
+    "comparison_label": "review",
+    "errors": [],
+    "clean_state_id": "state_0004",
+    "seeded_state_id": "state_0004",
+    "equality_status": "PASS"
+  },
+  "overall_status": "PASS",
+  "unexpected_differences": [],
+  "missing_evidence": [],
+  "status_counts": {
+    "PASS": 15,
+    "FAIL": 0,
+    "INSUFFICIENT_EVIDENCE": 0,
+    "NOT_APPLICABLE": 1
+  },
+  "clean_run": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\clean",
+  "seeded_run": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-142\\seeded",
+  "batch_status": "PASS",
+  "graph_reference": null,
+  "destination_graph_references": null
+}

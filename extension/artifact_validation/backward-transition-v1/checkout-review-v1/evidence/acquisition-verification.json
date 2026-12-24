@@ -1,0 +1,137 @@
+{
+  "status": "technical-verification-pass-not-maintainer-approval",
+  "source": {
+    "commit": "6573f74069d85fd3a996948d01a92848bbe55e6a",
+    "tree": "28e96d7e97129645f36056d4136f971087c5c491"
+  },
+  "plan_sha256": "aa260ddda6adf29dfbf347cd5a964124cf587d04199d5468d2af529a69a08cd3",
+  "verified_runs": 30,
+  "retained_byte_identical_files": 241,
+  "verified_artifact_counts": {
+    "retained": 225,
+    "checkout": 407
+  },
+  "commits": {
+    "a7a65acb678faeacd98a5818d72f8c06900cba51": 2,
+    "8db8a7c4f1a27340b400cec191ca6b59e6b8afb2": 14,
+    "6573f74069d85fd3a996948d01a92848bbe55e6a": 14
+  },
+  "checkout_identities": {
+    "application_git_tree": "e58f35b8ca9b44cd40417ca357e2fe054f294fad",
+    "lockfile_sha256": "d8b9e7a5ee06bf0697540cb441e955bdc48c1ffb5679e8cddc2aec2315d54d67",
+    "browser_version": "151.0.7922.34"
+  },
+  "checkout_hashes": {
+    "source": "c226a9761af31b47ec172ab8dac44d91dd83b79cd19e5010b05f73c92f18c5bb",
+    "dependencies": "2e7ba3427f393b2905544c26a5a3232dd0bbc2e0c743d2562cae07581bcb20a7",
+    "build": "17d71cc03c40e289f9d6f2f9d22016f77dfbbd954357a1735e45355283de0470"
+  },
+  "transitions_and_controls": {
+    "co-sem-141": {
+      "incoming": {
+        "clean": [
+          "state_0004",
+          "state_0005",
+          "Edit Desk lamp quantity",
+          "Desk lamp"
+        ],
+        "seeded": [
+          "state_0004",
+          "state_0005",
+          "Edit Desk lamp quantity",
+          "Desk lamp"
+        ],
+        "control": [
+          "state_0004",
+          "state_0005",
+          "Edit Notebook set quantity",
+          "Notebook set"
+        ]
+      },
+      "counterfactual_dom_ax": "PASS"
+    },
+    "co-sem-142": {
+      "incoming": {
+        "clean": [
+          "state_0003",
+          "state_0004",
+          "Continue to review",
+          "synthetic Visa"
+        ],
+        "seeded": [
+          "state_0003",
+          "state_0004",
+          "Continue to review",
+          "synthetic Visa"
+        ],
+        "control": [
+          "state_0003",
+          "state_0004",
+          "Continue to review",
+          "synthetic Mastercard"
+        ]
+      },
+      "counterfactual_dom_ax": "PASS"
+    }
+  },
+  "table_faults": {
+    "co-sem-074": [
+      {
+        "path": "testid:review-order-line-total-prod-desk-lamp",
+        "kind": "attribute",
+        "field": "headers",
+        "clean": "review-item-header-prod-desk-lamp review-line-total-header",
+        "seeded": "review-item-header-prod-desk-lamp review-quantity-header"
+      }
+    ],
+    "co-sem-075": [
+      {
+        "path": "testid:review-order-quantity-prod-desk-lamp",
+        "kind": "attribute",
+        "field": "headers",
+        "clean": "review-item-header-prod-desk-lamp review-quantity-header",
+        "seeded": "review-item-header-prod-desk-lamp review-line-total-header"
+      }
+    ],
+    "co-sem-131": [
+      {
+        "path": "testid:review-order-line-total-prod-desk-lamp",
+        "kind": "attribute",
+        "field": "headers",
+        "clean": "review-item-header-prod-desk-lamp review-line-total-header",
+        "seeded": "review-item-header-prod-notebook-set review-line-total-header"
+      }
+    ],
+    "co-sem-132": [
+      {
+        "path": "testid:review-order-line-total-prod-desk-lamp",
+        "kind": "attribute",
+        "field": "headers",
+        "clean": "review-item-header-prod-desk-lamp review-line-total-header",
+        "seeded": "review-item-header-prod-notebook-set review-line-total-header"
+      },
+      {
+        "path": "testid:review-order-line-total-prod-notebook-set",
+        "kind": "attribute",
+        "field": "headers",
+        "clean": "review-item-header-prod-notebook-set review-line-total-header",
+        "seeded": "review-item-header-prod-desk-lamp review-line-total-header"
+      }
+    ]
+  },
+  "validation": {
+    "PASS": 13,
+    "FAIL": 0,
+    "INSUFFICIENT_EVIDENCE": 0,
+    "NOT_APPLICABLE": 0
+  },
+  "references": {
+    "clean": "PASS",
+    "seeded": "PASS"
+  },
+  "limitations": [
+    "Retained reference approval pending.",
+    "Frozen co-sem-142 graph/history text confirmation omits submitted number.",
+    "Not integrated into the published release."
+  ]
+}

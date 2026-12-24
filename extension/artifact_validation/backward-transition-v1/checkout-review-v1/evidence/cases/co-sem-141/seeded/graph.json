@@ -1,0 +1,267 @@
+{
+  "start_state": "state_0000",
+  "states": [
+    "state_0000",
+    "state_0001",
+    "state_0002",
+    "state_0003",
+    "state_0004",
+    "state_0005"
+  ],
+  "nodes": [
+    {
+      "state_id": "state_0000",
+      "url": "http://127.0.0.1:60642/products",
+      "route": "/products",
+      "title": "Products | Brightlane Checkout",
+      "html_hash": "d1439fdae559d2f852ce123bdae3c439f70b811d6376c64bddd383118c547721",
+      "dom_identity_hash": "d18c2834a59b33eb445a7c8221462b66dae32da31352f73d9c5b2371990cac00",
+      "stable_state_key": "d8711fb663038af77f01eae8eaa12d6b4b97de109ffcfead29f0f94a96547bb0",
+      "parent_state_id": null,
+      "incoming_action": null,
+      "depth": 0,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S001",
+      "focused_state_name": "products"
+    },
+    {
+      "state_id": "state_0001",
+      "url": "http://127.0.0.1:60642/cart",
+      "route": "/cart",
+      "title": "Cart | Brightlane Checkout",
+      "html_hash": "ff03419b94f1d55ef39bfc8c403f16d0f3e8ae790f44724e4164c873dd514330",
+      "dom_identity_hash": "9162270cfd5c367aa1cb874386e77ff0b461ba1755d7461c01013da118993799",
+      "stable_state_key": "37616dba7c8cc6a594cae7f61769fea65744878e4526b3d67c9d2aaa1aaa568e",
+      "parent_state_id": "state_0000",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "Open cart",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"nav-cart\"]",
+          "data_testid": "nav-cart",
+          "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(2)>a",
+          "href": "/cart",
+          "text": "Cart",
+          "accessible_name": "Cart",
+          "tag_name": "a"
+        }
+      },
+      "depth": 1,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S002",
+      "focused_state_name": "cart"
+    },
+    {
+      "state_id": "state_0002",
+      "url": "http://127.0.0.1:60642/checkout/address",
+      "route": "/checkout/address",
+      "title": "Shipping address | Brightlane Checkout",
+      "html_hash": "4b9926d822ab6e80a65d21ee9a147ad41360fa97c93d47f36dd2c7ba86654033",
+      "dom_identity_hash": "db438593ae5e7c0aeab8a3703a2ca6fa081ef0f7277f1d83f7c1180080c8d6d4",
+      "stable_state_key": "4d6108ade362faf5942dd3bd30773187247363e395f68a1b167677c9c4be3081",
+      "parent_state_id": "state_0001",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "Continue to address",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"continue-to-address\"]",
+          "data_testid": "continue-to-address",
+          "dom_path": "div#root>div>main>div:nth-of-type(2)>div>aside>button:nth-of-type(3)",
+          "text": "Continue to address",
+          "accessible_name": "Continue to address",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      },
+      "depth": 2,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S003",
+      "focused_state_name": "address"
+    },
+    {
+      "state_id": "state_0003",
+      "url": "http://127.0.0.1:60642/checkout/payment",
+      "route": "/checkout/payment",
+      "title": "Payment | Brightlane Checkout",
+      "html_hash": "296683a1e790cf55f705a221e80825a194f1cb5f4a0f58d37929ae27ed39d1af",
+      "dom_identity_hash": "9891d2d4afc440bd2cdffc4aaef307e98428d71f52ebfdaa001bf9805a6f5d9e",
+      "stable_state_key": "5994aea08d178f24347b2cb497dd7c1ee423c27afa96efdc3b310284cac27aa7",
+      "parent_state_id": "state_0002",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "Submit shipping address",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"continue-to-payment\"]",
+          "data_testid": "continue-to-payment",
+          "dom_path": "div#root>div>main>div:nth-of-type(2)>div>section>form>button",
+          "text": "Continue to payment",
+          "accessible_name": "Continue to payment",
+          "button_type": "submit",
+          "tag_name": "button"
+        }
+      },
+      "depth": 3,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S004",
+      "focused_state_name": "payment"
+    },
+    {
+      "state_id": "state_0004",
+      "url": "http://127.0.0.1:60642/checkout/review",
+      "route": "/checkout/review",
+      "title": "Review | Brightlane Checkout",
+      "html_hash": "99db1ae4468a2605dbd0fba47a56b5e1fed548ebed9db48edb6dc711b52fa2bd",
+      "dom_identity_hash": "32fca9144b97b3d5a3d4634e09788bb263e24a8049823bd32671ae5af0d8cf27",
+      "stable_state_key": "66a9523335a700713847dbb2e94f0fb16ab4879f918ecb560cd36e9cfb2f556c",
+      "parent_state_id": "state_0003",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "Submit payment details",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"continue-to-review\"]",
+          "data_testid": "continue-to-review",
+          "dom_path": "div#root>div>main>div:nth-of-type(2)>div>section>form>button",
+          "text": "Continue to review",
+          "accessible_name": "Continue to review",
+          "button_type": "submit",
+          "tag_name": "button"
+        }
+      },
+      "depth": 4,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S005",
+      "focused_state_name": "review"
+    },
+    {
+      "state_id": "state_0005",
+      "url": "http://127.0.0.1:60642/checkout/review",
+      "route": "/checkout/review",
+      "title": "Review | Brightlane Checkout",
+      "html_hash": "cb2ebd8fa1562dc2e37ae70c38e197b6e2fed938d679d3d186c364075a68f939",
+      "dom_identity_hash": "692b12b985a87f3939ba07527909129443bd16262c36bf352295cd29d03398c9",
+      "stable_state_key": "98c89e9e05ddc84016d66f98b1abb40c422e78dc3b4fb1fd70b3378f14f2dbf6",
+      "parent_state_id": "state_0004",
+      "incoming_action": {
+        "type": "focused_script_step",
+        "text": "Activate Edit Desk lamp quantity",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"review-edit-quantity-prod-desk-lamp\"]",
+          "data_testid": "review-edit-quantity-prod-desk-lamp",
+          "dom_path": "div>div>section:nth-of-type(3)>table>tbody>tr:nth-of-type(1)>td:nth-of-type(1)>button",
+          "text": "Edit",
+          "accessible_name": "Edit Desk lamp quantity",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      },
+      "depth": 5,
+      "acquisition_method": "focused_scripted",
+      "benchmark_state_id": "CO-S005",
+      "focused_state_name": "review-quantity-editor"
+    }
+  ],
+  "edges": [
+    {
+      "from": "state_0000",
+      "to": "state_0001",
+      "action": {
+        "type": "focused_script_step",
+        "text": "Open cart",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"nav-cart\"]",
+          "data_testid": "nav-cart",
+          "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(2)>a",
+          "href": "/cart",
+          "text": "Cart",
+          "accessible_name": "Cart",
+          "tag_name": "a"
+        }
+      }
+    },
+    {
+      "from": "state_0001",
+      "to": "state_0002",
+      "action": {
+        "type": "focused_script_step",
+        "text": "Continue to address",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"continue-to-address\"]",
+          "data_testid": "continue-to-address",
+          "dom_path": "div#root>div>main>div:nth-of-type(2)>div>aside>button:nth-of-type(3)",
+          "text": "Continue to address",
+          "accessible_name": "Continue to address",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      }
+    },
+    {
+      "from": "state_0002",
+      "to": "state_0003",
+      "action": {
+        "type": "focused_script_step",
+        "text": "Submit shipping address",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"continue-to-payment\"]",
+          "data_testid": "continue-to-payment",
+          "dom_path": "div#root>div>main>div:nth-of-type(2)>div>section>form>button",
+          "text": "Continue to payment",
+          "accessible_name": "Continue to payment",
+          "button_type": "submit",
+          "tag_name": "button"
+        }
+      }
+    },
+    {
+      "from": "state_0003",
+      "to": "state_0004",
+      "action": {
+        "type": "focused_script_step",
+        "text": "Submit payment details",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"continue-to-review\"]",
+          "data_testid": "continue-to-review",
+          "dom_path": "div#root>div>main>div:nth-of-type(2)>div>section>form>button",
+          "text": "Continue to review",
+          "accessible_name": "Continue to review",
+          "button_type": "submit",
+          "tag_name": "button"
+        }
+      }
+    },
+    {
+      "from": "state_0004",
+      "to": "state_0005",
+      "action": {
+        "type": "focused_script_step",
+        "text": "Activate Edit Desk lamp quantity",
+        "primary_trigger": {
+          "type": "click",
+          "selector": "[data-testid=\"review-edit-quantity-prod-desk-lamp\"]",
+          "data_testid": "review-edit-quantity-prod-desk-lamp",
+          "dom_path": "div>div>section:nth-of-type(3)>table>tbody>tr:nth-of-type(1)>td:nth-of-type(1)>button",
+          "text": "Edit",
+          "accessible_name": "Edit Desk lamp quantity",
+          "button_type": "button",
+          "tag_name": "button"
+        }
+      }
+    }
+  ],
+  "metrics": {
+    "acquisition_method": "focused_scripted",
+    "app_name": "checkout-flow",
+    "benchmark_name": "controlled-local-spas-checkout-flow",
+    "state_count": 6,
+    "transition_count": 5
+  }
+}

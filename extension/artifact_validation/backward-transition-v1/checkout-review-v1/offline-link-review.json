@@ -1,0 +1,150 @@
+{
+  "freeze_hash": "1965a8866334e91cd2f2561e7f91cea5bb98635f7fd5a4c1a0732a83b0305a88",
+  "paid_calls": 0,
+  "links": [
+    {
+      "case_id": "co-sem-074",
+      "side": "seeded",
+      "status": "recovered_to_candidate",
+      "candidate_id": "cand_3527840a3b27",
+      "state": "state_0004",
+      "type": "table-header-association-mismatch",
+      "scope": "state",
+      "selector": "table:nth-of-type(1)"
+    },
+    {
+      "case_id": "co-sem-074~clean",
+      "side": "clean",
+      "status": "linked",
+      "candidate_id": "cand_96a99b9e6306",
+      "state": "state_0004",
+      "type": "table-header-association-mismatch",
+      "scope": "state",
+      "selector": "table:nth-of-type(1)"
+    },
+    {
+      "case_id": "co-sem-075",
+      "side": "seeded",
+      "status": "recovered_to_candidate",
+      "candidate_id": "cand_3527840a3b27",
+      "state": "state_0004",
+      "type": "table-header-association-mismatch",
+      "scope": "state",
+      "selector": "table:nth-of-type(1)"
+    },
+    {
+      "case_id": "co-sem-075~clean",
+      "side": "clean",
+      "status": "linked",
+      "candidate_id": "cand_96a99b9e6306",
+      "state": "state_0004",
+      "type": "table-header-association-mismatch",
+      "scope": "state",
+      "selector": "table:nth-of-type(1)"
+    },
+    {
+      "case_id": "co-sem-131",
+      "side": "seeded",
+      "status": "recovered_to_candidate",
+      "candidate_id": "cand_b25a7ed877c8",
+      "state": "state_0004",
+      "type": "table-header-association-mismatch",
+      "scope": "state",
+      "selector": "table:nth-of-type(1)"
+    },
+    {
+      "case_id": "co-sem-131~clean",
+      "side": "clean",
+      "status": "linked",
+      "candidate_id": "cand_94038b63f0d0",
+      "state": "state_0004",
+      "type": "table-header-association-mismatch",
+      "scope": "state",
+      "selector": "table:nth-of-type(1)"
+    },
+    {
+      "case_id": "co-sem-132",
+      "side": "seeded",
+      "status": "recovered_to_candidate",
+      "candidate_id": "cand_b25a7ed877c8",
+      "state": "state_0004",
+      "type": "table-header-association-mismatch",
+      "scope": "state",
+      "selector": "table:nth-of-type(1)"
+    },
+    {
+      "case_id": "co-sem-132~clean",
+      "side": "clean",
+      "status": "linked",
+      "candidate_id": "cand_94038b63f0d0",
+      "state": "state_0004",
+      "type": "table-header-association-mismatch",
+      "scope": "state",
+      "selector": "table:nth-of-type(1)"
+    },
+    {
+      "case_id": "co-sem-141",
+      "side": "seeded",
+      "status": "recovered_to_candidate",
+      "candidate_id": "cand_0d185a031c71",
+      "state": "state_0005",
+      "type": "heading-not-descriptive",
+      "scope": "incoming",
+      "selector": "h2#review-quantity-editor-heading",
+      "trigger": "Edit Desk lamp quantity",
+      "mode": "history_context",
+      "images": [
+        "states/state_0005/screenshot.png"
+      ],
+      "source_context_decisive": true
+    },
+    {
+      "case_id": "co-sem-141~clean",
+      "side": "clean",
+      "status": "linked",
+      "candidate_id": "cand_224c70825e51",
+      "state": "state_0005",
+      "type": "heading-not-descriptive",
+      "scope": "incoming",
+      "selector": "h2#review-quantity-editor-heading",
+      "trigger": "Edit Desk lamp quantity",
+      "mode": "history_context",
+      "images": [
+        "states/state_0005/screenshot.png"
+      ],
+      "source_context_decisive": true
+    },
+    {
+      "case_id": "co-sem-142",
+      "side": "seeded",
+      "status": "recovered_to_candidate",
+      "candidate_id": "cand_ca4e8190ac94",
+      "state": "state_0004",
+      "type": "heading-not-descriptive",
+      "scope": "incoming",
+      "selector": "h2#review-payment-heading",
+      "trigger": "Continue to review",
+      "mode": "history_context",
+      "images": [
+        "states/state_0004/screenshot.png"
+      ],
+      "source_context_decisive": false
+    },
+    {
+      "case_id": "co-sem-142~clean",
+      "side": "clean",
+      "status": "linked",
+      "candidate_id": "cand_96bf128baa09",
+      "state": "state_0004",
+      "type": "heading-not-descriptive",
+      "scope": "incoming",
+      "selector": "h2#review-payment-heading",
+      "trigger": "Continue to review",
+      "mode": "history_context",
+      "images": [
+        "states/state_0004/screenshot.png"
+      ],
+      "source_context_decisive": false
+    }
+  ]
+}

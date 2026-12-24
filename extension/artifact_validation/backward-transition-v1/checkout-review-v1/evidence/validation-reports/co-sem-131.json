@@ -1,0 +1,413 @@
+{
+  "case_id": "co-sem-131",
+  "application": "checkout-flow",
+  "profile": "checkout-co-sem-131",
+  "mutation_targets": [
+    "review-order-line-total-prod-desk-lamp"
+  ],
+  "approved_effects": [
+    {
+      "seed_id": "co-sem-131",
+      "subject_id": "checkout.review.orderItems.deskLamp.lineTotalCell",
+      "property": "table_header_association",
+      "value": {
+        "seeded_behavior": "After adding Notebook set and progressing to Review, keep the table caption, column headers, product row order, product names, quantities, prices, line-total values, and route behavior unchanged, but change only the Desk lamp line-total data cell headers value from review-item-header-prod-desk-lamp review-line-total-header to review-item-header-prod-notebook-set review-line-total-header.",
+        "expected_candidate": {
+          "candidate_type": "table-header-association-mismatch",
+          "selection_reason": "table_with_structural_header_associations",
+          "type": "table-header-association-mismatch",
+          "selector_hint": "[data-testid=\"review-order-line-total-prod-desk-lamp\"]",
+          "target_text": "$32.00",
+          "header_ids": [
+            "review-item-header-prod-notebook-set",
+            "review-line-total-header"
+          ],
+          "associated_headers": [
+            "Notebook set",
+            "Line total"
+          ]
+        },
+        "expected_evidence": {
+          "bucket": "tables",
+          "selector_hint": "[data-testid=\"review-order-table\"]",
+          "primary_evidence_key": "table",
+          "attributes": {
+            "caption": "Product quantities and totals",
+            "header_count": 5,
+            "data_cell_count": 4
+          },
+          "data_cell": {
+            "text": "$32.00",
+            "header_ids": [
+              "review-item-header-prod-notebook-set",
+              "review-line-total-header"
+            ],
+            "headers_all_resolved": true,
+            "row_index": 1,
+            "column_index": 2
+          },
+          "context": {
+            "route": "/checkout/review",
+            "document_title": "Review | Brightlane Checkout",
+            "table_caption": "Product quantities and totals",
+            "target_cell": "review-order-line-total-prod-desk-lamp",
+            "target_text": "$32.00",
+            "seeded_header_ids": [
+              "review-item-header-prod-notebook-set",
+              "review-line-total-header"
+            ],
+            "associated_headers": [
+              "Notebook set",
+              "Line total"
+            ],
+            "purpose_evidence": "The visible $32.00 cell remains in the Desk lamp row and Line total column while its resolved row header is Notebook set."
+          }
+        }
+      }
+    }
+  ],
+  "provenance": {
+    "status": "PASS",
+    "errors": [],
+    "profile": "checkout-co-sem-131",
+    "seeds": [
+      "co-sem-131"
+    ],
+    "effects": [
+      {
+        "property": "table_header_association",
+        "seed_id": "co-sem-131",
+        "subject_id": "checkout.review.orderItems.deskLamp.lineTotalCell",
+        "value": {
+          "expected_candidate": {
+            "associated_headers": [
+              "Notebook set",
+              "Line total"
+            ],
+            "candidate_type": "table-header-association-mismatch",
+            "header_ids": [
+              "review-item-header-prod-notebook-set",
+              "review-line-total-header"
+            ],
+            "selection_reason": "table_with_structural_header_associations",
+            "selector_hint": "[data-testid=\"review-order-line-total-prod-desk-lamp\"]",
+            "target_text": "$32.00",
+            "type": "table-header-association-mismatch"
+          },
+          "expected_evidence": {
+            "attributes": {
+              "caption": "Product quantities and totals",
+              "data_cell_count": 4,
+              "header_count": 5
+            },
+            "bucket": "tables",
+            "context": {
+              "associated_headers": [
+                "Notebook set",
+                "Line total"
+              ],
+              "document_title": "Review | Brightlane Checkout",
+              "purpose_evidence": "The visible $32.00 cell remains in the Desk lamp row and Line total column while its resolved row header is Notebook set.",
+              "route": "/checkout/review",
+              "seeded_header_ids": [
+                "review-item-header-prod-notebook-set",
+                "review-line-total-header"
+              ],
+              "table_caption": "Product quantities and totals",
+              "target_cell": "review-order-line-total-prod-desk-lamp",
+              "target_text": "$32.00"
+            },
+            "data_cell": {
+              "column_index": 2,
+              "header_ids": [
+                "review-item-header-prod-notebook-set",
+                "review-line-total-header"
+              ],
+              "headers_all_resolved": true,
+              "row_index": 1,
+              "text": "$32.00"
+            },
+            "primary_evidence_key": "table",
+            "selector_hint": "[data-testid=\"review-order-table\"]"
+          },
+          "seeded_behavior": "After adding Notebook set and progressing to Review, keep the table caption, column headers, product row order, product names, quantities, prices, line-total values, and route behavior unchanged, but change only the Desk lamp line-total data cell headers value from review-item-header-prod-desk-lamp review-line-total-header to review-item-header-prod-notebook-set review-line-total-header."
+        }
+      }
+    ],
+    "targets": [
+      "review-order-line-total-prod-desk-lamp"
+    ],
+    "target_coverage_required": false
+  },
+  "capture_identity": {
+    "status": "NOT_APPLICABLE",
+    "reason": "application does not publish Task Manager acquisition metadata"
+  },
+  "target_coverage": {
+    "status": "PASS",
+    "reason": "singular-target compatibility; plural target accounting is not required",
+    "accounted_targets": [
+      "review-order-line-total-prod-desk-lamp"
+    ],
+    "missing_targets": []
+  },
+  "states_compared": [
+    {
+      "label": "products",
+      "clean_state": "state_0000",
+      "seeded_state": "state_0000",
+      "route": "/products",
+      "canonical_state": "CO-S001",
+      "dom": {
+        "status": "PASS",
+        "actual_differences": [],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": []
+      },
+      "ax": {
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      },
+      "artifact_paths": {
+        "clean": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\clean\\states\\state_0000",
+        "seeded": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\seeded\\states\\state_0000",
+        "clean_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\clean\\states\\state_0000\\dom.html",
+        "seeded_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\seeded\\states\\state_0000\\dom.html",
+        "clean_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\clean\\states\\state_0000\\aria_snapshot.json",
+        "seeded_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\seeded\\states\\state_0000\\aria_snapshot.json"
+      }
+    },
+    {
+      "label": "cart",
+      "clean_state": "state_0001",
+      "seeded_state": "state_0001",
+      "route": "/cart",
+      "canonical_state": "CO-S002",
+      "dom": {
+        "status": "PASS",
+        "actual_differences": [],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": []
+      },
+      "ax": {
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      },
+      "artifact_paths": {
+        "clean": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\clean\\states\\state_0001",
+        "seeded": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\seeded\\states\\state_0001",
+        "clean_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\clean\\states\\state_0001\\dom.html",
+        "seeded_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\seeded\\states\\state_0001\\dom.html",
+        "clean_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\clean\\states\\state_0001\\aria_snapshot.json",
+        "seeded_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\seeded\\states\\state_0001\\aria_snapshot.json"
+      }
+    },
+    {
+      "label": "address",
+      "clean_state": "state_0002",
+      "seeded_state": "state_0002",
+      "route": "/checkout/address",
+      "canonical_state": "CO-S003",
+      "dom": {
+        "status": "PASS",
+        "actual_differences": [],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": []
+      },
+      "ax": {
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      },
+      "artifact_paths": {
+        "clean": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\clean\\states\\state_0002",
+        "seeded": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\seeded\\states\\state_0002",
+        "clean_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\clean\\states\\state_0002\\dom.html",
+        "seeded_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\seeded\\states\\state_0002\\dom.html",
+        "clean_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\clean\\states\\state_0002\\aria_snapshot.json",
+        "seeded_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\seeded\\states\\state_0002\\aria_snapshot.json"
+      }
+    },
+    {
+      "label": "payment",
+      "clean_state": "state_0003",
+      "seeded_state": "state_0003",
+      "route": "/checkout/payment",
+      "canonical_state": "CO-S004",
+      "dom": {
+        "status": "PASS",
+        "actual_differences": [],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": []
+      },
+      "ax": {
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      },
+      "artifact_paths": {
+        "clean": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\clean\\states\\state_0003",
+        "seeded": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\seeded\\states\\state_0003",
+        "clean_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\clean\\states\\state_0003\\dom.html",
+        "seeded_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\seeded\\states\\state_0003\\dom.html",
+        "clean_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\clean\\states\\state_0003\\aria_snapshot.json",
+        "seeded_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\seeded\\states\\state_0003\\aria_snapshot.json"
+      }
+    },
+    {
+      "label": "review",
+      "clean_state": "state_0004",
+      "seeded_state": "state_0004",
+      "route": "/checkout/review",
+      "canonical_state": "CO-S005",
+      "dom": {
+        "status": "PASS",
+        "actual_differences": [
+          {
+            "path": "testid:review-order-line-total-prod-desk-lamp",
+            "kind": "attribute",
+            "field": "headers",
+            "clean": "review-item-header-prod-desk-lamp review-line-total-header",
+            "seeded": "review-item-header-prod-notebook-set review-line-total-header"
+          }
+        ],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": [
+          "review-order-line-total-prod-desk-lamp"
+        ]
+      },
+      "ax": {
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      },
+      "artifact_paths": {
+        "clean": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\clean\\states\\state_0004",
+        "seeded": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\seeded\\states\\state_0004",
+        "clean_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\clean\\states\\state_0004\\dom.html",
+        "seeded_dom": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\seeded\\states\\state_0004\\dom.html",
+        "clean_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\clean\\states\\state_0004\\aria_snapshot.json",
+        "seeded_ax": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\seeded\\states\\state_0004\\aria_snapshot.json"
+      }
+    }
+  ],
+  "dom_isolation_result": {
+    "status": "PASS",
+    "states": [
+      {
+        "label": "products",
+        "status": "PASS",
+        "actual_differences": [],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": []
+      },
+      {
+        "label": "cart",
+        "status": "PASS",
+        "actual_differences": [],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": []
+      },
+      {
+        "label": "address",
+        "status": "PASS",
+        "actual_differences": [],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": []
+      },
+      {
+        "label": "payment",
+        "status": "PASS",
+        "actual_differences": [],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": []
+      },
+      {
+        "label": "review",
+        "status": "PASS",
+        "actual_differences": [
+          {
+            "path": "testid:review-order-line-total-prod-desk-lamp",
+            "kind": "attribute",
+            "field": "headers",
+            "clean": "review-item-header-prod-desk-lamp review-line-total-header",
+            "seeded": "review-item-header-prod-notebook-set review-line-total-header"
+          }
+        ],
+        "unexpected_differences": [],
+        "missing_expected_differences": [],
+        "accounted_targets": [
+          "review-order-line-total-prod-desk-lamp"
+        ]
+      }
+    ]
+  },
+  "ax_isolation_result": {
+    "status": "PASS",
+    "states": [
+      {
+        "label": "products",
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      },
+      {
+        "label": "cart",
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      },
+      {
+        "label": "address",
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      },
+      {
+        "label": "payment",
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      },
+      {
+        "label": "review",
+        "status": "PASS",
+        "replacements": [],
+        "snapshots_equal": true
+      }
+    ]
+  },
+  "transition": {
+    "status": "NOT_APPLICABLE",
+    "reason": "state-local case"
+  },
+  "destination_isolation": {
+    "status": "NOT_APPLICABLE",
+    "reason": "state-local case"
+  },
+  "overall_status": "PASS",
+  "unexpected_differences": [],
+  "missing_evidence": [],
+  "status_counts": {
+    "PASS": 12,
+    "FAIL": 0,
+    "INSUFFICIENT_EVIDENCE": 0,
+    "NOT_APPLICABLE": 4
+  },
+  "clean_run": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\clean",
+  "seeded_run": "D:\\Thesis\\checkpoint-reviews\\accessgraph-backward-transition-v1-checkout-review-v1\\cases\\co-sem-131\\seeded",
+  "batch_status": "PASS",
+  "graph_reference": null,
+  "destination_graph_references": null
+}

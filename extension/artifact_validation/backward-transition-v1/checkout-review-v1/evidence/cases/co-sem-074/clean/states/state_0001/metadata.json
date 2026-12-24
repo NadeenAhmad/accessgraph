@@ -1,0 +1,118 @@
+{
+  "state_id": "state_0001",
+  "url": "http://127.0.0.1:60642/cart",
+  "depth": 1,
+  "parent_state": "state_0000",
+  "action_from_parent": {
+    "type": "focused_script_step",
+    "text": "Open cart",
+    "primary_trigger": {
+      "type": "click",
+      "selector": "[data-testid=\"nav-cart\"]",
+      "data_testid": "nav-cart",
+      "dom_path": "div#root>div>header>nav>ul>li:nth-of-type(2)>a",
+      "href": "/cart",
+      "text": "Cart",
+      "accessible_name": "Cart",
+      "tag_name": "a"
+    }
+  },
+  "route": "/cart",
+  "title": "Cart | Brightlane Checkout",
+  "html_hash": "84fee398821a7b79079880d1c0c9f1674f9ece10dd0e09d57afa3277612a5d0b",
+  "dom_identity_hash": "d842ca611edf5cf3dd9b972c9746f52eb3e9007b0455d1e42633afc35811217a",
+  "html": "dom.html",
+  "screenshot": "screenshot.png",
+  "screenshot_mode": "full_page",
+  "aria_snapshot": {
+    "status": "ok",
+    "path": "aria_snapshot.json"
+  },
+  "accessibility_context": "accessibility_context.json",
+  "screenshot_tiles": [],
+  "coordinate_space": {
+    "schema_version": "coordinate_space_v1",
+    "bounding_boxes": {
+      "units": "css_pixels",
+      "origin": "viewport",
+      "source": "Element.getBoundingClientRect",
+      "captured_with": "accessibility_context"
+    },
+    "screenshot": {
+      "units": "image_pixels",
+      "mode": "full_page",
+      "image": {
+        "status": "ok",
+        "width": 1280,
+        "height": 987,
+        "mode": "RGB"
+      }
+    },
+    "screenshot_capture": {
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "client_width": 1280,
+        "client_height": 720
+      },
+      "device_pixel_ratio": 1,
+      "scroll_offset": {
+        "x": 0,
+        "y": 0
+      },
+      "document": {
+        "scroll_width": 1280,
+        "scroll_height": 987
+      },
+      "captured_at_utc": "2026-12-24T00:18:46.761374Z",
+      "status": "ok"
+    },
+    "evidence_capture": {
+      "viewport": {
+        "width": 1280,
+        "height": 720,
+        "client_width": 1280,
+        "client_height": 720
+      },
+      "device_pixel_ratio": 1,
+      "scroll_offset": {
+        "x": 0,
+        "y": 0
+      },
+      "document": {
+        "scroll_width": 1280,
+        "scroll_height": 987
+      },
+      "captured_at_utc": "2026-12-24T00:18:47.358081Z",
+      "status": "ok"
+    },
+    "capture_order": [
+      "dom_snapshot",
+      "screenshot_coordinate_metrics",
+      "primary_screenshot",
+      "tile_screenshots",
+      "aria_snapshot",
+      "accessibility_context",
+      "evidence_coordinate_metrics"
+    ],
+    "transform_note": "Bounding boxes use viewport-relative CSS pixels. Full-page screenshot coordinates require scroll-offset and image-scale handling; viewport screenshots require image-to-viewport scaling.",
+    "warnings": []
+  },
+  "focused_acquisition": {
+    "schema_version": "1",
+    "method": "focused_scripted",
+    "app_name": "checkout-flow",
+    "benchmark_name": "controlled-local-spas-checkout-flow",
+    "benchmark_state_id": "CO-S002",
+    "focused_state_name": "cart",
+    "action_path": [
+      "Products",
+      "Cart"
+    ],
+    "active_test_id": null,
+    "key_validated_selectors": [
+      "[data-testid=\"cart-list\"]"
+    ],
+    "source_script": "extension/scripts/backward_transition_capture.py"
+  }
+}
